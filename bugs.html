@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+<meta property="og:title" content="Hatalarla Başa Çıkmak" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://docs.python.org/3/bugs.html" />
+<meta property="og:site_name" content="Python documentation" />
+<meta property="og:description" content="Python, istikrar konusunda kendini kanıtlamış olgun bir programlama dilidir. Bu itibarı korumak için, geliştiriciler Python’da bulduğunuz eksiklikleri bilmek isterler. Bazen hataları kendiniz düzel..." />
+<meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
+<meta property="og:image:alt" content="Python documentation" />
+<meta name="description" content="Python, istikrar konusunda kendini kanıtlamış olgun bir programlama dilidir. Bu itibarı korumak için, geliştiriciler Python’da bulduğunuz eksiklikleri bilmek isterler. Bazen hataları kendiniz düzel..." />
+<meta property="og:image:width" content="200">
+<meta property="og:image:height" content="200">
+<meta name="theme-color" content="#3776ab">
+
+    <title>Hatalarla Başa Çıkmak &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?2022.1" />
+    
+    <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
+    <script src="_static/jquery.js"></script>
+    <script src="_static/underscore.js"></script>
+    <script src="_static/doctools.js"></script>
+    <script src="_static/translations.js"></script>
+    
+    <script src="_static/sidebar.js"></script>
+    
+    <link rel="search" type="application/opensearchdescription+xml"
+          title="Python 3.11.1 belgelendirmesi içinde ara"
+          href="_static/opensearch.xml"/>
+    <link rel="author" title="Bu belgeler hakkında" href="about.html" />
+    <link rel="index" title="Dizin" href="genindex.html" />
+    <link rel="search" title="Ara" href="search.html" />
+    <link rel="copyright" title="Telif Hakkı" href="copyright.html" />
+    <link rel="next" title="Telif Hakkı" href="copyright.html" />
+    <link rel="prev" title="Dokümanlar hakkında" href="about.html" />
+    <link rel="canonical" href="https://docs.python.org/3/bugs.html" />
+    
+      
+    
+
+    
+    <style>
+      @media only screen {
+        table.full-width-table {
+            width: 100%;
+        }
+      }
+    </style>
+<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+            <script type="text/javascript" src="_static/copybutton.js"></script>
+            <script type="text/javascript" src="_static/menu.js"></script> 
+
+  </head>
+<body>
+<div class="mobile-nav">
+    <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
+           aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
+    <label for="menuToggler" class="toggler__label">
+        <span></span>
+    </label>
+    <nav class="nav-content" role="navigation">
+         <a href="https://www.python.org/" class="nav-logo">
+             <img src="_static/py.svg" alt="Logo"/>
+         </a>
+        <div class="version_switcher_placeholder"></div>
+        <form role="search" class="search" action="search.html" method="get">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                <path fill-rule="nonzero"
+                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
+            </svg>
+            <input type="text" name="q" aria-label="Hızlı Arama"/>
+            <input type="submit" value="Git"/>
+        </form>
+    </nav>
+    <div class="menu-wrapper">
+        <nav class="menu" role="navigation" aria-label="main navigation">
+            <div class="language_switcher_placeholder"></div>
+  <div>
+    <h3><a href="contents.html">İçindekiler</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Hatalarla Başa Çıkmak</a><ul>
+<li><a class="reference internal" href="#documentation-bugs">Dokümantasyon hataları</a></li>
+<li><a class="reference internal" href="#using-the-python-issue-tracker">Python hata takipçisini kullanmak</a></li>
+<li><a class="reference internal" href="#getting-started-contributing-to-python-yourself">Python’a kendiniz katkıda bulunmaya başlayın</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Önceki konu</h4>
+    <p class="topless"><a href="about.html"
+                          title="önceki bölüm">Dokümanlar hakkında</a></p>
+  </div>
+  <div>
+    <h4>Sonraki konu</h4>
+    <p class="topless"><a href="copyright.html"
+                          title="sonraki bölüm">Telif Hakkı</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>Bu Sayfa</h3>
+    <ul class="this-page-menu">
+      <li><a href="#">Hata Bildir</a></li>
+      <li>
+        <a href="https://github.com/python/cpython/blob/main/Doc/bugs.rst"
+            rel="nofollow">Kaynağı Göster
+        </a>
+      </li>
+    </ul>
+  </div>
+        </nav>
+    </div>
+</div>
+
+  
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Gezinti</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="Genel Endeks"
+             accesskey="I">dizin</a></li>
+        <li class="right" >
+          <a href="py-modindex.html" title="Python Modül Dizini"
+             >modülleri</a> |</li>
+        <li class="right" >
+          <a href="copyright.html" title="Telif Hakkı"
+             accesskey="N">sonraki</a> |</li>
+        <li class="right" >
+          <a href="about.html" title="Dokümanlar hakkında"
+             accesskey="P">önceki</a> |</li>
+
+          <li><img src="_static/py.svg" alt="python logo" style="vertical-align: middle; margin-top: -1px"/></li>
+          <li><a href="https://www.python.org/">Python</a> &#187;</li>
+          <li class="switchers">
+            <div class="language_switcher_placeholder"></div>
+            <div class="version_switcher_placeholder"></div>
+          </li>
+          <li>
+              
+          </li>
+    <li id="cpython-language-and-version">
+      <a href="index.html">3.11.1 Documentation</a> &#187;
+    </li>
+
+        <li class="nav-item nav-item-this"><a href="">Hatalarla Başa Çıkmak</a></li>
+                <li class="right">
+                    
+
+    <div class="inline-search" role="search">
+        <form class="inline-search" action="search.html" method="get">
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input type="submit" value="Git" />
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+    </div>
+                     |
+                </li>
+            
+      </ul>
+    </div>    
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="dealing-with-bugs">
+<span id="reporting-bugs"></span><h1>Hatalarla Başa Çıkmak<a class="headerlink" href="#dealing-with-bugs" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<p>Python, istikrar konusunda kendini kanıtlamış olgun bir programlama dilidir.  Bu itibarı korumak için, geliştiriciler Python’da bulduğunuz eksiklikleri bilmek isterler.</p>
+<p>Bazen hataları kendiniz düzeltmek ve değişikliklerinizi Python’a yama yaparak katkı sağlamak süreci daha az insan dahil olduğu için hızlandrabilir. Nasıl katkı sağlayacağınızı <a class="reference internal" href="#contributing-to-python"><span class="std std-ref">öğrenin</span></a>.</p>
+<section id="documentation-bugs">
+<h2>Dokümantasyon hataları<a class="headerlink" href="#documentation-bugs" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<p>Bu dokümantasyonda bir hata bulursanız veya bir geliştirme önermek istiyorsanız, lütfen <a class="reference internal" href="#using-the-tracker"><span class="std std-ref">bir hata raporu gönderin</span></a>.   Nasıl düzeltebileceğiniz hakkında bir öneriniz varsa, bunu da ekleyin.</p>
+<p>Zamanınız kısıtlıysa, dokümantasyon hata raporlarını <a class="reference external" href="mailto:docs&#37;&#52;&#48;python&#46;org">docs<span>&#64;</span>python<span>&#46;</span>org</a> adresine de gönderebilirsiniz (davranış hataları <a class="reference external" href="mailto:python-list&#37;&#52;&#48;python&#46;org">python-list<span>&#64;</span>python<span>&#46;</span>org</a> adresine gönderebilirsiniz). ‘docs&#64;’, gönüllüler tarafından yürütülen bir posta listesidir; talebiniz fark edilecektir, ancak işlenmesi biraz zaman alabilir.</p>
+<div class="admonition seealso">
+<p class="admonition-title">Ayrıca bakınız</p>
+<dl class="simple">
+<dt><a class="reference internal" href="#documentation-bugs">Dokümantasyon hataları</a></dt><dd><p>Python sorun takipçisine gönderilen dokümantasyon hatalarının listesi.</p>
+</dd>
+<dt><a class="reference external" href="https://devguide.python.org/tracker/">Hata Takibi</a></dt><dd><p>Takipçide bir iyileştirmenin bildirilmesiyle ilgili sürece genel bakış.</p>
+</dd>
+<dt><a class="reference external" href="https://devguide.python.org/docquality/#helping-with-documentation">Dokümantasyona Yardım Etmek</a></dt><dd><p>Python dokümantasyonuna katkıda bulunmak isteyen bireyler için kapsamlı kılavuz.</p>
+</dd>
+<dt><a class="reference external" href="https://devguide.python.org/documenting/#translating">Documentation Translations</a></dt><dd><p>A list of GitHub pages for documentation translation and their primary contacts.</p>
+</dd>
+</dl>
+</div>
+</section>
+<section id="using-the-python-issue-tracker">
+<span id="using-the-tracker"></span><h2>Python hata takipçisini kullanmak<a class="headerlink" href="#using-the-python-issue-tracker" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<p>Issue reports for Python itself should be submitted via the GitHub issues
+tracker (<a class="reference external" href="https://github.com/python/cpython/issues">https://github.com/python/cpython/issues</a>).
+The GitHub issues tracker offers a web form which allows pertinent information
+to be entered and submitted to the developers.</p>
+<p>The first step in filing a report is to determine whether the problem has
+already been reported.  The advantage in doing so, aside from saving the
+developers’ time, is that you learn what has been done to fix it; it may be that
+the problem has already been fixed for the next release, or additional
+information is needed (in which case you are welcome to provide it if you can!).
+To do this, search the tracker using the search box at the top of the page.</p>
+<p>If the problem you’re reporting is not already in the list, log in to GitHub.
+If you don’t already have a GitHub account, create a new account using the
+“Sign up” link.
+It is not possible to submit a bug report anonymously.</p>
+<p>Being now logged in, you can submit an issue.
+Click on the “New issue” button in the top bar to report a new issue.</p>
+<p>The submission form has two fields, “Title” and “Comment”.</p>
+<p>For the “Title” field, enter a <em>very</em> short description of the problem;
+less than ten words is good.</p>
+<p>“Yorum” alanında, ne olmasını beklediğiniz ve ne olduğu da dahil olmak üzere sorunu ayrıntılı olarak açıklayın.  Herhangi bir uzantı modülünün dahil olup olmadığını, hangi donanım ve yazılım platformunu kullandığınızı (uygun sürüm bilgileri dahil) eklediğinizden emin olun.</p>
+<p>Each issue report will be reviewed by a developer who will determine what needs to
+be done to correct the problem. You will receive an update each time an action is
+taken on the issue.</p>
+<div class="admonition seealso">
+<p class="admonition-title">Ayrıca bakınız</p>
+<dl class="simple">
+<dt>‘Hataları Etkili Bir Şekilde Bildirmek &lt;<a class="reference external" href="https://www.chiark.greenend.org.uk/~sgtatham/bugs.html">https://www.chiark.greenend.org.uk/~sgtatham/bugs.html</a>&gt;’_</dt><dd><p>Yararlı bir hata raporunun nasıl oluşturulacağı hakkında bazı ayrıntılara giren makale. Bu makale, ne tür bilgilerin yararlı olduğunu ve neden yararlı olduğunu açıklar.</p>
+</dd>
+<dt>‘Hata Raporu Yazma Yönergeleri &lt;<a class="reference external" href="https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html">https://bugzilla.mozilla.org/page.cgi?id=bug-writing.html</a>&gt;’_</dt><dd><p>İyi bir hata raporu yazma hakkında bilgi.  Bunların bir kısmı Mozilla projesine özgüdür, ancak genel iyi uygulamaları açıklar.</p>
+</dd>
+</dl>
+</div>
+</section>
+<section id="getting-started-contributing-to-python-yourself">
+<span id="contributing-to-python"></span><h2>Python’a kendiniz katkıda bulunmaya başlayın<a class="headerlink" href="#getting-started-contributing-to-python-yourself" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<p>Bulduğunuz hataları bildirmenin ötesinde, bunları düzeltmek için yamalar gönderebilirsiniz.  Python’a yama yapma hakkında daha fazla bilgiyi <a class="reference external" href="https://devguide.python.org/">Python Geliştirici Kılavuzu’nda</a> bulabilirsiniz.  Sorularınız varsa, <a class="reference external" href="https://mail.python.org/mailman3/lists/core-mentorship.python.org/">core-mentorship posta listesi</a> Python’daki sorunları çözmeyle ilgili tüm soruların yanıtlarını almak için arkadaş canlısı bir yerdir.</p>
+</section>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="contents.html">İçindekiler</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Hatalarla Başa Çıkmak</a><ul>
+<li><a class="reference internal" href="#documentation-bugs">Dokümantasyon hataları</a></li>
+<li><a class="reference internal" href="#using-the-python-issue-tracker">Python hata takipçisini kullanmak</a></li>
+<li><a class="reference internal" href="#getting-started-contributing-to-python-yourself">Python’a kendiniz katkıda bulunmaya başlayın</a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
+    <h4>Önceki konu</h4>
+    <p class="topless"><a href="about.html"
+                          title="önceki bölüm">Dokümanlar hakkında</a></p>
+  </div>
+  <div>
+    <h4>Sonraki konu</h4>
+    <p class="topless"><a href="copyright.html"
+                          title="sonraki bölüm">Telif Hakkı</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>Bu Sayfa</h3>
+    <ul class="this-page-menu">
+      <li><a href="#">Hata Bildir</a></li>
+      <li>
+        <a href="https://github.com/python/cpython/blob/main/Doc/bugs.rst"
+            rel="nofollow">Kaynağı Göster
+        </a>
+      </li>
+    </ul>
+  </div>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>  
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Gezinti</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="genindex.html" title="Genel Endeks"
+             >dizin</a></li>
+        <li class="right" >
+          <a href="py-modindex.html" title="Python Modül Dizini"
+             >modülleri</a> |</li>
+        <li class="right" >
+          <a href="copyright.html" title="Telif Hakkı"
+             >sonraki</a> |</li>
+        <li class="right" >
+          <a href="about.html" title="Dokümanlar hakkında"
+             >önceki</a> |</li>
+
+          <li><img src="_static/py.svg" alt="python logo" style="vertical-align: middle; margin-top: -1px"/></li>
+          <li><a href="https://www.python.org/">Python</a> &#187;</li>
+          <li class="switchers">
+            <div class="language_switcher_placeholder"></div>
+            <div class="version_switcher_placeholder"></div>
+          </li>
+          <li>
+              
+          </li>
+    <li id="cpython-language-and-version">
+      <a href="index.html">3.11.1 Documentation</a> &#187;
+    </li>
+
+        <li class="nav-item nav-item-this"><a href="">Hatalarla Başa Çıkmak</a></li>
+                <li class="right">
+                    
+
+    <div class="inline-search" role="search">
+        <form class="inline-search" action="search.html" method="get">
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input type="submit" value="Git" />
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+    </div>
+                     |
+                </li>
+            
+      </ul>
+    </div>  
+    <div class="footer">
+    &copy; <a href="copyright.html">Telif Hakkı</a> 2001-2022, Python Software Foundation.
+    <br />
+    This page is licensed under the Python Software Foundation License Version 2.
+    <br />
+    Examples, recipes, and other code in the documentation are additionally licensed under the Zero Clause BSD License.
+    <br />
+    See <a href="/license.html">History and License</a> for more information.<br />
+    <br />
+
+    The Python Software Foundation is a non-profit corporation.
+<a href="https://www.python.org/psf/donations/">Please donate.</a>
+<br />
+    <br />
+
+    Son güncelleme: Ara 18, 2022.
+    <a href="/bugs.html">Found a bug</a>?
+    <br />
+
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    </div>
+
+  </body>
+</html>

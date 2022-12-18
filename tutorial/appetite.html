@@ -1,0 +1,287 @@
+
+<!DOCTYPE html>
+
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+<meta property="og:title" content="1. İştahınızı Kabartma" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://docs.python.org/3/tutorial/appetite.html" />
+<meta property="og:site_name" content="Python documentation" />
+<meta property="og:description" content="Bilgisayarlarda çok fazla iş yaparsanız, sonunda otomatikleştirmek istediğiniz bazı görevler olduğunu bulursunuz. Örneğin, çok sayıda metin dosyası üzerinde arama ve değiştirme gerçekleştirmek veya..." />
+<meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
+<meta property="og:image:alt" content="Python documentation" />
+<meta name="description" content="Bilgisayarlarda çok fazla iş yaparsanız, sonunda otomatikleştirmek istediğiniz bazı görevler olduğunu bulursunuz. Örneğin, çok sayıda metin dosyası üzerinde arama ve değiştirme gerçekleştirmek veya..." />
+<meta property="og:image:width" content="200">
+<meta property="og:image:height" content="200">
+<meta name="theme-color" content="#3776ab">
+
+    <title>1. İştahınızı Kabartma &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?2022.1" />
+    
+    <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
+    <script src="../_static/jquery.js"></script>
+    <script src="../_static/underscore.js"></script>
+    <script src="../_static/doctools.js"></script>
+    <script src="../_static/translations.js"></script>
+    
+    <script src="../_static/sidebar.js"></script>
+    
+    <link rel="search" type="application/opensearchdescription+xml"
+          title="Python 3.11.1 belgelendirmesi içinde ara"
+          href="../_static/opensearch.xml"/>
+    <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
+    <link rel="index" title="Dizin" href="../genindex.html" />
+    <link rel="search" title="Ara" href="../search.html" />
+    <link rel="copyright" title="Telif Hakkı" href="../copyright.html" />
+    <link rel="next" title="2. Python Yorumlayıcısını Kullanma" href="interpreter.html" />
+    <link rel="prev" title="Python Öğreticisi" href="index.html" />
+    <link rel="canonical" href="https://docs.python.org/3/tutorial/appetite.html" />
+    
+      
+    
+
+    
+    <style>
+      @media only screen {
+        table.full-width-table {
+            width: 100%;
+        }
+      }
+    </style>
+<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+            <script type="text/javascript" src="../_static/copybutton.js"></script>
+            <script type="text/javascript" src="../_static/menu.js"></script> 
+
+  </head>
+<body>
+<div class="mobile-nav">
+    <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
+           aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
+    <label for="menuToggler" class="toggler__label">
+        <span></span>
+    </label>
+    <nav class="nav-content" role="navigation">
+         <a href="https://www.python.org/" class="nav-logo">
+             <img src="../_static/py.svg" alt="Logo"/>
+         </a>
+        <div class="version_switcher_placeholder"></div>
+        <form role="search" class="search" action="../search.html" method="get">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                <path fill-rule="nonzero"
+                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
+            </svg>
+            <input type="text" name="q" aria-label="Hızlı Arama"/>
+            <input type="submit" value="Git"/>
+        </form>
+    </nav>
+    <div class="menu-wrapper">
+        <nav class="menu" role="navigation" aria-label="main navigation">
+            <div class="language_switcher_placeholder"></div>
+  <div>
+    <h4>Önceki konu</h4>
+    <p class="topless"><a href="index.html"
+                          title="önceki bölüm">Python Öğreticisi</a></p>
+  </div>
+  <div>
+    <h4>Sonraki konu</h4>
+    <p class="topless"><a href="interpreter.html"
+                          title="sonraki bölüm"><span class="section-number">2. </span>Python Yorumlayıcısını Kullanma</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>Bu Sayfa</h3>
+    <ul class="this-page-menu">
+      <li><a href="../bugs.html">Hata Bildir</a></li>
+      <li>
+        <a href="https://github.com/python/cpython/blob/main/Doc/tutorial/appetite.rst"
+            rel="nofollow">Kaynağı Göster
+        </a>
+      </li>
+    </ul>
+  </div>
+        </nav>
+    </div>
+</div>
+
+  
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Gezinti</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="Genel Endeks"
+             accesskey="I">dizin</a></li>
+        <li class="right" >
+          <a href="../py-modindex.html" title="Python Modül Dizini"
+             >modülleri</a> |</li>
+        <li class="right" >
+          <a href="interpreter.html" title="2. Python Yorumlayıcısını Kullanma"
+             accesskey="N">sonraki</a> |</li>
+        <li class="right" >
+          <a href="index.html" title="Python Öğreticisi"
+             accesskey="P">önceki</a> |</li>
+
+          <li><img src="../_static/py.svg" alt="python logo" style="vertical-align: middle; margin-top: -1px"/></li>
+          <li><a href="https://www.python.org/">Python</a> &#187;</li>
+          <li class="switchers">
+            <div class="language_switcher_placeholder"></div>
+            <div class="version_switcher_placeholder"></div>
+          </li>
+          <li>
+              
+          </li>
+    <li id="cpython-language-and-version">
+      <a href="../index.html">3.11.1 Documentation</a> &#187;
+    </li>
+
+          <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">Python Öğreticisi</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href=""><span class="section-number">1. </span>İştahınızı Kabartma</a></li>
+                <li class="right">
+                    
+
+    <div class="inline-search" role="search">
+        <form class="inline-search" action="../search.html" method="get">
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input type="submit" value="Git" />
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+    </div>
+                     |
+                </li>
+            
+      </ul>
+    </div>    
+
+    <div class="document">
+      <div class="documentwrapper">
+        <div class="bodywrapper">
+          <div class="body" role="main">
+            
+  <section id="whetting-your-appetite">
+<span id="tut-intro"></span><h1><span class="section-number">1. </span>İştahınızı Kabartma<a class="headerlink" href="#whetting-your-appetite" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<p>Bilgisayarlarda çok fazla iş yaparsanız, sonunda otomatikleştirmek istediğiniz bazı görevler olduğunu bulursunuz.  Örneğin, çok sayıda metin dosyası üzerinde arama ve değiştirme gerçekleştirmek veya bir grup fotoğraf dosyasını karmaşık bir şekilde yeniden adlandırmak ve yeniden düzenlemek isteyebilirsiniz. Belki küçük bir özel veritabanı, özel bir GUI uygulaması veya basit bir oyun yazmak istersiniz.</p>
+<p>Profesyonel bir yazılım geliştiricisiyseniz, birçok C/C++/Java kütüphanesiyle çalışmanız gerekebilir, ancak normal yazma/derleme/test etme/yeniden derleme döngüsünü çok yavaş buluyorsunuz.  Belki de böyle bir kütüphane için bir test paketi yazıyorsunuz ve test kodunu yazmayı sıkıcı bir görev olarak buluyorsunuz.  Veya eklenti dili kullanabilecek bir program yazdınız ve uygulamanız için yepyeni bir dil tasarlamak ve uygulamak istemiyorsunuz.</p>
+<p>Python tam size göre bir dil.</p>
+<p>Bu görevlerden bazıları için bir Unix kabuk komut dosyası veya Windows toplu iş dosyaları yazabilirsiniz, ancak kabuk komut dosyaları, dosyaların etrafında hareket etmek ve metin verilerini değiştirmekte en iyisi olmakla beraber GUI uygulamaları veya oyun yapımı için pek öyle olmayabilir. Bir C/C++/Java programı yazabilirsiniz, ancak taslak programını almak bile çok zaman alabilir.  Python’un kullanımı daha kolaydır, Windows, macOS ve Unix işletim sistemlerinde kullanılabilir ve işi daha hızlı bir şekilde halletmenize yardımcı olur.</p>
+<p>Python kolay olmakla birlikte, kabuk komut dosyalarının veya toplu iş dosyalarının sunabileceğinden çok daha fazla yapı ve büyük programlar için destek sunan gerçek bir programlama dilidir.  Öte yandan, Python C’den çok daha fazla hata denetimi sunar ve <em>çok üst düzey bir dil (very-high-level language)</em> olarak, esnek diziler ve sözlükler gibi yerleşik üst düzey veri türlerine sahiptir.  Python daha genel veri türleri nedeniyle, Awk ve hatta Perl’den çok daha büyük bir kullanım alanına uygulanabilir, ancak Python’da birçok şey en az bu dillerdeki kadar kolaydır.</p>
+<p>Python, programınızı diğer Python programlarında yeniden kullanılabilecek modüllere bölmenizi sağlar. Python, programlayı öğrenmeye başlarken veya programlarınızda temel olarak kullanabileceğiniz geniş bir standart modül koleksiyonuyla birlikte gelir.  Bu modüllerden bazıları dosya giriş/çıkışı (I/O), sistem çağrıları, soketler ve hatta Tk gibi GUI araç setlerini içerir.</p>
+<p>Python, derleme ve bağlama gerekmediğinden program geliştirme sırasında size önemli ölçüde zaman kazandırabilecek yorumlanmış bir dildir.  Yorumlayıcı etkileşimli olarak kullanılabilir, bu da dilin özellikleriyle deneme yapmayı, atma programları yazmayı veya aşağıdan yukarıya program geliştirme sırasında işlevleri test etmeyi kolaylaştırır. Ayrıca kullanışlı bir masa üstühesap makinesidir.</p>
+<p>Python, programların kompakt ve okunabilir bir şekilde yazılmasını sağlar.  Python’da yazılan programlar genellikle çeşitli nedenlerden dolayı aynı görevi gören C, C++ veya Java programlarına göre çok daha kısadır:</p>
+<ul class="simple">
+<li><p>üst düzey veri türleri karmaşık işlemleri tek bir deyimde ifade etmenizi sağlar;</p></li>
+<li><p>ifade gruplandırması, başlangıç ve bitişe koyulan köşeli ayraçlar yerine girintileme kullanılarak yapılır;</p></li>
+<li><p>değişken veya bağımsız değişken bildirimleri gerekli değildir.</p></li>
+</ul>
+<p>Python <em>genişletilebilir</em>: C’de programlamayı biliyorsanız, kritik işlemleri maksimum hızda gerçekleştirmek veya Python programlarını yalnızca ikili biçimde (satıcıya özgü grafik kitaplığı gibi) kullanılabilen kitaplıklara bağlamak için yorumlayıcıya yeni bir yerleşik işlev veya modül eklemek kolaydır. Gerçekten bağlandıktan sonra, Python yorumlayıcısını C ile yazılmış bir uygulamaya bağlayabilir ve bu uygulama için bir uzantı veya komut dili olarak kullanabilirsiniz.</p>
+<p>Bu arada, dil adını BBC şovu “Monty Python’un Uçan Sirki”nden almıştır ve sürüngenlerle hiçbir ilgisi yoktur.  Belgelerde Monty Python skeçlerine atıfta bulunmaya sadece izin verilmez, aynı zamanda teşvik edilir!</p>
+<p>Artık hepiniz Python için heyecanlı olduğunuza göre, biraz daha ayrıntılı olarak incelemek isteyeceksiniz.  Bir dili öğrenmenin en iyi yolu kullanmak olduğundan, öğretici sizi okurken Python yorumlayıcısıyla oynamaya davet eder.</p>
+<p>Bir sonraki bölümde, yorumlayıcıyı kullanma mekaniği açıklanmıştır.  Bu oldukça sıradan bir bilgidir, ancak daha sonra gösterilen örnekleri denemek için gereklidir.</p>
+<p>Öğreticinin geri kalanı, basit ifadeler, ifadeler ve veri türlerinden başlayarak, işlevler ve modüller aracılığıyla ve son olarak istisnalar ve kullanıcı tanımlı sınıflar gibi gelişmiş kavramlara dokunarak örnekler aracılığıyla Python dilinin ve sisteminin çeşitli özelliklerini tanıtır.</p>
+</section>
+
+
+            <div class="clearer"></div>
+          </div>
+        </div>
+      </div>
+      <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
+        <div class="sphinxsidebarwrapper">
+  <div>
+    <h4>Önceki konu</h4>
+    <p class="topless"><a href="index.html"
+                          title="önceki bölüm">Python Öğreticisi</a></p>
+  </div>
+  <div>
+    <h4>Sonraki konu</h4>
+    <p class="topless"><a href="interpreter.html"
+                          title="sonraki bölüm"><span class="section-number">2. </span>Python Yorumlayıcısını Kullanma</a></p>
+  </div>
+  <div role="note" aria-label="source link">
+    <h3>Bu Sayfa</h3>
+    <ul class="this-page-menu">
+      <li><a href="../bugs.html">Hata Bildir</a></li>
+      <li>
+        <a href="https://github.com/python/cpython/blob/main/Doc/tutorial/appetite.rst"
+            rel="nofollow">Kaynağı Göster
+        </a>
+      </li>
+    </ul>
+  </div>
+        </div>
+      </div>
+      <div class="clearer"></div>
+    </div>  
+    <div class="related" role="navigation" aria-label="related navigation">
+      <h3>Gezinti</h3>
+      <ul>
+        <li class="right" style="margin-right: 10px">
+          <a href="../genindex.html" title="Genel Endeks"
+             >dizin</a></li>
+        <li class="right" >
+          <a href="../py-modindex.html" title="Python Modül Dizini"
+             >modülleri</a> |</li>
+        <li class="right" >
+          <a href="interpreter.html" title="2. Python Yorumlayıcısını Kullanma"
+             >sonraki</a> |</li>
+        <li class="right" >
+          <a href="index.html" title="Python Öğreticisi"
+             >önceki</a> |</li>
+
+          <li><img src="../_static/py.svg" alt="python logo" style="vertical-align: middle; margin-top: -1px"/></li>
+          <li><a href="https://www.python.org/">Python</a> &#187;</li>
+          <li class="switchers">
+            <div class="language_switcher_placeholder"></div>
+            <div class="version_switcher_placeholder"></div>
+          </li>
+          <li>
+              
+          </li>
+    <li id="cpython-language-and-version">
+      <a href="../index.html">3.11.1 Documentation</a> &#187;
+    </li>
+
+          <li class="nav-item nav-item-1"><a href="index.html" >Python Öğreticisi</a> &#187;</li>
+        <li class="nav-item nav-item-this"><a href=""><span class="section-number">1. </span>İştahınızı Kabartma</a></li>
+                <li class="right">
+                    
+
+    <div class="inline-search" role="search">
+        <form class="inline-search" action="../search.html" method="get">
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input type="submit" value="Git" />
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+    </div>
+                     |
+                </li>
+            
+      </ul>
+    </div>  
+    <div class="footer">
+    &copy; <a href="../copyright.html">Telif Hakkı</a> 2001-2022, Python Software Foundation.
+    <br />
+    This page is licensed under the Python Software Foundation License Version 2.
+    <br />
+    Examples, recipes, and other code in the documentation are additionally licensed under the Zero Clause BSD License.
+    <br />
+    See <a href="/license.html">History and License</a> for more information.<br />
+    <br />
+
+    The Python Software Foundation is a non-profit corporation.
+<a href="https://www.python.org/psf/donations/">Please donate.</a>
+<br />
+    <br />
+
+    Son güncelleme: Ara 18, 2022.
+    <a href="/bugs.html">Found a bug</a>?
+    <br />
+
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    </div>
+
+  </body>
+</html>
