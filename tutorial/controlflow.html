@@ -365,13 +365,7 @@
 </section>
 <section id="match-statements">
 <span id="tut-match"></span><h2><span class="section-number">4.6. </span><code class="xref std std-keyword docutils literal notranslate"><span class="pre">pass</span></code> İfadeleri<a class="headerlink" href="#match-statements" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>A <a class="reference internal" href="../reference/compound_stmts.html#match"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">match</span></code></a> statement takes an expression and compares its value to successive
-patterns given as one or more case blocks.  This is superficially
-similar to a switch statement in C, Java or JavaScript (and many
-other languages), but it’s more similar to pattern matching in
-languages like Rust or Haskell. Only the first pattern that matches
-gets executed and it can also extract components (sequence elements
-or object attributes) from the value into variables.</p>
+<p><a class="reference internal" href="../reference/compound_stmts.html#match"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">match</span></code></a> bir ifadeyi alır ve değerini bir veya daha fazla case bloğu olarak verilen ardışık kalıplarla karşılaştırır.  Bu, C, Java veya JavaScript’teki (ve diğer birçok dildeki) bir switch ifadesine yüzeysel olarak benzer, ancak Rust veya Haskell gibi dillerdeki kalıp eşleştirmeye daha çok benzer. Yalnızca eşleşen ilk kalıp yürütülür ve ayrıca bileşenleri (sıra öğeleri veya nesne nitelikleri) değerden değişkenlere çıkarabilir.</p>
 <p>En basit form, bir konu değerini bir veya daha fazla sabitle karşılaştırır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">http_error</span><span class="p">(</span><span class="n">status</span><span class="p">):</span>
     <span class="k">match</span> <span class="n">status</span><span class="p">:</span>
@@ -426,7 +420,7 @@ or object attributes) from the value into variables.</p>
             <span class="nb">print</span><span class="p">(</span><span class="s2">&quot;Not a point&quot;</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>Konumsal parametreleri, nitelikleri için bir sıralama sağlayan bazı yerleşik sınıflarla (örneğin veri sınıfları) kullanabilirsiniz. Ayrıca sınıflarınızda <code class="docutils literal notranslate"><span class="pre">__match_args__</span></code> niteliğini ayarlayarak kalıplardaki nitelikler için belirli bir konum tanımlayabilirsiniz. Bu özellik (“x”, “y”) olarak ayarlanırsa, bahsi geçen kalıpların hepsi eşdeğerdir (ve hepsi <code class="docutils literal notranslate"><span class="pre">y</span></code> niteliğini <code class="docutils literal notranslate"><span class="pre">var</span></code> değişkenine bağlar):</p>
+<p>Konumsal parametreleri, nitelikleri için bir sıralama sağlayan bazı yerleşik sınıflarla (örneğin veri sınıfları) kullanabilirsiniz. Ayrıca sınıflarınızda <code class="docutils literal notranslate"><span class="pre">__match_args__</span></code> niteliğini ayarlayarak kalıplardaki nitelikler için belirli bir konum tanımlayabilirsiniz. Bu özellik (“x”, “y”) olarak ayarlanırsa, bahsi geçen kalıpların hepsi eş değerdir (ve hepsi <code class="docutils literal notranslate"><span class="pre">y</span></code> niteliğini <code class="docutils literal notranslate"><span class="pre">var</span></code> değişkenine bağlar):</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">Point</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">var</span><span class="p">)</span>
 <span class="n">Point</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="n">var</span><span class="p">)</span>
 <span class="n">Point</span><span class="p">(</span><span class="n">x</span><span class="o">=</span><span class="mi">1</span><span class="p">,</span> <span class="n">y</span><span class="o">=</span><span class="n">var</span><span class="p">)</span>
@@ -542,7 +536,7 @@ or object attributes) from the value into variables.</p>
 <p>Bu örnek, her zamanki gibi, bazı yeni Python özelliklerini göstermektedir:</p>
 <ul class="simple">
 <li><p>Bir <a class="reference internal" href="../reference/simple_stmts.html#return"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">return</span></code></a> deyimi bir fonksiyondan bir değerle döner. <code class="xref std std-keyword docutils literal notranslate"><span class="pre">return</span></code> deyimi bir ifade argümanı olmadan <code class="docutils literal notranslate"><span class="pre">None</span></code> döndürür. Bir fonksiyonun sonundan düşmek de <code class="docutils literal notranslate"><span class="pre">None</span></code> değerini döndürür.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">result.append(a)</span></code> ifadesi <code class="docutils literal notranslate"><span class="pre">result</span></code> liste nesnesinin bir <em>metodunu</em> çağırır.  Bir yöntem, bir nesneye ‘ait’ olan ve <code class="docutils literal notranslate"><span class="pre">obj.methodname</span></code> olarak adlandırılan bir işlevdir; burada <code class="docutils literal notranslate"><span class="pre">obj</span></code> bir nesnedir (bu bir ifade olabilir) ve <code class="docutils literal notranslate"><span class="pre">methodname</span></code> nesnenin türü tarafından tanımlanan bir yöntemin adıdır. Farklı türler farklı yöntemler tanımlar.  Farklı türlerdeki yöntemler, belirsizliğe neden olmadan aynı ada sahip olabilir.  (<em>classes</em> kullanarak kendi nesne türlerinizi ve yöntemlerinizi tanımlamak mümkündür, bkz <a class="reference internal" href="classes.html#tut-classes"><span class="std std-ref">Sınıflar</span></a>) Örnekte gösterilen <code class="xref py py-meth docutils literal notranslate"><span class="pre">append()</span></code> yöntemi liste nesneleri için tanımlanmıştır; listenin sonuna yeni bir öğe ekler.  Bu örnekte <code class="docutils literal notranslate"><span class="pre">result</span> <span class="pre">=</span> <span class="pre">result</span> <span class="pre">+</span> <span class="pre">[a]</span></code> ile eşdeğerdir, ancak daha verimlidir.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">result.append(a)</span></code> ifadesi <code class="docutils literal notranslate"><span class="pre">result</span></code> liste nesnesinin bir <em>metodunu</em> çağırır.  Bir yöntem, bir nesneye ‘ait’ olan ve <code class="docutils literal notranslate"><span class="pre">obj.methodname</span></code> olarak adlandırılan bir işlevdir; burada <code class="docutils literal notranslate"><span class="pre">obj</span></code> bir nesnedir (bu bir ifade olabilir) ve <code class="docutils literal notranslate"><span class="pre">methodname</span></code> nesnenin türü tarafından tanımlanan bir yöntemin adıdır. Farklı türler farklı yöntemler tanımlar.  Farklı türlerdeki yöntemler, belirsizliğe neden olmadan aynı ada sahip olabilir.  (<em>classes</em> kullanarak kendi nesne türlerinizi ve yöntemlerinizi tanımlamak mümkündür, bkz <a class="reference internal" href="classes.html#tut-classes"><span class="std std-ref">Sınıflar</span></a>) Örnekte gösterilen <code class="xref py py-meth docutils literal notranslate"><span class="pre">append()</span></code> yöntemi liste nesneleri için tanımlanmıştır; listenin sonuna yeni bir öğe ekler.  Bu örnekte <code class="docutils literal notranslate"><span class="pre">result</span> <span class="pre">=</span> <span class="pre">result</span> <span class="pre">+</span> <span class="pre">[a]</span></code> ile eş değerdir, ancak daha verimlidir.</p></li>
 </ul>
 </section>
 <section id="more-on-defining-functions">
@@ -807,11 +801,7 @@ sketch : Cheese Shop Sketch
     <span class="n">file</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">separator</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">args</span><span class="p">))</span>
 </pre></div>
 </div>
-<p>Normally, these <em>variadic</em> arguments will be last in the list of formal
-parameters, because they scoop up all remaining input arguments that are
-passed to the function. Any formal parameters which occur after the <code class="docutils literal notranslate"><span class="pre">*args</span></code>
-parameter are ‘keyword-only’ arguments, meaning that they can only be used as
-keywords rather than positional arguments.</p>
+<p>Normalde <em>variadic</em> argümanlar biçimsel parametreler listesinde en sonda yer alır, çünkü fonksiyona aktarılan geri kalan tüm girdi argümanlarını toplarlar. <code class="docutils literal notranslate"><span class="pre">*args</span></code> parametresinden sonra gelen tüm biçimsel parametreler ‘keyword-only’ (yalnızca-anahtar-kelime) argümanlarıdır, yani konumsal argümanlar yerine sadece anahtar kelimeler olarak kullanılabilirler.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span> <span class="nf">concat</span><span class="p">(</span><span class="o">*</span><span class="n">args</span><span class="p">,</span> <span class="n">sep</span><span class="o">=</span><span class="s2">&quot;/&quot;</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="k">return</span> <span class="n">sep</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">args</span><span class="p">)</span>
 <span class="gp">...</span>
@@ -870,7 +860,7 @@ keywords rather than positional arguments.</p>
 <p id="index-5">Belge dizelerinin içeriği ve biçimlendirilmesiyle ilgili bazı kurallar aşağıda verilmiştir.</p>
 <p>İlk satır her zaman nesnenin amacının kısa ve öz bir özeti olmalıdır.  Öz olması için, nesnenin adı veya türü açıkça belirtilmemelidir, çünkü bunlar başka yollarla elde edilebilir (adın bir fonksiyonun çalışmasını açıklayan bir fiil olması durumu hariç).  Bu satır büyük harfle başlamalı ve nokta ile bitmelidir.</p>
 <p>Belgeleme string’inde daha fazla satır varsa, ikinci satır boş olmalı ve özeti açıklamanın geri kalanından görsel olarak ayırmalıdır.  Sonraki satırlar, nesnenin çağrı kurallarını, yan etkilerini vb. açıklayan bir veya daha fazla paragraftan oluşmalıdır.</p>
-<p>Python ayrıştırıcısı, Python’daki çok satırlı dize değişmezlerinden girintiyi çıkarmaz, bu nedenle belgeleri işleyen araçların istenirse girintiyi çıkarması gerekir.  Bu, aşağıdaki kural kullanılarak yapılır. Dizenin ilk satırından <em>sonraki</em> boş olmayan ilk satır, tüm dokümantasyon dizesi için girinti miktarını belirler.  (İlk satırı kullanamayız, çünkü genellikle dizenin açılış tırnaklarına bitişiktir, bu nedenle girintisi dize değişmezinde belirgin değildir)  Bu girintiye “eşdeğer” boşluk daha sonra dizenin tüm satırlarının başlangıcından çıkarılır.  Daha az girintili satırlar oluşmamalıdır, ancak oluşurlarsa başlarındaki tüm boşluklar çıkarılmalıdır.  Beyaz boşlukların eşdeğerliği sekmelerin genişletilmesinden sonra test edilmelidir (normalde 8 boşluğa kadar).</p>
+<p>Python ayrıştırıcısı, Python’daki çok satırlı dize değişmezlerinden girintiyi çıkarmaz, bu nedenle belgeleri işleyen araçların istenirse girintiyi çıkarması gerekir.  Bu, aşağıdaki kural kullanılarak yapılır. Dizenin ilk satırından <em>sonraki</em> boş olmayan ilk satır, tüm dokümantasyon dizesi için girinti miktarını belirler.  (İlk satırı kullanamayız, çünkü genellikle dizenin açılış tırnaklarına bitişiktir, bu nedenle girintisi dize değişmezinde belirgin değildir)  Bu girintiye “eş değer” boşluk daha sonra dizenin tüm satırlarının başlangıcından çıkarılır.  Daha az girintili satırlar oluşmamalıdır, ancak oluşurlarsa başlarındaki tüm boşluklar çıkarılmalıdır.  Beyaz boşlukların eş değerliği sekmelerin genişletilmesinden sonra test edilmelidir (normalde 8 boşluğa kadar).</p>
 <p>İşte çok satırlı bir docstring örneği:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span> <span class="nf">my_function</span><span class="p">():</span>
 <span class="gp">... </span>    <span class="sd">&quot;&quot;&quot;Do nothing, but document it.</span>
@@ -1060,7 +1050,7 @@ keywords rather than positional arguments.</p>
 <br />
     <br />
 
-    Son güncelleme: Ara 18, 2022.
+    Son güncelleme: Ara 28, 2022.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

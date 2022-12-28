@@ -9,10 +9,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/tutorial/interpreter.html" />
 <meta property="og:site_name" content="Python documentation" />
-<meta property="og:description" content="Yorumlayıcıyı Çağırma: The Python interpreter is usually installed as/usr/local/bin/python3.11 on those machines where it is available; putting/usr/local/bin in your Unix shell’s search path makes ..." />
+<meta property="og:description" content="Yorumlayıcıyı Çağırma: Python yorumlayıcısı genellikle mevcut olduğu makinelerde/usr/local/bin/python3.10 ‘a yüklenir; Unix kabuğunuzun arama yoluna (path)/usr/local/bin yazmak, komutu yazarak başl..." />
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
-<meta name="description" content="Yorumlayıcıyı Çağırma: The Python interpreter is usually installed as/usr/local/bin/python3.11 on those machines where it is available; putting/usr/local/bin in your Unix shell’s search path makes ..." />
+<meta name="description" content="Yorumlayıcıyı Çağırma: Python yorumlayıcısı genellikle mevcut olduğu makinelerde/usr/local/bin/python3.10 ‘a yüklenir; Unix kabuğunuzun arama yoluna (path)/usr/local/bin yazmak, komutu yazarak başl..." />
 <meta property="og:image:width" content="200">
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
@@ -182,24 +182,16 @@
 <span id="tut-using"></span><h1><span class="section-number">2. </span>Python Yorumlayıcısını Kullanma<a class="headerlink" href="#using-the-python-interpreter" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
 <section id="invoking-the-interpreter">
 <span id="tut-invoking"></span><h2><span class="section-number">2.1. </span>Yorumlayıcıyı Çağırma<a class="headerlink" href="#invoking-the-interpreter" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>The Python interpreter is usually installed as <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin/python3.11</span></code>
-on those machines where it is available; putting <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin</span></code> in your
-Unix shell’s search path makes it possible to start it by typing the command:</p>
+<p>Python yorumlayıcısı genellikle mevcut olduğu makinelerde <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin/python3.10</span></code> ‘a yüklenir; Unix kabuğunuzun arama yoluna (path) <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin</span></code> yazmak, komutu yazarak başlatmayı mümkün kılar:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>python3.11
 </pre></div>
 </div>
 <p>kabuğa. <a class="footnote-reference brackets" href="#id2" id="id1">1</a> Yorumlayıcının bulunduğu dizinin seçimi bir yükleme seçeneği olduğundan, Python dizini başka bir yerde de olabilir; yerel Python gurunuza veya sistem yöneticinize danışın.  (Örneğin, <code class="file docutils literal notranslate"><span class="pre">/usr/local/python</span></code> popüler bir alternatif konumdur.)</p>
-<p>On Windows machines where you have installed Python from the <a class="reference internal" href="../using/windows.html#windows-store"><span class="std std-ref">Microsoft Store</span></a>, the <code class="file docutils literal notranslate"><span class="pre">python3.11</span></code> command will be available. If you have
-the <a class="reference internal" href="../using/windows.html#launcher"><span class="std std-ref">py.exe launcher</span></a> installed, you can use the <code class="file docutils literal notranslate"><span class="pre">py</span></code>
-command. See <a class="reference internal" href="../using/windows.html#setting-envvars"><span class="std std-ref">Excursus: Setting environment variables</span></a> for other ways to launch Python.</p>
+<p>Python’ı <a class="reference internal" href="../using/windows.html#windows-store"><span class="std std-ref">Microsoft Store</span></a> yüklediğiniz Windows makinelerinde <code class="file docutils literal notranslate"><span class="pre">python3.10</span></code> komutu kullanılabilir. <a class="reference internal" href="../using/windows.html#launcher"><span class="std std-ref">py.exe launcher</span></a> başlatıcısı yüklüyse, <code class="file docutils literal notranslate"><span class="pre">py</span></code> komutunu kullanabilirsiniz. Python’u başlatmanın diğer yolları için <a class="reference internal" href="../using/windows.html#setting-envvars"><span class="std std-ref">Excursus: Setting environment variables</span></a> ‘a bakın.</p>
 <p>Dosya sonu karakteri (Unix’te <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Control</kbd>-<kbd class="kbd docutils literal notranslate">D</kbd></kbd>, Windows’ta <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Control</kbd>-<kbd class="kbd docutils literal notranslate">Z</kbd></kbd>) yazılması, yorumlayıcının sıfır durumuyla (zero exit status) sonlanmasına neden olur.  Bu işe yaramazsa, aşağıdaki komutu yazarak yorumlayıcıdan çıkabilirsiniz: <code class="docutils literal notranslate"><span class="pre">quit()</span></code>.</p>
 <p>Yorumlayıcının satır düzenleme özellikleri arasında etkileşimli düzenleme, geçmiş değiştirme ve <a class="reference external" href="https://tiswww.case.edu/php/chet/readline/rltop.html">GNU Readline</a> kütüphanesini destekleyen sistemlerde kod tamamlama bulunur. Komut satırı düzenlemenin desteklenip desteklenmediğini görmek için belki de en hızlı denetim, elde ettiğiniz ilk Python istemine <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Control</kbd>-<kbd class="kbd docutils literal notranslate">P</kbd></kbd> yazmaktır.  Bip sesi çıkarsa komut satırı düzenlemeniz vardır; Tuşların tanıtımı için <a class="reference internal" href="interactive.html#tut-interacting"><span class="std std-ref">Etkileşimli Girdi Düzenleme ve Geçmiş İkame</span></a> ‘e göz atabilirsiniz. Hiçbir şey görünmüyorsa veya <code class="docutils literal notranslate"><span class="pre">^P</span></code> yankılanıyorsa, komut satırı düzenlemesi kullanılamaz; yalnızca geçerli satırdaki karakterleri kaldırmak için geri alabiliyorsunuz.</p>
 <p>Yorumlayıcı bir şekilde Unix kabuğu gibi çalışır: bir tty aygıtına bağlı standart girdi ile çağrıldığında, komutları etkileşimli olarak okur ve yürütür; bir dosya adı argümanıyla veya standart girdi olarak bir dosyayla çağrıldığında, o dosyadan bir <em>komut dosyası</em> okur ve yürütür.</p>
-<p>A second way of starting the interpreter is <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-c</span> <span class="pre">command</span> <span class="pre">[arg]</span> <span class="pre">...</span></code>,
-which executes the statement(s) in <em>command</em>, analogous to the shell’s
-<a class="reference internal" href="../using/cmdline.html#cmdoption-c"><code class="xref std std-option docutils literal notranslate"><span class="pre">-c</span></code></a> option.  Since Python statements often contain spaces or other
-characters that are special to the shell, it is usually advised to quote
-<em>command</em> in its entirety.</p>
+<p>Yorumlayıcıyı başlatmanın ikinci bir yolu, kabuğun <a class="reference internal" href="../using/cmdline.html#cmdoption-c"><code class="xref std std-option docutils literal notranslate"><span class="pre">-c</span></code></a> seçeneğine benzer şekilde <em>command</em> içindeki deyimleri çalıştıran <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-c</span> <span class="pre">command</span> <span class="pre">[arg]</span> <span class="pre">...</span></code> komutudur.  Python deyimleri genellikle boşluk veya kabuğa özel başka karakterler içerdiğinden, genellikle <em>command</em> ifadesinin tamamının alıntılanması tavsiye edilir.</p>
 <p>Bazı Python modülleri komut dosyası olarak da yararlıdır.  Bunlar, eğer tam adını komut satırına yazarsanız <em>modül</em> için kaynak dosyası <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">-m</span> <span class="pre">*modül*</span> <span class="pre">[argüman]</span> <span class="pre">...</span></code> kullanılarak çağrılabilir.</p>
 <p>Bir komut dosyası kullanıldığında, bazen komut dosyasını çalıştırabilmek ve daha sonra etkileşimli moda girebilmek yararlıdır.  Bu komut dosyasından önce <a class="reference internal" href="../using/cmdline.html#cmdoption-i"><code class="xref std std-option docutils literal notranslate"><span class="pre">-i</span></code></a> geçirilerek yapılabilir.</p>
 <p>Tüm komut satırı seçenekleri <a class="reference internal" href="../using/cmdline.html#using-on-general"><span class="std std-ref">Command line and environment</span></a> bölümünde açıklanmıştır.</p>
@@ -369,7 +361,7 @@ characters that are special to the shell, it is usually advised to quote
 <br />
     <br />
 
-    Son güncelleme: Ara 18, 2022.
+    Son güncelleme: Ara 28, 2022.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

@@ -162,7 +162,7 @@
   <section id="the-python-tutorial">
 <span id="tutorial-index"></span><h1>Python Öğreticisi<a class="headerlink" href="#the-python-tutorial" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
 <p>Python öğrenmesi kolay, güçlü bir yazılım dilidir. Verimli üst düzey veri yapılarına ve nesne yönelimli programlamaya basit ama etkili bir yaklaşıma sahiptir. Python’un zarif sözdizimi ve dinamik yazımı, yorumlanmış doğasıyla birlikte, onu çoğu platformda birçok alanda komut dosyası oluşturma ve hızlı uygulama geliştirme için ideal bir dil haline getirir.</p>
-<p>Python yorumlayıcısı ve kapsamlı standart kitaplık, Python web sitesinde, <a class="reference external" href="https://www.python.org/">https://www.python.org/</a> tüm büyük platformlar için kaynak veya ikili biçimde ücretsiz olarak mevcuttur ve ücretsiz olarak dağıtılabilir. Aynı site ayrıca birçok ücretsiz üçüncü taraf Python modülü, programı ve aracının dağıtımlarını ve bunlara yönelik yönlendirmeleri ve ek belgeleri içerir.</p>
+<p>Python yorumlayıcısı ve kapsamlı standart kütüphane, Python web sitesinde, <a class="reference external" href="https://www.python.org/">https://www.python.org/</a> tüm büyük platformlar için kaynak veya ikili biçimde ücretsiz olarak mevcuttur ve ücretsiz olarak dağıtılabilir. Aynı site ayrıca birçok ücretsiz üçüncü taraf Python modülü, programı ve aracının dağıtımlarını ve bunlara yönelik yönlendirmeleri ve ek belgeleri içerir.</p>
 <p>Python yorumlayıcısı, C veya C++’da (veya C’den çağrılabilen diğer dillerde) uygulanan yeni işlevler ve veri türleri ile kolayca genişletilebilir. Python, özelleştirilebilir uygulamalar için bir uzantı dili olarak da kullanılabilir.</p>
 <p>Bu öğretici, okuyucuyu Python dilinin ve sisteminin temel kavramlarını ve özelliklerini gayriresmi olarak tanıtır. Uygulamalı deneyim için kullanışlı bir Python yorumlayıcıya sahip olmaya yardımcı olur, ancak tüm örnekler bağımsızdır, böylece öğretici de çevrimdışı olarak okunabilir.</p>
 <p>Standart nesnelerin ve modüllerin açıklaması için <a class="reference internal" href="../library/index.html#library-index"><span class="std std-ref">The Python Standard Library</span></a> ‘e bakınız. <a class="reference internal" href="../reference/index.html#reference-index"><span class="std std-ref">The Python Language Reference</span></a> dilin daha resmi bir tanımını verir. Uzantıları C veya C++’ta yazmak için <a class="reference internal" href="../extending/index.html#extending-index"><span class="std std-ref">Extending and Embedding the Python Interpreter</span></a> ve <a class="reference internal" href="../c-api/index.html#c-api-index"><span class="std std-ref">Python/C API Reference Manual</span></a> ‘i okuyun. Python’ı derinlemesine kapsayan birkaç kitap da vardır.</p>
@@ -275,13 +275,13 @@
 <li class="toctree-l2"><a class="reference internal" href="errors.html#syntax-errors">8.1. Söz Dizimi Hataları</a></li>
 <li class="toctree-l2"><a class="reference internal" href="errors.html#exceptions">8.2. Özel Durumlar</a></li>
 <li class="toctree-l2"><a class="reference internal" href="errors.html#handling-exceptions">8.3. Özel Durumları İşleme</a></li>
-<li class="toctree-l2"><a class="reference internal" href="errors.html#raising-exceptions">8.4. Hata Ortaya Çıkartma</a></li>
+<li class="toctree-l2"><a class="reference internal" href="errors.html#raising-exceptions">8.4. Hata Yükseltme</a></li>
 <li class="toctree-l2"><a class="reference internal" href="errors.html#exception-chaining">8.5. İstisna Zincirleme</a></li>
 <li class="toctree-l2"><a class="reference internal" href="errors.html#user-defined-exceptions">8.6. Kullanıcı Tanımlı İstisnalar</a></li>
 <li class="toctree-l2"><a class="reference internal" href="errors.html#defining-clean-up-actions">8.7. Temizleme Eylemlerini Tanımlama</a></li>
 <li class="toctree-l2"><a class="reference internal" href="errors.html#predefined-clean-up-actions">8.8. Önceden Tanımlanmış Temizleme Eylemleri</a></li>
-<li class="toctree-l2"><a class="reference internal" href="errors.html#raising-and-handling-multiple-unrelated-exceptions">8.9. Raising and Handling Multiple Unrelated Exceptions</a></li>
-<li class="toctree-l2"><a class="reference internal" href="errors.html#enriching-exceptions-with-notes">8.10. Enriching Exceptions with Notes</a></li>
+<li class="toctree-l2"><a class="reference internal" href="errors.html#raising-and-handling-multiple-unrelated-exceptions">8.9. Birden Fazla Alakasız İstisna Oluşturma ve İşleme</a></li>
+<li class="toctree-l2"><a class="reference internal" href="errors.html#enriching-exceptions-with-notes">8.10. İstisnaları Notlarla Zenginleştirme</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="classes.html">9. Sınıflar</a><ul>
@@ -459,7 +459,7 @@
 <br />
     <br />
 
-    Son güncelleme: Ara 18, 2022.
+    Son güncelleme: Ara 28, 2022.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

@@ -210,10 +210,7 @@
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">fibo</span>
 </pre></div>
 </div>
-<p>This does not add the names of the functions defined in <code class="docutils literal notranslate"><span class="pre">fibo</span></code>  directly to
-the current <a class="reference internal" href="../glossary.html#term-namespace"><span class="xref std std-term">namespace</span></a> (see <a class="reference internal" href="classes.html#tut-scopes"><span class="std std-ref">Python Etki Alanları ve Ad Alanları</span></a> for more details);
-it only adds the module name <code class="docutils literal notranslate"><span class="pre">fibo</span></code> there. Using
-the module name you can access the functions:</p>
+<p>Bu, <code class="docutils literal notranslate"><span class="pre">fibo</span></code> ‘da tanımlanan işlevlerin adlarını doğrudan geçerli <a class="reference internal" href="../glossary.html#term-namespace"><span class="xref std std-term">namespace</span></a> ‘e  eklemez (daha fazla ayrıntı için bkz. <a class="reference internal" href="classes.html#tut-scopes"><span class="std std-ref">Python Etki Alanları ve Ad Alanları</span></a>); oraya sadece <code class="docutils literal notranslate"><span class="pre">fibo</span></code> modül adını ekler. Modül adını kullanarak şu işlevlere erişebilirsiniz:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">fibo</span><span class="o">.</span><span class="n">fib</span><span class="p">(</span><span class="mi">1000</span><span class="p">)</span>
 <span class="go">0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">fibo</span><span class="o">.</span><span class="n">fib2</span><span class="p">(</span><span class="mi">100</span><span class="p">)</span>
@@ -231,25 +228,15 @@ the module name you can access the functions:</p>
 <section id="more-on-modules">
 <span id="tut-moremodules"></span><h2><span class="section-number">6.1. </span>Modüller hakkında daha fazla<a class="headerlink" href="#more-on-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
 <p>Bir modül, işlev tanımlarının yanı sıra çalıştırılabilir ifadeler de içerebilir. Bu ifadeler modülü başlatmayı amaçlamaktadır. Yalnızca bir import ifadesinde modül adıyla karşılaşıldığında <em>ilk</em> kez yürütülürler. <a class="footnote-reference brackets" href="#id3" id="id1">1</a> (Dosya komut dosyası olarak yürütülürse de çalıştırılırlar.)</p>
-<p>Each module has its own private namespace, which is used as the global namespace
-by all functions defined in the module. Thus, the author of a module can
-use global variables in the module without worrying about accidental clashes
-with a user’s global variables. On the other hand, if you know what you are
-doing you can touch a module’s global variables with the same notation used to
-refer to its functions, <code class="docutils literal notranslate"><span class="pre">modname.itemname</span></code>.</p>
-<p>Modules can import other modules.  It is customary but not required to place all
-<a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> statements at the beginning of a module (or script, for that
-matter).  The imported module names, if placed at the top level of a module
-(outside any functions or classes), are added to the module’s global namespace.</p>
-<p>There is a variant of the <a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> statement that imports names from a
-module directly into the importing module’s namespace.  For example:</p>
+<p>Her modülün, modülde tanımlanan tüm işlevler tarafından genel ad alanı olarak kullanılan kendi özel ad alanı vardır. Böylece, bir modülün yazarı, bir kullanıcının genel değişkenleriyle yanlışlıkla çakışma endişesi duymadan, modüldeki genel değişkenleri kullanabilir. Öte yandan, ne yaptığınızı biliyorsanız, bir modülün global değişkenlerine, işlevlerine atıfta bulunmak için kullanılan <code class="docutils literal notranslate"><span class="pre">modname.itemname</span></code> notasyonuyla dokunabilirsiniz.</p>
+<p>Modüller diğer modülleri içe aktarabilir. Tüm <a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> ifadelerinin bir modülün (veya bu konuda betiğin) başına yerleştirilmesi alışılmış bir durumdur ancak gerekli değildir. İçe aktarılan modül adları, bir modülün en üst düzeyine yerleştirilirse (herhangi bir işlev veya sınıfın dışında), modülün genel ad alanına eklenir.</p>
+<p><a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> ifadesinin, bir modülden adları doğrudan içe aktaran modülün ad alanına aktaran bir çeşidi vardır. Örneğin:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">fibo</span> <span class="kn">import</span> <span class="n">fib</span><span class="p">,</span> <span class="n">fib2</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">fib</span><span class="p">(</span><span class="mi">500</span><span class="p">)</span>
 <span class="go">0 1 1 2 3 5 8 13 21 34 55 89 144 233 377</span>
 </pre></div>
 </div>
-<p>This does not introduce the module name from which the imports are taken in the
-local namespace (so in the example, <code class="docutils literal notranslate"><span class="pre">fibo</span></code> is not defined).</p>
+<p>Bu, içe aktarmaların yerel ad alanında alındığı modül adını tanıtmaz(bu nedenle örnekte <code class="docutils literal notranslate"><span class="pre">fibo</span></code> tanımlanmamıştır).</p>
 <p>Bir modülün tanımladığı tüm adları içe aktarmak için bir varyant bile vardır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">fibo</span> <span class="kn">import</span> <span class="o">*</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">fib</span><span class="p">(</span><span class="mi">500</span><span class="p">)</span>
@@ -301,17 +288,13 @@ local namespace (so in the example, <code class="docutils literal notranslate"><
 </section>
 <section id="the-module-search-path">
 <span id="tut-searchpath"></span><h3><span class="section-number">6.1.2. </span>Modül Arama Yolu<a class="headerlink" href="#the-module-search-path" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p id="index-0">When a module named <code class="xref py py-mod docutils literal notranslate"><span class="pre">spam</span></code> is imported, the interpreter first searches for
-a built-in module with that name. These module names are listed in
-<a class="reference internal" href="../library/sys.html#sys.builtin_module_names" title="sys.builtin_module_names"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.builtin_module_names</span></code></a>. If not found, it then searches for a file
-named <code class="file docutils literal notranslate"><span class="pre">spam.py</span></code> in a list of directories given by the variable
-<a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a>.  <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a> is initialized from these locations:</p>
+<p id="index-0"><code class="xref py py-mod docutils literal notranslate"><span class="pre">spam</span></code> adlı bir modül içe aktarıldığında, yorumlayıcı önce bu ada sahip yerleşik bir modül arar. Bu modül adları <a class="reference internal" href="../library/sys.html#sys.builtin_module_names" title="sys.builtin_module_names"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.builtin_module_names</span></code></a> içinde listelenmiştir. Bulunamazsa, <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a> değişkeni tarafından verilen dizin listesinde <code class="file docutils literal notranslate"><span class="pre">spam.py</span></code> adlı bir dosyayı arar. <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a> şu konumlardan başlatılır:</p>
 <ul class="simple">
 <li><p>Girdi komut dosyasını içeren dizin (veya dosya belirtilmediğinde geçerli dizin).</p></li>
 <li><p><span class="target" id="index-14"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONPATH"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONPATH</span></code></a> (kabuk değişkeni <span class="target" id="index-15"></span><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PATH</span></code> ile aynı sözdizimine sahip dizin adlarının listesi).</p></li>
 <li><p>Kuruluma bağlı varsayılan (kural olarak, <a class="reference internal" href="../library/site.html#module-site" title="site: Module responsible for site-specific configuration."><code class="xref py py-mod docutils literal notranslate"><span class="pre">site</span></code></a> modülü tarafından işlenen bir “site-packages” dizini dahil).</p></li>
 </ul>
-<p>More details are at <a class="reference internal" href="../library/sys_path_init.html#sys-path-init"><span class="std std-ref">The initialization of the sys.path module search path</span></a>.</p>
+<p>Daha fazla ayrıntı <a class="reference internal" href="../library/sys_path_init.html#sys-path-init"><span class="std std-ref">The initialization of the sys.path module search path</span></a> adresindedir.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>Symlink’leri destekleyen dosya sistemlerinde, symlink izlendikten sonra girdi komut dosyasını içeren dizin hesaplanır. Başka bir deyişle, symlink içeren dizin modül arama yoluna <strong>not</strong> eklenir.</p>
@@ -491,8 +474,7 @@ named <code class="file docutils literal notranslate"><span class="pre">spam.py<
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">__all__</span> <span class="o">=</span> <span class="p">[</span><span class="s2">&quot;echo&quot;</span><span class="p">,</span> <span class="s2">&quot;surround&quot;</span><span class="p">,</span> <span class="s2">&quot;reverse&quot;</span><span class="p">]</span>
 </pre></div>
 </div>
-<p>This would mean that <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">sound.effects</span> <span class="pre">import</span> <span class="pre">*</span></code> would import the three
-named submodules of the <code class="xref py py-mod docutils literal notranslate"><span class="pre">sound.effects</span></code> package.</p>
+<p>Bu, <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">sound.effects</span> <span class="pre">import</span> <span class="pre">*</span></code> öğesinin <code class="xref py py-mod docutils literal notranslate"><span class="pre">sound</span></code> paketinin adlandırılmış üç alt modülünü içe aktaracağı anlamına gelir.</p>
 <p><code class="docutils literal notranslate"><span class="pre">__all__</span></code> tanımlı değilse, <code class="docutils literal notranslate"><span class="pre">from</span> <span class="pre">sound.effects</span> <span class="pre">import</span> <span class="pre">*</span></code> ifadesi <code class="xref py py-mod docutils literal notranslate"><span class="pre">sound.effects</span></code> paketindeki tüm alt modülleri geçerli ad alanına <em>almaz</em>; yalnızca <code class="xref py py-mod docutils literal notranslate"><span class="pre">sound.effects</span></code> paketinin içe aktarılmasını sağlar (mümkünse herhangi bir başlatma kodunu <code class="file docutils literal notranslate"><span class="pre">__init__.py</span></code> içinde çalıştırır) ve ardından pakette tanımlanan adları içe aktarır. Bu, <code class="file docutils literal notranslate"><span class="pre">__init__.py</span></code> tarafından tanımlanan tüm adları (ve açıkça yüklenen alt modülleri) içerir. Ayrıca, önceki <a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> ifadeleri tarafından açıkça yüklenen paketin tüm alt modüllerini de içerir. Bu kodu dikkate alın</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">sound.effects.echo</span>
 <span class="kn">import</span> <span class="nn">sound.effects.surround</span>
@@ -521,9 +503,7 @@ named submodules of the <code class="xref py py-mod docutils literal notranslate
 <p class="rubric">Dipnotlar</p>
 <dl class="footnote brackets">
 <dt class="label" id="id3"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>In fact function definitions are also ‘statements’ that are ‘executed’; the
-execution of a module-level function definition adds the function name to
-the module’s global namespace.</p>
+<dd><p>Aslında işlev tanımları aynı zamanda ‘çalıştırılan’ ‘ifadelerdir’; modül düzeyinde bir işlev tanımının çalıştırılması, işlev adını modülün genel ad alanına ekler.</p>
 </dd>
 </dl>
 </section>
@@ -647,7 +627,7 @@ the module’s global namespace.</p>
 <br />
     <br />
 
-    Son güncelleme: Ara 18, 2022.
+    Son güncelleme: Ara 28, 2022.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
