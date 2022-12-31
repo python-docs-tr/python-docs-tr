@@ -297,7 +297,7 @@ or
                temp.&lt;plat&gt;/
 </pre></div>
 </div>
-<p>Burada “&lt;plat&gt;” mevcut işletim sistemi/donanım platformunun ve Python sürümünün kısa bir açıklamasına genişler. Yalnızca bir <code class="file docutils literal notranslate"><span class="pre">lib</span></code> dizini içeren ilk biçim, “saf modül dağıtımları” için kullanılır –yani, yalnızca salt Python modüllerini içeren modül dağıtımları. Bir modül dağıtımı herhangi bir uzantı içeriyorsa (C/C++ ile yazılmış modüller), o zaman iki <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> dizinli ikinci form kullanılır. Bu durumda, <code class="file docutils literal notranslate"><span class="pre">temp.</span><em><span class="pre">plat</span></em></code> dizini, derleme/bağlantı işlemi tarafından oluşturulan ve aslında yüklenmeyen geçici dosyaları tutar. Her iki durumda da, <code class="file docutils literal notranslate"><span class="pre">lib</span></code> (veya <code class="file docutils literal notranslate"><span class="pre">lib.</span><em><span class="pre">plat</span></em></code>) dizini, kurulacak tüm Python modüllerini (saf Python ve uzantıları) içerir.</p>
+<p>Burada <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> mevcut işletim sistemi/donanım platformunun ve Python sürümünün kısa bir açıklamasına genişler. Yalnızca bir <code class="file docutils literal notranslate"><span class="pre">lib</span></code> dizini içeren ilk biçim, “saf modül dağıtımları” için kullanılır—yani, yalnızca salt Python modüllerini içeren modül dağıtımları. Bir modül dağıtımı herhangi bir uzantı içeriyorsa (C/C++ ile yazılmış modüller), o zaman iki <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> dizinli ikinci form kullanılır. Bu durumda, <code class="file docutils literal notranslate"><span class="pre">temp.</span><em><span class="pre">plat</span></em></code> dizini, derleme/bağlantı işlemi tarafından oluşturulan ve aslında yüklenmeyen geçici dosyaları tutar. Her iki durumda da, <code class="file docutils literal notranslate"><span class="pre">lib</span></code> (veya <code class="file docutils literal notranslate"><span class="pre">lib.</span><em><span class="pre">plat</span></em></code>) dizini, kurulacak tüm Python modüllerini (saf Python ve uzantıları) içerir.</p>
 <p>Gelecekte, Python komut dosyalarını, belgeleri, ikili yürütülebilir dosyaları ve Python modüllerini ve uygulamalarını yükleme işini yürütmek için gereken diğer her şeyi işlemek için daha fazla dizin eklenecektir.</p>
 </section>
 <section id="how-installation-works">
@@ -739,7 +739,7 @@ passing the <code class="docutils literal notranslate"><span class="pre">--no-us
 </section>
 <section id="syntax-of-config-files">
 <span id="inst-config-syntax"></span><h3>Yapılandırma dosyalarının Syntax’ı (sözdizimi)<a class="headerlink" href="#syntax-of-config-files" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>Distutils yapılandırma dosyalarının tümü aynı Syntax’a sahiptir. Yapılandırma dosyaları bölümlere ayrılmıştır. Her Distutils komutu için bir bölüm ve ayrıca her komutu etkileyen genel seçenekler için bir “genel” bölüm vardır. Her bölüm, satır başına <code class="docutils literal notranslate"><span class="pre">seçenek=değer</span></code> olarak belirtilen bir seçenekten oluşur.</p>
+<p>Distutils yapılandırma dosyalarının tümü aynı Syntax’a sahiptir. Yapılandırma dosyaları bölümlere ayrılmıştır. Her Distutils komutu için bir bölüm ve ayrıca her komutu etkileyen genel seçenekler için bir <code class="docutils literal notranslate"><span class="pre">global</span></code> bölüm vardır. Her bölüm, satır başına <code class="docutils literal notranslate"><span class="pre">seçenek=değer</span></code> olarak belirtilen bir seçenekten oluşur.</p>
 <p>Örneğin, aşağıdaki, tüm komutları varsayılan olarak sessizce çalışmaya zorlayan eksiksiz bir yapılandırma dosyasıdır:</p>
 <div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[global]</span><span class="w"></span>
 <span class="na">verbose</span><span class="o">=</span><span class="s">0</span><span class="w"></span>
@@ -1013,7 +1013,7 @@ passing the <code class="docutils literal notranslate"><span class="pre">--no-us
 <br />
     <br />
 
-    Son güncelleme: Ara 28, 2022.
+    Son güncelleme: Ara 31, 2022.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
