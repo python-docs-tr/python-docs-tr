@@ -849,8 +849,8 @@ and <code class="docutils literal notranslate"><span class="pre">__imul__()</spa
 <span class="gp">&gt;&gt;&gt; </span><span class="n">d</span><span class="o">.</span><span class="n">clear</span><span class="p">()</span>                        <span class="c1"># empty the deque</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">d</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>                          <span class="c1"># cannot pop from an empty deque</span>
 <span class="gt">Traceback (most recent call last):</span>
-    <span class="n">File</span> <span class="s2">&quot;&lt;pyshell#6&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">1</span><span class="p">,</span> <span class="ow">in</span> <span class="o">-</span><span class="n">toplevel</span><span class="o">-</span>
-        <span class="n">d</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
+<span class="w">    </span><span class="n">File</span> <span class="s2">&quot;&lt;pyshell#6&gt;&quot;</span><span class="p">,</span> <span class="n">line</span> <span class="mi">1</span><span class="p">,</span> <span class="ow">in</span> <span class="o">-</span><span class="n">toplevel</span><span class="o">-</span>
+<span class="w">    </span>    <span class="n">d</span><span class="o">.</span><span class="n">pop</span><span class="p">()</span>
 <span class="gr">IndexError</span>: <span class="n">pop from an empty deque</span>
 
 <span class="gp">&gt;&gt;&gt; </span><span class="n">d</span><span class="o">.</span><span class="n">extendleft</span><span class="p">(</span><span class="s1">&#39;abc&#39;</span><span class="p">)</span>              <span class="c1"># extendleft() reverses the input order</span>
@@ -1413,7 +1413,7 @@ variants of <a class="reference internal" href="functools.html#functools.lru_cac
 </pre></div>
 </div>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">MultiHitLRUCache</span><span class="p">:</span>
-    <span class="sd">&quot;&quot;&quot; LRU cache that defers caching a result until</span>
+<span class="w">    </span><span class="sd">&quot;&quot;&quot; LRU cache that defers caching a result until</span>
 <span class="sd">        it has been requested multiple times.</span>
 
 <span class="sd">        To avoid flushing the LRU cache with one-time requests,</span>
@@ -1660,7 +1660,7 @@ be any object which can be converted into a string using the built-in
       </ul>
     </div>  
     <div class="footer">
-    &copy; <a href="../copyright.html">Telif Hakkı</a> 2001-2022, Python Software Foundation.
+    &copy; <a href="../copyright.html">Telif Hakkı</a> 2001-2023, Python Software Foundation.
     <br />
     This page is licensed under the Python Software Foundation License Version 2.
     <br />
@@ -1674,7 +1674,7 @@ be any object which can be converted into a string using the built-in
 <br />
     <br />
 
-    Son güncelleme: Ara 31, 2022.
+    Son güncelleme: Oca 08, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
