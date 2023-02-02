@@ -5,19 +5,19 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
-<meta property="og:title" content="Extending and Embedding the Python Interpreter" />
+<meta property="og:title" content="Python Yorumlayıcısını Genişletme ve Gömme" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/extending/index.html" />
 <meta property="og:site_name" content="Python documentation" />
-<meta property="og:description" content="This document describes how to write modules in C or C++ to extend the Python interpreter with new modules. Those modules can not only define new functions but also new object types and their metho..." />
+<meta property="og:description" content="Bu belge, Python yorumlayıcısını yeni modüllerle genişletmek için C veya C++’da modüllerin nasıl yazılacağını açıklar. Bu modüller sadece yeni fonksiyonları değil, aynı zamanda yeni nesne tiplerini..." />
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
-<meta name="description" content="This document describes how to write modules in C or C++ to extend the Python interpreter with new modules. Those modules can not only define new functions but also new object types and their metho..." />
+<meta name="description" content="Bu belge, Python yorumlayıcısını yeni modüllerle genişletmek için C veya C++’da modüllerin nasıl yazılacağını açıklar. Bu modüller sadece yeni fonksiyonları değil, aynı zamanda yeni nesne tiplerini..." />
 <meta property="og:image:width" content="200">
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
 
-    <title>Extending and Embedding the Python Interpreter &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Yorumlayıcısını Genişletme ve Gömme &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?2022.1" />
@@ -84,10 +84,10 @@
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
-<li><a class="reference internal" href="#">Extending and Embedding the Python Interpreter</a><ul>
-<li><a class="reference internal" href="#recommended-third-party-tools">Recommended third party tools</a></li>
-<li><a class="reference internal" href="#creating-extensions-without-third-party-tools">Creating extensions without third party tools</a></li>
-<li><a class="reference internal" href="#embedding-the-cpython-runtime-in-a-larger-application">Embedding the CPython runtime in a larger application</a></li>
+<li><a class="reference internal" href="#">Python Yorumlayıcısını Genişletme ve Gömme</a><ul>
+<li><a class="reference internal" href="#recommended-third-party-tools">Önerilen üçüncü taraf araçları</a></li>
+<li><a class="reference internal" href="#creating-extensions-without-third-party-tools">Üçüncü taraf araçları olmadan uzantılar oluşturma</a></li>
+<li><a class="reference internal" href="#embedding-the-cpython-runtime-in-a-larger-application">CPython çalışma zamanını daha büyük bir uygulamaya gömme</a></li>
 </ul>
 </li>
 </ul>
@@ -148,7 +148,7 @@
       <a href="../index.html">3.11.1 Documentation</a> &#187;
     </li>
 
-        <li class="nav-item nav-item-this"><a href="">Extending and Embedding the Python Interpreter</a></li>
+        <li class="nav-item nav-item-this"><a href="">Python Yorumlayıcısını Genişletme ve Gömme</a></li>
                 <li class="right">
                     
 
@@ -172,46 +172,24 @@
           <div class="body" role="main">
             
   <section id="extending-and-embedding-the-python-interpreter">
-<span id="extending-index"></span><h1>Extending and Embedding the Python Interpreter<a class="headerlink" href="#extending-and-embedding-the-python-interpreter" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
-<p>This document describes how to write modules in C or C++ to extend the Python
-interpreter with new modules.  Those modules can not only define new functions
-but also new object types and their methods.  The document also describes how
-to embed the Python interpreter in another application, for use as an extension
-language.  Finally, it shows how to compile and link extension modules so that
-they can be loaded dynamically (at run time) into the interpreter, if the
-underlying operating system supports this feature.</p>
-<p>This document assumes basic knowledge about Python.  For an informal
-introduction to the language, see <a class="reference internal" href="../tutorial/index.html#tutorial-index"><span class="std std-ref">Python Öğreticisi</span></a>.  <a class="reference internal" href="../reference/index.html#reference-index"><span class="std std-ref">The Python Language Reference</span></a>
-gives a more formal definition of the language.  <a class="reference internal" href="../library/index.html#library-index"><span class="std std-ref">The Python Standard Library</span></a> documents
-the existing object types, functions and modules (both built-in and written in
-Python) that give the language its wide application range.</p>
-<p>For a detailed description of the whole Python/C API, see the separate
-<a class="reference internal" href="../c-api/index.html#c-api-index"><span class="std std-ref">Python/C API Referans Kılavuzu</span></a>.</p>
+<span id="extending-index"></span><h1>Python Yorumlayıcısını Genişletme ve Gömme<a class="headerlink" href="#extending-and-embedding-the-python-interpreter" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<p>Bu belge, Python yorumlayıcısını yeni modüllerle genişletmek için C veya C++’da modüllerin nasıl yazılacağını açıklar. Bu modüller sadece yeni fonksiyonları değil, aynı zamanda yeni nesne tiplerini ve metotlarını da tanımlayabilir. Belge ayrıca Python yorumlayıcısının bir uzantı dili olarak kullanılmak üzere başka bir uygulamaya nasıl yerleştirileceğini de açıklar. Son olarak, temeldeki işletim sistemi bu özelliği destekliyorsa, uzantı modüllerinin yorumlayıcıya dinamik olarak (çalışma zamanında) yüklenebilmesi için nasıl derleneceğini ve bağlanacağını gösterir.</p>
+<p>Bu belge, Python hakkında temel bilgiye sahip olduğunuzu varsayar. Dile gayri resmi bir giriş için bkz. <a class="reference internal" href="../library/index.html#library-index"><span class="std std-ref">The Python Standard Library</span></a>. <a class="reference internal" href="../library/index.html#library-index"><span class="std std-ref">The Python Standard Library</span></a>, dilin daha resmi bir tanımını verir. <a class="reference internal" href="../library/index.html#library-index"><span class="std std-ref">The Python Standard Library</span></a>, dile geniş uygulama yelpazesi sağlayan mevcut nesne türlerini, işlevleri ve modülleri (hem yerleşik hem de Python’da yazılmış) belgeler.</p>
+<p>Tüm Python/C API’sinin ayrıntılı açıklaması için ayrı <a class="reference internal" href="../c-api/index.html#c-api-index"><span class="std std-ref">Python/C API Referans Kılavuzu</span></a>’a bakın.</p>
 <section id="recommended-third-party-tools">
-<h2>Recommended third party tools<a class="headerlink" href="#recommended-third-party-tools" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>This guide only covers the basic tools for creating extensions provided
-as part of this version of CPython. Third party tools like
-<a class="reference external" href="https://cython.org/">Cython</a>, <a class="reference external" href="https://cffi.readthedocs.io">cffi</a>,
-<a class="reference external" href="https://www.swig.org">SWIG</a> and <a class="reference external" href="https://numba.pydata.org/">Numba</a>
-offer both simpler and more sophisticated approaches to creating C and C++
-extensions for Python.</p>
+<h2>Önerilen üçüncü taraf araçları<a class="headerlink" href="#recommended-third-party-tools" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<p>Bu kılavuz, yalnızca CPython’un bu sürümünün bir parçası olarak sağlanan uzantıları oluşturmak için temel araçları kapsar. <a class="reference external" href="https://cython.org/">Cython</a>, <a class="reference external" href="https://cffi.readthedocs.io">cffi</a>, <a class="reference external" href="https://www.swig.org">SWIG</a> ve <a class="reference external" href="https://numba.pydata.org/">Numba</a> gibi üçüncü taraf araçlar, Python için C ve C++ uzantıları oluşturmaya yönelik hem daha basit hem de daha karmaşık yaklaşımlar sunar.</p>
 <div class="admonition seealso">
 <p class="admonition-title">Ayrıca bakınız</p>
 <dl class="simple">
-<dt><a class="reference external" href="https://packaging.python.org/guides/packaging-binary-extensions/">Python Packaging User Guide: Binary Extensions</a></dt><dd><p>The Python Packaging User Guide not only covers several available
-tools that simplify the creation of binary extensions, but also
-discusses the various reasons why creating an extension module may be
-desirable in the first place.</p>
+<dt><a class="reference external" href="https://packaging.python.org/guides/packaging-binary-extensions/">Python Paketleme Kullanıcı Kılavuzu: İkili Uzantılar</a></dt><dd><p>Python Paketleme Kullanıcı Kılavuzu, yalnızca ikili uzantıların oluşturulmasını basitleştiren çeşitli mevcut araçları kapsamakla kalmaz, aynı zamanda bir uzantı modülü oluşturmanın en başta neden istenebileceğinin çeşitli nedenlerini de tartışır.</p>
 </dd>
 </dl>
 </div>
 </section>
 <section id="creating-extensions-without-third-party-tools">
-<h2>Creating extensions without third party tools<a class="headerlink" href="#creating-extensions-without-third-party-tools" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>This section of the guide covers creating C and C++ extensions without
-assistance from third party tools. It is intended primarily for creators
-of those tools, rather than being a recommended way to create your own
-C extensions.</p>
+<h2>Üçüncü taraf araçları olmadan uzantılar oluşturma<a class="headerlink" href="#creating-extensions-without-third-party-tools" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<p>Kılavuzun bu bölümü, üçüncü taraf araçlardan yardım almadan C ve C++ uzantıları oluşturmayı kapsar. Kendi C uzantılarınızı oluşturmanız için önerilen bir yol olmaktan ziyade, öncelikle bu araçların yaratıcılarına yöneliktir.</p>
 <div class="toctree-wrapper compound">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="extending.html">1. Extending Python with C or C++</a><ul>
@@ -262,11 +240,8 @@ C extensions.</p>
 </div>
 </section>
 <section id="embedding-the-cpython-runtime-in-a-larger-application">
-<h2>Embedding the CPython runtime in a larger application<a class="headerlink" href="#embedding-the-cpython-runtime-in-a-larger-application" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Sometimes, rather than creating an extension that runs inside the Python
-interpreter as the main application, it is desirable to instead embed
-the CPython runtime inside a larger application. This section covers
-some of the details involved in doing that successfully.</p>
+<h2>CPython çalışma zamanını daha büyük bir uygulamaya gömme<a class="headerlink" href="#embedding-the-cpython-runtime-in-a-larger-application" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<p>Bazen, ana uygulama olarak Python yorumlayıcısının içinde çalışan bir uzantı oluşturmak yerine, bunun yerine CPython çalışma zamanını daha büyük bir uygulamanın içine gömmek tercih edilir. Bu bölüm, bunu başarılı bir şekilde yapmakla ilgili bazı ayrıntıları içerir.</p>
 <div class="toctree-wrapper compound">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="embedding.html">1. Python’ı Başka Bir Uygulamaya Gömme</a><ul>
@@ -293,10 +268,10 @@ some of the details involved in doing that successfully.</p>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
-<li><a class="reference internal" href="#">Extending and Embedding the Python Interpreter</a><ul>
-<li><a class="reference internal" href="#recommended-third-party-tools">Recommended third party tools</a></li>
-<li><a class="reference internal" href="#creating-extensions-without-third-party-tools">Creating extensions without third party tools</a></li>
-<li><a class="reference internal" href="#embedding-the-cpython-runtime-in-a-larger-application">Embedding the CPython runtime in a larger application</a></li>
+<li><a class="reference internal" href="#">Python Yorumlayıcısını Genişletme ve Gömme</a><ul>
+<li><a class="reference internal" href="#recommended-third-party-tools">Önerilen üçüncü taraf araçları</a></li>
+<li><a class="reference internal" href="#creating-extensions-without-third-party-tools">Üçüncü taraf araçları olmadan uzantılar oluşturma</a></li>
+<li><a class="reference internal" href="#embedding-the-cpython-runtime-in-a-larger-application">CPython çalışma zamanını daha büyük bir uygulamaya gömme</a></li>
 </ul>
 </li>
 </ul>
@@ -356,7 +331,7 @@ some of the details involved in doing that successfully.</p>
       <a href="../index.html">3.11.1 Documentation</a> &#187;
     </li>
 
-        <li class="nav-item nav-item-this"><a href="">Extending and Embedding the Python Interpreter</a></li>
+        <li class="nav-item nav-item-this"><a href="">Python Yorumlayıcısını Genişletme ve Gömme</a></li>
                 <li class="right">
                     
 

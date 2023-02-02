@@ -129,8 +129,8 @@
 <li><a class="reference internal" href="#context-manager-types">Bağlam Yöneticisi Türleri</a></li>
 <li><a class="reference internal" href="#type-annotation-types-generic-alias-union">Type Annotation Types — <span class="xref std std-ref">Generic Alias</span>, <span class="xref std std-ref">Union</span></a><ul>
 <li><a class="reference internal" href="#generic-alias-type">Genel Takma Ad Türü</a><ul>
-<li><a class="reference internal" href="#standard-generic-classes">Standard Generic Classes</a></li>
-<li><a class="reference internal" href="#special-attributes-of-genericalias-objects">Special Attributes of <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objects</a></li>
+<li><a class="reference internal" href="#standard-generic-classes">Standart Jenerik Sınıflar</a></li>
+<li><a class="reference internal" href="#special-attributes-of-genericalias-objects"><code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objesinin Özel Öznitelikleri</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#union-type">Sendika Türü</a></li>
@@ -346,24 +346,9 @@
 </section>
 <section id="numeric-types-int-float-complex">
 <span id="typesnumeric"></span><h2>Sayısal Türler — <a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>, <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>, <a class="reference internal" href="functions.html#complex" title="complex"><code class="xref py py-class docutils literal notranslate"><span class="pre">complex</span></code></a><a class="headerlink" href="#numeric-types-int-float-complex" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p id="index-11">There are three distinct numeric types: <em class="dfn">integers</em>, <em class="dfn">floating
-point numbers</em>, and <em class="dfn">complex numbers</em>.  In addition, Booleans are a
-subtype of integers.  Integers have unlimited precision.  Floating point
-numbers are usually implemented using <span class="c-expr sig sig-inline c"><span class="kt">double</span></span> in C; information
-about the precision and internal representation of floating point
-numbers for the machine on which your program is running is available
-in <a class="reference internal" href="sys.html#sys.float_info" title="sys.float_info"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.float_info</span></code></a>.  Complex numbers have a real and imaginary
-part, which are each a floating point number.  To extract these parts
-from a complex number <em>z</em>, use <code class="docutils literal notranslate"><span class="pre">z.real</span></code> and <code class="docutils literal notranslate"><span class="pre">z.imag</span></code>. (The standard
-library includes the additional numeric types <a class="reference internal" href="fractions.html#fractions.Fraction" title="fractions.Fraction"><code class="xref py py-mod docutils literal notranslate"><span class="pre">fractions.Fraction</span></code></a>, for
-rationals, and <a class="reference internal" href="decimal.html#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal.Decimal</span></code></a>, for floating-point numbers with
-user-definable precision.)</p>
+<p id="index-11">Üç farklı sayısal tür vardır: <em class="dfn">integers</em>, <em class="dfn">floating point numbers</em>, ve <em class="dfn">complex numbers</em>.  Ayrıca, Booleanlar tam sayıların bir alt türüdür.  Tam sayıların kesinliği sınırsızdır.  Gerçel sayılar genellikle C dilinde <span class="c-expr sig sig-inline c"><span class="kt">double</span></span> kullanılarak uygulanır; programınızın çalıştığı makine için gerçel sayıların kesinliği ve dahili gösterimi hakkında bilgi <a class="reference internal" href="sys.html#sys.float_info" title="sys.float_info"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.float_info</span></code></a> içinde mevcuttur.  Karmaşık sayıların her biri bir gerçel sayı olan gerçek ve sanal birer kısımları vardır. Bu parçaları <em>z</em> karmaşık sayısından ayıklamak için <code class="docutils literal notranslate"><span class="pre">z.real</span></code> ve <code class="docutils literal notranslate"><span class="pre">z.imag</span></code> kullanın. (Standart kütüphane, rasyonel sayılar için <a class="reference internal" href="fractions.html#fractions.Fraction" title="fractions.Fraction"><code class="xref py py-mod docutils literal notranslate"><span class="pre">fractions.Fraction</span></code></a> ve kullanıcı tarafından tanımlanabilen hassasiyete sahip gerçel sayılar için <a class="reference internal" href="decimal.html#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal.Decimal</span></code></a> ek sayısal türlerini içerir.)</p>
 <p id="index-12">Sayılar, sayısal değişmezlerle veya, gömülü fonksiyonlar ve operatörlerin sonucu olarak oluşturulur.  Sade tam sayı değişmezleri (onaltılı, sekizli ve ikili sayılar dahil) tam sayıları verir.  Ondalık nokta veya üs işareti içeren sayısal değişmezler, gerçel sayıları verir.  Sayısal bir değişmeze <code class="docutils literal notranslate"><span class="pre">'j'</span></code> veya <code class="docutils literal notranslate"><span class="pre">'J'</span></code> eklemek, tam veya gerçel bir sayıya eklenince gerçek ve hayali kısımları olan bir karmaşık sayı ortaya çıkaran, hayali bir sayı üretir.</p>
-<p id="index-13">Python fully supports mixed arithmetic: when a binary arithmetic operator has
-operands of different numeric types, the operand with the “narrower” type is
-widened to that of the other, where integer is narrower than floating point,
-which is narrower than complex. A comparison between numbers of different types
-behaves as though the exact values of those numbers were being compared. <a class="footnote-reference brackets" href="#id13" id="id2">2</a></p>
+<p id="index-13">Python karma aritmetiği tam olarak destekler: herhangi bir ikili aritmetik operatörü farklı sayısal türlerde işlenenlere sahip olduğunda, “dar” türe sahip işlenen, tam sayı karmaşık sayıdan daha dar olan gerçel sayıdan daha dar olduğu diğerininkine genişletilir. Farklı türlerdeki sayıların karşılaştırılması, bu sayıların tam değerleri karşılaştırılıyormuş gibi davranır. <a class="footnote-reference brackets" href="#id13" id="id2">2</a></p>
 <p><a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-func docutils literal notranslate"><span class="pre">int()</span></code></a>, <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-func docutils literal notranslate"><span class="pre">float()</span></code></a> ve <a class="reference internal" href="functions.html#complex" title="complex"><code class="xref py py-func docutils literal notranslate"><span class="pre">complex()</span></code></a> yapıcıları belirli bir türde sayılar üretmek için kullanılabilir.</p>
 <p>Tüm sayısal türler (karmaşık sayılar hariç) aşağıdaki işlemleri destekler (işlemlerin öncelikleri için bkz. <a class="reference internal" href="../reference/expressions.html#operator-summary"><span class="std std-ref">Operator precedence</span></a>):</p>
 <table class="docutils align-default">
@@ -469,12 +454,10 @@ behaves as though the exact values of those numbers were being compared. <a clas
 <li><p>Karmaşık sayılar için değil.  Bunun yerine uygunsa <a class="reference internal" href="functions.html#abs" title="abs"><code class="xref py py-func docutils literal notranslate"><span class="pre">abs()</span></code></a> kullanarak gerçel sayılara dönüştürün.</p></li>
 <li><p id="index-15">Gerçel sayının (float) tam sayıya (integer) dönüştürülmesi, C dilinde de olduğu gibi sayının yuvarlanmasına veya kırpılmasına sebep olabilir; iyi tanımlanmış dönüşümler için <a class="reference internal" href="math.html#math.floor" title="math.floor"><code class="xref py py-func docutils literal notranslate"><span class="pre">math.floor()</span></code></a> ve <a class="reference internal" href="math.html#math.ceil" title="math.ceil"><code class="xref py py-func docutils literal notranslate"><span class="pre">math.ceil()</span></code></a> fonksiyonlarına bakın.</p>
 </li>
-<li><p>float also accepts the strings “nan” and “inf” with an optional prefix “+”
-or “-” for Not a Number (NaN) and positive or negative infinity.</p></li>
+<li><p>float ayrıca “nan” ve “inf” dizelerini, Sayı Değil ( Not a Number -&gt; NaN) ve pozitif veya negatif sonsuzluk için isteğe bağlı bir “+” veya “-” ön ekiyle kabul eder.</p></li>
 <li><p>Python, diğer programlama dillerinde de olduğu gibi <code class="docutils literal notranslate"><span class="pre">pow(0,</span> <span class="pre">0)</span></code> = <code class="docutils literal notranslate"><span class="pre">1</span></code> ve <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">**</span> <span class="pre">0</span></code> = <code class="docutils literal notranslate"><span class="pre">1</span></code> şeklinde tanımlar.</p></li>
 <li><p>Kabul edilen sayısal değişmezler, <code class="docutils literal notranslate"><span class="pre">0</span></code> ile <code class="docutils literal notranslate"><span class="pre">9</span></code> arasındaki rakamları veya herhangi bir Unicode eş değerini (“Nd” özelliğine sahip kod noktaları) içerir.</p>
-<p>See <a class="reference external" href="https://www.unicode.org/Public/14.0.0/ucd/extracted/DerivedNumericType.txt">https://www.unicode.org/Public/14.0.0/ucd/extracted/DerivedNumericType.txt</a>
-for a complete list of code points with the <code class="docutils literal notranslate"><span class="pre">Nd</span></code> property.</p>
+<p><code class="docutils literal notranslate"><span class="pre">Nd</span></code> özelliğine sahip kod noktalarının tam listesi için <a class="reference external" href="https://www.unicode.org/Public/14.0.0/ucd/extracted/DerivedNumericType.txt">https://www.unicode.org/Public/14.0.0/ucd/extracted/DerivedNumericType.txt</a> adresine bakın.</p>
 </li>
 </ol>
 <p>Tüm <a class="reference internal" href="numbers.html#numbers.Real" title="numbers.Real"><code class="xref py py-class docutils literal notranslate"><span class="pre">numbers.Real</span></code></a> türleri (<a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> ve <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>) ayrıca aşağıdaki işlemleri içerir:</p>
@@ -571,11 +554,7 @@ for a complete list of code points with the <code class="docutils literal notran
 <span class="go">6</span>
 </pre></div>
 </div>
-<p>More precisely, if <code class="docutils literal notranslate"><span class="pre">x</span></code> is nonzero, then <code class="docutils literal notranslate"><span class="pre">x.bit_length()</span></code> is the
-unique positive integer <code class="docutils literal notranslate"><span class="pre">k</span></code> such that <code class="docutils literal notranslate"><span class="pre">2**(k-1)</span> <span class="pre">&lt;=</span> <span class="pre">abs(x)</span> <span class="pre">&lt;</span> <span class="pre">2**k</span></code>.
-Equivalently, when <code class="docutils literal notranslate"><span class="pre">abs(x)</span></code> is small enough to have a correctly
-rounded logarithm, then <code class="docutils literal notranslate"><span class="pre">k</span> <span class="pre">=</span> <span class="pre">1</span> <span class="pre">+</span> <span class="pre">int(log(abs(x),</span> <span class="pre">2))</span></code>.
-If <code class="docutils literal notranslate"><span class="pre">x</span></code> is zero, then <code class="docutils literal notranslate"><span class="pre">x.bit_length()</span></code> returns <code class="docutils literal notranslate"><span class="pre">0</span></code>.</p>
+<p>Daha doğrusu, <code class="docutils literal notranslate"><span class="pre">x</span></code> sıfırdan farklıysa, <code class="docutils literal notranslate"><span class="pre">x.bit_length()</span></code>, <code class="docutils literal notranslate"><span class="pre">2**(k-1)</span> <span class="pre">&lt;=</span> <span class="pre">abs(x)</span> <span class="pre">&lt;</span> <span class="pre">2**k</span></code> olacak şekilde benzersiz <code class="docutils literal notranslate"><span class="pre">k</span></code> pozitif tam sayısıdır. Aynı şekilde, <code class="docutils literal notranslate"><span class="pre">abs(x)</span></code> doğru olarak yuvarlatılmış bir logaritmaya sahip olacak kadar küçük olduğunda, <code class="docutils literal notranslate"><span class="pre">k</span> <span class="pre">=</span> <span class="pre">1</span> <span class="pre">+</span> <span class="pre">int(log(abs(x),</span> <span class="pre">2))</span></code> olur. <code class="docutils literal notranslate"><span class="pre">x</span></code> sıfır ise, <code class="docutils literal notranslate"><span class="pre">x.bit_length()</span></code>, <code class="docutils literal notranslate"><span class="pre">0</span></code> döndürür.</p>
 <p>Eşittir:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">bit_length</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
     <span class="n">s</span> <span class="o">=</span> <span class="nb">bin</span><span class="p">(</span><span class="bp">self</span><span class="p">)</span>       <span class="c1"># binary representation:  bin(-37) --&gt; &#39;-0b100101&#39;</span>
@@ -626,14 +605,8 @@ If <code class="docutils literal notranslate"><span class="pre">x</span></code> 
 <span class="go">b&#39;\xe8\x03&#39;</span>
 </pre></div>
 </div>
-<p>The integer is represented using <em>length</em> bytes, and defaults to 1.  An
-<a class="reference internal" href="exceptions.html#OverflowError" title="OverflowError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OverflowError</span></code></a> is raised if the integer is not representable with
-the given number of bytes.</p>
-<p>The <em>byteorder</em> argument determines the byte order used to represent the
-integer, and defaults to <code class="docutils literal notranslate"><span class="pre">&quot;big&quot;</span></code>.  If <em>byteorder</em> is
-<code class="docutils literal notranslate"><span class="pre">&quot;big&quot;</span></code>, the most significant byte is at the beginning of the byte
-array.  If <em>byteorder</em> is <code class="docutils literal notranslate"><span class="pre">&quot;little&quot;</span></code>, the most significant byte is at
-the end of the byte array.</p>
+<p>Tam sayı, <em>length</em> bayt kullanılarak temsil edilir ve varsayılan olarak birdir.  Tam sayı verilen bayt sayısıyla gösterilemezse <a class="reference internal" href="exceptions.html#OverflowError" title="OverflowError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OverflowError</span></code></a> hatası ortaya çıkar.</p>
+<p><em>byteorder</em> argümanı, tam sayıyı temsil etmek için kullanılan bayt sırasını belirler ve varsayılan olarak <code class="docutils literal notranslate"><span class="pre">&quot;big&quot;</span></code> ‘dir.  <em>byteorder</em> <code class="docutils literal notranslate"><span class="pre">&quot;big&quot;</span></code> ise, en önemli bayt, bayt dizisinin başındadır. <em>byteorder</em> <code class="docutils literal notranslate"><span class="pre">&quot;little&quot;</span></code> ise, en önemli bayt, bayt dizisinin sonundadır.</p>
 <p><em>signed</em> argümanı, tam sayıyı temsil etmek için ikinin tümleyeninin kullanılıp kullanılmayacağını belirler.  <em>signed</em> <code class="docutils literal notranslate"><span class="pre">False</span></code> ise ve negatif bir tam sayı verilirse, bir <a class="reference internal" href="exceptions.html#OverflowError" title="OverflowError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OverflowError</span></code></a> hatası ortaya çıkar. <em>signed</em> için varsayılan değer <code class="docutils literal notranslate"><span class="pre">False</span></code> şeklindedir.</p>
 <p>The default values can be used to conveniently turn an integer into a
 single byte object.  However, when using the default arguments, don’t try
@@ -1261,7 +1234,7 @@ point applications.</p></li>
 <p>Python’da metinsel veriler <a class="reference internal" href="#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a> nesneleri veya <em class="dfn">strings</em> ile işlenir. Dizeler, Unicode kod noktalarının değişmez <a class="reference internal" href="#typesseq"><span class="std std-ref">dizgeleridir</span></a>. Dize değişmezleri çeşitli şekillerde yazılır:</p>
 <ul class="simple">
 <li><p>Tek tırnak: <code class="docutils literal notranslate"><span class="pre">'katıştırılmış</span> <span class="pre">&quot;çift&quot;</span> <span class="pre">tırnaklara</span> <span class="pre">izin</span> <span class="pre">verir'</span></code></p></li>
-<li><p>Double quotes: <code class="docutils literal notranslate"><span class="pre">&quot;allows</span> <span class="pre">embedded</span> <span class="pre">'single'</span> <span class="pre">quotes&quot;</span></code></p></li>
+<li><p>Çift tırnak: <code class="docutils literal notranslate"><span class="pre">&quot;katıştırılmış</span> <span class="pre">'tek'</span> <span class="pre">tırnaklara</span> <span class="pre">izin</span> <span class="pre">verir&quot;</span></code></p></li>
 <li><p>Üçlü tırnak: <code class="docutils literal notranslate"><span class="pre">'''Üç</span> <span class="pre">tek</span> <span class="pre">tırnak'''</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;&quot;&quot;Üç</span> <span class="pre">çift</span> <span class="pre">tırnak&quot;&quot;&quot;</span></code></p></li>
 </ul>
 <p>Üçlü tırnak içine alınmış dizeler birden çok satıra yayılabilir - ilişkili tüm boşluklar dize değişmezine dahil edilecektir.</p>
@@ -1349,12 +1322,7 @@ which is the length of the string plus one.</p>
 <dd><p>Return the string encoded to <a class="reference internal" href="#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a>.</p>
 <p><em>encoding</em> defaults to <code class="docutils literal notranslate"><span class="pre">'utf-8'</span></code>;
 see <a class="reference internal" href="codecs.html#standard-encodings"><span class="std std-ref">Standard Encodings</span></a> for possible values.</p>
-<p><em>errors</em> controls how encoding errors are handled.
-If <code class="docutils literal notranslate"><span class="pre">'strict'</span></code> (the default), a <a class="reference internal" href="exceptions.html#UnicodeError" title="UnicodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeError</span></code></a> exception is raised.
-Other possible values are <code class="docutils literal notranslate"><span class="pre">'ignore'</span></code>,
-<code class="docutils literal notranslate"><span class="pre">'replace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'xmlcharrefreplace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'backslashreplace'</span></code> and any
-other name registered via <a class="reference internal" href="codecs.html#codecs.register_error" title="codecs.register_error"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.register_error()</span></code></a>.
-See <a class="reference internal" href="codecs.html#error-handlers"><span class="std std-ref">Error Handlers</span></a> for details.</p>
+<p><em>errors</em> kodlama hatalarının nasıl ele alınacağını kontrol eder. Eğer <code class="docutils literal notranslate"><span class="pre">'strict'</span></code> (varsayılan) ise, bir <a class="reference internal" href="exceptions.html#UnicodeError" title="UnicodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeError</span></code></a> istisnası oluşturulur. Diğer olası değerler <code class="docutils literal notranslate"><span class="pre">'ignore'</span></code>, <code class="docutils literal notranslate"><span class="pre">'replace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'xmlcharrefreplace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'backslashreplace'</span></code> ve <a class="reference internal" href="codecs.html#codecs.register_error" title="codecs.register_error"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.register_error()</span></code></a> ile kaydedilen diğer isimlerdir. Ayrıntılar için <a class="reference internal" href="codecs.html#error-handlers"><span class="std std-ref">Error Handlers</span></a> bölümüne bakınız.</p>
 <p>For performance reasons, the value of <em>errors</em> is not checked for validity
 unless an encoding error actually occurs,
 <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> is enabled
@@ -1363,8 +1331,7 @@ or a <a class="reference internal" href="../using/configure.html#debug-build"><s
 <p><span class="versionmodified changed">3.1 sürümünde değişti: </span>Added support for keyword arguments.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.9 sürümünde değişti: </span>The value of the <em>errors</em> argument is now checked in <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> and
-in <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug mode</span></a>.</p>
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span><em>errors</em> şimdi <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> ve <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">hata ayıklama modunda</span></a> kontrol edilir.</p>
 </div>
 </dd></dl>
 
@@ -1411,14 +1378,7 @@ in <a class="reference internal" href="../using/configure.html#debug-build"><spa
 <p>Biçim dizelerinde (f string) belirtilebilecek çeşitli biçimlendirme seçeneklerinin açıklaması için bkz. <a class="reference internal" href="string.html#formatstrings"><span class="std std-ref">Format String Syntax</span></a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
-<p>When formatting a number (<a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>, <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>, <a class="reference internal" href="functions.html#complex" title="complex"><code class="xref py py-class docutils literal notranslate"><span class="pre">complex</span></code></a>,
-<a class="reference internal" href="decimal.html#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">decimal.Decimal</span></code></a> and subclasses) with the <code class="docutils literal notranslate"><span class="pre">n</span></code> type
-(ex: <code class="docutils literal notranslate"><span class="pre">'{:n}'.format(1234)</span></code>), the function temporarily sets the
-<code class="docutils literal notranslate"><span class="pre">LC_CTYPE</span></code> locale to the <code class="docutils literal notranslate"><span class="pre">LC_NUMERIC</span></code> locale to decode
-<code class="docutils literal notranslate"><span class="pre">decimal_point</span></code> and <code class="docutils literal notranslate"><span class="pre">thousands_sep</span></code> fields of <code class="xref c c-func docutils literal notranslate"><span class="pre">localeconv()</span></code> if
-they are non-ASCII or longer than 1 byte, and the <code class="docutils literal notranslate"><span class="pre">LC_NUMERIC</span></code> locale is
-different than the <code class="docutils literal notranslate"><span class="pre">LC_CTYPE</span></code> locale.  This temporary change affects
-other threads.</p>
+<p>Bir sayıyı (<a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>, <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>, <a class="reference internal" href="functions.html#complex" title="complex"><code class="xref py py-class docutils literal notranslate"><span class="pre">complex</span></code></a>, <a class="reference internal" href="decimal.html#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">decimal.Decimal</span></code></a> ve alt sınıfları) <code class="docutils literal notranslate"><span class="pre">n</span></code> türüyle biçimlendirirken (örn: <code class="docutils literal notranslate"><span class="pre">'{:n}'.</span> <span class="pre">format(1234)</span></code>), işlev <code class="xref c c-func docutils literal notranslate"><span class="pre">localeconv()</span></code> öğesinin <code class="docutils literal notranslate"><span class="pre">decimal_point</span></code> ve <code class="docutils literal notranslate"><span class="pre">thousands_sep</span></code> alanlarını ASCII değilse veya 1 bayttan uzunsa ve <code class="docutils literal notranslate"><span class="pre">LC_NUMERIC</span></code> yerel ayarı <code class="docutils literal notranslate"><span class="pre">LC_CTYPE</span></code> yerel ayarından farklıysa kod çözmek için <code class="docutils literal notranslate"><span class="pre">LC_CTYPE</span></code> yerel ayarını geçici olarak <code class="docutils literal notranslate"><span class="pre">LC_NUMERIC</span></code> yerel ayarına ayarlar.  Bu geçici değişiklik diğer iş parçacıklarını etkiler.</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.7 sürümünde değişti: </span>Bir sayıyı <code class="docutils literal notranslate"><span class="pre">n</span></code> türüyle biçimlendirirken, fonksiyon bazı durumlarda <code class="docutils literal notranslate"><span class="pre">LC_CTYPE</span></code> yerel ayarını geçici olarak <code class="docutils literal notranslate"><span class="pre">LC_NUMERIC</span></code> yerel ayarına ayarlar.</p>
@@ -2392,8 +2352,7 @@ unless a decoding error actually occurs,
 <p><span class="versionmodified changed">3.1 sürümünde değişti: </span>Added support for keyword arguments.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.9 sürümünde değişti: </span>The value of the <em>errors</em> argument is now checked in <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> and
-in <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug mode</span></a>.</p>
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span><em>errors</em> şimdi <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> ve <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">hata ayıklama modunda</span></a> kontrol edilir.</p>
 </div>
 </dd></dl>
 
@@ -4061,12 +4020,7 @@ access each element for each dimension of the array.</p>
 <section id="mapping-types-dict">
 <span id="typesmapping"></span><h2>Mapping Types — <a class="reference internal" href="#dict" title="dict"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a><a class="headerlink" href="#mapping-types-dict" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
 <p id="index-51">Bir <a class="reference internal" href="../glossary.html#term-mapping"><span class="xref std std-term">mapping</span></a> nesnesi <a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a> değerlerini rastgele nesnelere eşler. Eşlemeler değiştirilebilir nesnelerdir.  Şu anda sadece bir standart eşleme türü vardır, <em class="dfn">dictionary</em>.  (Diğer kapsayıcılar için yerleşik <a class="reference internal" href="#list" title="list"><code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></a>, <a class="reference internal" href="#set" title="set"><code class="xref py py-class docutils literal notranslate"><span class="pre">set</span></code></a> ve <a class="reference internal" href="#tuple" title="tuple"><code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code></a> sınıflarına ve <a class="reference internal" href="collections.html#module-collections" title="collections: Container datatypes"><code class="xref py py-mod docutils literal notranslate"><span class="pre">collections</span></code></a> modülüne bakın).</p>
-<p>A dictionary’s keys are <em>almost</em> arbitrary values.  Values that are not
-<a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a>, that is, values containing lists, dictionaries or other
-mutable types (that are compared by value rather than by object identity) may
-not be used as keys.
-Values that compare equal (such as <code class="docutils literal notranslate"><span class="pre">1</span></code>, <code class="docutils literal notranslate"><span class="pre">1.0</span></code>, and <code class="docutils literal notranslate"><span class="pre">True</span></code>)
-can be used interchangeably to index the same dictionary entry.</p>
+<p>Bir sözlüğün anahtarları <em>neredeyse</em> rastgele değerlerdir. <a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a> olmayan değerler, yani listeler, sözlükler veya diğer değişken türleri içeren değerler (nesne kimliği yerine değere göre karşılaştırılan) anahtar olarak kullanılamaz. Eşit karşılaştırılan değerler (<code class="docutils literal notranslate"><span class="pre">1</span></code>, <code class="docutils literal notranslate"><span class="pre">1.0</span></code> ve <code class="docutils literal notranslate"><span class="pre">True</span></code> gibi) aynı sözlük girdisini indekslemek için birbirinin yerine kullanılabilir.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="dict">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#dict" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -4545,8 +4499,7 @@ by subscripting the <code class="docutils literal notranslate"><span class="pre"
 <p>It is generally only possible to subscript a class if the class implements
 the special method <a class="reference internal" href="../reference/datamodel.html#object.__class_getitem__" title="object.__class_getitem__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__class_getitem__()</span></code></a>.</p>
 </div>
-<p>A <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> object acts as a proxy for a <a class="reference internal" href="../glossary.html#term-generic-type"><span class="xref std std-term">generic type</span></a>,
-implementing <em>parameterized generics</em>.</p>
+<p>Bir <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> nesnesi, <a class="reference internal" href="../glossary.html#term-generic-type"><span class="xref std std-term">generic type</span></a> için bir vekil olarak hareket eder ve <em>parameterized generics</em> uygular.</p>
 <p>For a container class, the
 argument(s) supplied to a <a class="reference internal" href="../reference/expressions.html#subscriptions"><span class="std std-ref">subscription</span></a> of the class may
 indicate the type(s) of the elements an object contains. For example,
@@ -4569,16 +4522,11 @@ values of <code class="docutils literal notranslate"><span class="pre">y.group(0
 <a class="reference internal" href="#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a>. In type annotations, we would represent this
 variety of <a class="reference internal" href="re.html#match-objects"><span class="std std-ref">re.Match</span></a> objects with <code class="docutils literal notranslate"><span class="pre">re.Match[bytes]</span></code>.</p></li>
 </ul>
-<p><code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objects are instances of the class
-<a class="reference internal" href="types.html#types.GenericAlias" title="types.GenericAlias"><code class="xref py py-class docutils literal notranslate"><span class="pre">types.GenericAlias</span></code></a>, which can also be used to create <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code>
-objects directly.</p>
+<p><code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> nesneleri, doğrudan <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> nesneleri oluşturmak için de kullanılabilen <a class="reference internal" href="types.html#types.GenericAlias" title="types.GenericAlias"><code class="xref py py-class docutils literal notranslate"><span class="pre">types.GenericAlias</span></code></a> sınıfının örnekleridir.</p>
 <dl class="describe">
 <dt class="sig sig-object">
 <span class="sig-name descname"><span class="pre">T[X,</span> <span class="pre">Y,</span> <span class="pre">...]</span></span></dt>
-<dd><p>Creates a <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> representing a type <code class="docutils literal notranslate"><span class="pre">T</span></code> parameterized by types
-<em>X</em>, <em>Y</em>, and more depending on the <code class="docutils literal notranslate"><span class="pre">T</span></code> used.
-For example, a function expecting a <a class="reference internal" href="#list" title="list"><code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></a> containing
-<a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a> elements:</p>
+<dd><p>Kullanılan <code class="docutils literal notranslate"><span class="pre">T</span></code> türüne bağlı olarak <em>X</em>, <em>Y</em> ve daha fazla tür tarafından parametrelenen bir <code class="docutils literal notranslate"><span class="pre">T</span></code> türünü temsil eden bir <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> oluşturur. Örneğin, <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a> elemanları içeren bir <a class="reference internal" href="#list" title="list"><code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></a> bekleyen bir fonksiyon:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">average</span><span class="p">(</span><span class="n">values</span><span class="p">:</span> <span class="nb">list</span><span class="p">[</span><span class="nb">float</span><span class="p">])</span> <span class="o">-&gt;</span> <span class="nb">float</span><span class="p">:</span>
     <span class="k">return</span> <span class="nb">sum</span><span class="p">(</span><span class="n">values</span><span class="p">)</span> <span class="o">/</span> <span class="nb">len</span><span class="p">(</span><span class="n">values</span><span class="p">)</span>
 </pre></div>
@@ -4597,11 +4545,7 @@ For example, a function expecting a <a class="reference internal" href="#list" t
 <span class="gr">TypeError</span>: <span class="n">isinstance() argument 2 cannot be a parameterized generic</span>
 </pre></div>
 </div>
-<p>The Python runtime does not enforce <a class="reference internal" href="../glossary.html#term-annotation"><span class="xref std std-term">type annotations</span></a>.
-This extends to generic types and their type parameters. When creating
-a container object from a <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code>, the elements in the container are not checked
-against their type. For example, the following code is discouraged, but will
-run without errors:</p>
+<p>Python çalışma zamanı <a class="reference internal" href="../glossary.html#term-annotation"><span class="xref std std-term">tip anotasyonları</span></a> ‘nı zorlamaz. Bu, genel türleri ve bunların tür parametrelerini de kapsar. Bir <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> türünden bir konteyner nesnesi oluştururken, konteynerdeki elemanlar türlerine göre kontrol edilmez. Örneğin, aşağıdaki kod tavsiye edilmez, ancak hatasız çalışacaktır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">t</span> <span class="o">=</span> <span class="nb">list</span><span class="p">[</span><span class="nb">str</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">t</span><span class="p">([</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">])</span>
 <span class="go">[1, 2, 3]</span>
@@ -4625,17 +4569,14 @@ run without errors:</p>
 <span class="go">&#39;list[int]&#39;</span>
 </pre></div>
 </div>
-<p>The <a class="reference internal" href="../reference/datamodel.html#object.__getitem__" title="object.__getitem__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__getitem__()</span></code></a> method of generic containers will raise an
-exception to disallow mistakes like <code class="docutils literal notranslate"><span class="pre">dict[str][str]</span></code>:</p>
+<p>Genel kapsayıcıların <a class="reference internal" href="../reference/datamodel.html#object.__getitem__" title="object.__getitem__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__getitem__()</span></code></a> metodu, <code class="docutils literal notranslate"><span class="pre">dict[str][str]</span></code> gibi hatalara izin vermemek için bir istisna oluşturacaktır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">][</span><span class="nb">str</span><span class="p">]</span>
 <span class="gt">Traceback (most recent call last):</span>
   File <span class="nb">&quot;&lt;stdin&gt;&quot;</span>, line <span class="m">1</span>, in <span class="n">&lt;module&gt;</span>
 <span class="gr">TypeError</span>: <span class="n">There are no type variables left in dict[str]</span>
 </pre></div>
 </div>
-<p>However, such expressions are valid when <a class="reference internal" href="typing.html#generics"><span class="std std-ref">type variables</span></a> are
-used.  The index must have as many elements as there are type variable items
-in the <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> object’s <a class="reference internal" href="#genericalias.__args__" title="genericalias.__args__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">__args__</span></code></a>.</p>
+<p>Ancak, bu tür ifadeler <a class="reference internal" href="typing.html#generics"><span class="std std-ref">type variables</span></a> kullanıldığında geçerlidir.  Dizin, <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> nesnesinin <a class="reference internal" href="#genericalias.__args__" title="genericalias.__args__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">__args__</span></code></a> öğesindeki tür değişkeni öğeleri kadar öğeye sahip olmalıdır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">typing</span> <span class="kn">import</span> <span class="n">TypeVar</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Y</span> <span class="o">=</span> <span class="n">TypeVar</span><span class="p">(</span><span class="s1">&#39;Y&#39;</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="n">Y</span><span class="p">][</span><span class="nb">int</span><span class="p">]</span>
@@ -4643,9 +4584,8 @@ in the <code class="docutils literal notranslate"><span class="pre">GenericAlias
 </pre></div>
 </div>
 <section id="standard-generic-classes">
-<h4>Standard Generic Classes<a class="headerlink" href="#standard-generic-classes" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
-<p>The following standard library classes support parameterized generics. This
-list is non-exhaustive.</p>
+<h4>Standart Jenerik Sınıflar<a class="headerlink" href="#standard-generic-classes" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<p>Bu standart kütüphane sınıfları parametrelendirilmiş jenerikleri destekler. Bu liste kapsamlı değildir.</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="#tuple" title="tuple"><code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code></a></p></li>
 <li><p><a class="reference internal" href="#list" title="list"><code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></a></p></li>
@@ -4690,7 +4630,7 @@ list is non-exhaustive.</p>
 <li><p><a class="reference internal" href="queue.html#queue.LifoQueue" title="queue.LifoQueue"><code class="xref py py-class docutils literal notranslate"><span class="pre">queue.LifoQueue</span></code></a></p></li>
 <li><p><a class="reference internal" href="queue.html#queue.Queue" title="queue.Queue"><code class="xref py py-class docutils literal notranslate"><span class="pre">queue.Queue</span></code></a></p></li>
 <li><p><a class="reference internal" href="queue.html#queue.PriorityQueue" title="queue.PriorityQueue"><code class="xref py py-class docutils literal notranslate"><span class="pre">queue.PriorityQueue</span></code></a></p></li>
-<li><p><a class="reference internal" href="queue.html#queue.SimpleQueue" title="queue.SimpleQueue"><code class="xref py py-class docutils literal notranslate"><span class="pre">queue.SimpleQueue</span></code></a></p></li>
+<li><p><a class="reference internal" href="#tuple" title="tuple"><code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code></a></p></li>
 <li><p><a class="reference internal" href="re.html#re-objects"><span class="std std-ref">re.Pattern</span></a></p></li>
 <li><p><a class="reference internal" href="re.html#match-objects"><span class="std std-ref">re.Match</span></a></p></li>
 <li><p><a class="reference internal" href="shelve.html#shelve.BsdDbShelf" title="shelve.BsdDbShelf"><code class="xref py py-class docutils literal notranslate"><span class="pre">shelve.BsdDbShelf</span></code></a></p></li>
@@ -4704,7 +4644,7 @@ list is non-exhaustive.</p>
 </ul>
 </section>
 <section id="special-attributes-of-genericalias-objects">
-<h4>Special Attributes of <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objects<a class="headerlink" href="#special-attributes-of-genericalias-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4><code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objesinin Özel Öznitelikleri<a class="headerlink" href="#special-attributes-of-genericalias-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
 <p>Tüm parametreli jenerikler özel salt okunur öznitelikler uygular.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="genericalias.__origin__">
@@ -4719,9 +4659,7 @@ list is non-exhaustive.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="genericalias.__args__">
 <span class="sig-prename descclassname"><span class="pre">genericalias.</span></span><span class="sig-name descname"><span class="pre">__args__</span></span><a class="headerlink" href="#genericalias.__args__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>This attribute is a <a class="reference internal" href="#tuple" title="tuple"><code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code></a> (possibly of length 1) of generic
-types passed to the original <a class="reference internal" href="../reference/datamodel.html#object.__class_getitem__" title="object.__class_getitem__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__class_getitem__()</span></code></a> of the
-generic class:</p>
+<dd><p>Bu öznitelik, jenerik sınıfın orijinal <a class="reference internal" href="../reference/datamodel.html#object.__class_getitem__" title="object.__class_getitem__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__class_getitem__()</span></code></a> öğesine iletilen jenerik tiplerinden bir <a class="reference internal" href="#tuple" title="tuple"><code class="xref py py-class docutils literal notranslate"><span class="pre">tuple</span></code></a> ‘dır (muhtemelen 1 uzunluğunda):</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">dict</span><span class="p">[</span><span class="nb">str</span><span class="p">,</span> <span class="nb">list</span><span class="p">[</span><span class="nb">int</span><span class="p">]]</span><span class="o">.</span><span class="n">__args__</span>
 <span class="go">(&lt;class &#39;str&#39;&gt;, list[int])</span>
 </pre></div>
@@ -4760,7 +4698,7 @@ generic class:</p>
 <dl class="simple">
 <dt><span class="target" id="index-56"></span><a class="pep reference external" href="https://peps.python.org/pep-0484/"><strong>PEP 484</strong></a> - Type Hints</dt><dd><p>Introducing Python’s framework for type annotations.</p>
 </dd>
-<dt><span class="target" id="index-57"></span><a class="pep reference external" href="https://peps.python.org/pep-0585/"><strong>PEP 585</strong></a> - Type Hinting Generics In Standard Collections</dt><dd><p>Introducing the ability to natively parameterize standard-library
+<dt><span class="target" id="index-71"></span><a class="pep reference external" href="https://peps.python.org/pep-0585/"><strong>PEP 585</strong></a> - Standart Koleksiyonlarda Tip İma Etme (Type Hinting) Jenerikleri</dt><dd><p>Introducing the ability to natively parameterize standard-library
 classes, provided they implement the special class method
 <a class="reference internal" href="../reference/datamodel.html#object.__class_getitem__" title="object.__class_getitem__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__class_getitem__()</span></code></a>.</p>
 </dd>
@@ -4871,7 +4809,7 @@ parameterized at runtime and understood by static type-checkers.</p>
 </div>
 <div class="admonition seealso">
 <p class="admonition-title">Ayrıca bakınız</p>
-<p><span class="target" id="index-70"></span><a class="pep reference external" href="https://peps.python.org/pep-0604/"><strong>PEP 604</strong></a> – <code class="docutils literal notranslate"><span class="pre">X</span> <span class="pre">|</span> <span class="pre">Y</span></code> sözdizimini ve Birlik türünü öneren PEP.</p>
+<p><span class="target" id="index-72"></span><a class="pep reference external" href="https://peps.python.org/pep-0604/"><strong>PEP 604</strong></a> – <code class="docutils literal notranslate"><span class="pre">X</span> <span class="pre">|</span> <span class="pre">Y</span></code> sözdizimini ve Birlik türünü öneren PEP.</p>
 </div>
 <div class="versionadded">
 <p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
@@ -5054,7 +4992,7 @@ and the sign are not counted towards the limit.</p>
 <a class="reference internal" href="sys.html#sys.int_info" title="sys.int_info"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.int_info.default_max_str_digits</span></code></a>.
 The lowest limit that can be configured is 640 digits as provided in
 <a class="reference internal" href="sys.html#sys.int_info" title="sys.int_info"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.int_info.str_digits_check_threshold</span></code></a>.</p>
-<p>Verification:</p>
+<p>Doğrulama</p>
 <div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">sys</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">assert</span> <span class="n">sys</span><span class="o">.</span><span class="n">int_info</span><span class="o">.</span><span class="n">default_max_str_digits</span> <span class="o">==</span> <span class="mi">4300</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">int_info</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">assert</span> <span class="n">sys</span><span class="o">.</span><span class="n">int_info</span><span class="o">.</span><span class="n">str_digits_check_threshold</span> <span class="o">==</span> <span class="mi">640</span><span class="p">,</span> <span class="n">sys</span><span class="o">.</span><span class="n">int_info</span>
@@ -5144,7 +5082,7 @@ to precompile <code class="docutils literal notranslate"><span class="pre">.py</
 reasonable for most applications. If your application requires a different
 limit, set it from your main entry point using Python version agnostic code as
 these APIs were added in security patch releases in versions before 3.11.</p>
-<p>Example:</p>
+<p>Örnek:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">sys</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">if</span> <span class="nb">hasattr</span><span class="p">(</span><span class="n">sys</span><span class="p">,</span> <span class="s2">&quot;set_int_max_str_digits&quot;</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">upper_bound</span> <span class="o">=</span> <span class="mi">68000</span>
@@ -5234,8 +5172,8 @@ these APIs were added in security patch releases in versions before 3.11.</p>
 <li><a class="reference internal" href="#context-manager-types">Bağlam Yöneticisi Türleri</a></li>
 <li><a class="reference internal" href="#type-annotation-types-generic-alias-union">Type Annotation Types — <span class="xref std std-ref">Generic Alias</span>, <span class="xref std std-ref">Union</span></a><ul>
 <li><a class="reference internal" href="#generic-alias-type">Genel Takma Ad Türü</a><ul>
-<li><a class="reference internal" href="#standard-generic-classes">Standard Generic Classes</a></li>
-<li><a class="reference internal" href="#special-attributes-of-genericalias-objects">Special Attributes of <code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objects</a></li>
+<li><a class="reference internal" href="#standard-generic-classes">Standart Jenerik Sınıflar</a></li>
+<li><a class="reference internal" href="#special-attributes-of-genericalias-objects"><code class="docutils literal notranslate"><span class="pre">GenericAlias</span></code> objesinin Özel Öznitelikleri</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#union-type">Sendika Türü</a></li>

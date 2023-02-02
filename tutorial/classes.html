@@ -536,9 +536,7 @@ In global scope: global spam
 </section>
 <section id="odds-and-ends">
 <span id="tut-odds"></span><h2><span class="section-number">9.7. </span>Oranlar ve Bitişler<a class="headerlink" href="#odds-and-ends" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Sometimes it is useful to have a data type similar to the Pascal “record” or C
-“struct”, bundling together a few named data items. The idiomatic approach
-is to use <a class="reference internal" href="../library/dataclasses.html#module-dataclasses" title="dataclasses: Generate special methods on user-defined classes."><code class="xref py py-mod docutils literal notranslate"><span class="pre">dataclasses</span></code></a> for this purpose:</p>
+<p>Bazen, birkaç adlandırılmış veri öğesini bir araya getirerek Pascal <em>record</em> ‘u veya C <em>struct</em> ‘ına benzer bir veri türüne sahip olmak yararlıdır. Deyimsel yaklaşım, bu amaç için <a class="reference internal" href="../library/dataclasses.html#module-dataclasses" title="dataclasses: Generate special methods on user-defined classes."><code class="xref py py-mod docutils literal notranslate"><span class="pre">dataclasses</span></code></a> kullanmaktır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">dataclasses</span> <span class="kn">import</span> <span class="n">dataclass</span>
 
 <span class="nd">@dataclass</span>
