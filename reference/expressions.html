@@ -150,7 +150,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/reference/expressions.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/reference/expressions.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -503,7 +503,9 @@ generator.  That generator then controls the execution of the generator
 function.  The execution starts when one of the generator’s methods is called.
 At that time, the execution proceeds to the first yield expression, where it is
 suspended again, returning the value of <a class="reference internal" href="#grammar-token-python-grammar-expression_list"><code class="xref std std-token docutils literal notranslate"><span class="pre">expression_list</span></code></a>
-to the generator’s caller.  By suspended, we mean that all local state is
+to the generator’s caller,
+or <code class="docutils literal notranslate"><span class="pre">None</span></code> if <a class="reference internal" href="#grammar-token-python-grammar-expression_list"><code class="xref std std-token docutils literal notranslate"><span class="pre">expression_list</span></code></a> is omitted.
+By suspended, we mean that all local state is
 retained, including the current bindings of local variables, the instruction
 pointer, the internal evaluation stack, and the state of any exception handling.
 When the execution is resumed by calling one of the generator’s methods, the
@@ -1709,7 +1711,7 @@ precedence applies.</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/reference/expressions.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/reference/expressions.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -1781,7 +1783,7 @@ precedence applies.</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

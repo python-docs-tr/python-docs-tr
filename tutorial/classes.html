@@ -128,7 +128,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/tutorial/classes.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/tutorial/classes.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -536,16 +536,23 @@ In global scope: global spam
 </section>
 <section id="odds-and-ends">
 <span id="tut-odds"></span><h2><span class="section-number">9.7. </span>Oranlar ve Bitişler<a class="headerlink" href="#odds-and-ends" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Bazen, birkaç adlandırılmış veri öğesini bir araya getirerek Pascal “kaydı” veya C “yapısına” benzer bir veri türüne sahip olmak yararlıdır.  Boş bir sınıf tanımı güzel bir şekilde yapacaktır:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">Employee</span><span class="p">:</span>
-    <span class="k">pass</span>
+<p>Sometimes it is useful to have a data type similar to the Pascal “record” or C
+“struct”, bundling together a few named data items. The idiomatic approach
+is to use <a class="reference internal" href="../library/dataclasses.html#module-dataclasses" title="dataclasses: Generate special methods on user-defined classes."><code class="xref py py-mod docutils literal notranslate"><span class="pre">dataclasses</span></code></a> for this purpose:</p>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">dataclasses</span> <span class="kn">import</span> <span class="n">dataclass</span>
 
-<span class="n">john</span> <span class="o">=</span> <span class="n">Employee</span><span class="p">()</span>  <span class="c1"># Create an empty employee record</span>
-
-<span class="c1"># Fill the fields of the record</span>
-<span class="n">john</span><span class="o">.</span><span class="n">name</span> <span class="o">=</span> <span class="s1">&#39;John Doe&#39;</span>
-<span class="n">john</span><span class="o">.</span><span class="n">dept</span> <span class="o">=</span> <span class="s1">&#39;computer lab&#39;</span>
-<span class="n">john</span><span class="o">.</span><span class="n">salary</span> <span class="o">=</span> <span class="mi">1000</span>
+<span class="nd">@dataclass</span>
+<span class="k">class</span> <span class="nc">Employee</span><span class="p">:</span>
+    <span class="n">name</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">dept</span><span class="p">:</span> <span class="nb">str</span>
+    <span class="n">salary</span><span class="p">:</span> <span class="nb">int</span>
+</pre></div>
+</div>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">john</span> <span class="o">=</span> <span class="n">Employee</span><span class="p">(</span><span class="s1">&#39;john&#39;</span><span class="p">,</span> <span class="s1">&#39;computer lab&#39;</span><span class="p">,</span> <span class="mi">1000</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">john</span><span class="o">.</span><span class="n">dept</span>
+<span class="go">&#39;computer lab&#39;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">john</span><span class="o">.</span><span class="n">salary</span>
+<span class="go">1000</span>
 </pre></div>
 </div>
 <p>Belirli bir soyut veri türünü bekleyen Python kodunun bir parçası genellikle bunun yerine bu veri türünün yöntemlerine öykünen bir sınıfa geçirilebilir.  Örneğin, bir dosya nesnesinden bazı verileri biçimlendiren bir fonksiyonunuz varsa, bunun yerine verileri bir dize arabelleğinden alan ve bağımsız değişken olarak geçiren <code class="xref py py-meth docutils literal notranslate"><span class="pre">read()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">readline()</span></code> yöntemlerine sahip bir sınıf tanımlayabilirsiniz.</p>
@@ -719,7 +726,7 @@ In global scope: global spam
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/tutorial/classes.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/tutorial/classes.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -791,7 +798,7 @@ In global scope: global spam
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

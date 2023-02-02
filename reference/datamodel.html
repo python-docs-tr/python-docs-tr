@@ -150,7 +150,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/reference/datamodel.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/reference/datamodel.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -2580,6 +2580,13 @@ are also awaitable, but they do not implement <a class="reference internal" href
 <dd><p>Must return an <a class="reference internal" href="../glossary.html#term-iterator"><span class="xref std std-term">iterator</span></a>.  Should be used to implement
 <a class="reference internal" href="../glossary.html#term-awaitable"><span class="xref std std-term">awaitable</span></a> objects.  For instance, <a class="reference internal" href="../library/asyncio-future.html#asyncio.Future" title="asyncio.Future"><code class="xref py py-class docutils literal notranslate"><span class="pre">asyncio.Future</span></code></a> implements
 this method to be compatible with the <a class="reference internal" href="expressions.html#await"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">await</span></code></a> expression.</p>
+<div class="admonition note">
+<p class="admonition-title">Not</p>
+<p>The language doesn’t place any restriction on the type or value of the
+objects yielded by the iterator returned by <code class="docutils literal notranslate"><span class="pre">__await__</span></code>, as this is
+specific to the implementation of the asynchronous execution framework
+(e.g. <a class="reference internal" href="../library/asyncio.html#module-asyncio" title="asyncio: Asynchronous I/O."><code class="xref py py-mod docutils literal notranslate"><span class="pre">asyncio</span></code></a>) that will be managing the <a class="reference internal" href="../glossary.html#term-awaitable"><span class="xref std std-term">awaitable</span></a> object.</p>
+</div>
 </dd></dl>
 
 <div class="versionadded">
@@ -2831,7 +2838,7 @@ supported, which is why the reflected method is not called.</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/reference/datamodel.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/reference/datamodel.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -2903,7 +2910,7 @@ supported, which is why the reflected method is not called.</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

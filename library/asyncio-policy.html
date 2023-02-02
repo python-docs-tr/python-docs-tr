@@ -109,7 +109,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/asyncio-policy.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/asyncio-policy.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -272,10 +272,12 @@ is configured to use the default policy automatically.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.8 sürümünde değişti: </span>On Windows, <a class="reference internal" href="asyncio-eventloop.html#asyncio.ProactorEventLoop" title="asyncio.ProactorEventLoop"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProactorEventLoop</span></code></a> is now used by default.</p>
 </div>
-<div class="deprecated">
-<p><span class="versionmodified deprecated">3.11.1 sürümünden beri kullanım dışı: </span><a class="reference internal" href="asyncio-eventloop.html#asyncio.get_event_loop" title="asyncio.get_event_loop"><code class="xref py py-meth docutils literal notranslate"><span class="pre">get_event_loop()</span></code></a> now emits a <a class="reference internal" href="exceptions.html#DeprecationWarning" title="DeprecationWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">DeprecationWarning</span></code></a> if there
-is no current event loop set and a new event loop has been implicitly
-created. In Python 3.12 it will be an error.</p>
+<div class="admonition note">
+<p class="admonition-title">Not</p>
+<p>In Python versions 3.10.9, 3.11.1 and 3.12 the <a class="reference internal" href="asyncio-eventloop.html#asyncio.get_event_loop" title="asyncio.get_event_loop"><code class="xref py py-meth docutils literal notranslate"><span class="pre">get_event_loop()</span></code></a>
+method of the default asyncio policy emits a <a class="reference internal" href="exceptions.html#DeprecationWarning" title="DeprecationWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">DeprecationWarning</span></code></a>
+if there is no running event loop and no current loop is set.
+In some future Python release this will become an error.</p>
 </div>
 </dd></dl>
 
@@ -513,7 +515,7 @@ custom behavior is wanted, e.g.:</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/asyncio-policy.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/asyncio-policy.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -587,7 +589,7 @@ custom behavior is wanted, e.g.:</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

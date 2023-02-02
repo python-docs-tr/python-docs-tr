@@ -9,10 +9,10 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/whatsnew/3.11.html" />
 <meta property="og:site_name" content="Python documentation" />
-<meta property="og:description" content="Release, 3.11.1,, Date, Ocak 29, 2023,, Editor, Pablo Galindo Salgado,. This article explains the new features in Python 3.11, compared to 3.10. For full details, see the changelog. Summary – Relea..." />
+<meta property="og:description" content="Release, 3.11.1,, Date, Şubat 01, 2023,, Editor, Pablo Galindo Salgado,. This article explains the new features in Python 3.11, compared to 3.10. For full details, see the changelog. Summary – Rele..." />
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
-<meta name="description" content="Release, 3.11.1,, Date, Ocak 29, 2023,, Editor, Pablo Galindo Salgado,. This article explains the new features in Python 3.11, compared to 3.10. For full details, see the changelog. Summary – Relea..." />
+<meta name="description" content="Release, 3.11.1,, Date, Şubat 01, 2023,, Editor, Pablo Galindo Salgado,. This article explains the new features in Python 3.11, compared to 3.10. For full details, see the changelog. Summary – Rele..." />
 <meta property="og:image:width" content="200">
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
@@ -204,7 +204,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/whatsnew/3.11.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/whatsnew/3.11.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -275,7 +275,7 @@
 <dd class="field-odd"><p>3.11.1</p>
 </dd>
 <dt class="field-even">Date</dt>
-<dd class="field-even"><p>Ocak 29, 2023</p>
+<dd class="field-even"><p>Şubat 01, 2023</p>
 </dd>
 <dt class="field-odd">Editor</dt>
 <dd class="field-odd"><p>Pablo Galindo Salgado</p>
@@ -2346,7 +2346,7 @@ should be the deallocation function it is in.</p>
 <p>To support older Python versions in the same codebase, you
 can define the following macros and use them throughout
 the code (credit: these were copied from the <code class="docutils literal notranslate"><span class="pre">mypy</span></code> codebase):</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#if PY_MAJOR_VERSION &gt;= 3 &amp;&amp; PY_MINOR_VERSION &gt;= 8</span>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="c1">#if PY_VERSION_HEX &gt;= 0x03080000</span>
 <span class="c1">#  define CPy_TRASHCAN_BEGIN(op, dealloc) Py_TRASHCAN_BEGIN(op, dealloc)</span>
 <span class="c1">#  define CPy_TRASHCAN_END(op) Py_TRASHCAN_END</span>
 <span class="c1">#else</span>
@@ -2809,7 +2809,7 @@ and are inefficient relative to the recommended alternatives.</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/whatsnew/3.11.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/whatsnew/3.11.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -2881,7 +2881,7 @@ and are inefficient relative to the recommended alternatives.</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

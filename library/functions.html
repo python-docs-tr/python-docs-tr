@@ -96,7 +96,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/functions.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/functions.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -597,9 +597,9 @@
 </pre></div>
 </div>
 <p>Şuna eşittir:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">enumerate</span><span class="p">(</span><span class="n">sequence</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">enumerate</span><span class="p">(</span><span class="n">iterable</span><span class="p">,</span> <span class="n">start</span><span class="o">=</span><span class="mi">0</span><span class="p">):</span>
     <span class="n">n</span> <span class="o">=</span> <span class="n">start</span>
-    <span class="k">for</span> <span class="n">elem</span> <span class="ow">in</span> <span class="n">sequence</span><span class="p">:</span>
+    <span class="k">for</span> <span class="n">elem</span> <span class="ow">in</span> <span class="n">iterable</span><span class="p">:</span>
         <span class="k">yield</span> <span class="n">n</span><span class="p">,</span> <span class="n">elem</span>
         <span class="n">n</span> <span class="o">+=</span> <span class="mi">1</span>
 </pre></div>
@@ -608,7 +608,7 @@
 
 <span class="target" id="func-eval"></span><dl class="py function">
 <dt class="sig sig-object py" id="eval">
-<span class="sig-name descname"><span class="pre">eval</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">expression</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#eval" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">eval</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">expression</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#eval" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Argümanlar bir dize veya opsiyonel global ve yerel değişkenler olabilir. Sağlanırsa, <em>globals</em> bir sözlük olmalıdır. Sağlanırsa, <em>locals</em> herhangi bir haritalama nesnesi olabilir.</p>
 <p><em>expression</em> bağımsız değişkeni, genel ve yerel ad alanı olarak <em>globals</em> ve <em>locals</em> sözlükleri kullanılarak Python ifadesi (teknik olarak bir koşul listesi) olarak ayrıştırılır ve değerlendirilir.  <em>globals</em> sözlüğü varsa ve <code class="docutils literal notranslate"><span class="pre">__builtins__</span></code> anahtarı için bir değer içermiyorsa, <em>expression</em> ayrıştırılmadan önce bu anahtarın altına yerleşik modül <a class="reference internal" href="builtins.html#module-builtins" title="builtins: The module that provides the built-in namespace."><code class="xref py py-mod docutils literal notranslate"><span class="pre">builtins</span></code></a> sözlüğüne bir referans eklenir.  Bu şekilde, kendi <code class="docutils literal notranslate"><span class="pre">__builtins__</span></code> sözlüğünüzü <a class="reference internal" href="#eval" title="eval"><code class="xref py py-func docutils literal notranslate"><span class="pre">eval()</span></code></a> içine geçirmeden önce <em>globals</em> içine ekleyerek yürütülen kod için hangi yerleşiklerin kullanılabilir olduğunu kontrol edebilirsiniz.  <em>locals</em> sözlüğü atlanırsa, varsayılan olarak <em>globals</em> sözlüğünü kullanır.  Her iki sözlük de atlanırsa, ifade <a class="reference internal" href="#eval" title="eval"><code class="xref py py-func docutils literal notranslate"><span class="pre">eval()</span></code></a> olarak adlandırılan ortamda <em>globals</em> ve <em>locals</em> ile yürütülür.  Not, <em>eval()</em> kapsama ortamında <a class="reference internal" href="../glossary.html#term-nested-scope"><span class="xref std std-term">iç içe kapsamlar</span></a> (yerel olmayan) erişimi yoktur.</p>
 <p>Dönen değer değerlendirilmiş ifadenin sonucudur. Söz dizimi hataları, istisnalar olarak rapor edilir. Örnek:</p>
@@ -657,15 +657,27 @@
 <dt class="sig sig-object py" id="float">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">float</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#float" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p id="index-2">Bir numara veya string <em>x</em> ‘ten oluşturulan bir reel sayı döndürür.</p>
-<p>Eğer argüman dize ise, bir ondalık sayı içermelidir. isteğe bağlı olarak önünde bir işaret bulunabilir veya boşluk içine gömülebilir. Opsiyonel işaret <code class="docutils literal notranslate"><span class="pre">'+'</span></code> veya <code class="docutils literal notranslate"><span class="pre">'-'</span></code> olabilir; işaretin üretilen değerde bir etkisi yoktur. Argüman ayrıca NaN, pozitif sonsuz veya negatif sonsuzu  temsil eden bir dize olabilir. Daha açık olmak gerekirse, baştaki ve sondaki boşluk karakterleri kaldırıldıktan sonra veri girişi aşağıdaki dilbilgisine uygun olmalıdır:</p>
+<p>If the argument is a string, it should contain a decimal number, optionally
+preceded by a sign, and optionally embedded in whitespace.  The optional
+sign may be <code class="docutils literal notranslate"><span class="pre">'+'</span></code> or <code class="docutils literal notranslate"><span class="pre">'-'</span></code>; a <code class="docutils literal notranslate"><span class="pre">'+'</span></code> sign has no effect on the value
+produced.  The argument may also be a string representing a NaN
+(not-a-number), or positive or negative infinity.  More precisely, the
+input must conform to the <code class="docutils literal notranslate"><span class="pre">floatvalue</span></code> production rule in the following
+grammar, after leading and trailing whitespace characters are removed:</p>
 <pre>
-<strong id="grammar-token-float-sign"><span id="grammar-token-sign"></span>sign          </strong> ::=  &quot;+&quot; | &quot;-&quot;
-<strong id="grammar-token-float-infinity"><span id="grammar-token-infinity"></span>infinity      </strong> ::=  &quot;Infinity&quot; | &quot;inf&quot;
-<strong id="grammar-token-float-nan"><span id="grammar-token-nan"></span>nan           </strong> ::=  &quot;nan&quot;
-<strong id="grammar-token-float-numeric_value"><span id="grammar-token-numeric-value"></span>numeric_value </strong> ::=  <code class="xref docutils literal notranslate"><span class="pre">floatnumber</span></code> | <a class="reference internal" href="#grammar-token-float-infinity"><code class="xref docutils literal notranslate"><span class="pre">infinity</span></code></a> | <a class="reference internal" href="#grammar-token-float-nan"><code class="xref docutils literal notranslate"><span class="pre">nan</span></code></a>
-<strong id="grammar-token-float-numeric_string"><span id="grammar-token-numeric-string"></span>numeric_string</strong> ::=  [<a class="reference internal" href="#grammar-token-float-sign"><code class="xref docutils literal notranslate"><span class="pre">sign</span></code></a>] <a class="reference internal" href="#grammar-token-float-numeric_value"><code class="xref docutils literal notranslate"><span class="pre">numeric_value</span></code></a>
+<strong id="grammar-token-float-sign"><span id="grammar-token-sign"></span>sign       </strong> ::=  &quot;+&quot; | &quot;-&quot;
+<strong id="grammar-token-float-infinity"><span id="grammar-token-infinity"></span>infinity   </strong> ::=  &quot;Infinity&quot; | &quot;inf&quot;
+<strong id="grammar-token-float-nan"><span id="grammar-token-nan"></span>nan        </strong> ::=  &quot;nan&quot;
+<strong id="grammar-token-float-digitpart"><span id="grammar-token-digitpart"></span>digitpart  </strong> ::=  <code class="xref docutils literal notranslate"><span class="pre">digit</span></code> ([&quot;_&quot;] <code class="xref docutils literal notranslate"><span class="pre">digit</span></code>)*
+<strong id="grammar-token-float-number"><span id="grammar-token-number"></span>number     </strong> ::=  [<a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a>] &quot;.&quot; <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a> | <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a> [&quot;.&quot;]
+<strong id="grammar-token-float-exponent"><span id="grammar-token-exponent"></span>exponent   </strong> ::=  (&quot;e&quot; | &quot;E&quot;) [&quot;+&quot; | &quot;-&quot;] <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a>
+<strong id="grammar-token-float-floatnumber"><span id="grammar-token-floatnumber"></span>floatnumber</strong> ::=  number [<a class="reference internal" href="#grammar-token-float-exponent"><code class="xref docutils literal notranslate"><span class="pre">exponent</span></code></a>]
+<strong id="grammar-token-float-floatvalue"><span id="grammar-token-floatvalue"></span>floatvalue </strong> ::=  [<a class="reference internal" href="#grammar-token-float-sign"><code class="xref docutils literal notranslate"><span class="pre">sign</span></code></a>] (<a class="reference internal" href="#grammar-token-float-floatnumber"><code class="xref docutils literal notranslate"><span class="pre">floatnumber</span></code></a> | <a class="reference internal" href="#grammar-token-float-infinity"><code class="xref docutils literal notranslate"><span class="pre">infinity</span></code></a> | <a class="reference internal" href="#grammar-token-float-nan"><code class="xref docutils literal notranslate"><span class="pre">nan</span></code></a>)
 </pre>
-<p><a class="reference internal" href="../reference/lexical_analysis.html#floating"><span class="std std-ref">Floating point literals</span></a> kısmında açıklanan <code class="docutils literal notranslate"><span class="pre">floatnumber</span></code>, Python floating-point tanımının farklı bir biçimidir. Durum önemli değildir, örneğin “inf”, “Inf”, “INFINITY” ve “iNfINity” hepsi pozitif sonsuz için kabul edilebilir yazımlardır.</p>
+<p>Here <code class="docutils literal notranslate"><span class="pre">digit</span></code> is a Unicode decimal digit (character in the Unicode general
+category <code class="docutils literal notranslate"><span class="pre">Nd</span></code>). Case is not significant, so, for example, “inf”, “Inf”,
+“INFINITY”, and “iNfINity” are all acceptable spellings for positive
+infinity.</p>
 <p>Aksi takdirde, argüman bir tam sayı veya reel sayıysa, aynı değerde reel sayı döndürülür. Eğer argüman Python reel sayı aralığının dışındaysa, <a class="reference internal" href="exceptions.html#OverflowError" title="OverflowError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OverflowError</span></code></a> hatası ortaya çıkar.</p>
 <p>Genel bir Python nesnesi <code class="docutils literal notranslate"><span class="pre">x</span></code> için, <code class="docutils literal notranslate"><span class="pre">float(x)</span></code>, <code class="docutils literal notranslate"><span class="pre">x.__float__()</span></code> fonksiyonuna delege eder. Eğer <code class="docutils literal notranslate"><span class="pre">__float__()</span></code> tanımlanmamışsa, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> ‘e geri döner.</p>
 <p>Argüman verilmediyse, <code class="docutils literal notranslate"><span class="pre">0.0</span></code> döndürülür.</p>
@@ -819,7 +831,21 @@
 <dt class="sig sig-object py">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">int</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span></dt>
 <dd><p>Bir numara veya <em>x</em> dizesinden bir tam sayı oluşturur. Eğer argüman verilmediyse 0 döndürür. <em>x</em> <code class="xref py py-meth docutils literal notranslate"><span class="pre">__int__()</span></code> ‘i içeriyorsa, <code class="docutils literal notranslate"><span class="pre">int(x)</span></code> <code class="docutils literal notranslate"><span class="pre">x.__int__()</span></code> ‘i döndürür. <em>x</em> <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> ‘i içeriyorsa, <code class="docutils literal notranslate"><span class="pre">x.__index__()</span></code> ‘i döndürür. <em>x</em> <code class="xref py py-meth docutils literal notranslate"><span class="pre">__trunc__()</span></code> ‘ı içeriyorsa, <code class="docutils literal notranslate"><span class="pre">x.__trunc__()</span></code> ‘ı döndürür. Gerçel sayılar için, sayı tam sayıya çevrilir.</p>
-<p>Eğer <em>x</em> bir numara değilse veya <em>base</em> verildiyse, <em>x</em> bir dize, <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> veya kök <em>base</em> ‘inde bir <a class="reference internal" href="../reference/lexical_analysis.html#integers"><span class="std std-ref">tamsayı sabiti</span></a> temsil eden bir <a class="reference internal" href="stdtypes.html#bytearray" title="bytearray"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytearray</span></code></a> örneği olmalıdır. Tercihen, sabitten önce <code class="docutils literal notranslate"><span class="pre">+</span></code> veya <code class="docutils literal notranslate"><span class="pre">-</span></code> gelebilir (arada boşluk olmadan) ve boşlukla çevrilidir. Bir base-n sabiti, 0 ila n-1 arasındaki rakamlardan oluşur ve “a” ila “z” (veya “A” ila “Z”) 10 ila 35 değerlerine sahiptir. Varsayılan <em>base</em> 10’dur. İzin verilen değerler 0 ve 2–36’dır. Base-2, -8 ve -16 sabitlerine koddaki tam sayı sabitlerinde olduğu gibi tercihen <code class="docutils literal notranslate"><span class="pre">0b</span></code>/<code class="docutils literal notranslate"><span class="pre">0B</span></code>, <code class="docutils literal notranslate"><span class="pre">0o</span></code>/<code class="docutils literal notranslate"><span class="pre">0O</span></code>, veya <code class="docutils literal notranslate"><span class="pre">0x</span></code>/<code class="docutils literal notranslate"><span class="pre">0X</span></code> önekleri eklenebilir. Base 0, gerçek taban 2, 8, 10 veya 16 olacak şekilde kod sabiti olarak yorumlanması anlamına gelir. Ve böylece <code class="docutils literal notranslate"><span class="pre">int('010',</span> <span class="pre">0)</span></code> legal değilken, <code class="docutils literal notranslate"><span class="pre">int('010')</span></code> veya <code class="docutils literal notranslate"><span class="pre">int('010',</span> <span class="pre">8)</span></code> legaldir.</p>
+<p>If <em>x</em> is not a number or if <em>base</em> is given, then <em>x</em> must be a string,
+<a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a>, or <a class="reference internal" href="stdtypes.html#bytearray" title="bytearray"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytearray</span></code></a> instance representing an integer
+in radix <em>base</em>.  Optionally, the string can be preceded by <code class="docutils literal notranslate"><span class="pre">+</span></code> or <code class="docutils literal notranslate"><span class="pre">-</span></code>
+(with no space in between), have leading zeros, be surrounded by whitespace,
+and have single underscores interspersed between digits.</p>
+<p>A base-n integer string contains digits, each representing a value from 0 to
+n-1. The values 0–9 can be represented by any Unicode decimal digit. The
+values 10–35 can be represented by <code class="docutils literal notranslate"><span class="pre">a</span></code> to <code class="docutils literal notranslate"><span class="pre">z</span></code> (or <code class="docutils literal notranslate"><span class="pre">A</span></code> to <code class="docutils literal notranslate"><span class="pre">Z</span></code>). The
+default <em>base</em> is 10. The allowed bases are 0 and 2–36. Base-2, -8, and -16
+strings can be optionally prefixed with <code class="docutils literal notranslate"><span class="pre">0b</span></code>/<code class="docutils literal notranslate"><span class="pre">0B</span></code>, <code class="docutils literal notranslate"><span class="pre">0o</span></code>/<code class="docutils literal notranslate"><span class="pre">0O</span></code>, or
+<code class="docutils literal notranslate"><span class="pre">0x</span></code>/<code class="docutils literal notranslate"><span class="pre">0X</span></code>, as with integer literals in code.  For base 0, the string is
+interpreted in a similar way to an <a class="reference internal" href="../reference/lexical_analysis.html#integers"><span class="std std-ref">integer literal in code</span></a>,
+in that the actual base is 2, 8, 10, or 16 as determined by the prefix. Base
+0 also disallows leading zeros: <code class="docutils literal notranslate"><span class="pre">int('010',</span> <span class="pre">0)</span></code> is not legal, while
+<code class="docutils literal notranslate"><span class="pre">int('010')</span></code> and <code class="docutils literal notranslate"><span class="pre">int('010',</span> <span class="pre">8)</span></code> are.</p>
 <p>Tam sayı tipi <a class="reference internal" href="stdtypes.html#typesnumeric"><span class="std std-ref">Sayısal Türler — int, float, complex</span></a> kısmında açıklandı.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.4 sürümünde değişti: </span>Eğer <em>base</em> bir <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> örneği değilse ve <em>base</em> objesi <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">base.__index__</span></code></a> metoduna sahipse, bu metot, taban için bir tamsayı elde etmek için çağrılır. Önceki sürümler <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">base.__index__</span></code></a> yerine <a class="reference internal" href="../reference/datamodel.html#object.__int__" title="object.__int__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">base.__int__</span></code></a> ‘i kullandı.</p>
@@ -1428,8 +1454,14 @@
 <span class="go">[(&#39;a&#39;, 1), (&#39;b&#39;, 2), (&#39;c&#39;, 3)]</span>
 </pre></div>
 </div>
-<p>Varsayılan davranışın aksine, yineleyicilerin uzunluklarının özdeş olup olmadığını kontrol eder, değilse <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> hatası ortaya çıkartır:</p>
-<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="nb">zip</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="p">[</span><span class="s1">&#39;fee&#39;</span><span class="p">,</span> <span class="s1">&#39;fi&#39;</span><span class="p">,</span> <span class="s1">&#39;fo&#39;</span><span class="p">,</span> <span class="s1">&#39;fum&#39;</span><span class="p">],</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">))</span>
+<p>Unlike the default behavior, it raises a <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> if one iterable
+is exhausted before the others:</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">item</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="nb">range</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="p">[</span><span class="s1">&#39;fee&#39;</span><span class="p">,</span> <span class="s1">&#39;fi&#39;</span><span class="p">,</span> <span class="s1">&#39;fo&#39;</span><span class="p">,</span> <span class="s1">&#39;fum&#39;</span><span class="p">],</span> <span class="n">strict</span><span class="o">=</span><span class="kc">True</span><span class="p">):</span>  
+<span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">item</span><span class="p">)</span>
+<span class="gp">...</span>
+<span class="go">(0, &#39;fee&#39;)</span>
+<span class="go">(1, &#39;fi&#39;)</span>
+<span class="go">(2, &#39;fo&#39;)</span>
 <span class="gt">Traceback (most recent call last):</span>
 <span class="w">  </span><span class="c">...</span>
 <span class="gr">ValueError</span>: <span class="n">zip() argument 2 is longer than argument 1</span>
@@ -1526,7 +1558,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/functions.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/functions.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -1598,7 +1630,7 @@
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

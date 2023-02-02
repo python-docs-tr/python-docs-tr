@@ -108,7 +108,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/c-api/structures.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/c-api/structures.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -448,49 +448,39 @@ The function signature is:</p>
 <span class="k"><span class="pre">type</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">PyMethodDef</span></span></span><a class="headerlink" href="#c.PyMethodDef" title="Bu tanım için kalıcı bağlantı">¶</a><br /></dt>
 <dd><em class="stableabi"> Part of the <a class="reference internal" href="stable.html#stable"><span class="std std-ref">Stable ABI</span></a> (including all members).</em><p>Structure used to describe a method of an extension type.  This structure has
 four fields:</p>
-<table class="docutils align-default">
-<colgroup>
-<col style="width: 28%" />
-<col style="width: 23%" />
-<col style="width: 48%" />
-</colgroup>
-<thead>
-<tr class="row-odd"><th class="head"><p>Field</p></th>
-<th class="head"><p>C Type</p></th>
-<th class="head"><p>Meaning</p></th>
-</tr>
-</thead>
-<tbody>
-<tr class="row-even"><td><p><code class="xref py py-attr docutils literal notranslate"><span class="pre">ml_name</span></code></p></td>
-<td><p>const char *</p></td>
-<td><p>name of the method</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="xref py py-attr docutils literal notranslate"><span class="pre">ml_meth</span></code></p></td>
-<td><p>PyCFunction</p></td>
-<td><p>pointer to the C
-implementation</p></td>
-</tr>
-<tr class="row-even"><td><p><code class="xref py py-attr docutils literal notranslate"><span class="pre">ml_flags</span></code></p></td>
-<td><p>int</p></td>
-<td><p>flag bits indicating how the
-call should be constructed</p></td>
-</tr>
-<tr class="row-odd"><td><p><code class="xref py py-attr docutils literal notranslate"><span class="pre">ml_doc</span></code></p></td>
-<td><p>const char *</p></td>
-<td><p>points to the contents of the
-docstring</p></td>
-</tr>
-</tbody>
-</table>
+<dl class="c member">
+<dt class="sig sig-object c" id="c.PyMethodDef.ml_name">
+<span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">ml_name</span></span></span><a class="headerlink" href="#c.PyMethodDef.ml_name" title="Bu tanım için kalıcı bağlantı">¶</a><br /></dt>
+<dd><p>name of the method</p>
 </dd></dl>
 
-<p>The <code class="xref py py-attr docutils literal notranslate"><span class="pre">ml_meth</span></code> is a C function pointer.  The functions may be of different
+<dl class="c member">
+<dt class="sig sig-object c" id="c.PyMethodDef.ml_meth">
+<a class="reference internal" href="#c.PyCFunction" title="PyCFunction"><span class="n"><span class="pre">PyCFunction</span></span></a><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ml_meth</span></span></span><a class="headerlink" href="#c.PyMethodDef.ml_meth" title="Bu tanım için kalıcı bağlantı">¶</a><br /></dt>
+<dd><p>pointer to the C implementation</p>
+</dd></dl>
+
+<dl class="c member">
+<dt class="sig sig-object c" id="c.PyMethodDef.ml_flags">
+<span class="kt"><span class="pre">int</span></span><span class="w"> </span><span class="sig-name descname"><span class="n"><span class="pre">ml_flags</span></span></span><a class="headerlink" href="#c.PyMethodDef.ml_flags" title="Bu tanım için kalıcı bağlantı">¶</a><br /></dt>
+<dd><p>flags bits indicating how the call should be constructed</p>
+</dd></dl>
+
+<dl class="c member">
+<dt class="sig sig-object c" id="c.PyMethodDef.ml_doc">
+<span class="k"><span class="pre">const</span></span><span class="w"> </span><span class="kt"><span class="pre">char</span></span><span class="w"> </span><span class="p"><span class="pre">*</span></span><span class="sig-name descname"><span class="n"><span class="pre">ml_doc</span></span></span><a class="headerlink" href="#c.PyMethodDef.ml_doc" title="Bu tanım için kalıcı bağlantı">¶</a><br /></dt>
+<dd><p>points to the contents of the docstring</p>
+</dd></dl>
+
+</dd></dl>
+
+<p>The <code class="xref c c-member docutils literal notranslate"><span class="pre">ml_meth</span></code> is a C function pointer.  The functions may be of different
 types, but they always return <span class="c-expr sig sig-inline c"><a class="reference internal" href="#c.PyObject" title="PyObject"><span class="n">PyObject</span></a><span class="p">*</span></span>.  If the function is not of
 the <a class="reference internal" href="#c.PyCFunction" title="PyCFunction"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyCFunction</span></code></a>, the compiler will require a cast in the method table.
 Even though <a class="reference internal" href="#c.PyCFunction" title="PyCFunction"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyCFunction</span></code></a> defines the first parameter as
 <span class="c-expr sig sig-inline c"><a class="reference internal" href="#c.PyObject" title="PyObject"><span class="n">PyObject</span></a><span class="p">*</span></span>, it is common that the method implementation uses the
 specific C type of the <em>self</em> object.</p>
-<p>The <code class="xref py py-attr docutils literal notranslate"><span class="pre">ml_flags</span></code> field is a bitfield which can include the following flags.
+<p>The <code class="xref c c-member docutils literal notranslate"><span class="pre">ml_flags</span></code> field is a bitfield which can include the following flags.
 The individual flags indicate either a calling convention or a binding
 convention.</p>
 <p>There are these calling conventions:</p>
@@ -879,7 +869,7 @@ Should return <code class="docutils literal notranslate"><span class="pre">0</sp
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/c-api/structures.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/c-api/structures.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -952,7 +942,7 @@ Should return <code class="docutils literal notranslate"><span class="pre">0</sp
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

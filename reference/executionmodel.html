@@ -114,7 +114,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/reference/executionmodel.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/reference/executionmodel.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -254,7 +254,9 @@ name within the block are treated as references to the current block.  This can
 lead to errors when a name is used within a block before it is bound.  This rule
 is subtle.  Python lacks declarations and allows name binding operations to
 occur anywhere within a code block.  The local variables of a code block can be
-determined by scanning the entire text of the block for name binding operations.</p>
+determined by scanning the entire text of the block for name binding operations.
+See <a class="reference internal" href="../faq/programming.html#faq-unboundlocalerror"><span class="std std-ref">the FAQ entry on UnboundLocalError</span></a>
+for examples.</p>
 <p>If the <a class="reference internal" href="simple_stmts.html#global"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">global</span></code></a> statement occurs within a block, all uses of the names
 specified in the statement refer to the bindings of those names in the top-level
 namespace.  Names are resolved in the top-level namespace by searching the
@@ -407,7 +409,7 @@ is not available at the time the module is compiled.</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/reference/executionmodel.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/reference/executionmodel.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -479,7 +481,7 @@ is not available at the time the module is compiled.</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

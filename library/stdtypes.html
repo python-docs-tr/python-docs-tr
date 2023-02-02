@@ -177,7 +177,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/stdtypes.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/stdtypes.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -1346,13 +1346,25 @@ which is the length of the string plus one.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="str.encode">
 <span class="sig-prename descclassname"><span class="pre">str.</span></span><span class="sig-name descname"><span class="pre">encode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'utf-8'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'strict'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#str.encode" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Bir bayt nesnesi olarak dizenin kodlanmış bir sürümünü döndürün. Varsayılan kodlama <code class="docutils literal notranslate"><span class="pre">'utf-8'</span></code> şeklindedir. <em>hatalar</em>, farklı bir hata işleme şeması ayarlamak için verilebilir. <em>Hatalar</em> için varsayılan değer <code class="docutils literal notranslate"><span class="pre">'strict'</span></code> ‘dir, yani kodlama hataları bir <a class="reference internal" href="exceptions.html#UnicodeError" title="UnicodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeError</span></code></a> ortaya çıkarır. Diğer olası değerler <code class="docutils literal notranslate"><span class="pre">'ignore'</span></code>, <code class="docutils literal notranslate"><span class="pre">'replace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'xmlcharreplace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'backslashreplace'</span></code> ve <a class="reference internal" href="codecs.html#codecs.register_error" title="codecs.register_error"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.register_error()</span></code></a> aracılığıyla kaydedilen diğer herhangi bir addır, <a class="reference internal" href="codecs.html#error-handlers"><span class="std std-ref">Error Handlers</span></a> bölümüne bakın. Olası kodlamaların listesi için section <a class="reference internal" href="codecs.html#standard-encodings"><span class="std std-ref">Standard Encodings</span></a> bölümüne bakın.</p>
-<p>Varsayılan olarak, <em>error</em> argümanı en iyi performans için kontrol edilmez, sadece ilk kodlama hatasında kullanılır. <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Geliştirme Modu</span></a> öğesini etkinleştirin veya <em>hataları</em> kontrol etmek için bir <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">hata ayıklama derlemesi</span></a> kullanın.</p>
+<dd><p>Return the string encoded to <a class="reference internal" href="#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a>.</p>
+<p><em>encoding</em> defaults to <code class="docutils literal notranslate"><span class="pre">'utf-8'</span></code>;
+see <a class="reference internal" href="codecs.html#standard-encodings"><span class="std std-ref">Standard Encodings</span></a> for possible values.</p>
+<p><em>errors</em> controls how encoding errors are handled.
+If <code class="docutils literal notranslate"><span class="pre">'strict'</span></code> (the default), a <a class="reference internal" href="exceptions.html#UnicodeError" title="UnicodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeError</span></code></a> exception is raised.
+Other possible values are <code class="docutils literal notranslate"><span class="pre">'ignore'</span></code>,
+<code class="docutils literal notranslate"><span class="pre">'replace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'xmlcharrefreplace'</span></code>, <code class="docutils literal notranslate"><span class="pre">'backslashreplace'</span></code> and any
+other name registered via <a class="reference internal" href="codecs.html#codecs.register_error" title="codecs.register_error"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.register_error()</span></code></a>.
+See <a class="reference internal" href="codecs.html#error-handlers"><span class="std std-ref">Error Handlers</span></a> for details.</p>
+<p>For performance reasons, the value of <em>errors</em> is not checked for validity
+unless an encoding error actually occurs,
+<a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> is enabled
+or a <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug build</span></a> is used.</p>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.1 sürümünde değişti: </span>Anahtar kelime argümanları için destek eklendi.</p>
+<p><span class="versionmodified changed">3.1 sürümünde değişti: </span>Added support for keyword arguments.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.9 sürümünde değişti: </span><em>Hatalar</em> şimdi geliştirme modunda ve <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">hata ayıklama modunda</span></a> kontrol edilir.</p>
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span>The value of the <em>errors</em> argument is now checked in <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> and
+in <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug mode</span></a>.</p>
 </div>
 </dd></dl>
 
@@ -2359,27 +2371,29 @@ it always produces a new object, even if no changes were made.</p>
 <span class="sig-prename descclassname"><span class="pre">bytes.</span></span><span class="sig-name descname"><span class="pre">decode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'utf-8'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'strict'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#bytes.decode" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dt class="sig sig-object py" id="bytearray.decode">
 <span class="sig-prename descclassname"><span class="pre">bytearray.</span></span><span class="sig-name descname"><span class="pre">decode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'utf-8'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'strict'</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#bytearray.decode" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Return a string decoded from the given bytes.  Default encoding is
-<code class="docutils literal notranslate"><span class="pre">'utf-8'</span></code>. <em>errors</em> may be given to set a different
-error handling scheme.  The default for <em>errors</em> is <code class="docutils literal notranslate"><span class="pre">'strict'</span></code>, meaning
-that encoding errors raise a <a class="reference internal" href="exceptions.html#UnicodeError" title="UnicodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeError</span></code></a>.  Other possible values are
-<code class="docutils literal notranslate"><span class="pre">'ignore'</span></code>, <code class="docutils literal notranslate"><span class="pre">'replace'</span></code> and any other name registered via
-<a class="reference internal" href="codecs.html#codecs.register_error" title="codecs.register_error"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.register_error()</span></code></a>, see section <a class="reference internal" href="codecs.html#error-handlers"><span class="std std-ref">Error Handlers</span></a>. For a
-list of possible encodings, see section <a class="reference internal" href="codecs.html#standard-encodings"><span class="std std-ref">Standard Encodings</span></a>.</p>
-<p>By default, the <em>errors</em> argument is not checked for best performances, but
-only used at the first decoding error. Enable the <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development
-Mode</span></a>, or use a <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug build</span></a> to check <em>errors</em>.</p>
+<dd><p>Return the bytes decoded to a <a class="reference internal" href="#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>.</p>
+<p><em>encoding</em> defaults to <code class="docutils literal notranslate"><span class="pre">'utf-8'</span></code>;
+see <a class="reference internal" href="codecs.html#standard-encodings"><span class="std std-ref">Standard Encodings</span></a> for possible values.</p>
+<p><em>errors</em> controls how decoding errors are handled.
+If <code class="docutils literal notranslate"><span class="pre">'strict'</span></code> (the default), a <a class="reference internal" href="exceptions.html#UnicodeError" title="UnicodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeError</span></code></a> exception is raised.
+Other possible values are <code class="docutils literal notranslate"><span class="pre">'ignore'</span></code>, <code class="docutils literal notranslate"><span class="pre">'replace'</span></code>,
+and any other name registered via <a class="reference internal" href="codecs.html#codecs.register_error" title="codecs.register_error"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.register_error()</span></code></a>.
+See <a class="reference internal" href="codecs.html#error-handlers"><span class="std std-ref">Error Handlers</span></a> for details.</p>
+<p>For performance reasons, the value of <em>errors</em> is not checked for validity
+unless a decoding error actually occurs,
+<a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> is enabled or a <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug build</span></a> is used.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>Passing the <em>encoding</em> argument to <a class="reference internal" href="#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a> allows decoding any
 <a class="reference internal" href="../glossary.html#term-bytes-like-object"><span class="xref std std-term">bytes-like object</span></a> directly, without needing to make a temporary
-bytes or bytearray object.</p>
+<code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code> or <code class="xref py py-class docutils literal notranslate"><span class="pre">bytearray</span></code> object.</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.1 sürümünde değişti: </span>Added support for keyword arguments.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.9 sürümünde değişti: </span><em>Hatalar</em> şimdi geliştirme modunda ve <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">hata ayıklama modunda</span></a> kontrol edilir.</p>
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span>The value of the <em>errors</em> argument is now checked in <a class="reference internal" href="devmode.html#devmode"><span class="std std-ref">Python Development Mode</span></a> and
+in <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug mode</span></a>.</p>
 </div>
 </dd></dl>
 
@@ -5006,7 +5020,7 @@ parameterized at runtime and understood by static type-checkers.</p>
 to mitigate denial of service attacks. This limit <em>only</em> applies to decimal or
 other non-power-of-two number bases. Hexadecimal, octal, and binary conversions
 are unlimited. The limit can be configured.</p>
-<p>The <a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> type in CPython is an abitrary length number stored in binary
+<p>The <a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> type in CPython is an arbitrary length number stored in binary
 form (commonly known as a “bignum”). There exists no algorithm that can convert
 a string to a binary integer or a binary integer to a string in linear time,
 <em>unless</em> the base is a power of 2. Even the best known algorithms for base 10
@@ -5061,7 +5075,7 @@ and <a class="reference internal" href="#str" title="str"><code class="xref py p
 <li><p><code class="docutils literal notranslate"><span class="pre">int(string)</span></code> with default base 10.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">int(string,</span> <span class="pre">base)</span></code> for all bases that are not a power of 2.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">str(integer)</span></code>.</p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">repr(integer)</span></code></p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">repr(integer)</span></code>.</p></li>
 <li><p>any other string conversion to base 10, for example <code class="docutils literal notranslate"><span class="pre">f&quot;{integer}&quot;</span></code>,
 <code class="docutils literal notranslate"><span class="pre">&quot;{}&quot;.format(integer)</span></code>, or <code class="docutils literal notranslate"><span class="pre">b&quot;%d&quot;</span> <span class="pre">%</span> <span class="pre">integer</span></code>.</p></li>
 </ul>
@@ -5089,7 +5103,7 @@ command line flag to configure the limit:</p>
 <span class="target" id="index-68"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONINTMAXSTRDIGITS"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONINTMAXSTRDIGITS</span></code></a> or <a class="reference internal" href="../using/cmdline.html#cmdoption-X"><code class="xref std std-option docutils literal notranslate"><span class="pre">-X</span> <span class="pre">int_max_str_digits</span></code></a>.
 If both the env var and the <code class="docutils literal notranslate"><span class="pre">-X</span></code> option are set, the <code class="docutils literal notranslate"><span class="pre">-X</span></code> option takes
 precedence. A value of <em>-1</em> indicates that both were unset, thus a value of
-<code class="xref py py-data docutils literal notranslate"><span class="pre">sys.int_info.default_max_str_digits</span></code> was used during initilization.</p></li>
+<code class="xref py py-data docutils literal notranslate"><span class="pre">sys.int_info.default_max_str_digits</span></code> was used during initialization.</p></li>
 </ul>
 <p>From code, you can inspect the current limit and set a new one using these
 <a class="reference internal" href="sys.html#module-sys" title="sys: Access system-specific parameters and functions."><code class="xref py py-mod docutils literal notranslate"><span class="pre">sys</span></code></a> APIs:</p>
@@ -5268,7 +5282,7 @@ these APIs were added in security patch releases in versions before 3.11.</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/stdtypes.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/stdtypes.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -5340,7 +5354,7 @@ these APIs were added in security patch releases in versions before 3.11.</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

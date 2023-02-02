@@ -106,7 +106,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/functools.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/functools.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -201,6 +201,8 @@ never needs to evict old values, this is smaller and faster than
 <span class="mi">479001600</span>
 </pre></div>
 </div>
+<p>The cache is threadsafe so the wrapped function can be used in multiple
+threads.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.9 sürümünde geldi.</span></p>
 </div>
@@ -292,6 +294,8 @@ argument and returns another value to be used as the sort key.</p>
 <dd><p>Decorator to wrap a function with a memoizing callable that saves up to the
 <em>maxsize</em> most recent calls.  It can save time when an expensive or I/O bound
 function is periodically called with the same arguments.</p>
+<p>The cache is threadsafe so the wrapped function can be used in multiple
+threads.</p>
 <p>Since a dictionary is used to cache results, the positional and keyword
 arguments to the function must be hashable.</p>
 <p>Distinct argument patterns may be considered to be distinct calls with
@@ -898,7 +902,7 @@ during instance attribute look-up.</p>
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/functools.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/functools.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -971,7 +975,7 @@ during instance attribute look-up.</p>
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

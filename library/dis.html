@@ -109,7 +109,7 @@
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/dis.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/dis.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -767,10 +767,9 @@ supported.</p>
 <dt class="sig sig-object std" id="opcode-END_ASYNC_FOR">
 <span class="sig-name descname"><span class="pre">END_ASYNC_FOR</span></span><a class="headerlink" href="#opcode-END_ASYNC_FOR" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Terminates an <a class="reference internal" href="../reference/compound_stmts.html#async-for"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">async</span> <span class="pre">for</span></code></a> loop.  Handles an exception raised
-when awaiting a next item.  If TOS is <a class="reference internal" href="exceptions.html#StopAsyncIteration" title="StopAsyncIteration"><code class="xref py py-exc docutils literal notranslate"><span class="pre">StopAsyncIteration</span></code></a> pop 3
-values from the stack and restore the exception state using the second
-of them.  Otherwise re-raise the exception using the value
-from the stack.  An exception handler block is removed from the block stack.</p>
+when awaiting a next item. The stack contains the async iterable in
+TOS1 and the raised exception in TOS. Both are popped.
+If the exception is not <a class="reference internal" href="exceptions.html#StopAsyncIteration" title="StopAsyncIteration"><code class="xref py py-exc docutils literal notranslate"><span class="pre">StopAsyncIteration</span></code></a>, it is re-raised.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.8 sürümünde geldi: </span></p>
 <div class="versionchanged">
@@ -1835,7 +1834,7 @@ scopes or names in outer scopes that are referenced from this scope.  It does
     <ul class="this-page-menu">
       <li><a href="../bugs.html">Hata Bildir</a></li>
       <li>
-        <a href="https://github.com/python/cpython/blob/main/Doc/library/dis.rst"
+        <a href="https://github.com/python/cpython/blob/3.11/Doc/library/dis.rst"
             rel="nofollow">Kaynağı Göster
         </a>
       </li>
@@ -1908,7 +1907,7 @@ scopes or names in outer scopes that are referenced from this scope.  It does
 <br />
     <br />
 
-    Son güncelleme: Oca 29, 2023.
+    Son güncelleme: Şub 02, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
