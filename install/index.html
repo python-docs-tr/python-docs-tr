@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
 
-    <title>Python Modüllerini Yükleme (Eski sürüm) &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Modüllerini Yükleme (Eski sürüm) &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
@@ -31,7 +31,7 @@
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.1 belgelendirmesi içinde ara"
+          title="Python 3.11.2 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -172,7 +172,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Python Modüllerini Yükleme (Eski sürüm)</a></li>
@@ -232,16 +232,7 @@
 <p>Bu eski belgeler, yalnızca <code class="docutils literal notranslate"><span class="pre">setuptools</span></code> belgelerinin gereken her şeyi kapsadığından emin olana kadar tutulur.</p>
 <section id="distutils-based-source-distributions">
 <span id="inst-new-standard"></span><h3>Distutils tabanlı kaynak dağıtımları<a class="headerlink" href="#distutils-based-source-distributions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>If you download a module source distribution, you can tell pretty quickly if it
-was packaged and distributed in the standard way, i.e. using the Distutils.
-First, the distribution’s name and version number will be featured prominently
-in the name of the downloaded archive, e.g. <code class="file docutils literal notranslate"><span class="pre">foo-1.0.tar.gz</span></code> or
-<code class="file docutils literal notranslate"><span class="pre">widget-0.9.7.zip</span></code>.  Next, the archive will unpack into a similarly named
-directory: <code class="file docutils literal notranslate"><span class="pre">foo-1.0</span></code> or <code class="file docutils literal notranslate"><span class="pre">widget-0.9.7</span></code>.  Additionally, the
-distribution will contain a setup script <code class="file docutils literal notranslate"><span class="pre">setup.py</span></code>, and a file named
-<code class="file docutils literal notranslate"><span class="pre">README.txt</span></code> or possibly just <code class="file docutils literal notranslate"><span class="pre">README</span></code>, which should explain that
-building and installing the module distribution is a simple matter of running
-one command from a terminal:</p>
+<p>Bir modül kaynak dağıtımı indirirseniz, bunun standart bir şekilde, yani Distutils kullanılarak paketlenip dağıtılmadığını oldukça hızlı bir şekilde anlayabilirsiniz. İlk olarak, dağıtımın adı ve sürüm numarası, indirilen arşivin adında belirgin bir şekilde yer alacaktır, ör. <code class="file docutils literal notranslate"><span class="pre">foo-1.0.tar.gz</span></code> veya <code class="file docutils literal notranslate"><span class="pre">widget-0.9.7.zip</span></code>. Ardından, arşiv benzer adlı bir dizine açılır: <code class="file docutils literal notranslate"><span class="pre">foo-1.0</span></code> veya <code class="file docutils literal notranslate"><span class="pre">widget-0.9.7</span></code>. Ek olarak, dağıtım bir kurulum komut dosyası <code class="file docutils literal notranslate"><span class="pre">setup.py</span></code> ve <code class="file docutils literal notranslate"><span class="pre">README.txt</span></code> veya muhtemelen sadece <code class="file docutils literal notranslate"><span class="pre">README</span></code> adlı bir dosya içerecek ve modül dağıtımının oluşturulması ve kurulmasınının bir terminalden bir komut çalıştırmanın basit bir meselesi olduğunu açıklamalıdır:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python setup.py install
 </pre></div>
 </div>
@@ -297,7 +288,7 @@ or
                temp.&lt;plat&gt;/
 </pre></div>
 </div>
-<p>Burada <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> mevcut işletim sistemi/donanım platformunun ve Python sürümünün kısa bir açıklamasına genişler. Yalnızca bir <code class="file docutils literal notranslate"><span class="pre">lib</span></code> dizini içeren ilk biçim, “saf modül dağıtımları” için kullanılır—yani, yalnızca salt Python modüllerini içeren modül dağıtımları. Bir modül dağıtımı herhangi bir uzantı içeriyorsa (C/C++ ile yazılmış modüller), o zaman iki <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> dizinli ikinci form kullanılır. Bu durumda, <code class="file docutils literal notranslate"><span class="pre">temp.</span><em><span class="pre">plat</span></em></code> dizini, derleme/bağlantı işlemi tarafından oluşturulan ve aslında yüklenmeyen geçici dosyaları tutar. Her iki durumda da, <code class="file docutils literal notranslate"><span class="pre">lib</span></code> (veya <code class="file docutils literal notranslate"><span class="pre">lib.</span><em><span class="pre">plat</span></em></code>) dizini, kurulacak tüm Python modüllerini (saf Python ve uzantıları) içerir.</p>
+<p>burada <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> mevcut işletim sistemi/donanım platformunun ve Python sürümünün kısa bir açıklamasına genişler. Yalnızca bir <code class="file docutils literal notranslate"><span class="pre">lib</span></code> dizini içeren ilk biçim, “saf modül dağıtımları” için kullanılır—yani, yalnızca salt Python modüllerini içeren modül dağıtımları. Bir modül dağıtımı herhangi bir uzantı içeriyorsa (C/C++ ile yazılmış modüller), o zaman iki <code class="docutils literal notranslate"><span class="pre">&lt;plat&gt;</span></code> dizinli ikinci form kullanılır. Bu durumda, <code class="file docutils literal notranslate"><span class="pre">temp.</span><em><span class="pre">plat</span></em></code> dizini, derleme/bağlantı işlemi tarafından oluşturulan ve aslında yüklenmeyen geçici dosyaları tutar. Her iki durumda da, <code class="file docutils literal notranslate"><span class="pre">lib</span></code> (veya <code class="file docutils literal notranslate"><span class="pre">lib.</span><em><span class="pre">plat</span></em></code>) dizini, kurulacak tüm Python modüllerini (saf Python ve uzantıları) içerir.</p>
 <p>Gelecekte, Python komut dosyalarını, belgeleri, ikili yürütülebilir dosyaları ve Python modüllerini ve uygulamalarını yükleme işini yürütmek için gereken diğer her şeyi işlemek için daha fazla dizin eklenecektir.</p>
 </section>
 <section id="how-installation-works">
@@ -378,13 +369,13 @@ or
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Modüller</p></td>
+<tr class="row-even"><td><p>modüller</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">userbase</span></em><span class="pre">/lib/python</span><em><span class="pre">X.Y</span></em><span class="pre">/site-packages</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>scriptler</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">userbase</span></em><span class="pre">/bin</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Data</p></td>
+<tr class="row-even"><td><p>data</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">userbase</span></em></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>C başlıkları</p></td>
@@ -404,13 +395,13 @@ or
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Modüller</p></td>
+<tr class="row-even"><td><p>modüller</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">userbase</span></em><span class="pre">\Python</span><em><span class="pre">XY</span></em><span class="pre">\site-packages</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>scriptler</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">userbase</span></em><span class="pre">\Python</span><em><span class="pre">XY</span></em><span class="pre">\Scripts</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Data</p></td>
+<tr class="row-even"><td><p>data</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">userbase</span></em></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>C başlıkları</p></td>
@@ -445,13 +436,13 @@ or
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Modüller</p></td>
+<tr class="row-even"><td><p>modüller</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">home</span></em><span class="pre">/lib/python</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>scriptler</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">home</span></em><span class="pre">/bin</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Data</p></td>
+<tr class="row-even"><td><p>data</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">home</span></em></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>C başlıkları</p></td>
@@ -464,11 +455,11 @@ or
 <section id="alternate-installation-unix-the-prefix-scheme">
 <span id="inst-alt-install-prefix-unix"></span><h3>Alternatif kurulum: Unix (ön ek (prefix) şeması)<a class="headerlink" href="#alternate-installation-unix-the-prefix-scheme" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
 <p>“Prefix şeması”, oluşturma/kurulum işlemini gerçekleştirmek için (yani kurulum komut dosyasını çalıştırmak için) bir Python kurulumu kullanmak istediğinizde, ancak modülleri farklı bir Python kurulumunun (veya farklı bir Python kurulumuna benziyor). Bu kulağa biraz olağandışı geliyorsa, bu–kullanıcı ve ev şemalarının önce gelmesinin nedeni budur. Bununla birlikte, prefix şemasının yararlı olacağı bilinen en az iki durum vardır.</p>
-<p>İlk olarak, birçok Linux dağıtımının Python’u daha geleneksel <code class="file docutils literal notranslate"><span class="pre">/usr/local</span></code> yerine <code class="file docutils literal notranslate"><span class="pre">/usr</span></code> içine koyduğunu düşünün. Bu tamamen uygundur, çünkü bu durumlarda Python yerel bir eklentiden ziyade “sistemin” bir parçasıdır. Ancak, Python modüllerini kaynaktan kuruyorsanız, muhtemelen bunların <code class="file docutils literal notranslate"><span class="pre">/usr/lib/python2</span> <span class="pre">yerine</span> <span class="pre">:file:</span></code>/usr/local/lib/python2.{X}` içine girmesini istersiniz.{X }`. Bu :: ile yapılabilir.</p>
+<p>İlk olarak, birçok Linux dağıtımının Python’u daha geleneksel <code class="file docutils literal notranslate"><span class="pre">/usr/local</span></code> yerine <code class="file docutils literal notranslate"><span class="pre">/usr</span></code> içine koyduğunu düşünün.  Bu tamamen uygundur, çünkü bu durumlarda Python yerel bir eklentiden ziyade “sistemin” bir parçasıdır. Ancak, Python modüllerini kaynaktan kuruyorsanız, muhtemelen bunların <code class="file docutils literal notranslate"><span class="pre">/usr/lib/python2</span> <span class="pre">yerine</span> <span class="pre">:file:</span></code>/usr/local/lib/python2.{X}` içine girmesini istersiniz.{X }`.  Şu şekilde yapılabilir</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>/usr/bin/python setup.py install --prefix=/usr/local
 </pre></div>
 </div>
-<p>Başka bir olasılık, uzak bir dizine yazmak için kullanılan adın onu okumak için kullanılan addan farklı olduğu bir ağ dosya sistemidir: örneğin, <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin/python</span></code> olarak erişilen Python yorumlayıcısı için arama yapabilir. modüller <code class="file docutils literal notranslate"><span class="pre">/usr/local/lib/python2.</span><em><span class="pre">X</span></em></code> dizinindedir, ancak bu modüllerin örneğin <code class="file docutils literal notranslate"><span class="pre">/mnt/</span><em><span class="pre">&#64;server</span></em><span class="pre">/export/lib/python2</span> <span class="pre">konumuna</span> <span class="pre">yüklenmesi</span> <span class="pre">gerekir.</span> <em><span class="pre">X</span></em></code>. Bu :: ile yapılabilir.</p>
+<p>Başka bir olasılık, uzak bir dizine yazmak için kullanılan adın onu okumak için kullanılan addan farklı olduğu bir ağ dosya sistemidir: örneğin, <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin/python</span></code> olarak erişilen Python yorumlayıcısı için arama yapabilir. modüller <code class="file docutils literal notranslate"><span class="pre">/usr/local/lib/python2.</span><em><span class="pre">X</span></em></code> dizinindedir, ancak bu modüllerin örneğin <code class="file docutils literal notranslate"><span class="pre">/mnt/</span><em><span class="pre">&#64;server</span></em><span class="pre">/export/lib/python2</span> <span class="pre">konumuna</span> <span class="pre">yüklenmesi</span> <span class="pre">gerekir.</span> <em><span class="pre">X</span></em></code>. Şu şekilde yapılabilir</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>/usr/local/bin/python setup.py install --prefix=/mnt/@server/export
 </pre></div>
 </div>
@@ -493,7 +484,7 @@ or
 <tr class="row-even"><td><p>scriptler</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">prefix</span></em><span class="pre">/bin</span></code></p></td>
 </tr>
-<tr class="row-odd"><td><p>Data</p></td>
+<tr class="row-odd"><td><p>data</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">prefix</span></em></code></p></td>
 </tr>
 <tr class="row-even"><td><p>C başlıkları</p></td>
@@ -524,13 +515,13 @@ or
 </tr>
 </thead>
 <tbody>
-<tr class="row-even"><td><p>Modüller</p></td>
+<tr class="row-even"><td><p>modüller</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">prefix</span></em><span class="pre">\Lib\site-packages</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>scriptler</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">prefix</span></em><span class="pre">\Scripts</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Data</p></td>
+<tr class="row-even"><td><p>data</p></td>
 <td><p><code class="file docutils literal notranslate"><em><span class="pre">prefix</span></em></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>C başlıkları</p></td>
@@ -561,13 +552,13 @@ or
 <tr class="row-odd"><td><p>extension (uzatma) modülleri</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">--install-platlib</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Tüm modüller</p></td>
+<tr class="row-even"><td><p>tüm modüller</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">--install-lib</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>scriptler</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">--install-scripts</span></code></p></td>
 </tr>
-<tr class="row-even"><td><p>Data</p></td>
+<tr class="row-even"><td><p>data</p></td>
 <td><p><code class="docutils literal notranslate"><span class="pre">--install-data</span></code></p></td>
 </tr>
 <tr class="row-odd"><td><p>C başlıkları</p></td>
@@ -598,7 +589,7 @@ or
                         --install-data=python/data
 </pre></div>
 </div>
-<p>Veya eş değer olarak,</p>
+<p>veya eş değer olarak,</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>python setup.py install --home=~/python \
                         --install-purelib=lib \
                         --install-platlib=&#39;lib.$PLAT&#39; \
@@ -616,7 +607,7 @@ or
 <span class="na">install-data</span><span class="o">=</span><span class="s">python/data</span>
 </pre></div>
 </div>
-<p>Veya eş değer olarak,</p>
+<p>veya eş değer olarak,</p>
 <div class="highlight-ini notranslate"><div class="highlight"><pre><span></span><span class="k">[install]</span>
 <span class="na">install-base</span><span class="o">=</span><span class="s">$HOME/python</span>
 <span class="na">install-purelib</span><span class="o">=</span><span class="s">lib</span>
@@ -651,7 +642,7 @@ Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;licen
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">sys.path</span></code> içindeki boş dize, geçerli çalışma dizinini temsil eder.</p>
-<p>Yerel olarak kurulmuş paketler için beklenen kural, onları <code class="file docutils literal notranslate"><em><span class="pre">…</span></em><span class="pre">/site-packages/</span></code> dizinine koymaktır, ancak Python modüllerini rastgele bir dizine kurmak isteyebilirsiniz. Örneğin, sitenizin web sunucusuyla ilgili tüm yazılımları <code class="file docutils literal notranslate"><span class="pre">/www</span></code> altında tutma kuralı olabilir. Eklenti Python modülleri daha sonra <code class="file docutils literal notranslate"><span class="pre">/www/python</span></code> klasörüne ait olabilir ve bunları içe aktarmak için bu dizinin <code class="docutils literal notranslate"><span class="pre">sys.path</span></code> klasörüne eklenmesi gerekir. Dizini eklemenin birkaç farklı yolu vardır.</p>
+<p>Yerel olarak kurulmuş paketler için beklenen kural, onları <code class="file docutils literal notranslate"><em><span class="pre">...</span></em><span class="pre">/site-packages/</span></code> dizinine koymaktır, ancak Python modüllerini rastgele bir dizine kurmak isteyebilirsiniz. Örneğin, sitenizin web sunucusuyla ilgili tüm yazılımları <code class="file docutils literal notranslate"><span class="pre">/www</span></code> altında tutma kuralı olabilir. Eklenti Python modülleri daha sonra <code class="file docutils literal notranslate"><span class="pre">/www/python</span></code> klasörüne ait olabilir ve bunları içe aktarmak için bu dizinin <code class="docutils literal notranslate"><span class="pre">sys.path</span></code> klasörüne eklenmesi gerekir. Dizini eklemenin birkaç farklı yolu vardır.</p>
 <p>En uygun yol, zaten Python’un yolunda bulunan bir dizine, genellikle <code class="file docutils literal notranslate"><span class="pre">…/site-packages/</span></code> dizinine bir yol yapılandırma dosyası eklemektir. Yol yapılandırma dosyalarının uzantısı <code class="file docutils literal notranslate"><span class="pre">.pth</span></code> ‘dir ve her satırda <code class="docutils literal notranslate"><span class="pre">sys.path</span></code> dosyasına eklenecek tek bir yol bulunmalıdır. (Yeni yollar <code class="docutils literal notranslate"><span class="pre">sys.path</span></code> dizinine eklendiğinden, eklenen dizinlerdeki modüller standart modülleri geçersiz kılmaz. Bu, standart modüllerin sabit sürümlerini kurmak için bu mekanizmayı kullanamayacağınız anlamına gelir.)</p>
 <p>Yollar mutlak veya göreli olabilir, bu durumda <code class="file docutils literal notranslate"><span class="pre">.pth</span></code> dosyasını içeren dizine göredirler. Daha fazla bilgi için <a class="reference internal" href="../library/site.html#module-site" title="site: Module responsible for site-specific configuration."><code class="xref py py-mod docutils literal notranslate"><span class="pre">site</span></code></a> modülünün belgelerine bakın.</p>
 <p>Biraz daha az kullanışlı bir yol, Python’un standart kitaplığındaki <code class="file docutils literal notranslate"><span class="pre">site.py</span></code> dosyasını düzenlemek ve <code class="docutils literal notranslate"><span class="pre">sys.path</span></code> değiştirmektir. Bu davranışı bastırmak için <a class="reference internal" href="../using/cmdline.html#cmdoption-S"><code class="xref std std-option docutils literal notranslate"><span class="pre">-S</span></code></a> anahtarı sağlanmadıkça, Python yorumlayıcısı çalıştırıldığında <code class="file docutils literal notranslate"><span class="pre">site.py</span></code> otomatik olarak içe aktarılır. Böylece <code class="file docutils literal notranslate"><span class="pre">site.py</span></code> dosyasını düzenleyebilir ve ona iki satır ekleyebilirsiniz:</p>
@@ -726,8 +717,7 @@ Type &quot;help&quot;, &quot;copyright&quot;, &quot;credits&quot; or &quot;licen
 </tr>
 </tbody>
 </table>
-<p>On all platforms, the “personal” file can be temporarily disabled by
-passing the <code class="docutils literal notranslate"><span class="pre">--no-user-cfg</span></code> option.</p>
+<p>Tüm platformlarda, <code class="docutils literal notranslate"><span class="pre">--no-user-cfg</span></code> seçeneği geçilerek “kişisel” dosya geçici olarak devre dışı bırakılabilir.</p>
 <p>Notlar:</p>
 <ol class="arabic simple">
 <li><p>Kesin olarak söylemek gerekirse, sistem genelindeki yapılandırma dosyası Distutils’in kurulu olduğu dizinde bulunur; Python 1.6 altında ve daha sonra Unix’te bu gösterildiği gibidir. Python 1.5.2 için, Distutils normalde <code class="file docutils literal notranslate"><em><span class="pre">prefix</span></em><span class="pre">/lib/python1.5/site-packages/distutils</span></code> konumuna yüklenecektir, bu nedenle sistem yapılandırma dosyası oraya Python 1.5.2 altına yerleştirilmelidir.</p></li>
@@ -787,7 +777,7 @@ passing the <code class="docutils literal notranslate"><span class="pre">--no-us
 <li><p><em>library</em> is anything ending in <code class="file docutils literal notranslate"><span class="pre">.a</span></code> or beginning with <code class="xref std std-option docutils literal notranslate"><span class="pre">-l</span></code> or
 <code class="xref std std-option docutils literal notranslate"><span class="pre">-L</span></code>.</p></li>
 </ul>
-<p>Belirli bir platform, platformunuzda özel bir kütüphane gerektiriyorsa, bunu <code class="file docutils literal notranslate"><span class="pre">Setup</span></code> dosyasını düzenleyerek ve <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">setup.py</span> <span class="pre">build</span></code> çalıştırarak ekleyebilirsiniz. Örneğin, modül :: satırı ile tanımlanırsa</p>
+<p>Belirli bir platform, platformunuzda özel bir kütüphane gerektiriyorsa, bunu <code class="file docutils literal notranslate"><span class="pre">Setup</span></code> dosyasını düzenleyerek ve <code class="docutils literal notranslate"><span class="pre">python</span> <span class="pre">setup.py</span> <span class="pre">build</span></code> çalıştırarak ekleyebilirsiniz. Örneğin, modül satır ile tamamlanırsa</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>foo foomodule.c
 </pre></div>
 </div>
@@ -858,7 +848,7 @@ passing the <code class="docutils literal notranslate"><span class="pre">--no-us
 <div class="admonition seealso">
 <p class="admonition-title">Ayrıca bakınız</p>
 <dl class="simple">
-<dt><a class="reference external" href="https://old.zope.dev/Members/als/tips/win32_mingw_modules">Building Python modules on MS Windows platform with MinGW</a></dt><dd><p>MinGW ortamı için gerekli kütüphaneleri oluşturmaya ilişkin bilgiler.</p>
+<dt><a class="reference external" href="https://old.zope.org/Members/als/tips/win32_mingw_modules">MinGW ile MS Windows platformunda Python modülleri oluşturma</a></dt><dd><p>MinGW ortamı için gerekli kütüphaneleri oluşturmaya ilişkin bilgiler.</p>
 </dd>
 </dl>
 </div>
@@ -868,7 +858,7 @@ passing the <code class="docutils literal notranslate"><span class="pre">--no-us
 <dd><p>Bu aynı zamanda mevcut tüm COFF-kütüphanelerini aynı adı taşıyan OMF-kütüphaneleriyle değiştirebileceğiniz anlamına gelir.</p>
 </dd>
 <dt class="label" id="id5"><span class="brackets"><a class="fn-backref" href="#id2">2</a></span></dt>
-<dd><p>Daha fazla bilgi için <a class="reference external" href="https://www.sourceware.org/cygwin/">https://www.sourceware.org/cygwin/</a> adresini kontrol edin.</p>
+<dd><p>Daha fazla bilgi için <a class="reference external" href="https://www.sourceware.org/cygwin/">https://www.sourceware.org/cygwin/</a> adresini kontrol edin</p>
 </dd>
 <dt class="label" id="id6"><span class="brackets"><a class="fn-backref" href="#id3">3</a></span></dt>
 <dd><p>O zaman kullanılabilir POSIX öykünmesine sahip değilsiniz, ancak <code class="file docutils literal notranslate"><span class="pre">cygwin1.dll</span></code> ‘e de ihtiyacınız yok.</p>
@@ -978,7 +968,7 @@ passing the <code class="docutils literal notranslate"><span class="pre">--no-us
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Python Modüllerini Yükleme (Eski sürüm)</a></li>

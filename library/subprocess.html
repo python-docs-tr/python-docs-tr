@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
 
-    <title>subprocess — Subprocess management &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>subprocess — Subprocess management &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
@@ -31,7 +31,7 @@
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.1 belgelendirmesi içinde ara"
+          title="Python 3.11.2 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -170,7 +170,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -215,10 +215,12 @@ modules and functions can be found in the following sections.</p>
 <p class="admonition-title">Ayrıca bakınız</p>
 <p><span class="target" id="index-0"></span><a class="pep reference external" href="https://peps.python.org/pep-0324/"><strong>PEP 324</strong></a> – PEP proposing the subprocess module</p>
 </div>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: not Emscripten, not WASI.<p>This module does not work or is not available on WebAssembly platforms
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: not Emscripten, not WASI.</p>
+<p>This module does not work or is not available on WebAssembly platforms
 <code class="docutils literal notranslate"><span class="pre">wasm32-emscripten</span></code> and <code class="docutils literal notranslate"><span class="pre">wasm32-wasi</span></code>. See
 <a class="reference internal" href="intro.html#wasm-availability"><span class="std std-ref">WebAssembly platforms</span></a> for more information.</p>
-</p>
+</div>
 <section id="using-the-subprocess-module">
 <h2>Using the <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> Module<a class="headerlink" href="#using-the-subprocess-module" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
 <p>The recommended approach to invoking subprocesses is to use the <a class="reference internal" href="#subprocess.run" title="subprocess.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">run()</span></code></a>
@@ -288,6 +290,13 @@ or bytes to bytes on POSIX platforms much like <a class="reference internal" hre
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.7 sürümünde değişti: </span>Added the <em>text</em> parameter, as a more understandable alias of <em>universal_newlines</em>.
 Added the <em>capture_output</em> parameter.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11.3 sürümünde değişti: </span>Changed Windows shell search order for <code class="docutils literal notranslate"><span class="pre">shell=True</span></code>. The current
+directory and <code class="docutils literal notranslate"><span class="pre">%PATH%</span></code> are replaced with <code class="docutils literal notranslate"><span class="pre">%COMSPEC%</span></code> and
+<code class="docutils literal notranslate"><span class="pre">%SystemRoot%\System32\cmd.exe</span></code>. As a result, dropping a
+malicious program named <code class="docutils literal notranslate"><span class="pre">cmd.exe</span></code> into a current directory no
+longer works.</p>
 </div>
 </dd></dl>
 
@@ -650,7 +659,7 @@ file objects:</p>
 <li><p><code class="xref py py-const docutils literal notranslate"><span class="pre">0</span></code> means unbuffered (read and write are one
 system call and can return short)</p></li>
 <li><p><code class="xref py py-const docutils literal notranslate"><span class="pre">1</span></code> means line buffered
-(only usable if <code class="docutils literal notranslate"><span class="pre">universal_newlines=True</span></code> i.e., in a text mode)</p></li>
+(only usable if <code class="docutils literal notranslate"><span class="pre">text=True</span></code> or <code class="docutils literal notranslate"><span class="pre">universal_newlines=True</span></code>)</p></li>
 <li><p>any other positive value means use a buffer of approximately that
 size</p></li>
 <li><p>negative bufsize (the default) means the system default of
@@ -678,6 +687,13 @@ specifies a replacement shell for the default <code class="file docutils literal
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.8 sürümünde değişti: </span><em>executable</em> parameter accepts a bytes and <a class="reference internal" href="../glossary.html#term-path-like-object"><span class="xref std std-term">path-like object</span></a>
 on Windows.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11.3 sürümünde değişti: </span>Changed Windows shell search order for <code class="docutils literal notranslate"><span class="pre">shell=True</span></code>. The current
+directory and <code class="docutils literal notranslate"><span class="pre">%PATH%</span></code> are replaced with <code class="docutils literal notranslate"><span class="pre">%COMSPEC%</span></code> and
+<code class="docutils literal notranslate"><span class="pre">%SystemRoot%\System32\cmd.exe</span></code>. As a result, dropping a
+malicious program named <code class="docutils literal notranslate"><span class="pre">cmd.exe</span></code> into a current directory no
+longer works.</p>
 </div>
 <p><em>stdin</em>, <em>stdout</em> and <em>stderr</em> specify the executed program’s standard input,
 standard output and standard error file handles, respectively.  Valid values
@@ -757,13 +773,17 @@ Currently this includes the SIGPIPE, SIGXFZ and SIGXFSZ signals.
 </div>
 <p>If <em>start_new_session</em> is true the <code class="docutils literal notranslate"><span class="pre">setsid()</span></code> system call will be made in the
 child process prior to the execution of the subprocess.</p>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+</div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.2 sürümünde değişti: </span><em>start_new_session</em> was added.</p>
 </div>
 <p>If <em>process_group</em> is a non-negative integer, the <code class="docutils literal notranslate"><span class="pre">setpgid(0,</span> <span class="pre">value)</span></code> system call will
 be made in the child process prior to the execution of the subprocess.</p>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+</div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.11 sürümünde değişti: </span><em>process_group</em> was added.</p>
 </div>
@@ -772,7 +792,9 @@ child process prior to the execution of the subprocess. If the provided
 value is a string, it will be looked up via <a class="reference internal" href="grp.html#grp.getgrnam" title="grp.getgrnam"><code class="xref py py-func docutils literal notranslate"><span class="pre">grp.getgrnam()</span></code></a> and
 the value in <code class="docutils literal notranslate"><span class="pre">gr_gid</span></code> will be used. If the value is an integer, it
 will be passed verbatim. (POSIX only)</p>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+</div>
 <div class="versionadded">
 <p><span class="versionmodified added">3.9 sürümünde geldi.</span></p>
 </div>
@@ -781,7 +803,9 @@ made in the child process prior to the execution of the subprocess.
 Strings provided in <em>extra_groups</em> will be looked up via
 <a class="reference internal" href="grp.html#grp.getgrnam" title="grp.getgrnam"><code class="xref py py-func docutils literal notranslate"><span class="pre">grp.getgrnam()</span></code></a> and the values in <code class="docutils literal notranslate"><span class="pre">gr_gid</span></code> will be used.
 Integer values will be passed verbatim. (POSIX only)</p>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+</div>
 <div class="versionadded">
 <p><span class="versionmodified added">3.9 sürümünde geldi.</span></p>
 </div>
@@ -790,13 +814,17 @@ child process prior to the execution of the subprocess. If the provided
 value is a string, it will be looked up via <a class="reference internal" href="pwd.html#pwd.getpwnam" title="pwd.getpwnam"><code class="xref py py-func docutils literal notranslate"><span class="pre">pwd.getpwnam()</span></code></a> and
 the value in <code class="docutils literal notranslate"><span class="pre">pw_uid</span></code> will be used. If the value is an integer, it will
 be passed verbatim. (POSIX only)</p>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+</div>
 <div class="versionadded">
 <p><span class="versionmodified added">3.9 sürümünde geldi.</span></p>
 </div>
 <p>If <em>umask</em> is not negative, the umask() system call will be made in the
 child process prior to the execution of the subprocess.</p>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: POSIX</p>
+</div>
 <div class="versionadded">
 <p><span class="versionmodified added">3.9 sürümünde geldi.</span></p>
 </div>
@@ -1018,7 +1046,8 @@ to stop the child.</p>
 On Windows <a class="reference internal" href="#subprocess.Popen.kill" title="subprocess.Popen.kill"><code class="xref py py-meth docutils literal notranslate"><span class="pre">kill()</span></code></a> is an alias for <a class="reference internal" href="#subprocess.Popen.terminate" title="subprocess.Popen.terminate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">terminate()</span></code></a>.</p>
 </dd></dl>
 
-<p>The following attributes are also available:</p>
+<p>The following attributes are also set by the class for you to access.
+Reassigning them to new values is unsupported:</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="subprocess.Popen.args">
 <span class="sig-prename descclassname"><span class="pre">Popen.</span></span><span class="sig-name descname"><span class="pre">args</span></span><a class="headerlink" href="#subprocess.Popen.args" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1034,9 +1063,9 @@ sequence of program arguments or else a single string.</p>
 <span class="sig-prename descclassname"><span class="pre">Popen.</span></span><span class="sig-name descname"><span class="pre">stdin</span></span><a class="headerlink" href="#subprocess.Popen.stdin" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>If the <em>stdin</em> argument was <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is a writeable
 stream object as returned by <a class="reference internal" href="functions.html#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a>. If the <em>encoding</em> or <em>errors</em>
-arguments were specified or the <em>universal_newlines</em> argument was <code class="docutils literal notranslate"><span class="pre">True</span></code>,
-the stream is a text stream, otherwise it is a byte stream. If the <em>stdin</em>
-argument was not <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
+arguments were specified or the <em>text</em> or <em>universal_newlines</em> argument
+was <code class="docutils literal notranslate"><span class="pre">True</span></code>, the stream is a text stream, otherwise it is a byte stream.
+If the <em>stdin</em> argument was not <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -1045,9 +1074,9 @@ argument was not <a class="reference internal" href="#subprocess.PIPE" title="su
 <dd><p>If the <em>stdout</em> argument was <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is a readable
 stream object as returned by <a class="reference internal" href="functions.html#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a>. Reading from the stream provides
 output from the child process. If the <em>encoding</em> or <em>errors</em> arguments were
-specified or the <em>universal_newlines</em> argument was <code class="docutils literal notranslate"><span class="pre">True</span></code>, the stream is a
-text stream, otherwise it is a byte stream. If the <em>stdout</em> argument was not
-<a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
+specified or the <em>text</em> or <em>universal_newlines</em> argument was <code class="docutils literal notranslate"><span class="pre">True</span></code>, the
+stream is a text stream, otherwise it is a byte stream. If the <em>stdout</em>
+argument was not <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -1056,9 +1085,9 @@ text stream, otherwise it is a byte stream. If the <em>stdout</em> argument was 
 <dd><p>If the <em>stderr</em> argument was <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is a readable
 stream object as returned by <a class="reference internal" href="functions.html#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a>. Reading from the stream provides
 error output from the child process. If the <em>encoding</em> or <em>errors</em> arguments
-were specified or the <em>universal_newlines</em> argument was <code class="docutils literal notranslate"><span class="pre">True</span></code>, the stream
-is a text stream, otherwise it is a byte stream. If the <em>stderr</em> argument was
-not <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
+were specified or the <em>text</em> or <em>universal_newlines</em> argument was <code class="docutils literal notranslate"><span class="pre">True</span></code>, the
+stream is a text stream, otherwise it is a byte stream. If the <em>stderr</em> argument
+was not <a class="reference internal" href="#subprocess.PIPE" title="subprocess.PIPE"><code class="xref py py-data docutils literal notranslate"><span class="pre">PIPE</span></code></a>, this attribute is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
 </dd></dl>
 
 <div class="admonition warning">
@@ -1383,6 +1412,13 @@ not being read from.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span><em>timeout</em> was added.</p>
 </div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11.3 sürümünde değişti: </span>Changed Windows shell search order for <code class="docutils literal notranslate"><span class="pre">shell=True</span></code>. The current
+directory and <code class="docutils literal notranslate"><span class="pre">%PATH%</span></code> are replaced with <code class="docutils literal notranslate"><span class="pre">%COMSPEC%</span></code> and
+<code class="docutils literal notranslate"><span class="pre">%SystemRoot%\System32\cmd.exe</span></code>. As a result, dropping a
+malicious program named <code class="docutils literal notranslate"><span class="pre">cmd.exe</span></code> into a current directory no
+longer works.</p>
+</div>
 </dd></dl>
 
 <dl class="py function">
@@ -1412,6 +1448,13 @@ not being read from.</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span><em>timeout</em> was added.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11.3 sürümünde değişti: </span>Changed Windows shell search order for <code class="docutils literal notranslate"><span class="pre">shell=True</span></code>. The current
+directory and <code class="docutils literal notranslate"><span class="pre">%PATH%</span></code> are replaced with <code class="docutils literal notranslate"><span class="pre">%COMSPEC%</span></code> and
+<code class="docutils literal notranslate"><span class="pre">%SystemRoot%\System32\cmd.exe</span></code>. As a result, dropping a
+malicious program named <code class="docutils literal notranslate"><span class="pre">cmd.exe</span></code> into a current directory no
+longer works.</p>
 </div>
 </dd></dl>
 
@@ -1462,6 +1505,13 @@ or <em>universal_newlines</em> to <code class="docutils literal notranslate"><sp
 </div>
 <div class="versionadded">
 <p><span class="versionmodified added">3.7 sürümünde geldi: </span><em>text</em> was added as a more readable alias for <em>universal_newlines</em>.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11.3 sürümünde değişti: </span>Changed Windows shell search order for <code class="docutils literal notranslate"><span class="pre">shell=True</span></code>. The current
+directory and <code class="docutils literal notranslate"><span class="pre">%PATH%</span></code> are replaced with <code class="docutils literal notranslate"><span class="pre">%COMSPEC%</span></code> and
+<code class="docutils literal notranslate"><span class="pre">%SystemRoot%\System32\cmd.exe</span></code>. As a result, dropping a
+malicious program named <code class="docutils literal notranslate"><span class="pre">cmd.exe</span></code> into a current directory no
+longer works.</p>
 </div>
 </dd></dl>
 
@@ -1672,7 +1722,9 @@ of subprocess.  Example:</p>
 <span class="go">(-15, &#39;&#39;)</span>
 </pre></div>
 </div>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: Unix, Windows.</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: Unix, Windows.</p>
+</div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3.4 sürümünde değişti: </span>Windows support was added.</p>
 <p>The function now returns (exitcode, output) instead of (status, output)
@@ -1694,7 +1746,9 @@ value is a string containing the command’s output.  Example:</p>
 <span class="go">&#39;/bin/ls&#39;</span>
 </pre></div>
 </div>
-<p class="availability"><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: Unix, Windows.</p>
+<div class="availability docutils container">
+<p><a class="reference internal" href="intro.html#availability"><span class="std std-ref">Availability</span></a>: Unix, Windows.</p>
+</div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3.4 sürümünde değişti: </span>Windows support added</p>
 </div>
@@ -1866,7 +1920,7 @@ code.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>

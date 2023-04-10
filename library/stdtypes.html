@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
 
-    <title>Gömülü Türler &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gömülü Türler &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
@@ -31,7 +31,7 @@
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.1 belgelendirmesi içinde ara"
+          title="Python 3.11.2 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -214,7 +214,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">The Python Standard Library</a> &#187;</li>
@@ -277,7 +277,7 @@
 </thead>
 <tbody>
 <tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">or</span> <span class="pre">y</span></code></p></td>
-<td><p><em>x</em> yanlışsa, <em>y</em>, aksi halde <em>x</em></p></td>
+<td><p><em>x</em> doğruysa, <em>x</em>, aksi halde <em>y</em></p></td>
 <td><p>(1)</p></td>
 </tr>
 <tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">and</span> <span class="pre">y</span></code></p></td>
@@ -570,7 +570,7 @@
 <dl class="py method">
 <dt class="sig sig-object py" id="int.bit_count">
 <span class="sig-prename descclassname"><span class="pre">int.</span></span><span class="sig-name descname"><span class="pre">bit_count</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#int.bit_count" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Tam sayının mutlak değerinin ikili gösterimindeki birlerin sayısını döndürün. Buna nüfus sayımı da denir. Örneğin:</p>
+<dd><p>Tam sayının mutlak değerinin ikili gösterimindeki birlerin sayısını döndürür. Buna nüfus sayımı da denir. Örneğin:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">n</span> <span class="o">=</span> <span class="mi">19</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">bin</span><span class="p">(</span><span class="n">n</span><span class="p">)</span>
 <span class="go">&#39;0b10011&#39;</span>
@@ -940,7 +940,7 @@ drops below zero).</p>
 </pre></div>
 </div>
 </li>
-<li><p><em>n</em> ‘nin <code class="docutils literal notranslate"><span class="pre">`0</span></code> ‘dan küçük değerleri <code class="docutils literal notranslate"><span class="pre">0</span></code> olarak değerlendirilir (bu, <em>s</em> ile aynı türde boş bir dizi verir). <em>s</em> dizisindeki öğeler kopyalanmaz, birden çok kez referans gösterilir (kullanılır).  Bu, çoğunlukla yeni Python programcılarına musallat olur; şunu düşünün:</p>
+<li><p><em>n</em> ‘nin <code class="docutils literal notranslate"><span class="pre">0</span></code> ‘dan küçük değerleri <code class="docutils literal notranslate"><span class="pre">0</span></code> olarak değerlendirilir (bu, <em>s</em> ile aynı türde boş bir dizi verir). <em>s</em> dizisindeki öğeler kopyalanmaz, birden çok kez referans gösterilir (kullanılır).  Bu, çoğunlukla yeni Python programcılarına musallat olur; şunu düşünün:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">lists</span> <span class="o">=</span> <span class="p">[[]]</span> <span class="o">*</span> <span class="mi">3</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">lists</span>
 <span class="go">[[], [], []]</span>
@@ -961,7 +961,7 @@ drops below zero).</p>
 <p>Daha fazla açıklama SSS gönderisinde mevcuttur: <a class="reference internal" href="../faq/programming.html#faq-multidimensional-list"><span class="std std-ref">How do I create a multidimensional list?</span></a>.</p>
 </li>
 <li><p><em>i</em> veya <em>j</em> negatifse, dizin <em>s</em>: dizisinin sonuna göredir: <code class="docutils literal notranslate"><span class="pre">len(s)</span> <span class="pre">+</span> <span class="pre">i</span></code> veya <code class="docutils literal notranslate"><span class="pre">len(s)</span> <span class="pre">+</span> <span class="pre">j</span></code> değiştirilir.  Ancak <code class="docutils literal notranslate"><span class="pre">-0</span></code> ‘ın hala <code class="docutils literal notranslate"><span class="pre">0</span></code> olduğuna dikkat edin.</p></li>
-<li><p><em>s</em> ‘nin <em>i</em> ile <em>j</em> arasındaki dilimi, <code class="docutils literal notranslate"><span class="pre">`i</span> <span class="pre">&lt;=</span> <span class="pre">k</span> <span class="pre">&lt;</span> <span class="pre">j</span></code> olacak şekilde <em>k</em> indeksine sahip öğelerin dizisi olarak tanımlanır.  <em>i</em> veya <em>j</em> <code class="docutils literal notranslate"><span class="pre">len(s)</span></code> ‘den büyükse,``len(s)`` kullanın.  <em>i</em> atlanırsa veya <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, <code class="docutils literal notranslate"><span class="pre">0</span></code> kullanın.  <em>j</em> atlanırsa veya <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, <code class="docutils literal notranslate"><span class="pre">len(s)</span></code> kullanın. <em>i</em>, <em>j</em> ‘den büyük veya ona eşitse, dilim boştur.</p></li>
+<li><p><em>s</em> ‘nin <em>i</em> ile <em>j</em> arasındaki dilimi, <code class="docutils literal notranslate"><span class="pre">i</span> <span class="pre">&lt;=</span> <span class="pre">k</span> <span class="pre">&lt;</span> <span class="pre">j</span></code> olacak şekilde <em>k</em> indeksine sahip öğelerin dizisi olarak tanımlanır.  <em>i</em> veya <em>j</em> <code class="docutils literal notranslate"><span class="pre">len(s)</span></code> ‘den büyükse,``len(s)`` kullanın.  <em>i</em> atlanırsa veya <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, <code class="docutils literal notranslate"><span class="pre">0</span></code> kullanın.  <em>j</em> atlanırsa veya <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, <code class="docutils literal notranslate"><span class="pre">len(s)</span></code> kullanın. <em>i</em>, <em>j</em> ‘den büyük veya ona eşitse, dilim boştur.</p></li>
 <li><p>The slice of <em>s</em> from <em>i</em> to <em>j</em> with step <em>k</em> is defined as the sequence of
 items with index  <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">=</span> <span class="pre">i</span> <span class="pre">+</span> <span class="pre">n*k</span></code> such that <code class="docutils literal notranslate"><span class="pre">0</span> <span class="pre">&lt;=</span> <span class="pre">n</span> <span class="pre">&lt;</span> <span class="pre">(j-i)/k</span></code>.  In other words,
 the indices are <code class="docutils literal notranslate"><span class="pre">i</span></code>, <code class="docutils literal notranslate"><span class="pre">i+k</span></code>, <code class="docutils literal notranslate"><span class="pre">i+2*k</span></code>, <code class="docutils literal notranslate"><span class="pre">i+3*k</span></code> and so on, stopping when
@@ -1081,7 +1081,7 @@ mutable sequence classes provide it.</p>
 <p><span class="versionmodified added">3.3 sürümünde geldi: </span><code class="xref py py-meth docutils literal notranslate"><span class="pre">clear()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">copy()</span></code> metotları.</p>
 </div>
 </li>
-<li><p><em>n</em> değeri bir tam sayıdır veya <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> uygulayan bir nesnedir.  <em>n</em> ‘nin sıfır ve negatif değerleri diziyi temizler.  Dizideki öğeler kopyalanmaz; <a class="reference internal" href="#typesseq-common"><span class="std std-ref">Yaygın Dizi İşlemleri</span></a> altında <code class="docutils literal notranslate"><span class="pre">`s</span> <span class="pre">*</span> <span class="pre">n</span></code> için açıklandığı gibi, bunlara birden çok kez başvurulur.</p></li>
+<li><p><em>n</em> değeri bir tam sayıdır veya <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> uygulayan bir nesnedir.  <em>n</em> ‘nin sıfır ve negatif değerleri diziyi temizler.  Dizideki öğeler kopyalanmaz; <a class="reference internal" href="#typesseq-common"><span class="std std-ref">Yaygın Dizi İşlemleri</span></a> altında <code class="docutils literal notranslate"><span class="pre">s</span> <span class="pre">*</span> <span class="pre">n</span></code> için açıklandığı gibi, bunlara birden çok kez başvurulur.</p></li>
 </ol>
 </section>
 <section id="lists">
@@ -1338,13 +1338,13 @@ or a <a class="reference internal" href="../using/configure.html#debug-build"><s
 <dl class="py method">
 <dt class="sig sig-object py" id="str.endswith">
 <span class="sig-prename descclassname"><span class="pre">str.</span></span><span class="sig-name descname"><span class="pre">endswith</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">suffix</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">end</span></span></em><span class="optional">]</span><span class="optional">]</span><span class="sig-paren">)</span><a class="headerlink" href="#str.endswith" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Dize belirtilen <em>suffix</em> ile bitiyorsa <code class="docutils literal notranslate"><span class="pre">True</span></code>, aksi takdirde <code class="docutils literal notranslate"><span class="pre">`False</span></code> döndürün. <em>suffix</em> ayrıca aranacak bir son ek grubu da olabilir. İsteğe bağlı <em>start</em> ile, o konumdan başlayarak test edin. İsteğe bağlı <em>end</em> ile, o konumda karşılaştırmayı bırakın.</p>
+<dd><p>Dize belirtilen <em>suffix</em> ile bitiyorsa <code class="docutils literal notranslate"><span class="pre">True</span></code>, aksi takdirde <code class="docutils literal notranslate"><span class="pre">False</span></code> döndürür. <em>suffix</em> ayrıca aranacak bir son ek grubu da olabilir. İsteğe bağlı <em>start</em> ile, o konumdan başlayarak test edin. İsteğe bağlı <em>end</em> ile, o konumda karşılaştırmayı bırakın.</p>
 </dd></dl>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="str.expandtabs">
 <span class="sig-prename descclassname"><span class="pre">str.</span></span><span class="sig-name descname"><span class="pre">expandtabs</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">tabsize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">8</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#str.expandtabs" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Geçerli sütuna ve verilen tab boyutuna bağlı olarak, tüm tab karakterlerinin bir veya daha fazla boşlukla değiştirildiği dizenin bir kopyasını döndürün.  Tab konumları her <em>tab boyutu</em> karakterinde oluşur (varsayılan 8’dir, 0, 8, 16 ve benzeri sütunlarda tab konumları verilir).  Dizeyi genişletmek için mevcut sütun sıfıra ayarlanır ve dize karakter karakter incelenir. Karakter bir tab ise (<code class="docutils literal notranslate"><span class="pre">\t</span></code>), geçerli sütun sonraki tab konumuna eşit olana kadar sonuca bir veya daha fazla boşluk karakteri eklenir. (Tab karakterinin kendisi kopyalanmaz.)  Karakter yeni satırsa (<code class="docutils literal notranslate"><span class="pre">\n</span></code>) veya dönüşse (<code class="docutils literal notranslate"><span class="pre">\r</span></code>), kopyalanır ve mevcut sütun sıfırlanır.  Diğer herhangi bir karakter değiştirilmeden kopyalanır ve mevcut sütun, karakterin yazdırıldığında nasıl temsil edildiğine bakılmaksızın bir artırılır.</p>
+<dd><p>Geçerli sütuna ve verilen tab boyutuna bağlı olarak, tüm tab karakterlerinin bir veya daha fazla boşlukla değiştirildiği dizenin bir kopyasını döndürür.  Tab konumları her <em>tab boyutu</em> karakterinde oluşur (varsayılan 8’dir, 0, 8, 16 ve benzeri sütunlarda tab konumları verilir).  Dizeyi genişletmek için mevcut sütun sıfıra ayarlanır ve dize karakter karakter incelenir. Karakter bir tab ise (<code class="docutils literal notranslate"><span class="pre">\t</span></code>), geçerli sütun sonraki tab konumuna eşit olana kadar sonuca bir veya daha fazla boşluk karakteri eklenir. (Tab karakterinin kendisi kopyalanmaz.)  Karakter yeni satırsa (<code class="docutils literal notranslate"><span class="pre">\n</span></code>) veya dönüşse (<code class="docutils literal notranslate"><span class="pre">\r</span></code>), kopyalanır ve mevcut sütun sıfırlanır.  Diğer herhangi bir karakter değiştirilmeden kopyalanır ve mevcut sütun, karakterin yazdırıldığında nasıl temsil edildiğine bakılmaksızın bir artırılır.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="s1">&#39;01</span><span class="se">\t</span><span class="s1">012</span><span class="se">\t</span><span class="s1">0123</span><span class="se">\t</span><span class="s1">01234&#39;</span><span class="o">.</span><span class="n">expandtabs</span><span class="p">()</span>
 <span class="go">&#39;01      012     0123    01234&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="s1">&#39;01</span><span class="se">\t</span><span class="s1">012</span><span class="se">\t</span><span class="s1">0123</span><span class="se">\t</span><span class="s1">01234&#39;</span><span class="o">.</span><span class="n">expandtabs</span><span class="p">(</span><span class="mi">4</span><span class="p">)</span>
@@ -3386,7 +3386,7 @@ one-dimensional slice assignment. Resizing is not allowed:</p>
 <span class="go">bytearray(b&#39;z1spam&#39;)</span>
 </pre></div>
 </div>
-<p>One-dimensional memoryviews of hashable (read-only) types with formats
+<p>One-dimensional memoryviews of <a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a> (read-only) types with formats
 ‘B’, ‘b’ or ‘c’ are also hashable. The hash is defined as
 <code class="docutils literal notranslate"><span class="pre">hash(m)</span> <span class="pre">==</span> <span class="pre">hash(m.tobytes())</span></code>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">v</span> <span class="o">=</span> <span class="nb">memoryview</span><span class="p">(</span><span class="sa">b</span><span class="s1">&#39;abcefg&#39;</span><span class="p">)</span>
@@ -3400,7 +3400,7 @@ one-dimensional slice assignment. Resizing is not allowed:</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span>One-dimensional memoryviews can now be sliced.
-One-dimensional memoryviews with formats ‘B’, ‘b’ or ‘c’ are now hashable.</p>
+One-dimensional memoryviews with formats ‘B’, ‘b’ or ‘c’ are now <a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a>.</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.4 sürümünde değişti: </span>memoryview is now registered automatically with
@@ -4375,7 +4375,7 @@ dictionary to which the view refers.</p>
 </div>
 </dd></dl>
 
-<p>Keys views are set-like since their entries are unique and hashable.  If all
+<p>Keys views are set-like since their entries are unique and <a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a>.  If all
 values are hashable, so that <code class="docutils literal notranslate"><span class="pre">(key,</span> <span class="pre">value)</span></code> pairs are unique and hashable,
 then the items view is also set-like.  (Values views are not treated as set-like
 since the entries are generally not unique.)  For set-like views, all of the
@@ -5256,7 +5256,7 @@ these APIs were added in security patch releases in versions before 3.11.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>

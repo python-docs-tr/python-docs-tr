@@ -17,7 +17,7 @@
 <meta property="og:image:height" content="200">
 <meta name="theme-color" content="#3776ab">
 
-    <title>Python 3.9’daki Yenilikler &#8212; Python 3.11.1 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python 3.9’daki Yenilikler &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
     <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
@@ -31,7 +31,7 @@
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.1 belgelendirmesi içinde ara"
+          title="Python 3.11.2 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -223,7 +223,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">What’s New in Python</a> &#187;</li>
@@ -560,10 +560,7 @@
 </section>
 <section id="time">
 <h3>time<a class="headerlink" href="#time" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>On AIX, <a class="reference internal" href="../library/time.html#time.thread_time" title="time.thread_time"><code class="xref py py-func docutils literal notranslate"><span class="pre">thread_time()</span></code></a> is now implemented with <code class="docutils literal notranslate"><span class="pre">thread_cputime()</span></code>
-which has nanosecond resolution, rather than
-<code class="docutils literal notranslate"><span class="pre">clock_gettime(CLOCK_THREAD_CPUTIME_ID)</span></code> which has a resolution of 10 milliseconds.
-(Contributed by Batuhan Taskaya in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=40192">bpo-40192</a>)</p>
+<p>AIX üzerinde <a class="reference internal" href="../library/time.html#time.thread_time" title="time.thread_time"><code class="xref py py-func docutils literal notranslate"><span class="pre">thread_time()</span></code></a> artık 10 milisaniye çözünürlüğe sahip <code class="docutils literal notranslate"><span class="pre">clock_gettime(CLOCK_THREAD_CPUTIME_ID)</span></code> yerine nanosaniye çözünürlüğe sahip <code class="docutils literal notranslate"><span class="pre">thread_cputime()</span></code> ile uygulanmaktadır. (Batuhan Taşkaya <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=40192">bpo-40192</a> ‘de katılmıştır)</p>
 </section>
 <section id="sys">
 <h3>sys<a class="headerlink" href="#sys" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
@@ -799,14 +796,7 @@ Timing loop:
 <li><p><code class="docutils literal notranslate"><span class="pre">COUNT_ALLOCS</span></code> özel yapı makrosu kaldırıldı. (Victor Stinner tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=39489">bpo-39489</a> ‘da katılmıştır.)</p></li>
 <li><p>Windows olmayan platformlarda, Python’u oluşturmak için artık <code class="xref c c-func docutils literal notranslate"><span class="pre">setenv()</span></code> ve <code class="xref c c-func docutils literal notranslate"><span class="pre">unsetenv()</span></code> işlevleri gereklidir. (Victor Stinner tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=39395">bpo-39395</a> ‘de katılmıştır.)</p></li>
 <li><p>Windows dışı platformlarda, <code class="docutils literal notranslate"><span class="pre">bdist_wininst</span></code> yükleyicilerin oluşturulması artık resmi olarak desteklenmemektedir. (Daha fazla ayrıntı için bkz. <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10945">bpo-10945</a>.)</p></li>
-<li><p>When building Python on macOS from source, <code class="docutils literal notranslate"><span class="pre">_tkinter</span></code> now links with
-non-system Tcl and Tk frameworks if they are installed in
-<code class="docutils literal notranslate"><span class="pre">/Library/Frameworks</span></code>, as had been the case on older releases
-of macOS. If a macOS SDK is explicitly configured, by using
-<a class="reference internal" href="../using/configure.html#cmdoption-1"><code class="xref std std-option docutils literal notranslate"><span class="pre">--enable-universalsdk</span></code></a> or <code class="docutils literal notranslate"><span class="pre">-isysroot</span></code>, only the SDK itself is
-searched. The default behavior can still be overridden with
-<code class="docutils literal notranslate"><span class="pre">--with-tcltk-includes</span></code> and <code class="docutils literal notranslate"><span class="pre">--with-tcltk-libs</span></code>.
-(Contributed by Ned Deily in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34956">bpo-34956</a>.)</p></li>
+<li><p>Python’u macOS’ta kaynaktan derlerken, <code class="docutils literal notranslate"><span class="pre">_tkinter</span></code>, macOS’un eski sürümlerinde olduğu gibi, <code class="docutils literal notranslate"><span class="pre">/Library/Frameworks</span></code> içine yüklenmişlerse artık sistem dışı Tcl ve Tk çerçeveleriyle bağlantı kuruyor. Bir macOS SDK, <a class="reference internal" href="../using/configure.html#cmdoption-1"><code class="xref std std-option docutils literal notranslate"><span class="pre">--enable-universalsdk</span></code></a> veya <code class="docutils literal notranslate"><span class="pre">-isysroot</span></code> kullanılarak açıkça yapılandırılmışsa, yalnızca SDK’nın kendisi aranır. Varsayılan davranış yine de <code class="docutils literal notranslate"><span class="pre">--with-tcltk-includes</span></code> ve <code class="docutils literal notranslate"><span class="pre">--with-tcltk-libs</span></code> ile geçersiz kılınabilir. ( <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34956">bpo-34956</a> içinde Ned Deily tarafından katılmıştır.)</p></li>
 <li><p>Python can now be built for Windows 10 ARM64.
 (Contributed by Steve Dower in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33125">bpo-33125</a>.)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">--pgo</span></code> kullanıldığında bazı bireysel testler artık atlanıyor. Söz konusu testler, PGO görev süresini önemli ölçüde artırdı ve muhtemelen nihai yürütülebilir dosyanın optimizasyonunun iyileştirilmesine yardımcı olmadı. Bu, görevi yaklaşık 15 kat hızlandırır. Tam birim test paketini çalıştırmak yavaştır. Bu değişiklik, çok fazla kod dalı yürütülmeyeceğinden biraz daha az optimize edilmiş bir yapıya neden olabilir. Çok daha yavaş olan yapıyı beklemek istiyorsanız, <code class="docutils literal notranslate"><span class="pre">./configure</span> <span class="pre">[..]</span> <span class="pre">PROFILE_TASK=&quot;-m</span> <span class="pre">test</span> <span class="pre">--pgo-extended&quot;</span></code> kullanılarak eski davranış geri yüklenebilir. Hangi PGO görev setinin daha hızlı bir yapı oluşturduğuna dair hiçbir garanti vermiyoruz. Sonuçlar ortama, iş yüküne ve derleyici araç zincirine bağlı olabileceğinden, önemseyen kullanıcılar kendi ilgili kıyaslamalarını çalıştırmalıdır. (Daha fazla ayrıntı için bkz. <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36044">bpo-36044</a> ve <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37707">bpo-37707</a>.)</p></li>
@@ -1107,7 +1097,7 @@ searched. The default behavior can still be overridden with
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.1 Documentation</a> &#187;
+      <a href="../index.html">3.11.2 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >What’s New in Python</a> &#187;</li>
