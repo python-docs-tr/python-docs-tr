@@ -947,7 +947,7 @@ what happens:</p>
 <span class="gt">Traceback (most recent call last):</span>
 <span class="w">    </span><span class="o">...</span>
 <span class="gr">AssertionError</span>: <span class="n">Expected: (({6},), {})</span>
-<span class="go">Called with: ((set(),), {})</span>
+<span class="x">Called with: ((set(),), {})</span>
 </pre></div>
 </div>
 <p>One possibility would be for mock to copy the arguments you pass in. This
@@ -1021,7 +1021,7 @@ Here’s an example implementation:</p>
 <span class="gt">Traceback (most recent call last):</span>
 <span class="w">    </span><span class="o">...</span>
 <span class="gr">AssertionError</span>: <span class="n">Expected call: mock({1})</span>
-<span class="go">Actual call: mock(set())</span>
+<span class="x">Actual call: mock(set())</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">c</span><span class="o">.</span><span class="n">foo</span>
 <span class="go">&lt;CopyingMock name=&#39;mock.foo&#39; id=&#39;...&#39;&gt;</span>
 </pre></div>
@@ -1369,7 +1369,7 @@ sufficient:</p>
 <span class="gt">Traceback (most recent call last):</span>
 <span class="w">    </span><span class="o">...</span>
 <span class="gr">AssertionError</span>: <span class="n">Expected: call(&lt;__main__.Foo object at 0x...&gt;)</span>
-<span class="go">Actual call: call(&lt;__main__.Foo object at 0x...&gt;)</span>
+<span class="x">Actual call: call(&lt;__main__.Foo object at 0x...&gt;)</span>
 </pre></div>
 </div>
 <p>A comparison function for our <code class="docutils literal notranslate"><span class="pre">Foo</span></code> class might look something like this:</p>
@@ -1410,7 +1410,7 @@ against the one we created our matcher with. If they match then
 <span class="gt">Traceback (most recent call last):</span>
 <span class="w">    </span><span class="o">...</span>
 <span class="gr">AssertionError</span>: <span class="n">Expected: ((&lt;Matcher object at 0x...&gt;,), {})</span>
-<span class="go">Called with: ((&lt;Foo object at 0x...&gt;,), {})</span>
+<span class="x">Called with: ((&lt;Foo object at 0x...&gt;,), {})</span>
 </pre></div>
 </div>
 <p>With a bit of tweaking you could have the comparison function raise the
@@ -1557,7 +1557,7 @@ that may be useful here, in the form of its equality matcher
 <br />
     <br />
 
-    Son güncelleme: Nis 10, 2023.
+    Son güncelleme: Nis 21, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

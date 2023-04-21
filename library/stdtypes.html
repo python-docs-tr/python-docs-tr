@@ -1110,7 +1110,7 @@ mutable sequence classes provide it.</p>
 <p><em>reverse</em> bir boolean değeridir. <code class="docutils literal notranslate"><span class="pre">True</span></code> olarak ayarlanırsa, liste öğeleri, her karşılaştırma tersine çevrilmiş gibi sıralanır.</p>
 <p>Bu yöntem, büyük bir diziyi sıralarken yerden tasarruf sağlamak için diziyi yerinde değiştirir. Kullanıcılara yan etki ile çalıştığını hatırlatmak için, sıralanan diziyi döndürmez (açıkça yeni bir sıralanmış liste örneği istemek için <a class="reference internal" href="functions.html#sorted" title="sorted"><code class="xref py py-func docutils literal notranslate"><span class="pre">sorted()</span></code></a> kullanın).</p>
 <p><a class="reference internal" href="#list.sort" title="list.sort"><code class="xref py py-meth docutils literal notranslate"><span class="pre">sort()</span></code></a> metodunun kararlı olduğu garanti edilir.  Bir sıralama, eşit olarak karşılaştırılan öğelerin göreli sırasını değiştirmemeyi garanti ediyorsa kararlıdır — bu, birden çok geçişte sıralama için yararlıdır (örneğin, departmana göre sıralama, ardından maaş derecesine göre).</p>
-<p>Sıralama örnekleri ve kısa bir sıralama eğitimi için bkz. <a class="reference internal" href="../howto/sorting.html#sortinghowto"><span class="std std-ref">Sorting HOW TO</span></a>.</p>
+<p>Sıralama örnekleri ve kısa bir sıralama eğitimi için bkz. <a class="reference internal" href="../howto/sorting.html#sortinghowto"><span class="std std-ref">Sıralama NASIL YAPILIR</span></a>.</p>
 <div class="impl-detail compound">
 <p><strong>CPython uygulama ayrıntısı:</strong> Bir liste sıralanırken, listeyi değiştirmeye ve hatta incelemeye çalışmanın etkisi tanımsızdır. Python’un C uygulaması, listenin süre boyunca boş görünmesini sağlar ve bir sıralama sırasında listenin mutasyona uğradığını algılayabilirse <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> hatasını verir.</p>
 </div>
@@ -5292,7 +5292,7 @@ these APIs were added in security patch releases in versions before 3.11.</p>
 <br />
     <br />
 
-    Son güncelleme: Nis 10, 2023.
+    Son güncelleme: Nis 21, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

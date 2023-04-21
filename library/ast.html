@@ -1421,11 +1421,11 @@ loop finishes normally, rather than via a <code class="docutils literal notransl
 <dd><p>A <code class="docutils literal notranslate"><span class="pre">while</span></code> loop. <code class="docutils literal notranslate"><span class="pre">test</span></code> holds the condition, such as a <a class="reference internal" href="#ast.Compare" title="ast.Compare"><code class="xref py py-class docutils literal notranslate"><span class="pre">Compare</span></code></a>
 node.</p>
 <div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="go">&gt;&gt; print(ast.dump(ast.parse(&quot;&quot;&quot;</span>
-<span class="gp">... </span><span class="k">while</span> <span class="n">x</span><span class="p">:</span>
-<span class="gp">... </span>   <span class="o">...</span>
-<span class="gp">... </span><span class="k">else</span><span class="p">:</span>
-<span class="gp">... </span>   <span class="o">...</span>
-<span class="gp">... </span><span class="s2">&quot;&quot;&quot;), indent=4))</span>
+<span class="go">... while x:</span>
+<span class="go">...    ...</span>
+<span class="go">... else:</span>
+<span class="go">...    ...</span>
+<span class="go">... &quot;&quot;&quot;), indent=4))</span>
 <span class="go">Module(</span>
 <span class="go">    body=[</span>
 <span class="go">        While(</span>
@@ -2809,7 +2809,7 @@ in your python file.</p>
 <br />
     <br />
 
-    Son güncelleme: Nis 10, 2023.
+    Son güncelleme: Nis 21, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 

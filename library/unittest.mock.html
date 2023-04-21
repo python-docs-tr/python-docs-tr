@@ -1169,8 +1169,8 @@ from the object having been called, the <code class="docutils literal notranslat
 <span class="gt">Traceback (most recent call last):</span>
 <span class="c">...</span>
 <span class="gr">AssertionError</span>: <span class="n">expected call not found.</span>
-<span class="go">Expected: mock(&#39;other&#39;)</span>
-<span class="go">Actual: mock(&#39;foo&#39;, bar=&#39;bar&#39;)</span>
+<span class="x">Expected: mock(&#39;other&#39;)</span>
+<span class="x">Actual: mock(&#39;foo&#39;, bar=&#39;bar&#39;)</span>
 </pre></div>
 </div>
 </dd></dl>
@@ -1233,8 +1233,8 @@ they must all appear in <a class="reference internal" href="#unittest.mock.Async
 <span class="gt">Traceback (most recent call last):</span>
 <span class="c">...</span>
 <span class="gr">AssertionError</span>: <span class="n">Awaits not found.</span>
-<span class="go">Expected: [call(&#39;foo&#39;), call(&#39;bar&#39;)]</span>
-<span class="go">Actual: []</span>
+<span class="x">Expected: [call(&#39;foo&#39;), call(&#39;bar&#39;)]</span>
+<span class="x">Actual: []</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">(</span><span class="s1">&#39;foo&#39;</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">asyncio</span><span class="o">.</span><span class="n">run</span><span class="p">(</span><span class="n">main</span><span class="p">(</span><span class="s1">&#39;bar&#39;</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">mock</span><span class="o">.</span><span class="n">assert_has_awaits</span><span class="p">(</span><span class="n">calls</span><span class="p">)</span>
@@ -2027,7 +2027,7 @@ start with <code class="docutils literal notranslate"><span class="pre">'test'</
 inform the patchers of the different prefix by setting <code class="docutils literal notranslate"><span class="pre">patch.TEST_PREFIX</span></code>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">patch</span><span class="o">.</span><span class="n">TEST_PREFIX</span> <span class="o">=</span> <span class="s1">&#39;foo&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">value</span> <span class="o">=</span> <span class="mi">3</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nd">@patch</span><span class="p">(</span><span class="s1">&#39;__main__.value&#39;</span><span class="p">,</span> <span class="s1">&#39;not three&#39;</span><span class="p">)</span>
 <span class="gp">... </span><span class="k">class</span> <span class="nc">Thing</span><span class="p">:</span>
 <span class="gp">... </span>    <span class="k">def</span> <span class="nf">foo_one</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
@@ -2035,7 +2035,7 @@ inform the patchers of the different prefix by setting <code class="docutils lit
 <span class="gp">... </span>    <span class="k">def</span> <span class="nf">foo_two</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="gp">... </span>        <span class="nb">print</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
 <span class="gp">...</span>
-<span class="go">&gt;&gt;&gt;</span>
+<span class="gp">&gt;&gt;&gt;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Thing</span><span class="p">()</span><span class="o">.</span><span class="n">foo_one</span><span class="p">()</span>
 <span class="go">not three</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Thing</span><span class="p">()</span><span class="o">.</span><span class="n">foo_two</span><span class="p">()</span>
@@ -3040,7 +3040,7 @@ fixing part of the mock object.</p>
 <br />
     <br />
 
-    Son güncelleme: Nis 10, 2023.
+    Son güncelleme: Nis 21, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
