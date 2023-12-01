@@ -6,21 +6,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dizin &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizin &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css" />
     
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
     <script src="_static/translations.js"></script>
     
     <script src="_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="about.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
@@ -39,35 +39,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+<link rel="stylesheet" href="_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="_static/py.svg" />
             <script type="text/javascript" src="_static/copybutton.js"></script>
-            <script type="text/javascript" src="_static/menu.js"></script> 
+            <script type="text/javascript" src="_static/menu.js"></script>
+            <script type="text/javascript" src="_static/search-focus.js"></script>
+            <script type="text/javascript" src="_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
         </nav>
     </div>
 </div>
@@ -93,7 +106,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -102,14 +115,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -146,25 +166,215 @@
         <li><a href="library/zoneinfo.html#zoneinfo.ZoneInfo.key">(zoneinfo.ZoneInfo özniteliği)</a>
 </li>
       </ul></li>
-      <li><a href="reference/expressions.html#index-17">key/datum pair</a>
+      <li><a href="reference/expressions.html#index-17">key/value pair</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_A1">KEY_A1 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_A3">KEY_A3 (curses modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_ALL_ACCESS">KEY_ALL_ACCESS (winreg modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_B2">KEY_B2 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_BACKSPACE">KEY_BACKSPACE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_BEG">KEY_BEG (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_BREAK">KEY_BREAK (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_BTAB">KEY_BTAB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_C1">KEY_C1 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_C3">KEY_C3 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_CANCEL">KEY_CANCEL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_CATAB">KEY_CATAB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_CLEAR">KEY_CLEAR (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_CLOSE">KEY_CLOSE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_COMMAND">KEY_COMMAND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_COPY">KEY_COPY (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_CREATE">KEY_CREATE (curses modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_CREATE_LINK">KEY_CREATE_LINK (winreg modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_CREATE_SUB_KEY">KEY_CREATE_SUB_KEY (winreg modülü içinde)</a>
 </li>
+      <li><a href="library/curses.html#curses.KEY_CTAB">KEY_CTAB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_DC">KEY_DC (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_DL">KEY_DL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_DOWN">KEY_DOWN (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_EIC">KEY_EIC (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_END">KEY_END (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_ENTER">KEY_ENTER (curses modülü içinde)</a>
+</li>
       <li><a href="library/winreg.html#winreg.KEY_ENUMERATE_SUB_KEYS">KEY_ENUMERATE_SUB_KEYS (winreg modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_EOL">KEY_EOL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_EOS">KEY_EOS (curses modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_EXECUTE">KEY_EXECUTE (winreg modülü içinde)</a>
 </li>
+      <li><a href="library/curses.html#curses.KEY_EXIT">KEY_EXIT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_F0">KEY_F0 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_FIND">KEY_FIND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_Fn">KEY_Fn (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_HELP">KEY_HELP (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_HOME">KEY_HOME (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_IC">KEY_IC (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_IL">KEY_IL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_LEFT">KEY_LEFT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_LL">KEY_LL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_MARK">KEY_MARK (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_MAX">KEY_MAX (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_MESSAGE">KEY_MESSAGE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_MIN">KEY_MIN (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_MOUSE">KEY_MOUSE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_MOVE">KEY_MOVE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_NEXT">KEY_NEXT (curses modülü içinde)</a>
+</li>
       <li><a href="library/winreg.html#winreg.KEY_NOTIFY">KEY_NOTIFY (winreg modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_NPAGE">KEY_NPAGE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_OPEN">KEY_OPEN (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_OPTIONS">KEY_OPTIONS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_PPAGE">KEY_PPAGE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_PREVIOUS">KEY_PREVIOUS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_PRINT">KEY_PRINT (curses modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_QUERY_VALUE">KEY_QUERY_VALUE (winreg modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_READ">KEY_READ (winreg modülü içinde)</a>
 </li>
+      <li><a href="library/curses.html#curses.KEY_REDO">KEY_REDO (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_REFERENCE">KEY_REFERENCE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_REFRESH">KEY_REFRESH (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_REPLACE">KEY_REPLACE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_RESET">KEY_RESET (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_RESIZE">KEY_RESIZE (curses modülü içinde)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="library/curses.html#curses.KEY_RESTART">KEY_RESTART (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_RESUME">KEY_RESUME (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_RIGHT">KEY_RIGHT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SAVE">KEY_SAVE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SBEG">KEY_SBEG (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SCANCEL">KEY_SCANCEL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SCOMMAND">KEY_SCOMMAND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SCOPY">KEY_SCOPY (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SCREATE">KEY_SCREATE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SDC">KEY_SDC (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SDL">KEY_SDL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SELECT">KEY_SELECT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SEND">KEY_SEND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SEOL">KEY_SEOL (curses modülü içinde)</a>
+</li>
       <li><a href="library/winreg.html#winreg.KEY_SET_VALUE">KEY_SET_VALUE (winreg modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SEXIT">KEY_SEXIT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SF">KEY_SF (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SFIND">KEY_SFIND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SHELP">KEY_SHELP (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SHOME">KEY_SHOME (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SIC">KEY_SIC (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SLEFT">KEY_SLEFT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SMESSAGE">KEY_SMESSAGE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SMOVE">KEY_SMOVE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SNEXT">KEY_SNEXT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SOPTIONS">KEY_SOPTIONS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SPREVIOUS">KEY_SPREVIOUS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SPRINT">KEY_SPRINT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SR">KEY_SR (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SREDO">KEY_SREDO (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SREPLACE">KEY_SREPLACE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SRESET">KEY_SRESET (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SRIGHT">KEY_SRIGHT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SRSUME">KEY_SRSUME (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SSAVE">KEY_SSAVE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SSUSPEND">KEY_SSUSPEND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_STAB">KEY_STAB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SUNDO">KEY_SUNDO (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_SUSPEND">KEY_SUSPEND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_UNDO">KEY_UNDO (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.KEY_UP">KEY_UP (curses modülü içinde)</a>
 </li>
       <li><a href="library/winreg.html#winreg.KEY_WOW64_32KEY">KEY_WOW64_32KEY (winreg modülü içinde)</a>
 </li>
@@ -182,8 +392,6 @@
 </li>
       <li><a href="library/ssl.html#ssl.SSLContext.keylog_filename">keylog_filename (ssl.SSLContext özniteliği)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="library/curses.html#curses.keyname">keyname() (curses modülü içinde)</a>
 </li>
       <li><a href="library/curses.html#curses.window.keypad">keypad() (curses.window yöntemi)</a>
@@ -217,7 +425,33 @@
       <li><a href="reference/lexical_analysis.html#index-13">keyword</a>, <a href="reference/lexical_analysis.html#index-14">[1]</a>
 
       <ul>
+        <li><a href="reference/compound_stmts.html#index-16">as</a>, <a href="reference/compound_stmts.html#index-18">[1]</a>, <a href="reference/compound_stmts.html#index-9">[2]</a>, <a href="reference/simple_stmts.html#index-34">[3]</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-47">async</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-47">await</a>, <a href="reference/expressions.html#index-57">[1]</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-18"><strong>case</strong></a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-3">elif</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-13">else</a>, <a href="reference/compound_stmts.html#index-3">[1]</a>, <a href="reference/compound_stmts.html#index-4">[2]</a>, <a href="reference/compound_stmts.html#index-6">[3]</a>, <a href="reference/compound_stmts.html#index-9">[4]</a>, <a href="reference/simple_stmts.html#index-31">[5]</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-9">except</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-12">except_star</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-14">finally</a>, <a href="reference/compound_stmts.html#index-9">[1]</a>, <a href="reference/simple_stmts.html#index-25">[2]</a>, <a href="reference/simple_stmts.html#index-32">[3]</a>, <a href="reference/simple_stmts.html#index-33">[4]</a>
+</li>
+        <li><a href="reference/expressions.html#index-23">from</a>, <a href="reference/simple_stmts.html#index-34">[1]</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-18">if</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-6">in</a>
+</li>
         <li><a href="library/keyword.html#module-keyword">modülü</a>
+</li>
+        <li><a href="reference/expressions.html#index-23">yield</a>
 </li>
       </ul></li>
       <li><a href="library/ast.html#ast.keyword">keyword (ast içindeki sınıf)</a>
@@ -278,6 +512,8 @@
 </li>
         <li><a href="using/configure.html#cmdoption-enable-wasm-pthreads">--enable-wasm-pthreads</a>
 </li>
+        <li><a href="using/configure.html#cmdoption-exec-prefix">--exec-prefix</a>
+</li>
         <li><a href="using/cmdline.html#cmdoption-help">--help</a>
 </li>
         <li><a href="using/cmdline.html#cmdoption-help-all">--help-all</a>
@@ -287,6 +523,8 @@
         <li><a href="using/cmdline.html#cmdoption-help-xoptions">--help-xoptions</a>
 </li>
         <li><a href="using/configure.html#cmdoption-host">--host</a>
+</li>
+        <li><a href="using/configure.html#cmdoption-prefix">--prefix</a>
 </li>
         <li><a href="using/cmdline.html#cmdoption-version">--version</a>
 </li>
@@ -452,6 +690,10 @@
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -475,7 +717,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -484,14 +726,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -510,11 +759,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

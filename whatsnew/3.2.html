@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="What’s New In Python 3.2" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/whatsnew/3.2.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Author, Raymond Hettinger,. This article explains the new features in Python 3.2 as compared to 3.1. Python 3.2 was released on February 20, 2011. It focuses on a few highlights and gives a few exa..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>What’s New In Python 3.2 &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What’s New In Python 3.2 &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -211,7 +224,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">What’s New in Python</a> &#187;</li>
@@ -221,14 +234,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -239,9 +259,9 @@
           <div class="body" role="main">
             
   <section id="what-s-new-in-python-3-2">
-<h1>What’s New In Python 3.2<a class="headerlink" href="#what-s-new-in-python-3-2" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<h1>What’s New In Python 3.2<a class="headerlink" href="#what-s-new-in-python-3-2" title="Permalink to this heading">¶</a></h1>
 <dl class="field-list simple">
-<dt class="field-odd">Author</dt>
+<dt class="field-odd">Author<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Raymond Hettinger</p>
 </dd>
 </dl>
@@ -255,7 +275,7 @@ file.</p>
 <p><span class="target" id="index-0"></span><a class="pep reference external" href="https://peps.python.org/pep-0392/"><strong>PEP 392</strong></a> - Python 3.2 Release Schedule</p>
 </div>
 <section id="pep-384-defining-a-stable-abi">
-<h2>PEP 384: Defining a Stable ABI<a class="headerlink" href="#pep-384-defining-a-stable-abi" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 384: Defining a Stable ABI<a class="headerlink" href="#pep-384-defining-a-stable-abi" title="Permalink to this heading">¶</a></h2>
 <p>In the past, extension modules built for one Python version were often
 not usable with other Python versions. Particularly on Windows, every
 feature release of Python required rebuilding all extension modules that
@@ -278,7 +298,7 @@ need to be recompiled for every feature release.</p>
 </div>
 </section>
 <section id="pep-389-argparse-command-line-parsing-module">
-<h2>PEP 389: Argparse Command Line Parsing Module<a class="headerlink" href="#pep-389-argparse-command-line-parsing-module" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 389: Argparse Command Line Parsing Module<a class="headerlink" href="#pep-389-argparse-command-line-parsing-module" title="Permalink to this heading">¶</a></h2>
 <p>A new module for command line parsing, <a class="reference internal" href="../library/argparse.html#module-argparse" title="argparse: Command-line option and argument parsing library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">argparse</span></code></a>, was introduced to
 overcome the limitations of <a class="reference internal" href="../library/optparse.html#module-optparse" title="optparse: Command-line option parsing library. (kullanım dışı)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">optparse</span></code></a> which did not provide support for
 positional arguments (not just options), subcommands, required options and other
@@ -369,7 +389,7 @@ each with their own argument patterns and help displays:</p>
 </div>
 </section>
 <section id="pep-391-dictionary-based-configuration-for-logging">
-<h2>PEP 391:  Dictionary Based Configuration for Logging<a class="headerlink" href="#pep-391-dictionary-based-configuration-for-logging" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 391:  Dictionary Based Configuration for Logging<a class="headerlink" href="#pep-391-dictionary-based-configuration-for-logging" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="../library/logging.html#module-logging" title="logging: Flexible event logging system for applications."><code class="xref py py-mod docutils literal notranslate"><span class="pre">logging</span></code></a> module provided two kinds of configuration, one style with
 function calls for each option or another style driven by an external file saved
 in a <code class="xref py py-mod docutils literal notranslate"><span class="pre">ConfigParser</span></code> format.  Those options did not provide the flexibility
@@ -421,7 +441,7 @@ loaded and called with code like this:</p>
 </div>
 </section>
 <section id="pep-3148-the-concurrent-futures-module">
-<h2>PEP 3148:  The <code class="docutils literal notranslate"><span class="pre">concurrent.futures</span></code> module<a class="headerlink" href="#pep-3148-the-concurrent-futures-module" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 3148:  The <code class="docutils literal notranslate"><span class="pre">concurrent.futures</span></code> module<a class="headerlink" href="#pep-3148-the-concurrent-futures-module" title="Permalink to this heading">¶</a></h2>
 <p>Code for creating and managing concurrency is being collected in a new top-level
 namespace, <em>concurrent</em>.  Its first member is a <em>futures</em> package which provides
 a uniform high-level interface for managing threads and processes.</p>
@@ -473,7 +493,7 @@ parallel</span></a>, an example demonstrating
 </div>
 </section>
 <section id="pep-3147-pyc-repository-directories">
-<h2>PEP 3147:  PYC Repository Directories<a class="headerlink" href="#pep-3147-pyc-repository-directories" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 3147:  PYC Repository Directories<a class="headerlink" href="#pep-3147-pyc-repository-directories" title="Permalink to this heading">¶</a></h2>
 <p>Python’s scheme for caching bytecode in <em>.pyc</em> files did not work well in
 environments with multiple Python interpreters.  If one interpreter encountered
 a cached file created by another interpreter, it would recompile the source and
@@ -538,7 +558,7 @@ to stay Python 3.1 compatible are included with the documentation).</p></li>
 </div>
 </section>
 <section id="pep-3149-abi-version-tagged-so-files">
-<h2>PEP 3149: ABI Version Tagged .so Files<a class="headerlink" href="#pep-3149-abi-version-tagged-so-files" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 3149: ABI Version Tagged .so Files<a class="headerlink" href="#pep-3149-abi-version-tagged-so-files" title="Permalink to this heading">¶</a></h2>
 <p>The PYC repository directory allows multiple bytecode cache files to be
 co-located.  This PEP implements a similar mechanism for shared object files by
 giving them a common directory and distinct names for each version.</p>
@@ -569,7 +589,7 @@ module:</p>
 </div>
 </section>
 <section id="pep-3333-python-web-server-gateway-interface-v1-0-1">
-<h2>PEP 3333: Python Web Server Gateway Interface v1.0.1<a class="headerlink" href="#pep-3333-python-web-server-gateway-interface-v1-0-1" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>PEP 3333: Python Web Server Gateway Interface v1.0.1<a class="headerlink" href="#pep-3333-python-web-server-gateway-interface-v1-0-1" title="Permalink to this heading">¶</a></h2>
 <p>This informational PEP clarifies how bytes/text issues are to be handled by the
 WSGI protocol.  The challenge is that string handling in Python 3 is most
 conveniently handled with the <a class="reference internal" href="../library/stdtypes.html#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a> type even though the HTTP protocol
@@ -601,7 +621,7 @@ protocols, the users must to be able access the environment using native strings
 even though the underlying platform may have a different convention.  To bridge
 this gap, the <a class="reference internal" href="../library/wsgiref.html#module-wsgiref" title="wsgiref: WSGI Utilities and Reference Implementation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">wsgiref</span></code></a> module has a new function,
 <a class="reference internal" href="../library/wsgiref.html#wsgiref.handlers.read_environ" title="wsgiref.handlers.read_environ"><code class="xref py py-func docutils literal notranslate"><span class="pre">wsgiref.handlers.read_environ()</span></code></a> for transcoding CGI variables from
-<a class="reference internal" href="../library/os.html#os.environ" title="os.environ"><code class="xref py py-attr docutils literal notranslate"><span class="pre">os.environ</span></code></a> into native strings and returning a new dictionary.</p>
+<a class="reference internal" href="../library/os.html#os.environ" title="os.environ"><code class="xref py py-data docutils literal notranslate"><span class="pre">os.environ</span></code></a> into native strings and returning a new dictionary.</p>
 <div class="admonition seealso">
 <p class="admonition-title">Ayrıca bakınız</p>
 <dl class="simple">
@@ -611,7 +631,7 @@ this gap, the <a class="reference internal" href="../library/wsgiref.html#module
 </div>
 </section>
 <section id="other-language-changes">
-<h2>Other Language Changes<a class="headerlink" href="#other-language-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Other Language Changes<a class="headerlink" href="#other-language-changes" title="Permalink to this heading">¶</a></h2>
 <p>Some smaller changes made to the core Python language are:</p>
 <ul>
 <li><p>String formatting for <a class="reference internal" href="../library/functions.html#format" title="format"><code class="xref py py-func docutils literal notranslate"><span class="pre">format()</span></code></a> and <a class="reference internal" href="../library/stdtypes.html#str.format" title="str.format"><code class="xref py py-meth docutils literal notranslate"><span class="pre">str.format()</span></code></a> gained new
@@ -664,7 +684,7 @@ supply a <code class="xref py py-meth docutils literal notranslate"><span class=
 <ul>
 <li><p>The interpreter can now be started with a quiet option, <code class="docutils literal notranslate"><span class="pre">-q</span></code>, to prevent
 the copyright and version information from being displayed in the interactive
-mode.  The option can be introspected using the <a class="reference internal" href="../library/sys.html#sys.flags" title="sys.flags"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.flags</span></code></a> attribute:</p>
+mode.  The option can be introspected using the <a class="reference internal" href="../library/sys.html#sys.flags" title="sys.flags"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.flags</span></code></a> attribute:</p>
 <div class="highlight-shell-session notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>python<span class="w"> </span>-q
 <span class="go">&gt;&gt;&gt; sys.flags</span>
 <span class="go">sys.flags(debug=0, division_warning=0, inspect=0, interactive=0,</span>
@@ -743,9 +763,9 @@ is cleared, so this code which used to work with Python 2.6, raised a
 </div>
 <p>(See <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=4617">bpo-4617</a>.)</p>
 </li>
-<li><p>The internal <code class="xref c c-type docutils literal notranslate"><span class="pre">structsequence</span></code> tool now creates subclasses of tuple.
+<li><p><a class="reference internal" href="../c-api/tuple.html#struct-sequence-objects"><span class="std std-ref">Struct sequence types</span></a> are now subclasses of tuple.
 This means that C structures like those returned by <a class="reference internal" href="../library/os.html#os.stat" title="os.stat"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.stat()</span></code></a>,
-<a class="reference internal" href="../library/time.html#time.gmtime" title="time.gmtime"><code class="xref py py-func docutils literal notranslate"><span class="pre">time.gmtime()</span></code></a>, and <a class="reference internal" href="../library/sys.html#sys.version_info" title="sys.version_info"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.version_info</span></code></a> now work like a
+<a class="reference internal" href="../library/time.html#time.gmtime" title="time.gmtime"><code class="xref py py-func docutils literal notranslate"><span class="pre">time.gmtime()</span></code></a>, and <a class="reference internal" href="../library/sys.html#sys.version_info" title="sys.version_info"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.version_info</span></code></a> now work like a
 <a class="reference internal" href="../glossary.html#term-named-tuple"><span class="xref std std-term">named tuple</span></a> and now work with functions and methods that
 expect a tuple as an argument.  This is a big step forward in making the C
 structures as flexible as their pure Python counterparts:</p>
@@ -772,7 +792,7 @@ are detected.  It is silenced by default in normal release builds but
 can be enabled through the means provided by the <a class="reference internal" href="../library/warnings.html#module-warnings" title="warnings: Issue warning messages and control their disposition."><code class="xref py py-mod docutils literal notranslate"><span class="pre">warnings</span></code></a>
 module, or on the command line.</p>
 <p>A <a class="reference internal" href="../library/exceptions.html#ResourceWarning" title="ResourceWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ResourceWarning</span></code></a> is issued at interpreter shutdown if the
-<a class="reference internal" href="../library/gc.html#gc.garbage" title="gc.garbage"><code class="xref py py-data docutils literal notranslate"><span class="pre">gc.garbage</span></code></a> list isn’t empty, and if <a class="reference internal" href="../library/gc.html#gc.DEBUG_UNCOLLECTABLE" title="gc.DEBUG_UNCOLLECTABLE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">gc.DEBUG_UNCOLLECTABLE</span></code></a> is
+<a class="reference internal" href="../library/gc.html#gc.garbage" title="gc.garbage"><code class="xref py py-data docutils literal notranslate"><span class="pre">gc.garbage</span></code></a> list isn’t empty, and if <a class="reference internal" href="../library/gc.html#gc.DEBUG_UNCOLLECTABLE" title="gc.DEBUG_UNCOLLECTABLE"><code class="xref py py-const docutils literal notranslate"><span class="pre">gc.DEBUG_UNCOLLECTABLE</span></code></a> is
 set, all uncollectable objects are printed.  This is meant to make the
 programmer aware that their code contains object finalization issues.</p>
 <p>A <a class="reference internal" href="../library/exceptions.html#ResourceWarning" title="ResourceWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ResourceWarning</span></code></a> is also issued when a <a class="reference internal" href="../glossary.html#term-file-object"><span class="xref std std-term">file object</span></a> is destroyed
@@ -794,7 +814,7 @@ of an effort to make more objects fully implement the
 <code class="xref py py-class docutils literal notranslate"><span class="pre">collections.Sequence</span></code> <a class="reference internal" href="../glossary.html#term-abstract-base-class"><span class="xref std std-term">abstract base class</span></a>.  As a result, the
 language will have a more uniform API.  In addition, <a class="reference internal" href="../library/stdtypes.html#range" title="range"><code class="xref py py-class docutils literal notranslate"><span class="pre">range</span></code></a> objects
 now support slicing and negative indices, even with values larger than
-<a class="reference internal" href="../library/sys.html#sys.maxsize" title="sys.maxsize"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.maxsize</span></code></a>.  This makes <em>range</em> more interoperable with lists:</p>
+<a class="reference internal" href="../library/sys.html#sys.maxsize" title="sys.maxsize"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.maxsize</span></code></a>.  This makes <em>range</em> more interoperable with lists:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">count</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
 <span class="go">1</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">range</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mi">100</span><span class="p">,</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">index</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
@@ -828,7 +848,7 @@ with home directories for users with non-ASCII characters in their usernames.</p
 </div></blockquote>
 </section>
 <section id="new-improved-and-deprecated-modules">
-<h2>New, Improved, and Deprecated Modules<a class="headerlink" href="#new-improved-and-deprecated-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>New, Improved, and Deprecated Modules<a class="headerlink" href="#new-improved-and-deprecated-modules" title="Permalink to this heading">¶</a></h2>
 <p>Python’s standard library has undergone significant maintenance efforts and
 quality improvements.</p>
 <p>The biggest news for Python 3.2 is that the <a class="reference internal" href="../library/email.html#module-email" title="email: Package supporting the parsing, manipulating, and generating email messages."><code class="xref py py-mod docutils literal notranslate"><span class="pre">email</span></code></a> package, <a class="reference internal" href="../library/mailbox.html#module-mailbox" title="mailbox: Manipulate mailboxes in various formats"><code class="xref py py-mod docutils literal notranslate"><span class="pre">mailbox</span></code></a>
@@ -844,7 +864,7 @@ Windows MBCS encoding, locale-aware encodings, or UTF-8.</p>
 <p>In addition, more classes now implement a <a class="reference internal" href="../glossary.html#term-context-manager"><span class="xref std std-term">context manager</span></a> to support
 convenient and reliable resource clean-up using a <a class="reference internal" href="../reference/compound_stmts.html#with"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code></a> statement.</p>
 <section id="email">
-<h3>email<a class="headerlink" href="#email" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>email<a class="headerlink" href="#email" title="Permalink to this heading">¶</a></h3>
 <p>The usability of the <a class="reference internal" href="../library/email.html#module-email" title="email: Package supporting the parsing, manipulating, and generating email messages."><code class="xref py py-mod docutils literal notranslate"><span class="pre">email</span></code></a> package in Python 3 has been mostly fixed by
 the extensive efforts of R. David Murray.  The problem was that emails are
 typically read and stored in the form of <a class="reference internal" href="../library/stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> rather than <a class="reference internal" href="../library/stdtypes.html#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>
@@ -879,7 +899,7 @@ and a new method, <a class="reference internal" href="../library/smtplib.html#sm
 <p>(Proposed and implemented by R. David Murray, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=4661">bpo-4661</a> and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10321">bpo-10321</a>.)</p>
 </section>
 <section id="elementtree">
-<h3>elementtree<a class="headerlink" href="#elementtree" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>elementtree<a class="headerlink" href="#elementtree" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/xml.etree.elementtree.html#module-xml.etree.ElementTree" title="xml.etree.ElementTree: Implementation of the ElementTree API."><code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.etree.ElementTree</span></code></a> package and its <code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.etree.cElementTree</span></code>
 counterpart have been updated to version 1.3.</p>
 <p>Several new and useful functions and methods have been added:</p>
@@ -910,7 +930,7 @@ on Fredrik Lundh’s website.</p>
 <p>(Contributed by Florent Xicluna and Fredrik Lundh, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=6472">bpo-6472</a>.)</p>
 </section>
 <section id="functools">
-<h3>functools<a class="headerlink" href="#functools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>functools<a class="headerlink" href="#functools" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <a class="reference internal" href="../library/functools.html#module-functools" title="functools: Higher-order functions and operations on callable objects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">functools</span></code></a> module includes a new decorator for caching function
 calls.  <a class="reference internal" href="../library/functools.html#functools.lru_cache" title="functools.lru_cache"><code class="xref py py-func docutils literal notranslate"><span class="pre">functools.lru_cache()</span></code></a> can save repeated queries to an external
@@ -941,7 +961,7 @@ cleared with:</p>
 </pre></div>
 </div>
 <p>(Contributed by Raymond Hettinger and incorporating design ideas from Jim
-Baker, Miki Tebeka, and Nick Coghlan; see <a class="reference external" href="https://code.activestate.com/recipes/498245">recipe 498245</a>, <a class="reference external" href="https://code.activestate.com/recipes/577479">recipe 577479</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10586">bpo-10586</a>, and
+Baker, Miki Tebeka, and Nick Coghlan; see <a class="reference external" href="https://code.activestate.com/recipes/498245/">recipe 498245</a>, <a class="reference external" href="https://code.activestate.com/recipes/577479/">recipe 577479</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10586">bpo-10586</a>, and
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10593">bpo-10593</a>.)</p>
 </li>
 <li><p>The <a class="reference internal" href="../library/functools.html#functools.wraps" title="functools.wraps"><code class="xref py py-func docutils literal notranslate"><span class="pre">functools.wraps()</span></code></a> decorator now adds a <code class="xref py py-attr docutils literal notranslate"><span class="pre">__wrapped__</span></code> attribute
@@ -990,7 +1010,7 @@ modern <a class="reference internal" href="../glossary.html#term-key-function"><
 </ul>
 </section>
 <section id="itertools">
-<h3>itertools<a class="headerlink" href="#itertools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>itertools<a class="headerlink" href="#itertools" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <a class="reference internal" href="../library/itertools.html#module-itertools" title="itertools: Functions creating iterators for efficient looping."><code class="xref py py-mod docutils literal notranslate"><span class="pre">itertools</span></code></a> module has a new <a class="reference internal" href="../library/itertools.html#itertools.accumulate" title="itertools.accumulate"><code class="xref py py-func docutils literal notranslate"><span class="pre">accumulate()</span></code></a> function
 modeled on APL’s <em>scan</em> operator and Numpy’s <em>accumulate</em> function:</p>
@@ -1012,7 +1032,7 @@ from Mark Dickinson.)</p>
 </ul>
 </section>
 <section id="collections">
-<h3>collections<a class="headerlink" href="#collections" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>collections<a class="headerlink" href="#collections" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <a class="reference internal" href="../library/collections.html#collections.Counter" title="collections.Counter"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.Counter</span></code></a> class now has two forms of in-place
 subtraction, the existing <em>-=</em> operator for <a class="reference external" href="https://en.wikipedia.org/wiki/Saturation_arithmetic">saturating subtraction</a> and the new
@@ -1071,7 +1091,7 @@ make them more substitutable for <a class="reference internal" href="../library/
 </ul>
 </section>
 <section id="threading">
-<h3>threading<a class="headerlink" href="#threading" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>threading<a class="headerlink" href="#threading" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/threading.html#module-threading" title="threading: Thread-based parallelism."><code class="xref py py-mod docutils literal notranslate"><span class="pre">threading</span></code></a> module has a new <a class="reference internal" href="../library/threading.html#threading.Barrier" title="threading.Barrier"><code class="xref py py-class docutils literal notranslate"><span class="pre">Barrier</span></code></a>
 synchronization class for making multiple threads wait until all of them have
 reached a common barrier point.  Barriers are useful for making sure that a task
@@ -1129,7 +1149,7 @@ a simple but thorough explanation of barriers in <a class="reference external" h
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8777">bpo-8777</a>.)</p>
 </section>
 <section id="datetime-and-time">
-<h3>datetime and time<a class="headerlink" href="#datetime-and-time" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>datetime and time<a class="headerlink" href="#datetime-and-time" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <a class="reference internal" href="../library/datetime.html#module-datetime" title="datetime: Basic date and time types."><code class="xref py py-mod docutils literal notranslate"><span class="pre">datetime</span></code></a> module has a new type <a class="reference internal" href="../library/datetime.html#datetime.timezone" title="datetime.timezone"><code class="xref py py-class docutils literal notranslate"><span class="pre">timezone</span></code></a> that
 implements the <a class="reference internal" href="../library/datetime.html#datetime.tzinfo" title="datetime.tzinfo"><code class="xref py py-class docutils literal notranslate"><span class="pre">tzinfo</span></code></a> interface by returning a fixed UTC
@@ -1151,12 +1171,12 @@ And <a class="reference internal" href="../library/datetime.html#datetime.timede
 <li><p>The <a class="reference internal" href="../library/datetime.html#datetime.date.strftime" title="datetime.date.strftime"><code class="xref py py-meth docutils literal notranslate"><span class="pre">datetime.date.strftime()</span></code></a> method is no longer restricted to years
 after 1900.  The new supported year range is from 1000 to 9999 inclusive.</p></li>
 <li><p>Whenever a two-digit year is used in a time tuple, the interpretation has been
-governed by <code class="xref py py-attr docutils literal notranslate"><span class="pre">time.accept2dyear</span></code>.  The default is <code class="docutils literal notranslate"><span class="pre">True</span></code> which means that
+governed by <code class="xref py py-data docutils literal notranslate"><span class="pre">time.accept2dyear</span></code>.  The default is <code class="docutils literal notranslate"><span class="pre">True</span></code> which means that
 for a two-digit year, the century is guessed according to the POSIX rules
 governing the <code class="docutils literal notranslate"><span class="pre">%y</span></code> strptime format.</p>
 <p>Starting with Py3.2, use of the century guessing heuristic will emit a
 <a class="reference internal" href="../library/exceptions.html#DeprecationWarning" title="DeprecationWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">DeprecationWarning</span></code></a>.  Instead, it is recommended that
-<code class="xref py py-attr docutils literal notranslate"><span class="pre">time.accept2dyear</span></code> be set to <code class="docutils literal notranslate"><span class="pre">False</span></code> so that large date ranges
+<code class="xref py py-data docutils literal notranslate"><span class="pre">time.accept2dyear</span></code> be set to <code class="docutils literal notranslate"><span class="pre">False</span></code> so that large date ranges
 can be used without guesswork:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">time</span><span class="o">,</span> <span class="nn">warnings</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">warnings</span><span class="o">.</span><span class="n">resetwarnings</span><span class="p">()</span>      <span class="c1"># remove the default warning filters</span>
@@ -1174,7 +1194,7 @@ can be used without guesswork:</p>
 </pre></div>
 </div>
 <p>Several functions now have significantly expanded date ranges.  When
-<code class="xref py py-attr docutils literal notranslate"><span class="pre">time.accept2dyear</span></code> is false, the <a class="reference internal" href="../library/time.html#time.asctime" title="time.asctime"><code class="xref py py-func docutils literal notranslate"><span class="pre">time.asctime()</span></code></a> function will
+<code class="xref py py-data docutils literal notranslate"><span class="pre">time.accept2dyear</span></code> is false, the <a class="reference internal" href="../library/time.html#time.asctime" title="time.asctime"><code class="xref py py-func docutils literal notranslate"><span class="pre">time.asctime()</span></code></a> function will
 accept any year that fits in a C int, while the <a class="reference internal" href="../library/time.html#time.mktime" title="time.mktime"><code class="xref py py-func docutils literal notranslate"><span class="pre">time.mktime()</span></code></a> and
 <a class="reference internal" href="../library/time.html#time.strftime" title="time.strftime"><code class="xref py py-func docutils literal notranslate"><span class="pre">time.strftime()</span></code></a> functions will accept the full range supported by the
 corresponding operating system functions.</p>
@@ -1185,7 +1205,7 @@ corresponding operating system functions.</p>
 and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10827">bpo-10827</a>.)</p>
 </section>
 <section id="math">
-<h3>math<a class="headerlink" href="#math" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>math<a class="headerlink" href="#math" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/math.html#module-math" title="math: Mathematical functions (sin() etc.)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">math</span></code></a> module has been updated with six new functions inspired by the
 C99 standard.</p>
 <p>The <a class="reference internal" href="../library/math.html#math.isfinite" title="math.isfinite"><code class="xref py py-func docutils literal notranslate"><span class="pre">isfinite()</span></code></a> function provides a reliable and fast way to detect
@@ -1207,7 +1227,7 @@ of nearly equal quantities:</p>
 <p>The <a class="reference internal" href="../library/math.html#math.erf" title="math.erf"><code class="xref py py-func docutils literal notranslate"><span class="pre">erf()</span></code></a> function computes a probability integral or <a class="reference external" href="https://en.wikipedia.org/wiki/Error_function">Gaussian
 error function</a>.  The
 complementary error function, <a class="reference internal" href="../library/math.html#math.erfc" title="math.erfc"><code class="xref py py-func docutils literal notranslate"><span class="pre">erfc()</span></code></a>, is <code class="docutils literal notranslate"><span class="pre">1</span> <span class="pre">-</span> <span class="pre">erf(x)</span></code>:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">math</span> <span class="kn">import</span> <span class="n">erf</span><span class="p">,</span> <span class="n">erfc</span><span class="p">,</span> <span class="n">sqrt</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">math</span> <span class="kn">import</span> <span class="n">erf</span><span class="p">,</span> <span class="n">erfc</span><span class="p">,</span> <span class="n">sqrt</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">erf</span><span class="p">(</span><span class="mf">1.0</span><span class="o">/</span><span class="n">sqrt</span><span class="p">(</span><span class="mf">2.0</span><span class="p">))</span>   <span class="c1"># portion of normal distribution within 1 standard deviation</span>
 <span class="go">0.682689492137086</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">erfc</span><span class="p">(</span><span class="mf">1.0</span><span class="o">/</span><span class="n">sqrt</span><span class="p">(</span><span class="mf">2.0</span><span class="p">))</span>  <span class="c1"># portion of normal distribution outside 1 standard deviation</span>
@@ -1231,7 +1251,7 @@ logarithm of the gamma function:</p>
 <p>(Contributed by Mark Dickinson.)</p>
 </section>
 <section id="abc">
-<h3>abc<a class="headerlink" href="#abc" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>abc<a class="headerlink" href="#abc" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/abc.html#module-abc" title="abc: Abstract base classes according to :pep:`3119`."><code class="xref py py-mod docutils literal notranslate"><span class="pre">abc</span></code></a> module now supports <a class="reference internal" href="../library/abc.html#abc.abstractclassmethod" title="abc.abstractclassmethod"><code class="xref py py-func docutils literal notranslate"><span class="pre">abstractclassmethod()</span></code></a> and
 <a class="reference internal" href="../library/abc.html#abc.abstractstaticmethod" title="abc.abstractstaticmethod"><code class="xref py py-func docutils literal notranslate"><span class="pre">abstractstaticmethod()</span></code></a>.</p>
 <p>These tools make it possible to define an <a class="reference internal" href="../glossary.html#term-abstract-base-class"><span class="xref std std-term">abstract base class</span></a> that
@@ -1249,7 +1269,7 @@ implemented:</p>
 <p>(Patch submitted by Daniel Urban; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5867">bpo-5867</a>.)</p>
 </section>
 <section id="io">
-<h3>io<a class="headerlink" href="#io" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>io<a class="headerlink" href="#io" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/io.html#io.BytesIO" title="io.BytesIO"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.BytesIO</span></code></a> has a new method, <a class="reference internal" href="../library/io.html#io.BytesIO.getbuffer" title="io.BytesIO.getbuffer"><code class="xref py py-meth docutils literal notranslate"><span class="pre">getbuffer()</span></code></a>, which
 provides functionality similar to <a class="reference internal" href="../library/stdtypes.html#memoryview" title="memoryview"><code class="xref py py-func docutils literal notranslate"><span class="pre">memoryview()</span></code></a>.  It creates an editable
 view of the data without making a copy.  The buffer’s random access and support
@@ -1279,7 +1299,7 @@ for slice notation are well-suited to in-place editing:</p>
 <p>(Contributed by Antoine Pitrou in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5506">bpo-5506</a>.)</p>
 </section>
 <section id="reprlib">
-<h3>reprlib<a class="headerlink" href="#reprlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>reprlib<a class="headerlink" href="#reprlib" title="Permalink to this heading">¶</a></h3>
 <p>When writing a <code class="xref py py-meth docutils literal notranslate"><span class="pre">__repr__()</span></code> method for a custom container, it is easy to
 forget to handle the case where a member refers back to the container itself.
 Python’s builtin objects such as <a class="reference internal" href="../library/stdtypes.html#list" title="list"><code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></a> and <a class="reference internal" href="../library/stdtypes.html#set" title="set"><code class="xref py py-class docutils literal notranslate"><span class="pre">set</span></code></a> handle
@@ -1303,7 +1323,7 @@ decorator, <a class="reference internal" href="../library/reprlib.html#reprlib.r
 <p>(Contributed by Raymond Hettinger in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9826">bpo-9826</a> and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9840">bpo-9840</a>.)</p>
 </section>
 <section id="logging">
-<h3>logging<a class="headerlink" href="#logging" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>logging<a class="headerlink" href="#logging" title="Permalink to this heading">¶</a></h3>
 <p>In addition to dictionary-based configuration described above, the
 <a class="reference internal" href="../library/logging.html#module-logging" title="logging: Flexible event logging system for applications."><code class="xref py py-mod docutils literal notranslate"><span class="pre">logging</span></code></a> package has many other improvements.</p>
 <p>The logging documentation has been augmented by a <a class="reference internal" href="../howto/logging.html#logging-basic-tutorial"><span class="std std-ref">basic tutorial</span></a>, an <a class="reference internal" href="../howto/logging.html#logging-advanced-tutorial"><span class="std std-ref">advanced tutorial</span></a>, and a <a class="reference internal" href="../howto/logging-cookbook.html#logging-cookbook"><span class="std std-ref">cookbook</span></a> of
@@ -1321,11 +1341,11 @@ can be set to “$” for the shell-style formatting provided by
 </div>
 <p>If no configuration is set-up before a logging event occurs, there is now a
 default configuration using a <a class="reference internal" href="../library/logging.handlers.html#logging.StreamHandler" title="logging.StreamHandler"><code class="xref py py-class docutils literal notranslate"><span class="pre">StreamHandler</span></code></a> directed to
-<a class="reference internal" href="../library/sys.html#sys.stderr" title="sys.stderr"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.stderr</span></code></a> for events of <code class="docutils literal notranslate"><span class="pre">WARNING</span></code> level or higher.  Formerly, an
+<a class="reference internal" href="../library/sys.html#sys.stderr" title="sys.stderr"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.stderr</span></code></a> for events of <code class="docutils literal notranslate"><span class="pre">WARNING</span></code> level or higher.  Formerly, an
 event occurring before a configuration was set-up would either raise an
 exception or silently drop the event depending on the value of
-<code class="xref py py-attr docutils literal notranslate"><span class="pre">logging.raiseExceptions</span></code>.  The new default handler is stored in
-<a class="reference internal" href="../library/logging.html#logging.lastResort" title="logging.lastResort"><code class="xref py py-attr docutils literal notranslate"><span class="pre">logging.lastResort</span></code></a>.</p>
+<code class="xref py py-data docutils literal notranslate"><span class="pre">logging.raiseExceptions</span></code>.  The new default handler is stored in
+<a class="reference internal" href="../library/logging.html#logging.lastResort" title="logging.lastResort"><code class="xref py py-data docutils literal notranslate"><span class="pre">logging.lastResort</span></code></a>.</p>
 <p>The use of filters has been simplified.  Instead of creating a
 <a class="reference internal" href="../library/logging.html#logging.Filter" title="logging.Filter"><code class="xref py py-class docutils literal notranslate"><span class="pre">Filter</span></code></a> object, the predicate can be any Python callable that
 returns <code class="docutils literal notranslate"><span class="pre">True</span></code> or <code class="docutils literal notranslate"><span class="pre">False</span></code>.</p>
@@ -1334,7 +1354,7 @@ configuration.  See the module documentation for a full listing of changes in
 Python 3.2.</p>
 </section>
 <section id="csv">
-<h3>csv<a class="headerlink" href="#csv" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>csv<a class="headerlink" href="#csv" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/csv.html#module-csv" title="csv: Write and read tabular data to and from delimited files."><code class="xref py py-mod docutils literal notranslate"><span class="pre">csv</span></code></a> module now supports a new dialect, <a class="reference internal" href="../library/csv.html#csv.unix_dialect" title="csv.unix_dialect"><code class="xref py py-class docutils literal notranslate"><span class="pre">unix_dialect</span></code></a>,
 which applies quoting for all fields and a traditional Unix style with <code class="docutils literal notranslate"><span class="pre">'\n'</span></code> as
 the line terminator.  The registered dialect name is <code class="docutils literal notranslate"><span class="pre">unix</span></code>.</p>
@@ -1356,7 +1376,7 @@ the field names:</p>
 suggested by Ed Abraham in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=1537721">bpo-1537721</a>.)</p>
 </section>
 <section id="contextlib">
-<h3>contextlib<a class="headerlink" href="#contextlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>contextlib<a class="headerlink" href="#contextlib" title="Permalink to this heading">¶</a></h3>
 <p>There is a new and slightly mind-blowing tool
 <a class="reference internal" href="../library/contextlib.html#contextlib.ContextDecorator" title="contextlib.ContextDecorator"><code class="xref py py-class docutils literal notranslate"><span class="pre">ContextDecorator</span></code></a> that is helpful for creating a
 <a class="reference internal" href="../glossary.html#term-context-manager"><span class="xref std std-term">context manager</span></a> that does double duty as a function decorator.</p>
@@ -1407,7 +1427,7 @@ statements.</p>
 <p>(Contributed by Michael Foord in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9110">bpo-9110</a>.)</p>
 </section>
 <section id="decimal-and-fractions">
-<h3>decimal and fractions<a class="headerlink" href="#decimal-and-fractions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>decimal and fractions<a class="headerlink" href="#decimal-and-fractions" title="Permalink to this heading">¶</a></h3>
 <p>Mark Dickinson crafted an elegant and efficient scheme for assuring that
 different numeric datatypes will have the same hash value whenever their actual
 values are equal (<a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8188">bpo-8188</a>):</p>
@@ -1416,7 +1436,7 @@ values are equal (<a class="reference external" href="https://bugs.python.org/is
 </pre></div>
 </div>
 <p>Some of the hashing details are exposed through a new attribute,
-<a class="reference internal" href="../library/sys.html#sys.hash_info" title="sys.hash_info"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.hash_info</span></code></a>, which describes the bit width of the hash value, the
+<a class="reference internal" href="../library/sys.html#sys.hash_info" title="sys.hash_info"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.hash_info</span></code></a>, which describes the bit width of the hash value, the
 prime modulus, the hash values for <em>infinity</em> and <em>nan</em>, and the multiplier
 used for the imaginary part of a number:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">sys</span><span class="o">.</span><span class="n">hash_info</span> 
@@ -1456,7 +1476,7 @@ contexts that correspond to the decimal interchange formats specified in IEEE
 <p>(Contributed by Mark Dickinson and Raymond Hettinger.)</p>
 </section>
 <section id="ftp">
-<h3>ftp<a class="headerlink" href="#ftp" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ftp<a class="headerlink" href="#ftp" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/ftplib.html#ftplib.FTP" title="ftplib.FTP"><code class="xref py py-class docutils literal notranslate"><span class="pre">ftplib.FTP</span></code></a> class now supports the context management protocol to
 unconditionally consume <a class="reference internal" href="../library/socket.html#socket.error" title="socket.error"><code class="xref py py-exc docutils literal notranslate"><span class="pre">socket.error</span></code></a> exceptions and to close the FTP
 connection when done:</p>
@@ -1487,16 +1507,16 @@ certificates and private keys into a single (potentially long-lived) structure.<
 <p>(Contributed by Giampaolo Rodolà; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8806">bpo-8806</a>.)</p>
 </section>
 <section id="popen">
-<h3>popen<a class="headerlink" href="#popen" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>popen<a class="headerlink" href="#popen" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/os.html#os.popen" title="os.popen"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen()</span></code></a> and <a class="reference internal" href="../library/subprocess.html#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-func docutils literal notranslate"><span class="pre">subprocess.Popen()</span></code></a> functions now support
 <a class="reference internal" href="../reference/compound_stmts.html#with"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code></a> statements for auto-closing of the file descriptors.</p>
 <p>(Contributed by Antoine Pitrou and Brian Curtin in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=7461">bpo-7461</a> and
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10554">bpo-10554</a>.)</p>
 </section>
 <section id="select">
-<h3>select<a class="headerlink" href="#select" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>select<a class="headerlink" href="#select" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/select.html#module-select" title="select: Wait for I/O completion on multiple streams."><code class="xref py py-mod docutils literal notranslate"><span class="pre">select</span></code></a> module now exposes a new, constant attribute,
-<a class="reference internal" href="../library/select.html#select.PIPE_BUF" title="select.PIPE_BUF"><code class="xref py py-attr docutils literal notranslate"><span class="pre">PIPE_BUF</span></code></a>, which gives the minimum number of bytes which are
+<a class="reference internal" href="../library/select.html#select.PIPE_BUF" title="select.PIPE_BUF"><code class="xref py py-const docutils literal notranslate"><span class="pre">PIPE_BUF</span></code></a>, which gives the minimum number of bytes which are
 guaranteed not to block when <a class="reference internal" href="../library/select.html#select.select" title="select.select"><code class="xref py py-func docutils literal notranslate"><span class="pre">select.select()</span></code></a> says a pipe is ready
 for writing.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">select</span>
@@ -1507,7 +1527,7 @@ for writing.</p>
 <p>(Available on Unix systems. Patch by Sébastien Sablé in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9862">bpo-9862</a>)</p>
 </section>
 <section id="gzip-and-zipfile">
-<h3>gzip and zipfile<a class="headerlink" href="#gzip-and-zipfile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>gzip and zipfile<a class="headerlink" href="#gzip-and-zipfile" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/gzip.html#gzip.GzipFile" title="gzip.GzipFile"><code class="xref py py-class docutils literal notranslate"><span class="pre">gzip.GzipFile</span></code></a> now implements the <a class="reference internal" href="../library/io.html#io.BufferedIOBase" title="io.BufferedIOBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.BufferedIOBase</span></code></a>
 <a class="reference internal" href="../glossary.html#term-abstract-base-class"><span class="xref std std-term">abstract base class</span></a> (except for <code class="docutils literal notranslate"><span class="pre">truncate()</span></code>).  It also has a
 <a class="reference internal" href="../library/gzip.html#gzip.GzipFile.peek" title="gzip.GzipFile.peek"><code class="xref py py-meth docutils literal notranslate"><span class="pre">peek()</span></code></a> method and supports unseekable as well as
@@ -1540,7 +1560,7 @@ wrong results.</p>
 <p>(Patch submitted by Nir Aides in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=7610">bpo-7610</a>.)</p>
 </section>
 <section id="tarfile">
-<h3>tarfile<a class="headerlink" href="#tarfile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>tarfile<a class="headerlink" href="#tarfile" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/tarfile.html#tarfile.TarFile" title="tarfile.TarFile"><code class="xref py py-class docutils literal notranslate"><span class="pre">TarFile</span></code></a> class can now be used as a context manager.  In
 addition, its <a class="reference internal" href="../library/tarfile.html#tarfile.TarFile.add" title="tarfile.TarFile.add"><code class="xref py py-meth docutils literal notranslate"><span class="pre">add()</span></code></a> method has a new option, <em>filter</em>,
 that controls which files are added to the archive and allows the file metadata
@@ -1572,7 +1592,7 @@ function can return <code class="docutils literal notranslate"><span class="pre"
 <p>(Proposed by Tarek Ziadé and implemented by Lars Gustäbel in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=6856">bpo-6856</a>.)</p>
 </section>
 <section id="hashlib">
-<h3>hashlib<a class="headerlink" href="#hashlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>hashlib<a class="headerlink" href="#hashlib" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/hashlib.html#module-hashlib" title="hashlib: Secure hash and message digest algorithms."><code class="xref py py-mod docutils literal notranslate"><span class="pre">hashlib</span></code></a> module has two new constant attributes listing the hashing
 algorithms guaranteed to be present in all implementations and those available
 on the current implementation:</p>
@@ -1591,7 +1611,7 @@ on the current implementation:</p>
 <p>(Suggested by Carl Chenet in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=7418">bpo-7418</a>.)</p>
 </section>
 <section id="ast">
-<h3>ast<a class="headerlink" href="#ast" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ast<a class="headerlink" href="#ast" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/ast.html#module-ast" title="ast: Abstract Syntax Tree classes and manipulation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ast</span></code></a> module has a wonderful a general-purpose tool for safely
 evaluating expression strings using the Python literal
 syntax.  The <a class="reference internal" href="../library/ast.html#ast.literal_eval" title="ast.literal_eval"><code class="xref py py-func docutils literal notranslate"><span class="pre">ast.literal_eval()</span></code></a> function serves as a secure alternative to
@@ -1614,7 +1634,7 @@ strings, bytes, numbers, tuples, lists, dicts, sets, booleans, and <code class="
 <p>(Implemented by Benjamin Peterson and Georg Brandl.)</p>
 </section>
 <section id="os">
-<h3>os<a class="headerlink" href="#os" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>os<a class="headerlink" href="#os" title="Permalink to this heading">¶</a></h3>
 <p>Different operating systems use various encodings for filenames and environment
 variables.  The <a class="reference internal" href="../library/os.html#module-os" title="os: Miscellaneous operating system interfaces."><code class="xref py py-mod docutils literal notranslate"><span class="pre">os</span></code></a> module provides two new functions,
 <a class="reference internal" href="../library/os.html#os.fsencode" title="os.fsencode"><code class="xref py py-func docutils literal notranslate"><span class="pre">fsencode()</span></code></a> and <a class="reference internal" href="../library/os.html#os.fsdecode" title="os.fsdecode"><code class="xref py py-func docutils literal notranslate"><span class="pre">fsdecode()</span></code></a>, for encoding and decoding
@@ -1626,7 +1646,7 @@ filenames:</p>
 </pre></div>
 </div>
 <p>Some operating systems allow direct access to encoded bytes in the
-environment.  If so, the <a class="reference internal" href="../library/os.html#os.supports_bytes_environ" title="os.supports_bytes_environ"><code class="xref py py-attr docutils literal notranslate"><span class="pre">os.supports_bytes_environ</span></code></a> constant will be
+environment.  If so, the <a class="reference internal" href="../library/os.html#os.supports_bytes_environ" title="os.supports_bytes_environ"><code class="xref py py-const docutils literal notranslate"><span class="pre">os.supports_bytes_environ</span></code></a> constant will be
 true.</p>
 <p>For direct access to encoded environment variables (if available),
 use the new <a class="reference internal" href="../library/os.html#os.getenvb" title="os.getenvb"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.getenvb()</span></code></a> function or use <a class="reference internal" href="../library/os.html#os.environb" title="os.environb"><code class="xref py py-data docutils literal notranslate"><span class="pre">os.environb</span></code></a>
@@ -1634,7 +1654,7 @@ which is a bytes version of <a class="reference internal" href="../library/os.ht
 <p>(Contributed by Victor Stinner.)</p>
 </section>
 <section id="shutil">
-<h3>shutil<a class="headerlink" href="#shutil" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>shutil<a class="headerlink" href="#shutil" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/shutil.html#shutil.copytree" title="shutil.copytree"><code class="xref py py-func docutils literal notranslate"><span class="pre">shutil.copytree()</span></code></a> function has two new options:</p>
 <ul class="simple">
 <li><p><em>ignore_dangling_symlinks</em>: when <code class="docutils literal notranslate"><span class="pre">symlinks=False</span></code> so that the function
@@ -1679,7 +1699,7 @@ step is non-destructive (the original files are left unchanged).</p>
 <p>(Contributed by Tarek Ziadé.)</p>
 </section>
 <section id="sqlite3">
-<h3>sqlite3<a class="headerlink" href="#sqlite3" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>sqlite3<a class="headerlink" href="#sqlite3" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/sqlite3.html#module-sqlite3" title="sqlite3: A DB-API 2.0 implementation using SQLite 3.x."><code class="xref py py-mod docutils literal notranslate"><span class="pre">sqlite3</span></code></a> module was updated to pysqlite version 2.6.0.  It has two new capabilities.</p>
 <ul class="simple">
 <li><p>The <code class="xref py py-attr docutils literal notranslate"><span class="pre">sqlite3.Connection.in_transit</span></code> attribute is true if there is an
@@ -1692,7 +1712,7 @@ extension distributed with SQLite.</p></li>
 <p>(Contributed by R. David Murray and Shashwat Anand; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8845">bpo-8845</a>.)</p>
 </section>
 <section id="html">
-<h3>html<a class="headerlink" href="#html" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>html<a class="headerlink" href="#html" title="Permalink to this heading">¶</a></h3>
 <p>A new <a class="reference internal" href="../library/html.html#module-html" title="html: Helpers for manipulating HTML."><code class="xref py py-mod docutils literal notranslate"><span class="pre">html</span></code></a> module was introduced with only a single function,
 <a class="reference internal" href="../library/html.html#html.escape" title="html.escape"><code class="xref py py-func docutils literal notranslate"><span class="pre">escape()</span></code></a>, which is used for escaping reserved characters from HTML
 markup:</p>
@@ -1703,7 +1723,7 @@ markup:</p>
 </div>
 </section>
 <section id="socket">
-<h3>socket<a class="headerlink" href="#socket" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>socket<a class="headerlink" href="#socket" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/socket.html#module-socket" title="socket: Low-level networking interface."><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code></a> module has two new improvements.</p>
 <ul class="simple">
 <li><p>Socket objects now have a <a class="reference internal" href="../library/socket.html#socket.socket.detach" title="socket.socket.detach"><code class="xref py py-meth docutils literal notranslate"><span class="pre">detach()</span></code></a> method which puts
@@ -1717,7 +1737,7 @@ socket when done.
 </ul>
 </section>
 <section id="ssl">
-<h3>ssl<a class="headerlink" href="#ssl" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ssl<a class="headerlink" href="#ssl" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/ssl.html#module-ssl" title="ssl: TLS/SSL wrapper for socket objects"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ssl</span></code></a> module added a number of features to satisfy common requirements
 for secure (encrypted, authenticated) internet connections:</p>
 <ul class="simple">
@@ -1743,15 +1763,15 @@ protocol.</p></li>
 some SSL certificates cannot be verified, they are reported as an “unknown
 algorithm” error.</p></li>
 <li><p>The version of OpenSSL being used is now accessible using the module
-attributes <a class="reference internal" href="../library/ssl.html#ssl.OPENSSL_VERSION" title="ssl.OPENSSL_VERSION"><code class="xref py py-data docutils literal notranslate"><span class="pre">ssl.OPENSSL_VERSION</span></code></a> (a string),
-<a class="reference internal" href="../library/ssl.html#ssl.OPENSSL_VERSION_INFO" title="ssl.OPENSSL_VERSION_INFO"><code class="xref py py-data docutils literal notranslate"><span class="pre">ssl.OPENSSL_VERSION_INFO</span></code></a> (a 5-tuple), and
-<a class="reference internal" href="../library/ssl.html#ssl.OPENSSL_VERSION_NUMBER" title="ssl.OPENSSL_VERSION_NUMBER"><code class="xref py py-data docutils literal notranslate"><span class="pre">ssl.OPENSSL_VERSION_NUMBER</span></code></a> (an integer).</p></li>
+attributes <a class="reference internal" href="../library/ssl.html#ssl.OPENSSL_VERSION" title="ssl.OPENSSL_VERSION"><code class="xref py py-const docutils literal notranslate"><span class="pre">ssl.OPENSSL_VERSION</span></code></a> (a string),
+<a class="reference internal" href="../library/ssl.html#ssl.OPENSSL_VERSION_INFO" title="ssl.OPENSSL_VERSION_INFO"><code class="xref py py-const docutils literal notranslate"><span class="pre">ssl.OPENSSL_VERSION_INFO</span></code></a> (a 5-tuple), and
+<a class="reference internal" href="../library/ssl.html#ssl.OPENSSL_VERSION_NUMBER" title="ssl.OPENSSL_VERSION_NUMBER"><code class="xref py py-const docutils literal notranslate"><span class="pre">ssl.OPENSSL_VERSION_NUMBER</span></code></a> (an integer).</p></li>
 </ul>
 <p>(Contributed by Antoine Pitrou in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8850">bpo-8850</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=1589">bpo-1589</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8322">bpo-8322</a>,
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5639">bpo-5639</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=4870">bpo-4870</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8484">bpo-8484</a>, and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8321">bpo-8321</a>.)</p>
 </section>
 <section id="nntp">
-<h3>nntp<a class="headerlink" href="#nntp" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>nntp<a class="headerlink" href="#nntp" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/nntplib.html#module-nntplib" title="nntplib: NNTP protocol client (requires sockets). (kullanım dışı)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">nntplib</span></code></a> module has a revamped implementation with better bytes and
 text semantics as well as more practical APIs.  These improvements break
 compatibility with the nntplib version in Python 3.1, which was partly
@@ -1762,7 +1782,7 @@ TLS has also been added.</p>
 <p>(Contributed by Antoine Pitrou in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9360">bpo-9360</a> and Andrew Vant in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=1926">bpo-1926</a>.)</p>
 </section>
 <section id="certificates">
-<h3>certificates<a class="headerlink" href="#certificates" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>certificates<a class="headerlink" href="#certificates" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/http.client.html#http.client.HTTPSConnection" title="http.client.HTTPSConnection"><code class="xref py py-class docutils literal notranslate"><span class="pre">http.client.HTTPSConnection</span></code></a>, <a class="reference internal" href="../library/urllib.request.html#urllib.request.HTTPSHandler" title="urllib.request.HTTPSHandler"><code class="xref py py-class docutils literal notranslate"><span class="pre">urllib.request.HTTPSHandler</span></code></a>
 and <a class="reference internal" href="../library/urllib.request.html#urllib.request.urlopen" title="urllib.request.urlopen"><code class="xref py py-func docutils literal notranslate"><span class="pre">urllib.request.urlopen()</span></code></a> now take optional arguments to allow for
 server certificate checking against a set of Certificate Authorities,
@@ -1770,13 +1790,13 @@ as recommended in public uses of HTTPS.</p>
 <p>(Added by Antoine Pitrou, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9003">bpo-9003</a>.)</p>
 </section>
 <section id="imaplib">
-<h3>imaplib<a class="headerlink" href="#imaplib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>imaplib<a class="headerlink" href="#imaplib" title="Permalink to this heading">¶</a></h3>
 <p>Support for explicit TLS on standard IMAP4 connections has been added through
 the new <a class="reference internal" href="../library/imaplib.html#imaplib.IMAP4.starttls" title="imaplib.IMAP4.starttls"><code class="xref py py-mod docutils literal notranslate"><span class="pre">imaplib.IMAP4.starttls</span></code></a> method.</p>
 <p>(Contributed by Lorenzo M. Catucci and Antoine Pitrou, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=4471">bpo-4471</a>.)</p>
 </section>
 <section id="http-client">
-<h3>http.client<a class="headerlink" href="#http-client" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>http.client<a class="headerlink" href="#http-client" title="Permalink to this heading">¶</a></h3>
 <p>There were a number of small API improvements in the <a class="reference internal" href="../library/http.client.html#module-http.client" title="http.client: HTTP and HTTPS protocol client (requires sockets)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.client</span></code></a> module.
 The old-style HTTP 0.9 simple responses are no longer supported and the <em>strict</em>
 parameter is deprecated in all classes.</p>
@@ -1801,7 +1821,7 @@ for incoming headers, so now the behavior is consistent for both incoming and
 outgoing traffic. (See work by Armin Ronacher in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10980">bpo-10980</a>.)</p>
 </section>
 <section id="unittest">
-<h3>unittest<a class="headerlink" href="#unittest" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>unittest<a class="headerlink" href="#unittest" title="Permalink to this heading">¶</a></h3>
 <p>The unittest module has a number of improvements supporting test discovery for
 packages, easier experimentation at the interactive prompt, new testcase
 methods, improved diagnostic messages for test failures, and better method
@@ -1866,10 +1886,6 @@ camel-casing.</p>
 deprecated in favor of the preferred names:</p>
 <blockquote>
 <div><table class="docutils align-default">
-<colgroup>
-<col style="width: 51%" />
-<col style="width: 49%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Old Name</p></th>
 <th class="head"><p>Preferred Name</p></th>
@@ -1908,7 +1924,7 @@ created hard-to-debug optical illusions where tests like
 </ul>
 </section>
 <section id="random">
-<h3>random<a class="headerlink" href="#random" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>random<a class="headerlink" href="#random" title="Permalink to this heading">¶</a></h3>
 <p>The integer methods in the <a class="reference internal" href="../library/random.html#module-random" title="random: Generate pseudo-random numbers with various common distributions."><code class="xref py py-mod docutils literal notranslate"><span class="pre">random</span></code></a> module now do a better job of producing
 uniform distributions.  Previously, they computed selections with
 <code class="docutils literal notranslate"><span class="pre">int(n*random())</span></code> which had a slight bias whenever <em>n</em> was not a power of two.
@@ -1920,7 +1936,7 @@ functions and methods affected are <a class="reference internal" href="../librar
 <p>(Contributed by Raymond Hettinger; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9025">bpo-9025</a>.)</p>
 </section>
 <section id="poplib">
-<h3>poplib<a class="headerlink" href="#poplib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>poplib<a class="headerlink" href="#poplib" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/poplib.html#poplib.POP3_SSL" title="poplib.POP3_SSL"><code class="xref py py-class docutils literal notranslate"><span class="pre">POP3_SSL</span></code></a> class now accepts a <em>context</em> parameter, which is a
 <a class="reference internal" href="../library/ssl.html#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">ssl.SSLContext</span></code></a> object allowing bundling SSL configuration options,
 certificates and private keys into a single (potentially long-lived)
@@ -1928,7 +1944,7 @@ structure.</p>
 <p>(Contributed by Giampaolo Rodolà; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8807">bpo-8807</a>.)</p>
 </section>
 <section id="asyncore">
-<h3>asyncore<a class="headerlink" href="#asyncore" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>asyncore<a class="headerlink" href="#asyncore" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/asyncore.html#asyncore.dispatcher" title="asyncore.dispatcher"><code class="xref py py-class docutils literal notranslate"><span class="pre">asyncore.dispatcher</span></code></a> now provides a
 <a class="reference internal" href="../library/asyncore.html#asyncore.dispatcher.handle_accepted" title="asyncore.dispatcher.handle_accepted"><code class="xref py py-meth docutils literal notranslate"><span class="pre">handle_accepted()</span></code></a> method
 returning a <code class="docutils literal notranslate"><span class="pre">(sock,</span> <span class="pre">addr)</span></code> pair which is called when a connection has actually
@@ -1938,7 +1954,7 @@ the user  to call <a class="reference internal" href="../library/asyncore.html#a
 <p>(Contributed by Giampaolo Rodolà; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=6706">bpo-6706</a>.)</p>
 </section>
 <section id="tempfile">
-<h3>tempfile<a class="headerlink" href="#tempfile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>tempfile<a class="headerlink" href="#tempfile" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/tempfile.html#module-tempfile" title="tempfile: Generate temporary files and directories."><code class="xref py py-mod docutils literal notranslate"><span class="pre">tempfile</span></code></a> module has a new context manager,
 <a class="reference internal" href="../library/tempfile.html#tempfile.TemporaryDirectory" title="tempfile.TemporaryDirectory"><code class="xref py py-class docutils literal notranslate"><span class="pre">TemporaryDirectory</span></code></a> which provides easy deterministic
 cleanup of temporary directories:</p>
@@ -1949,7 +1965,7 @@ cleanup of temporary directories:</p>
 <p>(Contributed by Neil Schemenauer and Nick Coghlan; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5178">bpo-5178</a>.)</p>
 </section>
 <section id="inspect">
-<h3>inspect<a class="headerlink" href="#inspect" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>inspect<a class="headerlink" href="#inspect" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <a class="reference internal" href="../library/inspect.html#module-inspect" title="inspect: Extract information and source code from live objects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code></a> module has a new function
 <a class="reference internal" href="../library/inspect.html#inspect.getgeneratorstate" title="inspect.getgeneratorstate"><code class="xref py py-func docutils literal notranslate"><span class="pre">getgeneratorstate()</span></code></a> to easily identify the current state of a
@@ -1996,7 +2012,7 @@ change state while it is searching:</p>
 </div></blockquote>
 </section>
 <section id="pydoc">
-<h3>pydoc<a class="headerlink" href="#pydoc" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pydoc<a class="headerlink" href="#pydoc" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/pydoc.html#module-pydoc" title="pydoc: Documentation generator and online help system."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pydoc</span></code></a> module now provides a much-improved web server interface, as
 well as a new command-line option <code class="docutils literal notranslate"><span class="pre">-b</span></code> to automatically open a browser window
 to display that server:</p>
@@ -2006,7 +2022,7 @@ to display that server:</p>
 <p>(Contributed by Ron Adam; <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=2001">bpo-2001</a>.)</p>
 </section>
 <section id="dis">
-<h3>dis<a class="headerlink" href="#dis" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>dis<a class="headerlink" href="#dis" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/dis.html#module-dis" title="dis: Disassembler for Python bytecode."><code class="xref py py-mod docutils literal notranslate"><span class="pre">dis</span></code></a> module gained two new functions for inspecting code,
 <a class="reference internal" href="../library/dis.html#dis.code_info" title="dis.code_info"><code class="xref py py-func docutils literal notranslate"><span class="pre">code_info()</span></code></a> and <a class="reference internal" href="../library/dis.html#dis.show_code" title="dis.show_code"><code class="xref py py-func docutils literal notranslate"><span class="pre">show_code()</span></code></a>.  Both provide detailed code
 object information for the supplied function, method, source code string or code
@@ -2062,16 +2078,16 @@ under-the-hood.</p>
 <p>(Contributed by Nick Coghlan in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9147">bpo-9147</a>.)</p>
 </section>
 <section id="dbm">
-<h3>dbm<a class="headerlink" href="#dbm" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>dbm<a class="headerlink" href="#dbm" title="Permalink to this heading">¶</a></h3>
 <p>All database modules now support the <code class="xref py py-meth docutils literal notranslate"><span class="pre">get()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">setdefault()</span></code> methods.</p>
 <p>(Suggested by Ray Allen in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9523">bpo-9523</a>.)</p>
 </section>
 <section id="ctypes">
-<h3>ctypes<a class="headerlink" href="#ctypes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ctypes<a class="headerlink" href="#ctypes" title="Permalink to this heading">¶</a></h3>
 <p>A new type, <a class="reference internal" href="../library/ctypes.html#ctypes.c_ssize_t" title="ctypes.c_ssize_t"><code class="xref py py-class docutils literal notranslate"><span class="pre">ctypes.c_ssize_t</span></code></a> represents the C <code class="xref c c-type docutils literal notranslate"><span class="pre">ssize_t</span></code> datatype.</p>
 </section>
 <section id="site">
-<h3>site<a class="headerlink" href="#site" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>site<a class="headerlink" href="#site" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/site.html#module-site" title="site: Module responsible for site-specific configuration."><code class="xref py py-mod docutils literal notranslate"><span class="pre">site</span></code></a> module has three new functions useful for reporting on the
 details of a given Python installation.</p>
 <ul class="simple">
@@ -2103,7 +2119,7 @@ command-line:</p>
 <p>(Contributed by Tarek Ziadé in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=6693">bpo-6693</a>.)</p>
 </section>
 <section id="sysconfig">
-<h3>sysconfig<a class="headerlink" href="#sysconfig" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>sysconfig<a class="headerlink" href="#sysconfig" title="Permalink to this heading">¶</a></h3>
 <p>The new <a class="reference internal" href="../library/sysconfig.html#module-sysconfig" title="sysconfig: Python's configuration information"><code class="xref py py-mod docutils literal notranslate"><span class="pre">sysconfig</span></code></a> module makes it straightforward to discover
 installation paths and configuration variables that vary across platforms and
 installations.</p>
@@ -2164,7 +2180,7 @@ variables.</p></li>
 <p>(Moved out of Distutils by Tarek Ziadé.)</p>
 </section>
 <section id="pdb">
-<h3>pdb<a class="headerlink" href="#pdb" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pdb<a class="headerlink" href="#pdb" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/pdb.html#module-pdb" title="pdb: The Python debugger for interactive interpreters."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pdb</span></code></a> debugger module gained a number of usability improvements:</p>
 <ul class="simple">
 <li><p><code class="file docutils literal notranslate"><span class="pre">pdb.py</span></code> now has a <code class="docutils literal notranslate"><span class="pre">-c</span></code> option that executes commands as given in a
@@ -2183,7 +2199,7 @@ the global and local  names found in the current scope.</p></li>
 <p>(Contributed by Georg Brandl, Antonio Cuni and Ilya Sandler.)</p>
 </section>
 <section id="configparser">
-<h3>configparser<a class="headerlink" href="#configparser" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>configparser<a class="headerlink" href="#configparser" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/configparser.html#module-configparser" title="configparser: Configuration file parser."><code class="xref py py-mod docutils literal notranslate"><span class="pre">configparser</span></code></a> module was modified to improve usability and
 predictability of the default parser and its supported INI syntax.  The old
 <code class="xref py py-class docutils literal notranslate"><span class="pre">ConfigParser</span></code> class was removed in favor of <code class="xref py py-class docutils literal notranslate"><span class="pre">SafeConfigParser</span></code>
@@ -2262,7 +2278,7 @@ reading directly from dictionaries and strings.</p>
 <p>(All changes contributed by Łukasz Langa.)</p>
 </section>
 <section id="urllib-parse">
-<h3>urllib.parse<a class="headerlink" href="#urllib-parse" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>urllib.parse<a class="headerlink" href="#urllib-parse" title="Permalink to this heading">¶</a></h3>
 <p>A number of usability improvements were made for the <a class="reference internal" href="../library/urllib.parse.html#module-urllib.parse" title="urllib.parse: Parse URLs into or assemble them from components."><code class="xref py py-mod docutils literal notranslate"><span class="pre">urllib.parse</span></code></a> module.</p>
 <p>The <a class="reference internal" href="../library/urllib.parse.html#urllib.parse.urlparse" title="urllib.parse.urlparse"><code class="xref py py-func docutils literal notranslate"><span class="pre">urlparse()</span></code></a> function now supports <a class="reference external" href="https://en.wikipedia.org/wiki/IPv6">IPv6</a> addresses as described in <span class="target" id="index-13"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc2732.html"><strong>RFC 2732</strong></a>:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">urllib.parse</span>
@@ -2309,7 +2325,7 @@ parameters, the return types will also be an ASCII-encoded byte strings:</p>
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5468">bpo-5468</a>, and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9873">bpo-9873</a>.)</p>
 </section>
 <section id="mailbox">
-<h3>mailbox<a class="headerlink" href="#mailbox" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>mailbox<a class="headerlink" href="#mailbox" title="Permalink to this heading">¶</a></h3>
 <p>Thanks to a concerted effort by R. David Murray, the <a class="reference internal" href="../library/mailbox.html#module-mailbox" title="mailbox: Manipulate mailboxes in various formats"><code class="xref py py-mod docutils literal notranslate"><span class="pre">mailbox</span></code></a> module has
 been fixed for Python 3.2.  The challenge was that mailbox had been originally
 designed with a text interface, but email messages are best represented with
@@ -2335,10 +2351,10 @@ a <a class="reference internal" href="../library/mailbox.html#mailbox.Message" t
 initial patch by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9124">bpo-9124</a>.)</p>
 </section>
 <section id="turtledemo">
-<h3>turtledemo<a class="headerlink" href="#turtledemo" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>turtledemo<a class="headerlink" href="#turtledemo" title="Permalink to this heading">¶</a></h3>
 <p>The demonstration code for the <a class="reference internal" href="../library/turtle.html#module-turtle" title="turtle: An educational framework for simple graphics applications"><code class="xref py py-mod docutils literal notranslate"><span class="pre">turtle</span></code></a> module was moved from the <em>Demo</em>
 directory to main library.  It includes over a dozen sample scripts with
-lively displays.  Being on <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.path</span></code></a>, it can now be run directly
+lively displays.  Being on <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a>, it can now be run directly
 from the command-line:</p>
 <div class="highlight-shell-session notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>python<span class="w"> </span>-m<span class="w"> </span>turtledemo
 </pre></div>
@@ -2347,7 +2363,7 @@ from the command-line:</p>
 </section>
 </section>
 <section id="multi-threading">
-<h2>Multi-threading<a class="headerlink" href="#multi-threading" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Multi-threading<a class="headerlink" href="#multi-threading" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>The mechanism for serializing execution of concurrently running Python threads
 (generally known as the <a class="reference internal" href="../glossary.html#term-GIL"><span class="xref std std-term">GIL</span></a> or Global Interpreter Lock) has
@@ -2376,7 +2392,7 @@ process (by pressing <kbd class="kbd compound docutils literal notranslate"><kbd
 </ul>
 </section>
 <section id="optimizations">
-<h2>Optimizations<a class="headerlink" href="#optimizations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Optimizations<a class="headerlink" href="#optimizations" title="Permalink to this heading">¶</a></h2>
 <p>A number of small performance enhancements have been added:</p>
 <ul>
 <li><p>Python’s peephole optimizer now recognizes patterns such <code class="docutils literal notranslate"><span class="pre">x</span> <span class="pre">in</span> <span class="pre">{1,</span> <span class="pre">2,</span> <span class="pre">3}</span></code> as
@@ -2439,7 +2455,7 @@ Christos Georgiou).  And <code class="xref py py-class docutils literal notransl
 faster (<a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=7113">bpo-7113</a> by Łukasz Langa).</p>
 </section>
 <section id="unicode">
-<h2>Unicode<a class="headerlink" href="#unicode" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Unicode<a class="headerlink" href="#unicode" title="Permalink to this heading">¶</a></h2>
 <p>Python has been updated to <a class="reference external" href="https://unicode.org/versions/Unicode6.0.0/">Unicode 6.0.0</a>.  The update to the standard adds
 over 2,000 new characters including <a class="reference external" href="https://en.wikipedia.org/wiki/Emoji">emoji</a>
 symbols which are important for mobile phones.</p>
@@ -2449,7 +2465,7 @@ Kannada characters (U+0CF1, U+0CF2) and one New Tai Lue numeric character
 the latter.  For more information, see <a class="reference external" href="https://www.unicode.org/versions/Unicode6.0.0/#Database_Changes">Unicode Character Database Changes</a>.</p>
 </section>
 <section id="codecs">
-<h2>Codecs<a class="headerlink" href="#codecs" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Codecs<a class="headerlink" href="#codecs" title="Permalink to this heading">¶</a></h2>
 <p>Support was added for <em>cp720</em> Arabic DOS encoding (<a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=1616979">bpo-1616979</a>).</p>
 <p>MBCS encoding no longer ignores the error handler argument. In the default
 strict mode, it raises an <a class="reference internal" href="../library/exceptions.html#UnicodeDecodeError" title="UnicodeDecodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeDecodeError</span></code></a> when it encounters an
@@ -2466,7 +2482,7 @@ the locale encoding.</p>
 systems.</p>
 </section>
 <section id="documentation">
-<h2>Documentation<a class="headerlink" href="#documentation" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Documentation<a class="headerlink" href="#documentation" title="Permalink to this heading">¶</a></h2>
 <p>The documentation continues to be improved.</p>
 <ul>
 <li><p>A table of quick links has been added to the top of lengthy sections such as
@@ -2500,7 +2516,7 @@ directory, and others were removed altogether.</p>
 </ul>
 </section>
 <section id="idle">
-<h2>IDLE<a class="headerlink" href="#idle" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>IDLE<a class="headerlink" href="#idle" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>The format menu now has an option to clean source files by stripping
 trailing whitespace.</p>
@@ -2512,7 +2528,7 @@ trailing whitespace.</p>
 </ul>
 </section>
 <section id="code-repository">
-<h2>Code Repository<a class="headerlink" href="#code-repository" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Code Repository<a class="headerlink" href="#code-repository" title="Permalink to this heading">¶</a></h2>
 <p>In addition to the existing Subversion code repository at <a class="reference external" href="https://svn.python.org">https://svn.python.org</a>
 there is now a <a class="reference external" href="https://www.mercurial-scm.org/">Mercurial</a> repository at
 <a class="reference external" href="https://hg.python.org/">https://hg.python.org/</a>.</p>
@@ -2524,7 +2540,7 @@ members of the community to create and share external changesets.  See
 Mercurial Workflows</a>.</p>
 </section>
 <section id="build-and-c-api-changes">
-<h2>Build and C API Changes<a class="headerlink" href="#build-and-c-api-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Build and C API Changes<a class="headerlink" href="#build-and-c-api-changes" title="Permalink to this heading">¶</a></h2>
 <p>Changes to Python’s build process and to the C API include:</p>
 <ul>
 <li><p>The <em>idle</em>, <em>pydoc</em> and <em>2to3</em> scripts are now installed with a
@@ -2559,9 +2575,9 @@ to that size but their performance degraded catastrophically).</p>
 list.  It is equivalent to C99 <em>va_copy</em> but available on all Python platforms
 (<a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=2443">bpo-2443</a>).</p></li>
 <li><p>A new C API function <a class="reference internal" href="../c-api/init.html#c.PySys_SetArgvEx" title="PySys_SetArgvEx"><code class="xref c c-func docutils literal notranslate"><span class="pre">PySys_SetArgvEx()</span></code></a> allows an embedded interpreter
-to set <a class="reference internal" href="../library/sys.html#sys.argv" title="sys.argv"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.argv</span></code></a> without also modifying <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.path</span></code></a>
+to set <a class="reference internal" href="../library/sys.html#sys.argv" title="sys.argv"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.argv</span></code></a> without also modifying <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a>
 (<a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5753">bpo-5753</a>).</p></li>
-<li><p><code class="xref c c-macro docutils literal notranslate"><span class="pre">PyEval_CallObject</span></code> is now only available in macro form.  The
+<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_CallObject()</span></code> is now only available in macro form.  The
 function declaration, which was kept for backwards compatibility reasons, is
 now removed – the macro was introduced in 1997 (<a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=8276">bpo-8276</a>).</p></li>
 <li><p>There is a new function <a class="reference internal" href="../c-api/long.html#c.PyLong_AsLongLongAndOverflow" title="PyLong_AsLongLongAndOverflow"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyLong_AsLongLongAndOverflow()</span></code></a> which
@@ -2589,11 +2605,11 @@ file for a complete list.</p>
 for details.  For users running a 32/64-bit
 build, there is a known problem with the default Tcl/Tk on Mac OS X 10.6.
 Accordingly, we recommend installing an updated alternative such as
-<a class="reference external" href="https://www.activestate.com/activetcl/downloads">ActiveState Tcl/Tk 8.5.9</a>.
+<a class="reference external" href="https://web.archive.org/web/20101208191259/https://www.activestate.com/activetcl/downloads">ActiveState Tcl/Tk 8.5.9</a>.
 See <a class="reference external" href="https://www.python.org/download/mac/tcltk/">https://www.python.org/download/mac/tcltk/</a> for additional details.</p>
 </section>
 <section id="porting-to-python-3-2">
-<h2>Porting to Python 3.2<a class="headerlink" href="#porting-to-python-3-2" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Porting to Python 3.2<a class="headerlink" href="#porting-to-python-3-2" title="Permalink to this heading">¶</a></h2>
 <p>This section lists previously described changes and other bugfixes that may
 require changes to your code:</p>
 <ul>
@@ -2699,15 +2715,15 @@ and <a class="reference internal" href="../library/http.client.html#module-http.
 occurs, rather than a generic <a class="reference internal" href="../library/ssl.html#ssl.SSLError" title="ssl.SSLError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SSLError</span></code></a>.</p>
 <p>(Contributed by Antoine Pitrou, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10272">bpo-10272</a>.)</p>
 </li>
-<li><p>The misleading functions <a class="reference internal" href="../c-api/init.html#c.PyEval_AcquireLock" title="PyEval_AcquireLock"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_AcquireLock()</span></code></a> and
-<a class="reference internal" href="../c-api/init.html#c.PyEval_ReleaseLock" title="PyEval_ReleaseLock"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_ReleaseLock()</span></code></a> have been officially deprecated.  The
+<li><p>The misleading functions <code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_AcquireLock()</span></code> and
+<code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_ReleaseLock()</span></code> have been officially deprecated.  The
 thread-state aware APIs (such as <a class="reference internal" href="../c-api/init.html#c.PyEval_SaveThread" title="PyEval_SaveThread"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_SaveThread()</span></code></a>
 and <a class="reference internal" href="../c-api/init.html#c.PyEval_RestoreThread" title="PyEval_RestoreThread"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_RestoreThread()</span></code></a>) should be used instead.</p></li>
 <li><p>Due to security risks, <code class="xref py py-func docutils literal notranslate"><span class="pre">asyncore.handle_accept()</span></code> has been deprecated, and
 a new function, <code class="xref py py-func docutils literal notranslate"><span class="pre">asyncore.handle_accepted()</span></code>, was added to replace it.</p>
 <p>(Contributed by Giampaolo Rodola in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=6706">bpo-6706</a>.)</p>
 </li>
-<li><p>Due to the new <a class="reference internal" href="../glossary.html#term-GIL"><span class="xref std std-term">GIL</span></a> implementation, <a class="reference internal" href="../c-api/init.html#c.PyEval_InitThreads" title="PyEval_InitThreads"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_InitThreads()</span></code></a>
+<li><p>Due to the new <a class="reference internal" href="../glossary.html#term-GIL"><span class="xref std std-term">GIL</span></a> implementation, <code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_InitThreads()</span></code>
 cannot be called before <a class="reference internal" href="../c-api/init.html#c.Py_Initialize" title="Py_Initialize"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_Initialize()</span></code></a> anymore.</p></li>
 </ul>
 </section>
@@ -2820,6 +2836,10 @@ cannot be called before <a class="reference internal" href="../c-api/init.html#c
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2849,7 +2869,7 @@ cannot be called before <a class="reference internal" href="../c-api/init.html#c
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >What’s New in Python</a> &#187;</li>
@@ -2859,14 +2879,21 @@ cannot be called before <a class="reference internal" href="../c-api/init.html#c
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2885,11 +2912,11 @@ cannot be called before <a class="reference internal" href="../c-api/init.html#c
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

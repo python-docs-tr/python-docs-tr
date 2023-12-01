@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="What’s New In Python 3.10" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/whatsnew/3.10.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Editor, Pablo Galindo Salgado,. This article explains the new features in Python 3.10, compared to 3.9. Python 3.10 was released on October 4, 2021. For full details, see the changelog. Summary – R..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>What’s New In Python 3.10 &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What’s New In Python 3.10 &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -259,7 +272,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">What’s New in Python</a> &#187;</li>
@@ -269,14 +282,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -287,9 +307,9 @@
           <div class="body" role="main">
             
   <section id="what-s-new-in-python-3-10">
-<h1>What’s New In Python 3.10<a class="headerlink" href="#what-s-new-in-python-3-10" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<h1>What’s New In Python 3.10<a class="headerlink" href="#what-s-new-in-python-3-10" title="Permalink to this heading">¶</a></h1>
 <dl class="field-list simple">
-<dt class="field-odd">Editor</dt>
+<dt class="field-odd">Editor<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Pablo Galindo Salgado</p>
 </dd>
 </dl>
@@ -297,7 +317,7 @@
 Python 3.10 was released on October 4, 2021.
 For full details, see the <a class="reference internal" href="changelog.html#changelog"><span class="std std-ref">changelog</span></a>.</p>
 <section id="summary-release-highlights">
-<h2>Summary – Release highlights<a class="headerlink" href="#summary-release-highlights" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Summary – Release highlights<a class="headerlink" href="#summary-release-highlights" title="Permalink to this heading">¶</a></h2>
 <p>New syntax features:</p>
 <ul class="simple">
 <li><p><span class="target" id="index-0"></span><a class="pep reference external" href="https://peps.python.org/pep-0634/"><strong>PEP 634</strong></a>, Structural Pattern Matching: Specification</p></li>
@@ -330,9 +350,9 @@ For full details, see the <a class="reference internal" href="changelog.html#cha
 </ul>
 </section>
 <section id="new-features">
-<h2>New Features<a class="headerlink" href="#new-features" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>New Features<a class="headerlink" href="#new-features" title="Permalink to this heading">¶</a></h2>
 <section id="parenthesized-context-managers">
-<span id="whatsnew310-pep563"></span><h3>Parenthesized context managers<a class="headerlink" href="#parenthesized-context-managers" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="whatsnew310-pep563"></span><h3>Parenthesized context managers<a class="headerlink" href="#parenthesized-context-managers" title="Permalink to this heading">¶</a></h3>
 <p>Using enclosing parentheses for continuation across multiple lines
 in context managers is now supported. This allows formatting a long
 collection of context managers in multiple lines in a similar way
@@ -378,9 +398,9 @@ Check <span class="target" id="index-14"></span><a class="pep reference external
 in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=12782">bpo-12782</a> and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=40334">bpo-40334</a>.)</p>
 </section>
 <section id="better-error-messages">
-<h3>Better error messages<a class="headerlink" href="#better-error-messages" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Better error messages<a class="headerlink" href="#better-error-messages" title="Permalink to this heading">¶</a></h3>
 <section id="syntaxerrors">
-<h4>SyntaxErrors<a class="headerlink" href="#syntaxerrors" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>SyntaxErrors<a class="headerlink" href="#syntaxerrors" title="Permalink to this heading">¶</a></h4>
 <p>When parsing code that contains unclosed parentheses or brackets the interpreter
 now includes the location of the unclosed bracket of parentheses instead of displaying
 <em>SyntaxError: unexpected EOF while parsing</em> or pointing to some incorrect location.
@@ -549,7 +569,7 @@ have been incorporated. Some of the most notable ones are as follows:</p>
 </ul>
 </section>
 <section id="indentationerrors">
-<h4>IndentationErrors<a class="headerlink" href="#indentationerrors" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>IndentationErrors<a class="headerlink" href="#indentationerrors" title="Permalink to this heading">¶</a></h4>
 <p>Many <a class="reference internal" href="../library/exceptions.html#IndentationError" title="IndentationError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">IndentationError</span></code></a> exceptions now have more context regarding what kind of block
 was expecting an indentation, including the location of the statement:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span> <span class="nf">foo</span><span class="p">():</span>
@@ -563,7 +583,7 @@ was expecting an indentation, including the location of the statement:</p>
 </div>
 </section>
 <section id="attributeerrors">
-<h4>AttributeErrors<a class="headerlink" href="#attributeerrors" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>AttributeErrors<a class="headerlink" href="#attributeerrors" title="Permalink to this heading">¶</a></h4>
 <p>When printing <a class="reference internal" href="../library/exceptions.html#AttributeError" title="AttributeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">AttributeError</span></code></a>, <code class="xref c c-func docutils literal notranslate"><span class="pre">PyErr_Display()</span></code> will offer
 suggestions of similar attribute names in the object that the exception was
 raised from:</p>
@@ -584,7 +604,7 @@ scenario in some REPLs like IPython.</p>
 </div></blockquote>
 </section>
 <section id="nameerrors">
-<h4>NameErrors<a class="headerlink" href="#nameerrors" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>NameErrors<a class="headerlink" href="#nameerrors" title="Permalink to this heading">¶</a></h4>
 <p>When printing <a class="reference internal" href="../library/exceptions.html#NameError" title="NameError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">NameError</span></code></a> raised by the interpreter, <code class="xref c c-func docutils literal notranslate"><span class="pre">PyErr_Display()</span></code>
 will offer suggestions of similar variable names in the function that the exception
 was raised from:</p>
@@ -607,7 +627,7 @@ scenario in some REPLs like IPython.</p>
 </section>
 </section>
 <section id="pep-626-precise-line-numbers-for-debugging-and-other-tools">
-<h3>PEP 626: Precise line numbers for debugging and other tools<a class="headerlink" href="#pep-626-precise-line-numbers-for-debugging-and-other-tools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 626: Precise line numbers for debugging and other tools<a class="headerlink" href="#pep-626-precise-line-numbers-for-debugging-and-other-tools" title="Permalink to this heading">¶</a></h3>
 <p>PEP 626 brings more precise and reliable line numbers for debugging, profiling and coverage tools.
 Tracing events, with the correct line number, are generated for all lines of code executed and only for lines of code that are executed.</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">f_lineno</span></code> attribute of frame objects will always contain the expected line number.</p>
@@ -615,7 +635,7 @@ Tracing events, with the correct line number, are generated for all lines of cod
 Code that needs to convert from offset to line number should use the new <code class="docutils literal notranslate"><span class="pre">co_lines()</span></code> method instead.</p>
 </section>
 <section id="pep-634-structural-pattern-matching">
-<h3>PEP 634: Structural Pattern Matching<a class="headerlink" href="#pep-634-structural-pattern-matching" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 634: Structural Pattern Matching<a class="headerlink" href="#pep-634-structural-pattern-matching" title="Permalink to this heading">¶</a></h3>
 <p>Structural pattern matching has been added in the form of a <em>match statement</em>
 and <em>case statements</em> of patterns with associated actions. Patterns
 consist of sequences, mappings, primitive data types as well as class instances.
@@ -623,7 +643,7 @@ Pattern matching enables programs to extract information from complex data types
 branch on the structure of data, and apply specific actions based on different
 forms of data.</p>
 <section id="syntax-and-operations">
-<h4>Syntax and operations<a class="headerlink" href="#syntax-and-operations" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Syntax and operations<a class="headerlink" href="#syntax-and-operations" title="Permalink to this heading">¶</a></h4>
 <p>The generic syntax of pattern matching is:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">match</span> <span class="n">subject</span><span class="p">:</span>
     <span class="k">case</span> <span class="o">&lt;</span><span class="n">pattern_1</span><span class="o">&gt;</span><span class="p">:</span>
@@ -655,7 +675,7 @@ block is a no-op.</p></li>
 </div></blockquote>
 </section>
 <section id="declarative-approach">
-<h4>Declarative approach<a class="headerlink" href="#declarative-approach" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Declarative approach<a class="headerlink" href="#declarative-approach" title="Permalink to this heading">¶</a></h4>
 <p>Readers may be aware of pattern matching through the simple example of matching
 a subject (data object) to a literal (pattern) with the switch statement found
 in C, Java or JavaScript (and many other languages). Often the switch statement
@@ -673,7 +693,7 @@ simplest form comparing a variable to a literal in a case statement, its
 true value for Python lies in its handling of the subject’s type and shape.</p>
 </section>
 <section id="simple-pattern-match-to-a-literal">
-<h4>Simple pattern: match to a literal<a class="headerlink" href="#simple-pattern-match-to-a-literal" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Simple pattern: match to a literal<a class="headerlink" href="#simple-pattern-match-to-a-literal" title="Permalink to this heading">¶</a></h4>
 <p>Let’s look at this example as pattern matching in its simplest form: a value,
 the subject, being matched to several literals, the patterns. In the example
 below, <code class="docutils literal notranslate"><span class="pre">status</span></code> is the subject of the match statement. The patterns are
@@ -703,7 +723,7 @@ the subject will always match. The use of <code class="docutils literal notransl
 </pre></div>
 </div>
 <section id="behavior-without-the-wildcard">
-<h5>Behavior without the wildcard<a class="headerlink" href="#behavior-without-the-wildcard" title="Bu başlık için kalıcı bağlantı">¶</a></h5>
+<h5>Behavior without the wildcard<a class="headerlink" href="#behavior-without-the-wildcard" title="Permalink to this heading">¶</a></h5>
 <p>If we modify the above example by removing the last case block, the example
 becomes:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">http_error</span><span class="p">(</span><span class="n">status</span><span class="p">):</span>
@@ -722,7 +742,7 @@ passed, a no-op occurs.</p>
 </section>
 </section>
 <section id="patterns-with-a-literal-and-variable">
-<h4>Patterns with a literal and variable<a class="headerlink" href="#patterns-with-a-literal-and-variable" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Patterns with a literal and variable<a class="headerlink" href="#patterns-with-a-literal-and-variable" title="Permalink to this heading">¶</a></h4>
 <p>Patterns can look like unpacking assignments, and a pattern may be used to bind
 variables. In this example, a data point can be unpacked to its x-coordinate
 and y-coordinate:</p>
@@ -747,7 +767,7 @@ literal and a variable, and the variable <em>binds</em> a value from the subject
 conceptually similar to the unpacking assignment <code class="docutils literal notranslate"><span class="pre">(x,</span> <span class="pre">y)</span> <span class="pre">=</span> <span class="pre">point</span></code>.</p>
 </section>
 <section id="patterns-and-classes">
-<h4>Patterns and classes<a class="headerlink" href="#patterns-and-classes" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Patterns and classes<a class="headerlink" href="#patterns-and-classes" title="Permalink to this heading">¶</a></h4>
 <p>If you are using classes to structure your data, you can use as a pattern
 the class name followed by an argument list resembling a constructor. This
 pattern has the ability to capture class attributes into variables:</p>
@@ -770,7 +790,7 @@ pattern has the ability to capture class attributes into variables:</p>
 </pre></div>
 </div>
 <section id="patterns-with-positional-parameters">
-<h5>Patterns with positional parameters<a class="headerlink" href="#patterns-with-positional-parameters" title="Bu başlık için kalıcı bağlantı">¶</a></h5>
+<h5>Patterns with positional parameters<a class="headerlink" href="#patterns-with-positional-parameters" title="Permalink to this heading">¶</a></h5>
 <p>You can use positional parameters with some builtin classes that provide an
 ordering for their attributes (e.g. dataclasses). You can also define a specific
 position for attributes in patterns by setting the <code class="docutils literal notranslate"><span class="pre">__match_args__</span></code> special
@@ -785,7 +805,7 @@ are all equivalent (and all bind the <code class="docutils literal notranslate">
 </section>
 </section>
 <section id="nested-patterns">
-<h4>Nested patterns<a class="headerlink" href="#nested-patterns" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Nested patterns<a class="headerlink" href="#nested-patterns" title="Permalink to this heading">¶</a></h4>
 <p>Patterns can be arbitrarily nested.  For example, if our data is a short
 list of points, it could be matched like this:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">match</span> <span class="n">points</span><span class="p">:</span>
@@ -803,7 +823,7 @@ list of points, it could be matched like this:</p>
 </div>
 </section>
 <section id="complex-patterns-and-the-wildcard">
-<h4>Complex patterns and the wildcard<a class="headerlink" href="#complex-patterns-and-the-wildcard" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Complex patterns and the wildcard<a class="headerlink" href="#complex-patterns-and-the-wildcard" title="Permalink to this heading">¶</a></h4>
 <p>To this point, the examples have used <code class="docutils literal notranslate"><span class="pre">_</span></code> alone in the last case statement.
 A wildcard can be used in more complex patterns, such as <code class="docutils literal notranslate"><span class="pre">('error',</span> <span class="pre">code,</span> <span class="pre">_)</span></code>.
 For example:</p>
@@ -818,7 +838,7 @@ For example:</p>
 (‘error’, code, 800).</p>
 </section>
 <section id="guard">
-<h4>Guard<a class="headerlink" href="#guard" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Guard<a class="headerlink" href="#guard" title="Permalink to this heading">¶</a></h4>
 <p>We can add an <code class="docutils literal notranslate"><span class="pre">if</span></code> clause to a pattern, known as a “guard”.  If the
 guard is false, <code class="docutils literal notranslate"><span class="pre">match</span></code> goes on to try the next case block.  Note
 that value capture happens before the guard is evaluated:</p>
@@ -831,7 +851,7 @@ that value capture happens before the guard is evaluated:</p>
 </div>
 </section>
 <section id="other-key-features">
-<h4>Other Key Features<a class="headerlink" href="#other-key-features" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Other Key Features<a class="headerlink" href="#other-key-features" title="Permalink to this heading">¶</a></h4>
 <p>Several other key features:</p>
 <ul>
 <li><p>Like unpacking assignments, tuple and list patterns have exactly the
@@ -881,7 +901,7 @@ are in <span class="target" id="index-16"></span><a class="pep reference externa
 </section>
 </section>
 <section id="optional-encodingwarning-and-encoding-locale-option">
-<span id="whatsnew310-pep597"></span><h3>Optional <code class="docutils literal notranslate"><span class="pre">EncodingWarning</span></code> and <code class="docutils literal notranslate"><span class="pre">encoding=&quot;locale&quot;</span></code> option<a class="headerlink" href="#optional-encodingwarning-and-encoding-locale-option" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="whatsnew310-pep597"></span><h3>Optional <code class="docutils literal notranslate"><span class="pre">EncodingWarning</span></code> and <code class="docutils literal notranslate"><span class="pre">encoding=&quot;locale&quot;</span></code> option<a class="headerlink" href="#optional-encodingwarning-and-encoding-locale-option" title="Permalink to this heading">¶</a></h3>
 <p>The default encoding of <code class="xref py py-class docutils literal notranslate"><span class="pre">TextIOWrapper</span></code> and <a class="reference internal" href="../library/functions.html#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> is
 platform and locale dependent. Since UTF-8 is used on most Unix
 platforms, omitting <code class="docutils literal notranslate"><span class="pre">encoding</span></code> option when opening UTF-8 files
@@ -900,11 +920,11 @@ are added to enable the warning.</p>
 </section>
 </section>
 <section id="new-features-related-to-type-hints">
-<span id="new-feat-related-type-hints"></span><h2>New Features Related to Type Hints<a class="headerlink" href="#new-features-related-to-type-hints" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="new-feat-related-type-hints"></span><h2>New Features Related to Type Hints<a class="headerlink" href="#new-features-related-to-type-hints" title="Permalink to this heading">¶</a></h2>
 <p>This section covers major changes affecting <span class="target" id="index-19"></span><a class="pep reference external" href="https://peps.python.org/pep-0484/"><strong>PEP 484</strong></a> type hints and
 the <a class="reference internal" href="../library/typing.html#module-typing" title="typing: Support for type hints (see :pep:`484`)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">typing</span></code></a> module.</p>
 <section id="pep-604-new-type-union-operator">
-<h3>PEP 604: New Type Union Operator<a class="headerlink" href="#pep-604-new-type-union-operator" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 604: New Type Union Operator<a class="headerlink" href="#pep-604-new-type-union-operator" title="Permalink to this heading">¶</a></h3>
 <p>A new type union operator was introduced which enables the syntax <code class="docutils literal notranslate"><span class="pre">X</span> <span class="pre">|</span> <span class="pre">Y</span></code>.
 This provides a cleaner way of expressing ‘either type X or type Y’ instead of
 using <a class="reference internal" href="../library/typing.html#typing.Union" title="typing.Union"><code class="xref py py-data docutils literal notranslate"><span class="pre">typing.Union</span></code></a>, especially in type hints.</p>
@@ -930,7 +950,7 @@ and <a class="reference internal" href="../library/functions.html#issubclass" ti
 with additions by Yurii Karabas and Serhiy Storchaka in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=44490">bpo-44490</a>.)</p>
 </section>
 <section id="pep-612-parameter-specification-variables">
-<h3>PEP 612: Parameter Specification Variables<a class="headerlink" href="#pep-612-parameter-specification-variables" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 612: Parameter Specification Variables<a class="headerlink" href="#pep-612-parameter-specification-variables" title="Permalink to this heading">¶</a></h3>
 <p>Two new options to improve the information provided to static type checkers for
 <span class="target" id="index-21"></span><a class="pep reference external" href="https://peps.python.org/pep-0484/"><strong>PEP 484</strong></a>‘s <code class="docutils literal notranslate"><span class="pre">Callable</span></code> have been added to the <a class="reference internal" href="../library/typing.html#module-typing" title="typing: Support for type hints (see :pep:`484`)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">typing</span></code></a> module.</p>
 <p>The first is the parameter specification variable.  They are used to forward the
@@ -949,7 +969,7 @@ be found in <a class="reference internal" href="../library/typing.html#typing.Co
 Zijlstra in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43783">bpo-43783</a>.  PEP written by Mark Mendoza.)</p>
 </section>
 <section id="pep-613-typealias">
-<h3>PEP 613: TypeAlias<a class="headerlink" href="#pep-613-typealias" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 613: TypeAlias<a class="headerlink" href="#pep-613-typealias" title="Permalink to this heading">¶</a></h3>
 <p><span class="target" id="index-23"></span><a class="pep reference external" href="https://peps.python.org/pep-0484/"><strong>PEP 484</strong></a> introduced the concept of type aliases, only requiring them to be
 top-level unannotated assignments. This simplicity sometimes made it difficult
 for type checkers to distinguish between type aliases and ordinary assignments,
@@ -968,7 +988,7 @@ which lets you declare type aliases more explicitly:</p>
 <p>(Contributed by Mikhail Golubev in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41923">bpo-41923</a>.)</p>
 </section>
 <section id="pep-647-user-defined-type-guards">
-<h3>PEP 647: User-Defined Type Guards<a class="headerlink" href="#pep-647-user-defined-type-guards" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 647: User-Defined Type Guards<a class="headerlink" href="#pep-647-user-defined-type-guards" title="Permalink to this heading">¶</a></h3>
 <p><code class="xref py py-data docutils literal notranslate"><span class="pre">TypeGuard</span></code> has been added to the <a class="reference internal" href="../library/typing.html#module-typing" title="typing: Support for type hints (see :pep:`484`)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">typing</span></code></a> module to annotate
 type guard functions and improve information provided to static type checkers
 during type narrowing.  For more information, please see <code class="xref py py-data docutils literal notranslate"><span class="pre">TypeGuard</span></code>‘s
@@ -978,7 +998,7 @@ PEP written by Eric Traut.)</p>
 </section>
 </section>
 <section id="other-language-changes">
-<h2>Other Language Changes<a class="headerlink" href="#other-language-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Other Language Changes<a class="headerlink" href="#other-language-changes" title="Permalink to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>The <a class="reference internal" href="../library/functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> type has a new method <a class="reference internal" href="../library/stdtypes.html#int.bit_count" title="int.bit_count"><code class="xref py py-meth docutils literal notranslate"><span class="pre">int.bit_count()</span></code></a>, returning the
 number of ones in the binary expansion of a given integer, also known
@@ -1046,58 +1066,58 @@ the <a class="reference internal" href="../library/constants.html#debug__" title
 </ul>
 </section>
 <section id="new-modules">
-<h2>New Modules<a class="headerlink" href="#new-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>New Modules<a class="headerlink" href="#new-modules" title="Permalink to this heading">¶</a></h2>
 <ul class="simple">
-<li><p>None yet.</p></li>
+<li><p>None.</p></li>
 </ul>
 </section>
 <section id="improved-modules">
-<h2>Improved Modules<a class="headerlink" href="#improved-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Improved Modules<a class="headerlink" href="#improved-modules" title="Permalink to this heading">¶</a></h2>
 <section id="asyncio">
-<h3>asyncio<a class="headerlink" href="#asyncio" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>asyncio<a class="headerlink" href="#asyncio" title="Permalink to this heading">¶</a></h3>
 <p>Add missing <code class="xref py py-meth docutils literal notranslate"><span class="pre">connect_accepted_socket()</span></code>
 method.
 (Contributed by Alex Grönholm in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41332">bpo-41332</a>.)</p>
 </section>
 <section id="argparse">
-<h3>argparse<a class="headerlink" href="#argparse" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>argparse<a class="headerlink" href="#argparse" title="Permalink to this heading">¶</a></h3>
 <p>Misleading phrase “optional arguments” was replaced with “options” in argparse help. Some tests might require adaptation if they rely on exact output match.
 (Contributed by Raymond Hettinger in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=9694">bpo-9694</a>.)</p>
 </section>
 <section id="array">
-<h3>array<a class="headerlink" href="#array" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>array<a class="headerlink" href="#array" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/array.html#array.array.index" title="array.array.index"><code class="xref py py-meth docutils literal notranslate"><span class="pre">index()</span></code></a> method of <a class="reference internal" href="../library/array.html#array.array" title="array.array"><code class="xref py py-class docutils literal notranslate"><span class="pre">array.array</span></code></a> now has
 optional <em>start</em> and <em>stop</em> parameters.
 (Contributed by Anders Lorentsen and Zackery Spytz in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=31956">bpo-31956</a>.)</p>
 </section>
 <section id="asynchat-asyncore-smtpd">
-<h3>asynchat, asyncore, smtpd<a class="headerlink" href="#asynchat-asyncore-smtpd" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>asynchat, asyncore, smtpd<a class="headerlink" href="#asynchat-asyncore-smtpd" title="Permalink to this heading">¶</a></h3>
 <p>These modules have been marked as deprecated in their module documentation
 since Python 3.6.  An import-time <a class="reference internal" href="../library/exceptions.html#DeprecationWarning" title="DeprecationWarning"><code class="xref py py-class docutils literal notranslate"><span class="pre">DeprecationWarning</span></code></a> has now been
 added to all three of these modules.</p>
 </section>
 <section id="base64">
-<h3>base64<a class="headerlink" href="#base64" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>base64<a class="headerlink" href="#base64" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/base64.html#base64.b32hexencode" title="base64.b32hexencode"><code class="xref py py-func docutils literal notranslate"><span class="pre">base64.b32hexencode()</span></code></a> and <a class="reference internal" href="../library/base64.html#base64.b32hexdecode" title="base64.b32hexdecode"><code class="xref py py-func docutils literal notranslate"><span class="pre">base64.b32hexdecode()</span></code></a> to support the
 Base32 Encoding with Extended Hex Alphabet.</p>
 </section>
 <section id="bdb">
-<h3>bdb<a class="headerlink" href="#bdb" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>bdb<a class="headerlink" href="#bdb" title="Permalink to this heading">¶</a></h3>
 <p>Add <code class="xref py py-meth docutils literal notranslate"><span class="pre">clearBreakpoints()</span></code> to reset all set breakpoints.
 (Contributed by Irit Katriel in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=24160">bpo-24160</a>.)</p>
 </section>
 <section id="bisect">
-<h3>bisect<a class="headerlink" href="#bisect" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>bisect<a class="headerlink" href="#bisect" title="Permalink to this heading">¶</a></h3>
 <p>Added the possibility of providing a <em>key</em> function to the APIs in the <a class="reference internal" href="../library/bisect.html#module-bisect" title="bisect: Array bisection algorithms for binary searching."><code class="xref py py-mod docutils literal notranslate"><span class="pre">bisect</span></code></a>
 module. (Contributed by Raymond Hettinger in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=4356">bpo-4356</a>.)</p>
 </section>
 <section id="codecs">
-<h3>codecs<a class="headerlink" href="#codecs" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>codecs<a class="headerlink" href="#codecs" title="Permalink to this heading">¶</a></h3>
 <p>Add a <a class="reference internal" href="../library/codecs.html#codecs.unregister" title="codecs.unregister"><code class="xref py py-func docutils literal notranslate"><span class="pre">codecs.unregister()</span></code></a> function to unregister a codec search function.
 (Contributed by Hai Shi in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41842">bpo-41842</a>.)</p>
 </section>
 <section id="collections-abc">
-<h3>collections.abc<a class="headerlink" href="#collections-abc" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>collections.abc<a class="headerlink" href="#collections-abc" title="Permalink to this heading">¶</a></h3>
 <p>The <code class="docutils literal notranslate"><span class="pre">__args__</span></code> of the <a class="reference internal" href="../library/stdtypes.html#types-genericalias"><span class="std std-ref">parameterized generic</span></a> for
 <a class="reference internal" href="../library/collections.abc.html#collections.abc.Callable" title="collections.abc.Callable"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.abc.Callable</span></code></a> are now consistent with <a class="reference internal" href="../library/typing.html#typing.Callable" title="typing.Callable"><code class="xref py py-data docutils literal notranslate"><span class="pre">typing.Callable</span></code></a>.
 <a class="reference internal" href="../library/collections.abc.html#collections.abc.Callable" title="collections.abc.Callable"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.abc.Callable</span></code></a> generic now flattens type parameters, similar
@@ -1111,7 +1131,7 @@ that a <a class="reference internal" href="../library/exceptions.html#TypeError"
 (Contributed by Ken Jin in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42195">bpo-42195</a>.)</p>
 </section>
 <section id="contextlib">
-<h3>contextlib<a class="headerlink" href="#contextlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>contextlib<a class="headerlink" href="#contextlib" title="Permalink to this heading">¶</a></h3>
 <p>Add a <a class="reference internal" href="../library/contextlib.html#contextlib.aclosing" title="contextlib.aclosing"><code class="xref py py-func docutils literal notranslate"><span class="pre">contextlib.aclosing()</span></code></a> context manager to safely close async generators
 and objects representing asynchronously released resources.
 (Contributed by Joongi Kim and John Belmonte in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41229">bpo-41229</a>.)</p>
@@ -1121,7 +1141,7 @@ and objects representing asynchronously released resources.
 as decorators.</p>
 </section>
 <section id="curses">
-<h3>curses<a class="headerlink" href="#curses" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>curses<a class="headerlink" href="#curses" title="Permalink to this heading">¶</a></h3>
 <p>The extended color functions added in ncurses 6.1 will be used transparently
 by <a class="reference internal" href="../library/curses.html#curses.color_content" title="curses.color_content"><code class="xref py py-func docutils literal notranslate"><span class="pre">curses.color_content()</span></code></a>, <a class="reference internal" href="../library/curses.html#curses.init_color" title="curses.init_color"><code class="xref py py-func docutils literal notranslate"><span class="pre">curses.init_color()</span></code></a>,
 <a class="reference internal" href="../library/curses.html#curses.init_pair" title="curses.init_pair"><code class="xref py py-func docutils literal notranslate"><span class="pre">curses.init_pair()</span></code></a>, and <a class="reference internal" href="../library/curses.html#curses.pair_content" title="curses.pair_content"><code class="xref py py-func docutils literal notranslate"><span class="pre">curses.pair_content()</span></code></a>. A new function,
@@ -1133,14 +1153,14 @@ they are provided by the underlying curses library.
 (Contributed by Zackery Spytz in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=39273">bpo-39273</a>.)</p>
 </section>
 <section id="dataclasses">
-<h3>dataclasses<a class="headerlink" href="#dataclasses" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>dataclasses<a class="headerlink" href="#dataclasses" title="Permalink to this heading">¶</a></h3>
 <section id="slots">
-<h4>__slots__<a class="headerlink" href="#slots" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>__slots__<a class="headerlink" href="#slots" title="Permalink to this heading">¶</a></h4>
 <p>Added <code class="docutils literal notranslate"><span class="pre">slots</span></code> parameter in <a class="reference internal" href="../library/dataclasses.html#dataclasses.dataclass" title="dataclasses.dataclass"><code class="xref py py-func docutils literal notranslate"><span class="pre">dataclasses.dataclass()</span></code></a> decorator.
 (Contributed by Yurii Karabas in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42269">bpo-42269</a>)</p>
 </section>
 <section id="keyword-only-fields">
-<h4>Keyword-only fields<a class="headerlink" href="#keyword-only-fields" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Keyword-only fields<a class="headerlink" href="#keyword-only-fields" title="Permalink to this heading">¶</a></h4>
 <p>dataclasses now supports fields that are keyword-only in the
 generated __init__ method.  There are a number of ways of specifying
 keyword-only fields.</p>
@@ -1187,7 +1207,7 @@ keyword-only.  This will probably be the most common usage:</p>
 </section>
 </section>
 <section id="distutils">
-<span id="distutils-deprecated"></span><h3>distutils<a class="headerlink" href="#distutils" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="distutils-deprecated"></span><h3>distutils<a class="headerlink" href="#distutils" title="Permalink to this heading">¶</a></h3>
 <p>The entire <code class="docutils literal notranslate"><span class="pre">distutils</span></code> package is deprecated, to be removed in Python
 3.12. Its functionality for specifying package builds has already been
 completely replaced by third-party packages <code class="docutils literal notranslate"><span class="pre">setuptools</span></code> and
@@ -1203,17 +1223,17 @@ on Windows.
 (Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42802">bpo-42802</a>.)</p>
 </section>
 <section id="doctest">
-<h3>doctest<a class="headerlink" href="#doctest" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>doctest<a class="headerlink" href="#doctest" title="Permalink to this heading">¶</a></h3>
 <p>When a module does not define <code class="docutils literal notranslate"><span class="pre">__loader__</span></code>, fall back to <code class="docutils literal notranslate"><span class="pre">__spec__.loader</span></code>.
 (Contributed by Brett Cannon in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42133">bpo-42133</a>.)</p>
 </section>
 <section id="encodings">
-<h3>encodings<a class="headerlink" href="#encodings" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>encodings<a class="headerlink" href="#encodings" title="Permalink to this heading">¶</a></h3>
 <p><code class="xref py py-func docutils literal notranslate"><span class="pre">encodings.normalize_encoding()</span></code> now ignores non-ASCII characters.
 (Contributed by Hai Shi in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=39337">bpo-39337</a>.)</p>
 </section>
 <section id="enum">
-<h3>enum<a class="headerlink" href="#enum" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>enum<a class="headerlink" href="#enum" title="Permalink to this heading">¶</a></h3>
 <p><code class="xref py py-class docutils literal notranslate"><span class="pre">Enum</span></code> <code class="xref py py-func docutils literal notranslate"><span class="pre">__repr__()</span></code> now returns <code class="docutils literal notranslate"><span class="pre">enum_name.member_name</span></code> and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">__str__()</span></code> now returns <code class="docutils literal notranslate"><span class="pre">member_name</span></code>.  Stdlib enums available as
 module constants have a <a class="reference internal" href="../library/functions.html#repr" title="repr"><code class="xref py py-func docutils literal notranslate"><span class="pre">repr()</span></code></a> of <code class="docutils literal notranslate"><span class="pre">module_name.member_name</span></code>.
@@ -1222,7 +1242,7 @@ module constants have a <a class="reference internal" href="../library/functions
 (Contributed by Ethan Furman in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41816">bpo-41816</a>.)</p>
 </section>
 <section id="fileinput">
-<h3>fileinput<a class="headerlink" href="#fileinput" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>fileinput<a class="headerlink" href="#fileinput" title="Permalink to this heading">¶</a></h3>
 <p>Add <em>encoding</em> and <em>errors</em> parameters in <a class="reference internal" href="../library/fileinput.html#fileinput.input" title="fileinput.input"><code class="xref py py-func docutils literal notranslate"><span class="pre">fileinput.input()</span></code></a> and
 <a class="reference internal" href="../library/fileinput.html#fileinput.FileInput" title="fileinput.FileInput"><code class="xref py py-class docutils literal notranslate"><span class="pre">fileinput.FileInput</span></code></a>.
 (Contributed by Inada Naoki in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43712">bpo-43712</a>.)</p>
@@ -1231,24 +1251,24 @@ when <em>mode</em> is “r” and file is compressed, like uncompressed files.
 (Contributed by Inada Naoki in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5758">bpo-5758</a>.)</p>
 </section>
 <section id="faulthandler">
-<h3>faulthandler<a class="headerlink" href="#faulthandler" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>faulthandler<a class="headerlink" href="#faulthandler" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/faulthandler.html#module-faulthandler" title="faulthandler: Dump the Python traceback."><code class="xref py py-mod docutils literal notranslate"><span class="pre">faulthandler</span></code></a> module now detects if a fatal error occurs during a
 garbage collector collection.
 (Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=44466">bpo-44466</a>.)</p>
 </section>
 <section id="gc">
-<h3>gc<a class="headerlink" href="#gc" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>gc<a class="headerlink" href="#gc" title="Permalink to this heading">¶</a></h3>
 <p>Add audit hooks for <a class="reference internal" href="../library/gc.html#gc.get_objects" title="gc.get_objects"><code class="xref py py-func docutils literal notranslate"><span class="pre">gc.get_objects()</span></code></a>, <a class="reference internal" href="../library/gc.html#gc.get_referrers" title="gc.get_referrers"><code class="xref py py-func docutils literal notranslate"><span class="pre">gc.get_referrers()</span></code></a> and
 <a class="reference internal" href="../library/gc.html#gc.get_referents" title="gc.get_referents"><code class="xref py py-func docutils literal notranslate"><span class="pre">gc.get_referents()</span></code></a>. (Contributed by Pablo Galindo in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43439">bpo-43439</a>.)</p>
 </section>
 <section id="glob">
-<h3>glob<a class="headerlink" href="#glob" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>glob<a class="headerlink" href="#glob" title="Permalink to this heading">¶</a></h3>
 <p>Add the <em>root_dir</em> and <em>dir_fd</em> parameters in <a class="reference internal" href="../library/glob.html#glob.glob" title="glob.glob"><code class="xref py py-func docutils literal notranslate"><span class="pre">glob()</span></code></a> and
 <a class="reference internal" href="../library/glob.html#glob.iglob" title="glob.iglob"><code class="xref py py-func docutils literal notranslate"><span class="pre">iglob()</span></code></a> which allow to specify the root directory for searching.
 (Contributed by Serhiy Storchaka in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38144">bpo-38144</a>.)</p>
 </section>
 <section id="hashlib">
-<h3>hashlib<a class="headerlink" href="#hashlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>hashlib<a class="headerlink" href="#hashlib" title="Permalink to this heading">¶</a></h3>
 <p>The hashlib module requires OpenSSL 1.1.1 or newer.
 (Contributed by Christian Heimes in <span class="target" id="index-29"></span><a class="pep reference external" href="https://peps.python.org/pep-0644/"><strong>PEP 644</strong></a> and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43669">bpo-43669</a>.)</p>
 <p>The hashlib module has preliminary support for OpenSSL 3.0.0.
@@ -1259,12 +1279,12 @@ OpenSSL support.
 (Contributed by Christian Heimes in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43880">bpo-43880</a>.)</p>
 </section>
 <section id="hmac">
-<h3>hmac<a class="headerlink" href="#hmac" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>hmac<a class="headerlink" href="#hmac" title="Permalink to this heading">¶</a></h3>
 <p>The hmac module now uses OpenSSL’s HMAC implementation internally.
 (Contributed by Christian Heimes in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=40645">bpo-40645</a>.)</p>
 </section>
 <section id="idle-and-idlelib">
-<h3>IDLE and idlelib<a class="headerlink" href="#idle-and-idlelib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>IDLE and idlelib<a class="headerlink" href="#idle-and-idlelib" title="Permalink to this heading">¶</a></h3>
 <p>Make IDLE invoke <a class="reference internal" href="../library/sys.html#sys.excepthook" title="sys.excepthook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.excepthook()</span></code></a> (when started without ‘-n’).
 User hooks were previously ignored.  (Contributed by Ken Hilton in
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43008">bpo-43008</a>.)</p>
@@ -1300,7 +1320,7 @@ Waygood and Terry Jan Reedy in <a class="reference external" href="https://bugs.
 (Contributed by Terry Jan Reedy in <a class="reference external" href="https://github.com/python/cpython/issues/95191">gh-95191</a>.)</p>
 </section>
 <section id="importlib-metadata">
-<h3>importlib.metadata<a class="headerlink" href="#importlib-metadata" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>importlib.metadata<a class="headerlink" href="#importlib-metadata" title="Permalink to this heading">¶</a></h3>
 <p>Feature parity with <code class="docutils literal notranslate"><span class="pre">importlib_metadata</span></code> 4.6
 (<a class="reference external" href="https://importlib-metadata.readthedocs.io/en/latest/history.html">history</a>).</p>
 <p><a class="reference internal" href="../library/importlib.metadata.html#entry-points"><span class="std std-ref">importlib.metadata entry points</span></a>
@@ -1313,7 +1333,7 @@ top-level Python modules and packages to their
 <code class="xref py py-class docutils literal notranslate"><span class="pre">importlib.metadata.Distribution</span></code>.</p>
 </section>
 <section id="inspect">
-<h3>inspect<a class="headerlink" href="#inspect" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>inspect<a class="headerlink" href="#inspect" title="Permalink to this heading">¶</a></h3>
 <p>When a module does not define <code class="docutils literal notranslate"><span class="pre">__loader__</span></code>, fall back to <code class="docutils literal notranslate"><span class="pre">__spec__.loader</span></code>.
 (Contributed by Brett Cannon in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42133">bpo-42133</a>.)</p>
 <p>Add <a class="reference internal" href="../library/inspect.html#inspect.get_annotations" title="inspect.get_annotations"><code class="xref py py-func docutils literal notranslate"><span class="pre">inspect.get_annotations()</span></code></a>, which safely computes the annotations
@@ -1332,17 +1352,17 @@ also now un-stringize stringized annotations.
 (Contributed by Larry Hastings in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43817">bpo-43817</a>.)</p>
 </section>
 <section id="itertools">
-<h3>itertools<a class="headerlink" href="#itertools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>itertools<a class="headerlink" href="#itertools" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/itertools.html#itertools.pairwise" title="itertools.pairwise"><code class="xref py py-func docutils literal notranslate"><span class="pre">itertools.pairwise()</span></code></a>.
 (Contributed by Raymond Hettinger in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38200">bpo-38200</a>.)</p>
 </section>
 <section id="linecache">
-<h3>linecache<a class="headerlink" href="#linecache" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>linecache<a class="headerlink" href="#linecache" title="Permalink to this heading">¶</a></h3>
 <p>When a module does not define <code class="docutils literal notranslate"><span class="pre">__loader__</span></code>, fall back to <code class="docutils literal notranslate"><span class="pre">__spec__.loader</span></code>.
 (Contributed by Brett Cannon in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42133">bpo-42133</a>.)</p>
 </section>
 <section id="os">
-<h3>os<a class="headerlink" href="#os" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>os<a class="headerlink" href="#os" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/os.html#os.cpu_count" title="os.cpu_count"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.cpu_count()</span></code></a> support for VxWorks RTOS.
 (Contributed by Peixing Xin in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41440">bpo-41440</a>.)</p>
 <p>Add a new function <a class="reference internal" href="../library/os.html#os.eventfd" title="os.eventfd"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.eventfd()</span></code></a> and related helpers to wrap the
@@ -1352,19 +1372,19 @@ also now un-stringize stringized annotations.
 descriptors without copying between kernel address space and user
 address space, where one of the file descriptors must refer to a
 pipe. (Contributed by Pablo Galindo in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41625">bpo-41625</a>.)</p>
-<p>Add <a class="reference internal" href="../library/os.html#os.O_EVTONLY" title="os.O_EVTONLY"><code class="xref py py-data docutils literal notranslate"><span class="pre">O_EVTONLY</span></code></a>, <a class="reference internal" href="../library/os.html#os.O_FSYNC" title="os.O_FSYNC"><code class="xref py py-data docutils literal notranslate"><span class="pre">O_FSYNC</span></code></a>, <a class="reference internal" href="../library/os.html#os.O_SYMLINK" title="os.O_SYMLINK"><code class="xref py py-data docutils literal notranslate"><span class="pre">O_SYMLINK</span></code></a>
-and <a class="reference internal" href="../library/os.html#os.O_NOFOLLOW_ANY" title="os.O_NOFOLLOW_ANY"><code class="xref py py-data docutils literal notranslate"><span class="pre">O_NOFOLLOW_ANY</span></code></a> for macOS.
+<p>Add <a class="reference internal" href="../library/os.html#os.O_EVTONLY" title="os.O_EVTONLY"><code class="xref py py-const docutils literal notranslate"><span class="pre">O_EVTONLY</span></code></a>, <a class="reference internal" href="../library/os.html#os.O_FSYNC" title="os.O_FSYNC"><code class="xref py py-const docutils literal notranslate"><span class="pre">O_FSYNC</span></code></a>, <a class="reference internal" href="../library/os.html#os.O_SYMLINK" title="os.O_SYMLINK"><code class="xref py py-const docutils literal notranslate"><span class="pre">O_SYMLINK</span></code></a>
+and <a class="reference internal" href="../library/os.html#os.O_NOFOLLOW_ANY" title="os.O_NOFOLLOW_ANY"><code class="xref py py-const docutils literal notranslate"><span class="pre">O_NOFOLLOW_ANY</span></code></a> for macOS.
 (Contributed by Dong-hee Na in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43106">bpo-43106</a>.)</p>
 </section>
 <section id="os-path">
-<h3>os.path<a class="headerlink" href="#os-path" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>os.path<a class="headerlink" href="#os-path" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/os.path.html#os.path.realpath" title="os.path.realpath"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.path.realpath()</span></code></a> now accepts a <em>strict</em> keyword-only argument. When set
 to <code class="docutils literal notranslate"><span class="pre">True</span></code>, <a class="reference internal" href="../library/exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> is raised if a path doesn’t exist or a symlink loop
 is encountered.
 (Contributed by Barney Gale in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43757">bpo-43757</a>.)</p>
 </section>
 <section id="pathlib">
-<h3>pathlib<a class="headerlink" href="#pathlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pathlib<a class="headerlink" href="#pathlib" title="Permalink to this heading">¶</a></h3>
 <p>Add slice support to <a class="reference internal" href="../library/pathlib.html#pathlib.PurePath.parents" title="pathlib.PurePath.parents"><code class="xref py py-attr docutils literal notranslate"><span class="pre">PurePath.parents</span></code></a>.
 (Contributed by Joshua Cannon in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35498">bpo-35498</a>.)</p>
 <p>Add negative indexing support to <a class="reference internal" href="../library/pathlib.html#pathlib.PurePath.parents" title="pathlib.PurePath.parents"><code class="xref py py-attr docutils literal notranslate"><span class="pre">PurePath.parents</span></code></a>.
@@ -1379,50 +1399,50 @@ functions in the <a class="reference internal" href="../library/os.html#module-o
 (Contributed by Barney Gale in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=39906">bpo-39906</a>.)</p>
 </section>
 <section id="platform">
-<h3>platform<a class="headerlink" href="#platform" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>platform<a class="headerlink" href="#platform" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/platform.html#platform.freedesktop_os_release" title="platform.freedesktop_os_release"><code class="xref py py-func docutils literal notranslate"><span class="pre">platform.freedesktop_os_release()</span></code></a> to retrieve operation system
 identification from <a class="reference external" href="https://www.freedesktop.org/software/systemd/man/os-release.html">freedesktop.org os-release</a> standard file.
 (Contributed by Christian Heimes in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=28468">bpo-28468</a>.)</p>
 </section>
 <section id="pprint">
-<h3>pprint<a class="headerlink" href="#pprint" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pprint<a class="headerlink" href="#pprint" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/pprint.html#pprint.pprint" title="pprint.pprint"><code class="xref py py-func docutils literal notranslate"><span class="pre">pprint.pprint()</span></code></a> now accepts a new <code class="docutils literal notranslate"><span class="pre">underscore_numbers</span></code> keyword argument.
 (Contributed by sblondon in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42914">bpo-42914</a>.)</p>
 <p><a class="reference internal" href="../library/pprint.html#module-pprint" title="pprint: Data pretty printer."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pprint</span></code></a> can now pretty-print <a class="reference internal" href="../library/dataclasses.html#dataclasses.dataclass" title="dataclasses.dataclass"><code class="xref py py-class docutils literal notranslate"><span class="pre">dataclasses.dataclass</span></code></a> instances.
 (Contributed by Lewis Gaul in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43080">bpo-43080</a>.)</p>
 </section>
 <section id="py-compile">
-<h3>py_compile<a class="headerlink" href="#py-compile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>py_compile<a class="headerlink" href="#py-compile" title="Permalink to this heading">¶</a></h3>
 <p>Add <code class="docutils literal notranslate"><span class="pre">--quiet</span></code> option to command-line interface of <a class="reference internal" href="../library/py_compile.html#module-py_compile" title="py_compile: Generate byte-code files from Python source files."><code class="xref py py-mod docutils literal notranslate"><span class="pre">py_compile</span></code></a>.
 (Contributed by Gregory Schevchenko in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38731">bpo-38731</a>.)</p>
 </section>
 <section id="pyclbr">
-<h3>pyclbr<a class="headerlink" href="#pyclbr" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pyclbr<a class="headerlink" href="#pyclbr" title="Permalink to this heading">¶</a></h3>
 <p>Add an <code class="docutils literal notranslate"><span class="pre">end_lineno</span></code> attribute to the <code class="docutils literal notranslate"><span class="pre">Function</span></code> and <code class="docutils literal notranslate"><span class="pre">Class</span></code>
 objects in the tree returned by <code class="xref py py-func docutils literal notranslate"><span class="pre">pyclbr.readline()</span></code> and
 <code class="xref py py-func docutils literal notranslate"><span class="pre">pyclbr.readline_ex()</span></code>.  It matches the existing (start) <code class="docutils literal notranslate"><span class="pre">lineno</span></code>.
 (Contributed by Aviral Srivastava in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38307">bpo-38307</a>.)</p>
 </section>
 <section id="shelve">
-<h3>shelve<a class="headerlink" href="#shelve" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>The <a class="reference internal" href="../library/shelve.html#module-shelve" title="shelve: Python object persistence."><code class="xref py py-mod docutils literal notranslate"><span class="pre">shelve</span></code></a> module now uses <a class="reference internal" href="../library/pickle.html#pickle.DEFAULT_PROTOCOL" title="pickle.DEFAULT_PROTOCOL"><code class="xref py py-data docutils literal notranslate"><span class="pre">pickle.DEFAULT_PROTOCOL</span></code></a> by default
+<h3>shelve<a class="headerlink" href="#shelve" title="Permalink to this heading">¶</a></h3>
+<p>The <a class="reference internal" href="../library/shelve.html#module-shelve" title="shelve: Python object persistence."><code class="xref py py-mod docutils literal notranslate"><span class="pre">shelve</span></code></a> module now uses <a class="reference internal" href="../library/pickle.html#pickle.DEFAULT_PROTOCOL" title="pickle.DEFAULT_PROTOCOL"><code class="xref py py-const docutils literal notranslate"><span class="pre">pickle.DEFAULT_PROTOCOL</span></code></a> by default
 instead of <a class="reference internal" href="../library/pickle.html#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> protocol <code class="docutils literal notranslate"><span class="pre">3</span></code> when creating shelves.
 (Contributed by Zackery Spytz in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34204">bpo-34204</a>.)</p>
 </section>
 <section id="statistics">
-<h3>statistics<a class="headerlink" href="#statistics" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>statistics<a class="headerlink" href="#statistics" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/statistics.html#statistics.covariance" title="statistics.covariance"><code class="xref py py-func docutils literal notranslate"><span class="pre">covariance()</span></code></a>, Pearson’s
 <a class="reference internal" href="../library/statistics.html#statistics.correlation" title="statistics.correlation"><code class="xref py py-func docutils literal notranslate"><span class="pre">correlation()</span></code></a>, and simple
 <a class="reference internal" href="../library/statistics.html#statistics.linear_regression" title="statistics.linear_regression"><code class="xref py py-func docutils literal notranslate"><span class="pre">linear_regression()</span></code></a> functions.
 (Contributed by Tymoteusz Wołodźko in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38490">bpo-38490</a>.)</p>
 </section>
 <section id="site">
-<h3>site<a class="headerlink" href="#site" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>site<a class="headerlink" href="#site" title="Permalink to this heading">¶</a></h3>
 <p>When a module does not define <code class="docutils literal notranslate"><span class="pre">__loader__</span></code>, fall back to <code class="docutils literal notranslate"><span class="pre">__spec__.loader</span></code>.
 (Contributed by Brett Cannon in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42133">bpo-42133</a>.)</p>
 </section>
 <section id="socket">
-<h3>socket<a class="headerlink" href="#socket" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>socket<a class="headerlink" href="#socket" title="Permalink to this heading">¶</a></h3>
 <p>The exception <a class="reference internal" href="../library/socket.html#socket.timeout" title="socket.timeout"><code class="xref py py-exc docutils literal notranslate"><span class="pre">socket.timeout</span></code></a> is now an alias of <a class="reference internal" href="../library/exceptions.html#TimeoutError" title="TimeoutError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TimeoutError</span></code></a>.
 (Contributed by Christian Heimes in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42413">bpo-42413</a>.)</p>
 <p>Add option to create MPTCP sockets with <code class="docutils literal notranslate"><span class="pre">IPPROTO_MPTCP</span></code>
@@ -1431,11 +1451,11 @@ instead of <a class="reference internal" href="../library/pickle.html#module-pic
 (Contributed by Georg Sauthoff in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=44077">bpo-44077</a>.)</p>
 </section>
 <section id="ssl">
-<h3>ssl<a class="headerlink" href="#ssl" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ssl<a class="headerlink" href="#ssl" title="Permalink to this heading">¶</a></h3>
 <p>The ssl module requires OpenSSL 1.1.1 or newer.
 (Contributed by Christian Heimes in <span class="target" id="index-30"></span><a class="pep reference external" href="https://peps.python.org/pep-0644/"><strong>PEP 644</strong></a> and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43669">bpo-43669</a>.)</p>
 <p>The ssl module has preliminary support for OpenSSL 3.0.0 and new option
-<a class="reference internal" href="../library/ssl.html#ssl.OP_IGNORE_UNEXPECTED_EOF" title="ssl.OP_IGNORE_UNEXPECTED_EOF"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_IGNORE_UNEXPECTED_EOF</span></code></a>.
+<a class="reference internal" href="../library/ssl.html#ssl.OP_IGNORE_UNEXPECTED_EOF" title="ssl.OP_IGNORE_UNEXPECTED_EOF"><code class="xref py py-const docutils literal notranslate"><span class="pre">OP_IGNORE_UNEXPECTED_EOF</span></code></a>.
 (Contributed by Christian Heimes in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38820">bpo-38820</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43794">bpo-43794</a>,
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43788">bpo-43788</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43791">bpo-43791</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43799">bpo-43799</a>, <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43920">bpo-43920</a>,
 <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43789">bpo-43789</a>, and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43811">bpo-43811</a>.)</p>
@@ -1460,18 +1480,18 @@ suites may prevent a successful handshake.</p>
 (Contributed by Zackery Spytz in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=31870">bpo-31870</a>.)</p>
 <p>The ssl module uses heap-types and multi-phase initialization.
 (Contributed by Christian Heimes in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42333">bpo-42333</a>.)</p>
-<p>A new verify flag <a class="reference internal" href="../library/ssl.html#ssl.VERIFY_X509_PARTIAL_CHAIN" title="ssl.VERIFY_X509_PARTIAL_CHAIN"><code class="xref py py-data docutils literal notranslate"><span class="pre">VERIFY_X509_PARTIAL_CHAIN</span></code></a> has been added.
+<p>A new verify flag <a class="reference internal" href="../library/ssl.html#ssl.VERIFY_X509_PARTIAL_CHAIN" title="ssl.VERIFY_X509_PARTIAL_CHAIN"><code class="xref py py-const docutils literal notranslate"><span class="pre">VERIFY_X509_PARTIAL_CHAIN</span></code></a> has been added.
 (Contributed by l0x in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=40849">bpo-40849</a>.)</p>
 </section>
 <section id="sqlite3">
-<h3>sqlite3<a class="headerlink" href="#sqlite3" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>sqlite3<a class="headerlink" href="#sqlite3" title="Permalink to this heading">¶</a></h3>
 <p>Add audit events for <code class="xref py py-func docutils literal notranslate"><span class="pre">connect/handle()</span></code>,
 <a class="reference internal" href="../library/sqlite3.html#sqlite3.Connection.enable_load_extension" title="sqlite3.Connection.enable_load_extension"><code class="xref py py-meth docutils literal notranslate"><span class="pre">enable_load_extension()</span></code></a>, and
 <a class="reference internal" href="../library/sqlite3.html#sqlite3.Connection.load_extension" title="sqlite3.Connection.load_extension"><code class="xref py py-meth docutils literal notranslate"><span class="pre">load_extension()</span></code></a>.
 (Contributed by Erlend E. Aasland in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43762">bpo-43762</a>.)</p>
 </section>
 <section id="sys">
-<h3>sys<a class="headerlink" href="#sys" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>sys<a class="headerlink" href="#sys" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/sys.html#sys.orig_argv" title="sys.orig_argv"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.orig_argv</span></code></a> attribute: the list of the original command line
 arguments passed to the Python executable.
 (Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=23427">bpo-23427</a>.)</p>
@@ -1480,13 +1500,13 @@ module names.
 (Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42955">bpo-42955</a>.)</p>
 </section>
 <section id="thread">
-<h3>_thread<a class="headerlink" href="#thread" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>_thread<a class="headerlink" href="#thread" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/_thread.html#thread.interrupt_main" title="_thread.interrupt_main"><code class="xref py py-func docutils literal notranslate"><span class="pre">_thread.interrupt_main()</span></code></a> now takes an optional signal number to
-simulate (the default is still <a class="reference internal" href="../library/signal.html#signal.SIGINT" title="signal.SIGINT"><code class="xref py py-data docutils literal notranslate"><span class="pre">signal.SIGINT</span></code></a>).
+simulate (the default is still <a class="reference internal" href="../library/signal.html#signal.SIGINT" title="signal.SIGINT"><code class="xref py py-const docutils literal notranslate"><span class="pre">signal.SIGINT</span></code></a>).
 (Contributed by Antoine Pitrou in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43356">bpo-43356</a>.)</p>
 </section>
 <section id="threading">
-<h3>threading<a class="headerlink" href="#threading" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>threading<a class="headerlink" href="#threading" title="Permalink to this heading">¶</a></h3>
 <p>Add <a class="reference internal" href="../library/threading.html#threading.gettrace" title="threading.gettrace"><code class="xref py py-func docutils literal notranslate"><span class="pre">threading.gettrace()</span></code></a> and <a class="reference internal" href="../library/threading.html#threading.getprofile" title="threading.getprofile"><code class="xref py py-func docutils literal notranslate"><span class="pre">threading.getprofile()</span></code></a> to
 retrieve the functions set by <a class="reference internal" href="../library/threading.html#threading.settrace" title="threading.settrace"><code class="xref py py-func docutils literal notranslate"><span class="pre">threading.settrace()</span></code></a> and
 <a class="reference internal" href="../library/threading.html#threading.setprofile" title="threading.setprofile"><code class="xref py py-func docutils literal notranslate"><span class="pre">threading.setprofile()</span></code></a> respectively.
@@ -1497,7 +1517,7 @@ value.
 (Contributed by Mario Corchero in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42308">bpo-42308</a>.)</p>
 </section>
 <section id="traceback">
-<h3>traceback<a class="headerlink" href="#traceback" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>traceback<a class="headerlink" href="#traceback" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="../library/traceback.html#traceback.format_exception" title="traceback.format_exception"><code class="xref py py-func docutils literal notranslate"><span class="pre">format_exception()</span></code></a>,
 <a class="reference internal" href="../library/traceback.html#traceback.format_exception_only" title="traceback.format_exception_only"><code class="xref py py-func docutils literal notranslate"><span class="pre">format_exception_only()</span></code></a>, and
 <a class="reference internal" href="../library/traceback.html#traceback.print_exception" title="traceback.print_exception"><code class="xref py py-func docutils literal notranslate"><span class="pre">print_exception()</span></code></a> functions can now take an exception object
@@ -1505,14 +1525,14 @@ as a positional-only argument.
 (Contributed by Zackery Spytz and Matthias Bussonnier in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=26389">bpo-26389</a>.)</p>
 </section>
 <section id="types">
-<h3>types<a class="headerlink" href="#types" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>types<a class="headerlink" href="#types" title="Permalink to this heading">¶</a></h3>
 <p>Reintroduce the <a class="reference internal" href="../library/types.html#types.EllipsisType" title="types.EllipsisType"><code class="xref py py-data docutils literal notranslate"><span class="pre">types.EllipsisType</span></code></a>, <a class="reference internal" href="../library/types.html#types.NoneType" title="types.NoneType"><code class="xref py py-data docutils literal notranslate"><span class="pre">types.NoneType</span></code></a>
 and <a class="reference internal" href="../library/types.html#types.NotImplementedType" title="types.NotImplementedType"><code class="xref py py-data docutils literal notranslate"><span class="pre">types.NotImplementedType</span></code></a> classes, providing a new set
 of types readily interpretable by type checkers.
 (Contributed by Bas van Beek in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41810">bpo-41810</a>.)</p>
 </section>
 <section id="typing">
-<h3>typing<a class="headerlink" href="#typing" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>typing<a class="headerlink" href="#typing" title="Permalink to this heading">¶</a></h3>
 <p>For major changes, see <a class="reference internal" href="#new-feat-related-type-hints"><span class="std std-ref">New Features Related to Type Hints</span></a>.</p>
 <p>The behavior of <a class="reference internal" href="../library/typing.html#typing.Literal" title="typing.Literal"><code class="xref py py-class docutils literal notranslate"><span class="pre">typing.Literal</span></code></a> was changed to conform with <span class="target" id="index-31"></span><a class="pep reference external" href="https://peps.python.org/pep-0586/"><strong>PEP 586</strong></a>
 and to match the behavior of static type checkers specified in the PEP.</p>
@@ -1556,13 +1576,13 @@ belonging to those submodules should be imported directly from
 (Contributed by Sebastian Rittau in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38291">bpo-38291</a>.)</p>
 </section>
 <section id="unittest">
-<h3>unittest<a class="headerlink" href="#unittest" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>unittest<a class="headerlink" href="#unittest" title="Permalink to this heading">¶</a></h3>
 <p>Add new method <a class="reference internal" href="../library/unittest.html#unittest.TestCase.assertNoLogs" title="unittest.TestCase.assertNoLogs"><code class="xref py py-meth docutils literal notranslate"><span class="pre">assertNoLogs()</span></code></a> to complement the
 existing <a class="reference internal" href="../library/unittest.html#unittest.TestCase.assertLogs" title="unittest.TestCase.assertLogs"><code class="xref py py-meth docutils literal notranslate"><span class="pre">assertLogs()</span></code></a>. (Contributed by Kit Yan Choi
 in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=39385">bpo-39385</a>.)</p>
 </section>
 <section id="urllib-parse">
-<h3>urllib.parse<a class="headerlink" href="#urllib-parse" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>urllib.parse<a class="headerlink" href="#urllib-parse" title="Permalink to this heading">¶</a></h3>
 <p>Python versions earlier than Python 3.10 allowed using both <code class="docutils literal notranslate"><span class="pre">;</span></code> and <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> as
 query parameter separators in <a class="reference internal" href="../library/urllib.parse.html#urllib.parse.parse_qs" title="urllib.parse.parse_qs"><code class="xref py py-func docutils literal notranslate"><span class="pre">urllib.parse.parse_qs()</span></code></a> and
 <a class="reference internal" href="../library/urllib.parse.html#urllib.parse.parse_qsl" title="urllib.parse.parse_qsl"><code class="xref py py-func docutils literal notranslate"><span class="pre">urllib.parse.parse_qsl()</span></code></a>.  Due to security concerns, and to conform with
@@ -1574,13 +1594,13 @@ documentation.
 (Contributed by Adam Goldschmidt, Senthil Kumaran and Ken Jin in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42967">bpo-42967</a>.)</p>
 </section>
 <section id="xml">
-<h3>xml<a class="headerlink" href="#xml" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>xml<a class="headerlink" href="#xml" title="Permalink to this heading">¶</a></h3>
 <p>Add a <a class="reference internal" href="../library/xml.sax.handler.html#xml.sax.handler.LexicalHandler" title="xml.sax.handler.LexicalHandler"><code class="xref py py-class docutils literal notranslate"><span class="pre">LexicalHandler</span></code></a> class to the
 <a class="reference internal" href="../library/xml.sax.handler.html#module-xml.sax.handler" title="xml.sax.handler: Base classes for SAX event handlers."><code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.sax.handler</span></code></a> module.
 (Contributed by Jonathan Gossage and Zackery Spytz in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35018">bpo-35018</a>.)</p>
 </section>
 <section id="zipimport">
-<h3>zipimport<a class="headerlink" href="#zipimport" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>zipimport<a class="headerlink" href="#zipimport" title="Permalink to this heading">¶</a></h3>
 <p>Add methods related to <span class="target" id="index-32"></span><a class="pep reference external" href="https://peps.python.org/pep-0451/"><strong>PEP 451</strong></a>: <a class="reference internal" href="../library/zipimport.html#zipimport.zipimporter.find_spec" title="zipimport.zipimporter.find_spec"><code class="xref py py-meth docutils literal notranslate"><span class="pre">find_spec()</span></code></a>,
 <a class="reference internal" href="../library/zipimport.html#zipimport.zipimporter.create_module" title="zipimport.zipimporter.create_module"><code class="xref py py-meth docutils literal notranslate"><span class="pre">zipimport.zipimporter.create_module()</span></code></a>, and
 <a class="reference internal" href="../library/zipimport.html#zipimport.zipimporter.exec_module" title="zipimport.zipimporter.exec_module"><code class="xref py py-meth docutils literal notranslate"><span class="pre">zipimport.zipimporter.exec_module()</span></code></a>.
@@ -1590,7 +1610,7 @@ documentation.
 </section>
 </section>
 <section id="optimizations">
-<h2>Optimizations<a class="headerlink" href="#optimizations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Optimizations<a class="headerlink" href="#optimizations" title="Permalink to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Constructors <a class="reference internal" href="../library/stdtypes.html#str" title="str"><code class="xref py py-func docutils literal notranslate"><span class="pre">str()</span></code></a>, <a class="reference internal" href="../library/stdtypes.html#bytes" title="bytes"><code class="xref py py-func docutils literal notranslate"><span class="pre">bytes()</span></code></a> and <a class="reference internal" href="../library/stdtypes.html#bytearray" title="bytearray"><code class="xref py py-func docutils literal notranslate"><span class="pre">bytearray()</span></code></a> are now faster
 (around 30–40% for small objects).
@@ -1639,7 +1659,7 @@ readers or writers, just like its equivalent classes in <a class="reference inte
 </ul>
 </section>
 <section id="deprecated">
-<span id="whatsnew310-deprecated"></span><h2>Deprecated<a class="headerlink" href="#deprecated" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="whatsnew310-deprecated"></span><h2>Deprecated<a class="headerlink" href="#deprecated" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>Currently Python accepts numeric literals immediately followed by keywords,
 for example <code class="docutils literal notranslate"><span class="pre">0in</span> <span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">1or</span> <span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">0if</span> <span class="pre">1else</span> <span class="pre">2</span></code>.  It allows confusing
@@ -1777,8 +1797,8 @@ Python 3.7, or OpenSSL 1.1.0 and will be removed in 3.11:</p>
 <li><p><a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_SSLv2" title="ssl.PROTOCOL_SSLv2"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_SSLv2</span></code></a>, <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_SSLv3" title="ssl.PROTOCOL_SSLv3"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_SSLv3</span></code></a>,
 <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_SSLv23" title="ssl.PROTOCOL_SSLv23"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_SSLv23</span></code></a>, <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLSv1" title="ssl.PROTOCOL_TLSv1"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1</span></code></a>,
 <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLSv1_1" title="ssl.PROTOCOL_TLSv1_1"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1_1</span></code></a>, <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLSv1_2" title="ssl.PROTOCOL_TLSv1_2"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1_2</span></code></a>, and
-<a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLS" title="ssl.PROTOCOL_TLS"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS</span></code></a> are deprecated in favor of
-<a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLS_CLIENT" title="ssl.PROTOCOL_TLS_CLIENT"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a> and <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLS_SERVER" title="ssl.PROTOCOL_TLS_SERVER"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS_SERVER</span></code></a></p></li>
+<a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLS" title="ssl.PROTOCOL_TLS"><code class="xref py py-const docutils literal notranslate"><span class="pre">PROTOCOL_TLS</span></code></a> are deprecated in favor of
+<a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLS_CLIENT" title="ssl.PROTOCOL_TLS_CLIENT"><code class="xref py py-const docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a> and <a class="reference internal" href="../library/ssl.html#ssl.PROTOCOL_TLS_SERVER" title="ssl.PROTOCOL_TLS_SERVER"><code class="xref py py-const docutils literal notranslate"><span class="pre">PROTOCOL_TLS_SERVER</span></code></a></p></li>
 <li><p><a class="reference internal" href="../library/ssl.html#ssl.wrap_socket" title="ssl.wrap_socket"><code class="xref py py-func docutils literal notranslate"><span class="pre">wrap_socket()</span></code></a> is replaced by <a class="reference internal" href="../library/ssl.html#ssl.SSLContext.wrap_socket" title="ssl.SSLContext.wrap_socket"><code class="xref py py-meth docutils literal notranslate"><span class="pre">ssl.SSLContext.wrap_socket()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../library/ssl.html#ssl.match_hostname" title="ssl.match_hostname"><code class="xref py py-func docutils literal notranslate"><span class="pre">match_hostname()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../library/ssl.html#ssl.RAND_pseudo_bytes" title="ssl.RAND_pseudo_bytes"><code class="xref py py-func docutils literal notranslate"><span class="pre">RAND_pseudo_bytes()</span></code></a>, <code class="xref py py-func docutils literal notranslate"><span class="pre">RAND_egd()</span></code></p></li>
@@ -1798,7 +1818,7 @@ from <a class="reference internal" href="../library/typing.html#module-typing" t
 </ul>
 </section>
 <section id="removed">
-<span id="whatsnew310-removed"></span><h2>Removed<a class="headerlink" href="#removed" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="whatsnew310-removed"></span><h2>Removed<a class="headerlink" href="#removed" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>Removed special methods <code class="docutils literal notranslate"><span class="pre">__int__</span></code>, <code class="docutils literal notranslate"><span class="pre">__float__</span></code>, <code class="docutils literal notranslate"><span class="pre">__floordiv__</span></code>,
 <code class="docutils literal notranslate"><span class="pre">__mod__</span></code>, <code class="docutils literal notranslate"><span class="pre">__divmod__</span></code>, <code class="docutils literal notranslate"><span class="pre">__rfloordiv__</span></code>, <code class="docutils literal notranslate"><span class="pre">__rmod__</span></code> and
@@ -1829,7 +1849,7 @@ after Python 2.7 EOL. Existing users should copy whatever classes they use
 into their code.
 (Contributed by Dong-hee Na and Terry J. Reedy in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42299">bpo-42299</a>.)</p></li>
 <li><p>Removed the <code class="xref c c-func docutils literal notranslate"><span class="pre">PyModule_GetWarningsModule()</span></code> function that was useless
-now due to the _warnings module was converted to a builtin module in 2.6.
+now due to the <code class="xref py py-mod docutils literal notranslate"><span class="pre">_warnings</span></code> module was converted to a builtin module in 2.6.
 (Contributed by Hai Shi in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42599">bpo-42599</a>.)</p></li>
 <li><p>Remove deprecated aliases to <a class="reference internal" href="../library/collections.abc.html#collections-abstract-base-classes"><span class="std std-ref">Collections Abstract Base Classes</span></a> from
 the <a class="reference internal" href="../library/collections.html#module-collections" title="collections: Container datatypes"><code class="xref py py-mod docutils literal notranslate"><span class="pre">collections</span></code></a> module.
@@ -1853,11 +1873,11 @@ in <a class="reference external" href="https://bugs.python.org/issue?&#64;action
 </ul>
 </section>
 <section id="porting-to-python-3-10">
-<h2>Porting to Python 3.10<a class="headerlink" href="#porting-to-python-3-10" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Porting to Python 3.10<a class="headerlink" href="#porting-to-python-3-10" title="Permalink to this heading">¶</a></h2>
 <p>This section lists previously described changes and other bugfixes
 that may require changes to your code.</p>
 <section id="changes-in-the-python-syntax">
-<h3>Changes in the Python syntax<a class="headerlink" href="#changes-in-the-python-syntax" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Changes in the Python syntax<a class="headerlink" href="#changes-in-the-python-syntax" title="Permalink to this heading">¶</a></h3>
 <ul class="simple">
 <li><p>Deprecation warning is now emitted when compiling previously valid syntax
 if the numeric literal is immediately followed by a keyword (like in <code class="docutils literal notranslate"><span class="pre">0in</span> <span class="pre">x</span></code>).
@@ -1869,7 +1889,7 @@ following keyword.
 </ul>
 </section>
 <section id="changes-in-the-python-api">
-<span id="changes-python-api"></span><h3>Changes in the Python API<a class="headerlink" href="#changes-in-the-python-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="changes-python-api"></span><h3>Changes in the Python API<a class="headerlink" href="#changes-in-the-python-api" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <em>etype</em> parameters of the <a class="reference internal" href="../library/traceback.html#traceback.format_exception" title="traceback.format_exception"><code class="xref py py-func docutils literal notranslate"><span class="pre">format_exception()</span></code></a>,
 <a class="reference internal" href="../library/traceback.html#traceback.format_exception_only" title="traceback.format_exception_only"><code class="xref py py-func docutils literal notranslate"><span class="pre">format_exception_only()</span></code></a>, and
@@ -1923,7 +1943,7 @@ also inherits the current builtins.
 </ul>
 </section>
 <section id="changes-in-the-c-api">
-<h3>Changes in the C API<a class="headerlink" href="#changes-in-the-c-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Changes in the C API<a class="headerlink" href="#changes-in-the-c-api" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The C API functions <code class="docutils literal notranslate"><span class="pre">PyParser_SimpleParseStringFlags</span></code>,
 <code class="docutils literal notranslate"><span class="pre">PyParser_SimpleParseStringFlagsFilename</span></code>,
@@ -1966,7 +1986,7 @@ use <a class="reference internal" href="../c-api/frame.html#c.PyFrame_GetLineNum
 </section>
 </section>
 <section id="cpython-bytecode-changes">
-<h2>CPython bytecode changes<a class="headerlink" href="#cpython-bytecode-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>CPython bytecode changes<a class="headerlink" href="#cpython-bytecode-changes" title="Permalink to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>The <code class="docutils literal notranslate"><span class="pre">MAKE_FUNCTION</span></code> instruction now accepts either a dict or a tuple of
 strings as the function’s annotations.
@@ -1974,7 +1994,7 @@ strings as the function’s annotations.
 </ul>
 </section>
 <section id="build-changes">
-<h2>Build Changes<a class="headerlink" href="#build-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Build Changes<a class="headerlink" href="#build-changes" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p><span class="target" id="index-35"></span><a class="pep reference external" href="https://peps.python.org/pep-0644/"><strong>PEP 644</strong></a>: Python now requires OpenSSL 1.1.1 or newer. OpenSSL 1.0.2 is no
 longer supported.
@@ -2016,9 +2036,9 @@ simplifies building Python with a custom OpenSSL installation, e.g.
 </ul>
 </section>
 <section id="c-api-changes">
-<h2>C API Changes<a class="headerlink" href="#c-api-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>C API Changes<a class="headerlink" href="#c-api-changes" title="Permalink to this heading">¶</a></h2>
 <section id="pep-652-maintaining-the-stable-abi">
-<h3>PEP 652: Maintaining the Stable ABI<a class="headerlink" href="#pep-652-maintaining-the-stable-abi" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 652: Maintaining the Stable ABI<a class="headerlink" href="#pep-652-maintaining-the-stable-abi" title="Permalink to this heading">¶</a></h3>
 <p>The Stable ABI (Application Binary Interface) for extension modules or
 embedding Python is now explicitly defined.
 <a class="reference internal" href="../c-api/stable.html#stable"><span class="std std-ref">C API Stability</span></a> describes C API and ABI stability guarantees along with best
@@ -2026,7 +2046,7 @@ practices for using the Stable ABI.</p>
 <p>(Contributed by Petr Viktorin in <span class="target" id="index-36"></span><a class="pep reference external" href="https://peps.python.org/pep-0652/"><strong>PEP 652</strong></a> and <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43795">bpo-43795</a>.)</p>
 </section>
 <section id="id1">
-<h3>New Features<a class="headerlink" href="#id1" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>New Features<a class="headerlink" href="#id1" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The result of <a class="reference internal" href="../c-api/number.html#c.PyNumber_Index" title="PyNumber_Index"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyNumber_Index()</span></code></a> now always has exact type <a class="reference internal" href="../library/functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>.
 Previously, the result could have been an instance of a subclass of <code class="docutils literal notranslate"><span class="pre">int</span></code>.
@@ -2094,16 +2114,16 @@ singleton or the <code class="docutils literal notranslate"><span class="pre">Fa
 <a class="reference internal" href="../c-api/gcsupport.html#c.PyGC_IsEnabled" title="PyGC_IsEnabled"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyGC_IsEnabled()</span></code></a>.
 These functions allow to activate, deactivate and query the state of the garbage collector from C code without
 having to import the <a class="reference internal" href="../library/gc.html#module-gc" title="gc: Interface to the cycle-detecting garbage collector."><code class="xref py py-mod docutils literal notranslate"><span class="pre">gc</span></code></a> module.</p></li>
-<li><p>Add a new <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_DISALLOW_INSTANTIATION</span></code> type flag to disallow
+<li><p>Add a new <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_DISALLOW_INSTANTIATION" title="Py_TPFLAGS_DISALLOW_INSTANTIATION"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_DISALLOW_INSTANTIATION</span></code></a> type flag to disallow
 creating type instances.
 (Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43916">bpo-43916</a>.)</p></li>
-<li><p>Add a new <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code> type flag for creating immutable
+<li><p>Add a new <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_IMMUTABLETYPE" title="Py_TPFLAGS_IMMUTABLETYPE"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code></a> type flag for creating immutable
 type objects: type attributes cannot be set nor deleted.
 (Contributed by Victor Stinner and Erlend E. Aasland in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43908">bpo-43908</a>.)</p></li>
 </ul>
 </section>
 <section id="id2">
-<h3>Porting to Python 3.10<a class="headerlink" href="#id2" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Porting to Python 3.10<a class="headerlink" href="#id2" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>The <code class="docutils literal notranslate"><span class="pre">PY_SSIZE_T_CLEAN</span></code> macro must now be defined to use
 <a class="reference internal" href="../c-api/arg.html#c.PyArg_ParseTuple" title="PyArg_ParseTuple"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyArg_ParseTuple()</span></code></a> and <a class="reference internal" href="../c-api/arg.html#c.Py_BuildValue" title="Py_BuildValue"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_BuildValue()</span></code></a> formats which use
@@ -2150,9 +2170,9 @@ directory. These files must not be included directly, as they are already
 included in <code class="docutils literal notranslate"><span class="pre">Python.h</span></code>; see <a class="reference internal" href="../c-api/intro.html#api-includes"><span class="std std-ref">Include Files</span></a>. If they have
 been included directly, consider including <code class="docutils literal notranslate"><span class="pre">Python.h</span></code> instead.
 (Contributed by Nicholas Sim in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35134">bpo-35134</a>.)</p></li>
-<li><p>Use the <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code> type flag to create immutable type
-objects. Do not rely on <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_HEAPTYPE</span></code> to decide if a type
-object is mutable or not; check if <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code> is set
+<li><p>Use the <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_IMMUTABLETYPE" title="Py_TPFLAGS_IMMUTABLETYPE"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code></a> type flag to create immutable type
+objects. Do not rely on <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_HEAPTYPE" title="Py_TPFLAGS_HEAPTYPE"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_HEAPTYPE</span></code></a> to decide if a type
+object is mutable or not; check if <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_IMMUTABLETYPE" title="Py_TPFLAGS_IMMUTABLETYPE"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code></a> is set
 instead.
 (Contributed by Victor Stinner and Erlend E. Aasland in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=43908">bpo-43908</a>.)</p></li>
 <li><p>The undocumented function <code class="docutils literal notranslate"><span class="pre">Py_FrozenMain</span></code> has been removed from the
@@ -2161,7 +2181,7 @@ limited API. The function is mainly useful for custom builds of Python.
 </ul>
 </section>
 <section id="id3">
-<h3>Deprecated<a class="headerlink" href="#id3" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Deprecated<a class="headerlink" href="#id3" title="Permalink to this heading">¶</a></h3>
 <ul class="simple">
 <li><p>The <code class="docutils literal notranslate"><span class="pre">PyUnicode_InternImmortal()</span></code> function is now deprecated
 and will be removed in Python 3.12: use <a class="reference internal" href="../c-api/unicode.html#c.PyUnicode_InternInPlace" title="PyUnicode_InternInPlace"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyUnicode_InternInPlace()</span></code></a>
@@ -2170,7 +2190,7 @@ instead.
 </ul>
 </section>
 <section id="id4">
-<h3>Removed<a class="headerlink" href="#id4" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Removed<a class="headerlink" href="#id4" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>Removed <code class="docutils literal notranslate"><span class="pre">Py_UNICODE_str*</span></code> functions manipulating <code class="docutils literal notranslate"><span class="pre">Py_UNICODE*</span></code> strings.
 (Contributed by Inada Naoki in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=41123">bpo-41123</a>.)</p>
@@ -2428,6 +2448,10 @@ only used internally by the compiler.
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2457,7 +2481,7 @@ only used internally by the compiler.
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >What’s New in Python</a> &#187;</li>
@@ -2467,14 +2491,21 @@ only used internally by the compiler.
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2493,11 +2524,11 @@ only used internally by the compiler.
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

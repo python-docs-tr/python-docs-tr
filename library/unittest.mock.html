@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="unittest.mock — mock object library" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/unittest.mock.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/unittest/mock.py unittest.mock is a library for testing in Python. It allows you to replace parts of your system under test with mock objects and make assertions about how they hav..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>unittest.mock — mock object library &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>unittest.mock — mock object library &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,41 +52,95 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest.mock</span></code> — mock object library</a><ul>
 <li><a class="reference internal" href="#quick-guide">Quick Guide</a></li>
 <li><a class="reference internal" href="#the-mock-class">The Mock Class</a><ul>
+<li><a class="reference internal" href="#unittest.mock.Mock"><code class="docutils literal notranslate"><span class="pre">Mock</span></code></a><ul>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called_once"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called_once()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called_with"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called_once_with"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called_once_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_any_call"><code class="docutils literal notranslate"><span class="pre">Mock.assert_any_call()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_has_calls"><code class="docutils literal notranslate"><span class="pre">Mock.assert_has_calls()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_not_called"><code class="docutils literal notranslate"><span class="pre">Mock.assert_not_called()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.reset_mock"><code class="docutils literal notranslate"><span class="pre">Mock.reset_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.mock_add_spec"><code class="docutils literal notranslate"><span class="pre">Mock.mock_add_spec()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.attach_mock"><code class="docutils literal notranslate"><span class="pre">Mock.attach_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.configure_mock"><code class="docutils literal notranslate"><span class="pre">Mock.configure_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.__dir__"><code class="docutils literal notranslate"><span class="pre">Mock.__dir__()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock._get_child_mock"><code class="docutils literal notranslate"><span class="pre">Mock._get_child_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.called"><code class="docutils literal notranslate"><span class="pre">Mock.called</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.call_count"><code class="docutils literal notranslate"><span class="pre">Mock.call_count</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.return_value"><code class="docutils literal notranslate"><span class="pre">Mock.return_value</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.side_effect"><code class="docutils literal notranslate"><span class="pre">Mock.side_effect</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.call_args"><code class="docutils literal notranslate"><span class="pre">Mock.call_args</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.call_args_list"><code class="docutils literal notranslate"><span class="pre">Mock.call_args_list</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.method_calls"><code class="docutils literal notranslate"><span class="pre">Mock.method_calls</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.mock_calls"><code class="docutils literal notranslate"><span class="pre">Mock.mock_calls</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.__class__"><code class="docutils literal notranslate"><span class="pre">Mock.__class__</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#unittest.mock.NonCallableMock"><code class="docutils literal notranslate"><span class="pre">NonCallableMock</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.PropertyMock"><code class="docutils literal notranslate"><span class="pre">PropertyMock</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock"><code class="docutils literal notranslate"><span class="pre">AsyncMock</span></code></a><ul>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited_once"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited_once()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited_with"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited_once_with"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited_once_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_any_await"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_any_await()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_has_awaits"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_has_awaits()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_not_awaited"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_not_awaited()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.reset_mock"><code class="docutils literal notranslate"><span class="pre">AsyncMock.reset_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.await_count"><code class="docutils literal notranslate"><span class="pre">AsyncMock.await_count</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.await_args"><code class="docutils literal notranslate"><span class="pre">AsyncMock.await_args</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.await_args_list"><code class="docutils literal notranslate"><span class="pre">AsyncMock.await_args_list</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#calling">Calling</a></li>
 <li><a class="reference internal" href="#deleting-attributes">Deleting Attributes</a></li>
 <li><a class="reference internal" href="#mock-names-and-the-name-attribute">Mock names and the name attribute</a></li>
@@ -94,11 +148,26 @@
 </ul>
 </li>
 <li><a class="reference internal" href="#the-patchers">The patchers</a><ul>
-<li><a class="reference internal" href="#patch">patch</a></li>
-<li><a class="reference internal" href="#patch-object">patch.object</a></li>
-<li><a class="reference internal" href="#patch-dict">patch.dict</a></li>
-<li><a class="reference internal" href="#patch-multiple">patch.multiple</a></li>
-<li><a class="reference internal" href="#patch-methods-start-and-stop">patch methods: start and stop</a></li>
+<li><a class="reference internal" href="#patch">patch</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch"><code class="docutils literal notranslate"><span class="pre">patch()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-object">patch.object</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.object"><code class="docutils literal notranslate"><span class="pre">patch.object()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-dict">patch.dict</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.dict"><code class="docutils literal notranslate"><span class="pre">patch.dict()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-multiple">patch.multiple</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.multiple"><code class="docutils literal notranslate"><span class="pre">patch.multiple()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-methods-start-and-stop">patch methods: start and stop</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.stopall"><code class="docutils literal notranslate"><span class="pre">patch.stopall()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#patch-builtins">patch builtins</a></li>
 <li><a class="reference internal" href="#test-prefix">TEST_PREFIX</a></li>
 <li><a class="reference internal" href="#nesting-patch-decorators">Nesting Patch Decorators</a></li>
@@ -108,19 +177,50 @@
 </li>
 <li><a class="reference internal" href="#magicmock-and-magic-method-support">MagicMock and magic method support</a><ul>
 <li><a class="reference internal" href="#mocking-magic-methods">Mocking Magic Methods</a></li>
-<li><a class="reference internal" href="#magic-mock">Magic Mock</a></li>
+<li><a class="reference internal" href="#magic-mock">Magic Mock</a><ul>
+<li><a class="reference internal" href="#unittest.mock.MagicMock"><code class="docutils literal notranslate"><span class="pre">MagicMock</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.NonCallableMagicMock"><code class="docutils literal notranslate"><span class="pre">NonCallableMagicMock</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li><a class="reference internal" href="#helpers">Helpers</a><ul>
-<li><a class="reference internal" href="#sentinel">sentinel</a></li>
-<li><a class="reference internal" href="#default">DEFAULT</a></li>
-<li><a class="reference internal" href="#call">call</a></li>
-<li><a class="reference internal" href="#create-autospec">create_autospec</a></li>
-<li><a class="reference internal" href="#any">ANY</a></li>
-<li><a class="reference internal" href="#filter-dir">FILTER_DIR</a></li>
-<li><a class="reference internal" href="#mock-open">mock_open</a></li>
+<li><a class="reference internal" href="#sentinel">sentinel</a><ul>
+<li><a class="reference internal" href="#unittest.mock.sentinel"><code class="docutils literal notranslate"><span class="pre">sentinel</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#default">DEFAULT</a><ul>
+<li><a class="reference internal" href="#unittest.mock.DEFAULT"><code class="docutils literal notranslate"><span class="pre">DEFAULT</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#call">call</a><ul>
+<li><a class="reference internal" href="#unittest.mock.call"><code class="docutils literal notranslate"><span class="pre">call()</span></code></a><ul>
+<li><a class="reference internal" href="#unittest.mock.call.call_list"><code class="docutils literal notranslate"><span class="pre">call.call_list()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#create-autospec">create_autospec</a><ul>
+<li><a class="reference internal" href="#unittest.mock.create_autospec"><code class="docutils literal notranslate"><span class="pre">create_autospec()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#any">ANY</a><ul>
+<li><a class="reference internal" href="#unittest.mock.ANY"><code class="docutils literal notranslate"><span class="pre">ANY</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#filter-dir">FILTER_DIR</a><ul>
+<li><a class="reference internal" href="#unittest.mock.FILTER_DIR"><code class="docutils literal notranslate"><span class="pre">FILTER_DIR</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#mock-open">mock_open</a><ul>
+<li><a class="reference internal" href="#unittest.mock.mock_open"><code class="docutils literal notranslate"><span class="pre">mock_open()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#autospeccing">Autospeccing</a></li>
-<li><a class="reference internal" href="#sealing-mocks">Sealing mocks</a></li>
+<li><a class="reference internal" href="#sealing-mocks">Sealing mocks</a><ul>
+<li><a class="reference internal" href="#unittest.mock.seal"><code class="docutils literal notranslate"><span class="pre">seal()</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -180,7 +280,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -191,14 +291,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -209,7 +316,7 @@
           <div class="body" role="main">
             
   <section id="module-unittest.mock">
-<span id="unittest-mock-mock-object-library"></span><h1><a class="reference internal" href="#module-unittest.mock" title="unittest.mock: Mock object library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest.mock</span></code></a> — mock object library<a class="headerlink" href="#module-unittest.mock" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="unittest-mock-mock-object-library"></span><h1><a class="reference internal" href="#module-unittest.mock" title="unittest.mock: Mock object library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest.mock</span></code></a> — mock object library<a class="headerlink" href="#module-unittest.mock" title="Permalink to this heading">¶</a></h1>
 <div class="versionadded">
 <p><span class="versionmodified added">3.3 sürümünde geldi.</span></p>
 </div>
@@ -234,7 +341,7 @@ used by many mocking frameworks.</p>
 <p>There is a backport of <a class="reference internal" href="#module-unittest.mock" title="unittest.mock: Mock object library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest.mock</span></code></a> for earlier versions of Python,
 available as <a class="reference external" href="https://pypi.org/project/mock">mock on PyPI</a>.</p>
 <section id="quick-guide">
-<h2>Quick Guide<a class="headerlink" href="#quick-guide" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Quick Guide<a class="headerlink" href="#quick-guide" title="Permalink to this heading">¶</a></h2>
 <p><a class="reference internal" href="#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a> and <a class="reference internal" href="#unittest.mock.MagicMock" title="unittest.mock.MagicMock"><code class="xref py py-class docutils literal notranslate"><span class="pre">MagicMock</span></code></a> objects create all attributes and
 methods as you access them and store details of how they have been used. You
 can configure them, to specify return values or limit what attributes are
@@ -369,10 +476,10 @@ the <code class="docutils literal notranslate"><span class="pre">__init__</span>
 the <code class="docutils literal notranslate"><span class="pre">__call__</span></code> method.</p>
 </section>
 <section id="the-mock-class">
-<h2>The Mock Class<a class="headerlink" href="#the-mock-class" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>The Mock Class<a class="headerlink" href="#the-mock-class" title="Permalink to this heading">¶</a></h2>
 <p><a class="reference internal" href="#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a> is a flexible mock object intended to replace the use of stubs and
 test doubles throughout your code. Mocks are callable and create attributes as
-new mocks when you access them <a class="footnote-reference brackets" href="#id3" id="id1">1</a>. Accessing the same attribute will always
+new mocks when you access them <a class="footnote-reference brackets" href="#id3" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>. Accessing the same attribute will always
 return the same mock. Mocks record how you use them, allowing you to make
 assertions about what your code has done to them.</p>
 <p><a class="reference internal" href="#unittest.mock.MagicMock" title="unittest.mock.MagicMock"><code class="xref py py-class docutils literal notranslate"><span class="pre">MagicMock</span></code></a> is a subclass of <a class="reference internal" href="#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a> with all the magic methods
@@ -1322,7 +1429,7 @@ awaits have been made it is an empty list.</p>
 </dd></dl>
 
 <section id="calling">
-<h3>Calling<a class="headerlink" href="#calling" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Calling<a class="headerlink" href="#calling" title="Permalink to this heading">¶</a></h3>
 <p>Mock objects are callable. The call will return the value set as the
 <a class="reference internal" href="#unittest.mock.Mock.return_value" title="unittest.mock.Mock.return_value"><code class="xref py py-attr docutils literal notranslate"><span class="pre">return_value</span></code></a> attribute. The default return value is a new Mock
 object; it is created the first time the return value is accessed (either
@@ -1432,7 +1539,7 @@ returned:</p>
 </div>
 </section>
 <section id="deleting-attributes">
-<span id="id2"></span><h3>Deleting Attributes<a class="headerlink" href="#deleting-attributes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id2"></span><h3>Deleting Attributes<a class="headerlink" href="#deleting-attributes" title="Permalink to this heading">¶</a></h3>
 <p>Mock objects create attributes on demand. This allows them to pretend to be
 objects of any type.</p>
 <p>You may want a mock object to return <code class="docutils literal notranslate"><span class="pre">False</span></code> to a <a class="reference internal" href="functions.html#hasattr" title="hasattr"><code class="xref py py-func docutils literal notranslate"><span class="pre">hasattr()</span></code></a> call, or raise an
@@ -1455,7 +1562,7 @@ will raise an <a class="reference internal" href="exceptions.html#AttributeError
 </div>
 </section>
 <section id="mock-names-and-the-name-attribute">
-<h3>Mock names and the name attribute<a class="headerlink" href="#mock-names-and-the-name-attribute" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Mock names and the name attribute<a class="headerlink" href="#mock-names-and-the-name-attribute" title="Permalink to this heading">¶</a></h3>
 <p>Since “name” is an argument to the <a class="reference internal" href="#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a> constructor, if you want your
 mock object to have a “name” attribute you can’t just pass it in at creation
 time. There are two alternatives. One option is to use
@@ -1473,7 +1580,7 @@ time. There are two alternatives. One option is to use
 </div>
 </section>
 <section id="attaching-mocks-as-attributes">
-<h3>Attaching Mocks as Attributes<a class="headerlink" href="#attaching-mocks-as-attributes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Attaching Mocks as Attributes<a class="headerlink" href="#attaching-mocks-as-attributes" title="Permalink to this heading">¶</a></h3>
 <p>When you attach a mock as an attribute of another mock (or as the return
 value) it becomes a “child” of that mock. Calls to the child are recorded in
 the <a class="reference internal" href="#unittest.mock.Mock.method_calls" title="unittest.mock.Mock.method_calls"><code class="xref py py-attr docutils literal notranslate"><span class="pre">method_calls</span></code></a> and <a class="reference internal" href="#unittest.mock.Mock.mock_calls" title="unittest.mock.Mock.mock_calls"><code class="xref py py-attr docutils literal notranslate"><span class="pre">mock_calls</span></code></a> attributes of the
@@ -1520,26 +1627,27 @@ method:</p>
 <span class="go">[call.child1(&#39;one&#39;), call.child2(&#39;two&#39;)]</span>
 </pre></div>
 </div>
-<dl class="footnote brackets">
-<dt class="label" id="id3"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>The only exceptions are magic methods and attributes (those that have
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id3" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>The only exceptions are magic methods and attributes (those that have
 leading and trailing double underscores). Mock doesn’t create these but
 instead raises an <a class="reference internal" href="exceptions.html#AttributeError" title="AttributeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">AttributeError</span></code></a>. This is because the interpreter
 will often implicitly request these methods, and gets <em>very</em> confused to
 get a new Mock object when it expects a magic method. If you need magic
 method support see <a class="reference internal" href="#magic-methods"><span class="std std-ref">magic methods</span></a>.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 <section id="the-patchers">
-<h2>The patchers<a class="headerlink" href="#the-patchers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>The patchers<a class="headerlink" href="#the-patchers" title="Permalink to this heading">¶</a></h2>
 <p>The patch decorators are used for patching objects only within the scope of
 the function they decorate. They automatically handle the unpatching for you,
 even if exceptions are raised. All of these functions can also be used in with
 statements or as class decorators.</p>
 <section id="patch">
-<h3>patch<a class="headerlink" href="#patch" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>patch<a class="headerlink" href="#patch" title="Permalink to this heading">¶</a></h3>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>The key is to do the patching in the right namespace. See the section <a class="reference internal" href="#id6">where to patch</a>.</p>
@@ -1732,7 +1840,7 @@ work as expected:</p>
 </div>
 </section>
 <section id="patch-object">
-<h3>patch.object<a class="headerlink" href="#patch-object" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>patch.object<a class="headerlink" href="#patch-object" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.patch.object">
 <span class="sig-prename descclassname"><span class="pre">patch.</span></span><span class="sig-name descname"><span class="pre">object</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">target</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">attribute</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">new</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">DEFAULT</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">create</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec_set</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">autospec</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">new_callable</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.patch.object" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1765,7 +1873,7 @@ function:</p>
 meaning as they do for <a class="reference internal" href="#unittest.mock.patch" title="unittest.mock.patch"><code class="xref py py-func docutils literal notranslate"><span class="pre">patch()</span></code></a>.</p>
 </section>
 <section id="patch-dict">
-<h3>patch.dict<a class="headerlink" href="#patch-dict" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>patch.dict<a class="headerlink" href="#patch-dict" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.patch.dict">
 <span class="sig-prename descclassname"><span class="pre">patch.</span></span><span class="sig-name descname"><span class="pre">dict</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">in_dict</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">values</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">clear</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.patch.dict" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1873,7 +1981,7 @@ magic methods <code class="xref py py-meth docutils literal notranslate"><span c
 </div>
 </section>
 <section id="patch-multiple">
-<h3>patch.multiple<a class="headerlink" href="#patch-multiple" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>patch.multiple<a class="headerlink" href="#patch-multiple" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.patch.multiple">
 <span class="sig-prename descclassname"><span class="pre">patch.</span></span><span class="sig-name descname"><span class="pre">multiple</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">target</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">create</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec_set</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">autospec</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">new_callable</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.patch.multiple" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1934,7 +2042,7 @@ context manager is a dictionary where created mocks are keyed by name:</p>
 </div>
 </section>
 <section id="patch-methods-start-and-stop">
-<span id="start-and-stop"></span><h3>patch methods: start and stop<a class="headerlink" href="#patch-methods-start-and-stop" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="start-and-stop"></span><h3>patch methods: start and stop<a class="headerlink" href="#patch-methods-start-and-stop" title="Permalink to this heading">¶</a></h3>
 <p>All the patchers have <code class="xref py py-meth docutils literal notranslate"><span class="pre">start()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">stop()</span></code> methods. These make it simpler to do
 patching in <code class="docutils literal notranslate"><span class="pre">setUp</span></code> methods or where you want to do multiple patches without
 nesting decorators or with statements.</p>
@@ -2004,7 +2112,7 @@ object.</p>
 
 </section>
 <section id="patch-builtins">
-<span id="id4"></span><h3>patch builtins<a class="headerlink" href="#patch-builtins" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id4"></span><h3>patch builtins<a class="headerlink" href="#patch-builtins" title="Permalink to this heading">¶</a></h3>
 <p>You can patch any builtins within a module. The following example patches
 builtin <a class="reference internal" href="functions.html#ord" title="ord"><code class="xref py py-func docutils literal notranslate"><span class="pre">ord()</span></code></a>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nd">@patch</span><span class="p">(</span><span class="s1">&#39;__main__.ord&#39;</span><span class="p">)</span>
@@ -2018,7 +2126,7 @@ builtin <a class="reference internal" href="functions.html#ord" title="ord"><cod
 </div>
 </section>
 <section id="test-prefix">
-<span id="id5"></span><h3>TEST_PREFIX<a class="headerlink" href="#test-prefix" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id5"></span><h3>TEST_PREFIX<a class="headerlink" href="#test-prefix" title="Permalink to this heading">¶</a></h3>
 <p>All of the patchers can be used as class decorators. When used in this way
 they wrap every test method on the class. The patchers recognise methods that
 start with <code class="docutils literal notranslate"><span class="pre">'test'</span></code> as being test methods. This is the same way that the
@@ -2046,7 +2154,7 @@ inform the patchers of the different prefix by setting <code class="docutils lit
 </div>
 </section>
 <section id="nesting-patch-decorators">
-<h3>Nesting Patch Decorators<a class="headerlink" href="#nesting-patch-decorators" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Nesting Patch Decorators<a class="headerlink" href="#nesting-patch-decorators" title="Permalink to this heading">¶</a></h3>
 <p>If you want to perform multiple patches then you can simply stack up the
 decorators.</p>
 <p>You can stack up multiple patch decorators using this pattern:</p>
@@ -2069,7 +2177,7 @@ standard way that Python applies decorators. The order of the created mocks
 passed into your test function matches this order.</p>
 </section>
 <section id="where-to-patch">
-<span id="id6"></span><h3>Where to patch<a class="headerlink" href="#where-to-patch" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id6"></span><h3>Where to patch<a class="headerlink" href="#where-to-patch" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="#unittest.mock.patch" title="unittest.mock.patch"><code class="xref py py-func docutils literal notranslate"><span class="pre">patch()</span></code></a> works by (temporarily) changing the object that a <em>name</em> points to with
 another one. There can be many names pointing to any individual object, so
 for patching to work you must ensure that you patch the name used by the system
@@ -2107,7 +2215,7 @@ being looked up in the module and so we have to patch <code class="docutils lite
 </div>
 </section>
 <section id="patching-descriptors-and-proxy-objects">
-<h3>Patching Descriptors and Proxy Objects<a class="headerlink" href="#patching-descriptors-and-proxy-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Patching Descriptors and Proxy Objects<a class="headerlink" href="#patching-descriptors-and-proxy-objects" title="Permalink to this heading">¶</a></h3>
 <p>Both <a class="reference internal" href="#patch">patch</a> and <a class="reference internal" href="#patch-object">patch.object</a> correctly patch and restore descriptors: class
 methods, static methods and properties. You should patch these on the <em>class</em>
 rather than an instance. They also work with <em>some</em> objects
@@ -2115,19 +2223,19 @@ that proxy attribute access, like the <a class="reference external" href="https:
 </section>
 </section>
 <section id="magicmock-and-magic-method-support">
-<h2>MagicMock and magic method support<a class="headerlink" href="#magicmock-and-magic-method-support" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>MagicMock and magic method support<a class="headerlink" href="#magicmock-and-magic-method-support" title="Permalink to this heading">¶</a></h2>
 <section id="mocking-magic-methods">
-<span id="magic-methods"></span><h3>Mocking Magic Methods<a class="headerlink" href="#mocking-magic-methods" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="magic-methods"></span><h3>Mocking Magic Methods<a class="headerlink" href="#mocking-magic-methods" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a> supports mocking the Python protocol methods, also known as
 “magic methods”. This allows mock objects to replace containers or other
 objects that implement Python protocols.</p>
-<p>Because magic methods are looked up differently from normal methods <a class="footnote-reference brackets" href="#id9" id="id7">2</a>, this
+<p>Because magic methods are looked up differently from normal methods <a class="footnote-reference brackets" href="#id9" id="id7" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>, this
 support has been specially implemented. This means that only specific magic
 methods are supported. The supported list includes <em>almost</em> all of them. If
 there are any missing that you need please let us know.</p>
 <p>You mock magic methods by setting the method you are interested in to a function
 or a mock instance. If you are using a function then it <em>must</em> take <code class="docutils literal notranslate"><span class="pre">self</span></code> as
-the first argument <a class="footnote-reference brackets" href="#id10" id="id8">3</a>.</p>
+the first argument <a class="footnote-reference brackets" href="#id10" id="id8" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span> <span class="fm">__str__</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="k">return</span> <span class="s1">&#39;fooble&#39;</span>
 <span class="gp">...</span>
@@ -2207,7 +2315,7 @@ by mock, can’t be set dynamically, or can cause problems:</p>
 </ul>
 </section>
 <section id="magic-mock">
-<h3>Magic Mock<a class="headerlink" href="#magic-mock" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Magic Mock<a class="headerlink" href="#magic-mock" title="Permalink to this heading">¶</a></h3>
 <p>There are two <code class="docutils literal notranslate"><span class="pre">MagicMock</span></code> variants: <a class="reference internal" href="#unittest.mock.MagicMock" title="unittest.mock.MagicMock"><code class="xref py py-class docutils literal notranslate"><span class="pre">MagicMock</span></code></a> and <a class="reference internal" href="#unittest.mock.NonCallableMagicMock" title="unittest.mock.NonCallableMagicMock"><code class="xref py py-class docutils literal notranslate"><span class="pre">NonCallableMagicMock</span></code></a>.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="unittest.mock.MagicMock">
@@ -2322,24 +2430,26 @@ of the obscure and obsolete ones. You can still set these up if you want.</p>
 <code class="docutils literal notranslate"><span class="pre">__getstate__</span></code> and <code class="docutils literal notranslate"><span class="pre">__setstate__</span></code></p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">__getformat__</span></code></p></li>
 </ul>
-<dl class="footnote brackets">
-<dt class="label" id="id9"><span class="brackets"><a class="fn-backref" href="#id7">2</a></span></dt>
-<dd><p>Magic methods <em>should</em> be looked up on the class rather than the
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id9" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id7">2</a><span class="fn-bracket">]</span></span>
+<p>Magic methods <em>should</em> be looked up on the class rather than the
 instance. Different versions of Python are inconsistent about applying this
 rule. The supported protocol methods should work with all supported versions
 of Python.</p>
-</dd>
-<dt class="label" id="id10"><span class="brackets"><a class="fn-backref" href="#id8">3</a></span></dt>
-<dd><p>The function is basically hooked up to the class, but each <code class="docutils literal notranslate"><span class="pre">Mock</span></code>
+</aside>
+<aside class="footnote brackets" id="id10" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id8">3</a><span class="fn-bracket">]</span></span>
+<p>The function is basically hooked up to the class, but each <code class="docutils literal notranslate"><span class="pre">Mock</span></code>
 instance is kept isolated from the others.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 <section id="helpers">
-<h2>Helpers<a class="headerlink" href="#helpers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Helpers<a class="headerlink" href="#helpers" title="Permalink to this heading">¶</a></h2>
 <section id="sentinel">
-<h3>sentinel<a class="headerlink" href="#sentinel" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>sentinel<a class="headerlink" href="#sentinel" title="Permalink to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="unittest.mock.sentinel">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">sentinel</span></span><a class="headerlink" href="#unittest.mock.sentinel" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2370,7 +2480,7 @@ creating and testing the identity of objects like this.</p>
 </div>
 </section>
 <section id="default">
-<h3>DEFAULT<a class="headerlink" href="#default" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>DEFAULT<a class="headerlink" href="#default" title="Permalink to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="unittest.mock.DEFAULT">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">DEFAULT</span></span><a class="headerlink" href="#unittest.mock.DEFAULT" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2381,7 +2491,7 @@ functions to indicate that the normal return value should be used.</p>
 
 </section>
 <section id="call">
-<h3>call<a class="headerlink" href="#call" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>call<a class="headerlink" href="#call" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.call">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">call</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.call" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2469,7 +2579,7 @@ arguments are a dictionary:</p>
 </div>
 </section>
 <section id="create-autospec">
-<h3>create_autospec<a class="headerlink" href="#create-autospec" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>create_autospec<a class="headerlink" href="#create-autospec" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.create_autospec">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">create_autospec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">spec</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">spec_set</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">instance</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwargs</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.create_autospec" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2496,7 +2606,7 @@ an async function.</p>
 </div>
 </section>
 <section id="any">
-<h3>ANY<a class="headerlink" href="#any" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ANY<a class="headerlink" href="#any" title="Permalink to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="unittest.mock.ANY">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">ANY</span></span><a class="headerlink" href="#unittest.mock.ANY" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2527,7 +2637,7 @@ passed in.</p>
 </div>
 </section>
 <section id="filter-dir">
-<h3>FILTER_DIR<a class="headerlink" href="#filter-dir" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>FILTER_DIR<a class="headerlink" href="#filter-dir" title="Permalink to this heading">¶</a></h3>
 <dl class="py data">
 <dt class="sig sig-object py" id="unittest.mock.FILTER_DIR">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">FILTER_DIR</span></span><a class="headerlink" href="#unittest.mock.FILTER_DIR" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2543,7 +2653,7 @@ include any dynamically created attributes that wouldn’t normally be shown.
 If the mock was created with a <em>spec</em> (or <em>autospec</em> of course) then all the
 attributes from the original are shown, even if they haven’t been accessed
 yet:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">dir</span><span class="p">(</span><span class="n">Mock</span><span class="p">())</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">dir</span><span class="p">(</span><span class="n">Mock</span><span class="p">())</span>
 <span class="go">[&#39;assert_any_call&#39;,</span>
 <span class="go"> &#39;assert_called&#39;,</span>
 <span class="go"> &#39;assert_called_once&#39;,</span>
@@ -2567,7 +2677,7 @@ mocked) underscore and double underscore prefixed attributes have been
 filtered from the result of calling <a class="reference internal" href="functions.html#dir" title="dir"><code class="xref py py-func docutils literal notranslate"><span class="pre">dir()</span></code></a> on a <a class="reference internal" href="#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a>. If you dislike this
 behaviour you can switch it off by setting the module level switch
 <a class="reference internal" href="#unittest.mock.FILTER_DIR" title="unittest.mock.FILTER_DIR"><code class="xref py py-data docutils literal notranslate"><span class="pre">FILTER_DIR</span></code></a>:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">unittest</span> <span class="kn">import</span> <span class="n">mock</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">unittest</span> <span class="kn">import</span> <span class="n">mock</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">mock</span><span class="o">.</span><span class="n">FILTER_DIR</span> <span class="o">=</span> <span class="kc">False</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">dir</span><span class="p">(</span><span class="n">mock</span><span class="o">.</span><span class="n">Mock</span><span class="p">())</span>
 <span class="go">[&#39;_NonCallableMock__get_return_value&#39;,</span>
@@ -2582,10 +2692,10 @@ behaviour you can switch it off by setting the module level switch
 </div>
 <p>Alternatively you can just use <code class="docutils literal notranslate"><span class="pre">vars(my_mock)</span></code> (instance members) and
 <code class="docutils literal notranslate"><span class="pre">dir(type(my_mock))</span></code> (type members) to bypass the filtering irrespective of
-<code class="xref py py-data docutils literal notranslate"><span class="pre">mock.FILTER_DIR</span></code>.</p>
+<code class="xref py py-const docutils literal notranslate"><span class="pre">mock.FILTER_DIR</span></code>.</p>
 </section>
 <section id="mock-open">
-<h3>mock_open<a class="headerlink" href="#mock-open" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>mock_open<a class="headerlink" href="#mock-open" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.mock_open">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">mock_open</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mock</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">read_data</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.mock_open" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2653,7 +2763,7 @@ enough that a helper function is useful.</p>
 </div>
 </section>
 <section id="autospeccing">
-<span id="auto-speccing"></span><h3>Autospeccing<a class="headerlink" href="#autospeccing" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="auto-speccing"></span><h3>Autospeccing<a class="headerlink" href="#autospeccing" title="Permalink to this heading">¶</a></h3>
 <p>Autospeccing is based on the existing <code class="xref py py-attr docutils literal notranslate"><span class="pre">spec</span></code> feature of mock. It limits the
 api of mocks to the api of an original object (the spec), but it is recursive
 (implemented lazily) so that attributes of mocks only have the same api as
@@ -2777,7 +2887,7 @@ traverse attributes on the mock a corresponding traversal of the original
 object is happening under the hood. If any of your specced objects have
 properties or descriptors that can trigger code execution then you may not be
 able to use autospec. On the other hand it is much better to design your
-objects so that introspection is safe <a class="footnote-reference brackets" href="#id12" id="id11">4</a>.</p>
+objects so that introspection is safe <a class="footnote-reference brackets" href="#id12" id="id11" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a>.</p>
 <p>A more serious problem is that it is common for instance attributes to be
 created in the <code class="xref py py-meth docutils literal notranslate"><span class="pre">__init__()</span></code> method and not to exist on the class at all.
 <em>autospec</em> can’t know about any dynamically created attributes and restricts
@@ -2862,16 +2972,17 @@ alternative object as the <em>autospec</em> argument:</p>
 <span class="go">&lt;NonCallableMagicMock name=&#39;Something.a&#39; spec=&#39;int&#39; id=&#39;...&#39;&gt;</span>
 </pre></div>
 </div>
-<dl class="footnote brackets">
-<dt class="label" id="id12"><span class="brackets"><a class="fn-backref" href="#id11">4</a></span></dt>
-<dd><p>This only applies to classes or already instantiated objects. Calling
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id12" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id11">4</a><span class="fn-bracket">]</span></span>
+<p>This only applies to classes or already instantiated objects. Calling
 a mocked class to create a mock instance <em>does not</em> create a real instance.
 It is only attribute lookups - along with calls to <a class="reference internal" href="functions.html#dir" title="dir"><code class="xref py py-func docutils literal notranslate"><span class="pre">dir()</span></code></a> - that are done.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 <section id="sealing-mocks">
-<h3>Sealing mocks<a class="headerlink" href="#sealing-mocks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Sealing mocks<a class="headerlink" href="#sealing-mocks" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="unittest.mock.seal">
 <span class="sig-prename descclassname"><span class="pre">unittest.mock.</span></span><span class="sig-name descname"><span class="pre">seal</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mock</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#unittest.mock.seal" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -2911,6 +3022,47 @@ fixing part of the mock object.</p>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest.mock</span></code> — mock object library</a><ul>
 <li><a class="reference internal" href="#quick-guide">Quick Guide</a></li>
 <li><a class="reference internal" href="#the-mock-class">The Mock Class</a><ul>
+<li><a class="reference internal" href="#unittest.mock.Mock"><code class="docutils literal notranslate"><span class="pre">Mock</span></code></a><ul>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called_once"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called_once()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called_with"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_called_once_with"><code class="docutils literal notranslate"><span class="pre">Mock.assert_called_once_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_any_call"><code class="docutils literal notranslate"><span class="pre">Mock.assert_any_call()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_has_calls"><code class="docutils literal notranslate"><span class="pre">Mock.assert_has_calls()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.assert_not_called"><code class="docutils literal notranslate"><span class="pre">Mock.assert_not_called()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.reset_mock"><code class="docutils literal notranslate"><span class="pre">Mock.reset_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.mock_add_spec"><code class="docutils literal notranslate"><span class="pre">Mock.mock_add_spec()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.attach_mock"><code class="docutils literal notranslate"><span class="pre">Mock.attach_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.configure_mock"><code class="docutils literal notranslate"><span class="pre">Mock.configure_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.__dir__"><code class="docutils literal notranslate"><span class="pre">Mock.__dir__()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock._get_child_mock"><code class="docutils literal notranslate"><span class="pre">Mock._get_child_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.called"><code class="docutils literal notranslate"><span class="pre">Mock.called</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.call_count"><code class="docutils literal notranslate"><span class="pre">Mock.call_count</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.return_value"><code class="docutils literal notranslate"><span class="pre">Mock.return_value</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.side_effect"><code class="docutils literal notranslate"><span class="pre">Mock.side_effect</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.call_args"><code class="docutils literal notranslate"><span class="pre">Mock.call_args</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.call_args_list"><code class="docutils literal notranslate"><span class="pre">Mock.call_args_list</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.method_calls"><code class="docutils literal notranslate"><span class="pre">Mock.method_calls</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.mock_calls"><code class="docutils literal notranslate"><span class="pre">Mock.mock_calls</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.Mock.__class__"><code class="docutils literal notranslate"><span class="pre">Mock.__class__</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#unittest.mock.NonCallableMock"><code class="docutils literal notranslate"><span class="pre">NonCallableMock</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.PropertyMock"><code class="docutils literal notranslate"><span class="pre">PropertyMock</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock"><code class="docutils literal notranslate"><span class="pre">AsyncMock</span></code></a><ul>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited_once"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited_once()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited_with"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_awaited_once_with"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_awaited_once_with()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_any_await"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_any_await()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_has_awaits"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_has_awaits()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.assert_not_awaited"><code class="docutils literal notranslate"><span class="pre">AsyncMock.assert_not_awaited()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.reset_mock"><code class="docutils literal notranslate"><span class="pre">AsyncMock.reset_mock()</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.await_count"><code class="docutils literal notranslate"><span class="pre">AsyncMock.await_count</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.await_args"><code class="docutils literal notranslate"><span class="pre">AsyncMock.await_args</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.AsyncMock.await_args_list"><code class="docutils literal notranslate"><span class="pre">AsyncMock.await_args_list</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#calling">Calling</a></li>
 <li><a class="reference internal" href="#deleting-attributes">Deleting Attributes</a></li>
 <li><a class="reference internal" href="#mock-names-and-the-name-attribute">Mock names and the name attribute</a></li>
@@ -2918,11 +3070,26 @@ fixing part of the mock object.</p>
 </ul>
 </li>
 <li><a class="reference internal" href="#the-patchers">The patchers</a><ul>
-<li><a class="reference internal" href="#patch">patch</a></li>
-<li><a class="reference internal" href="#patch-object">patch.object</a></li>
-<li><a class="reference internal" href="#patch-dict">patch.dict</a></li>
-<li><a class="reference internal" href="#patch-multiple">patch.multiple</a></li>
-<li><a class="reference internal" href="#patch-methods-start-and-stop">patch methods: start and stop</a></li>
+<li><a class="reference internal" href="#patch">patch</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch"><code class="docutils literal notranslate"><span class="pre">patch()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-object">patch.object</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.object"><code class="docutils literal notranslate"><span class="pre">patch.object()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-dict">patch.dict</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.dict"><code class="docutils literal notranslate"><span class="pre">patch.dict()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-multiple">patch.multiple</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.multiple"><code class="docutils literal notranslate"><span class="pre">patch.multiple()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#patch-methods-start-and-stop">patch methods: start and stop</a><ul>
+<li><a class="reference internal" href="#unittest.mock.patch.stopall"><code class="docutils literal notranslate"><span class="pre">patch.stopall()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#patch-builtins">patch builtins</a></li>
 <li><a class="reference internal" href="#test-prefix">TEST_PREFIX</a></li>
 <li><a class="reference internal" href="#nesting-patch-decorators">Nesting Patch Decorators</a></li>
@@ -2932,19 +3099,50 @@ fixing part of the mock object.</p>
 </li>
 <li><a class="reference internal" href="#magicmock-and-magic-method-support">MagicMock and magic method support</a><ul>
 <li><a class="reference internal" href="#mocking-magic-methods">Mocking Magic Methods</a></li>
-<li><a class="reference internal" href="#magic-mock">Magic Mock</a></li>
+<li><a class="reference internal" href="#magic-mock">Magic Mock</a><ul>
+<li><a class="reference internal" href="#unittest.mock.MagicMock"><code class="docutils literal notranslate"><span class="pre">MagicMock</span></code></a></li>
+<li><a class="reference internal" href="#unittest.mock.NonCallableMagicMock"><code class="docutils literal notranslate"><span class="pre">NonCallableMagicMock</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 <li><a class="reference internal" href="#helpers">Helpers</a><ul>
-<li><a class="reference internal" href="#sentinel">sentinel</a></li>
-<li><a class="reference internal" href="#default">DEFAULT</a></li>
-<li><a class="reference internal" href="#call">call</a></li>
-<li><a class="reference internal" href="#create-autospec">create_autospec</a></li>
-<li><a class="reference internal" href="#any">ANY</a></li>
-<li><a class="reference internal" href="#filter-dir">FILTER_DIR</a></li>
-<li><a class="reference internal" href="#mock-open">mock_open</a></li>
+<li><a class="reference internal" href="#sentinel">sentinel</a><ul>
+<li><a class="reference internal" href="#unittest.mock.sentinel"><code class="docutils literal notranslate"><span class="pre">sentinel</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#default">DEFAULT</a><ul>
+<li><a class="reference internal" href="#unittest.mock.DEFAULT"><code class="docutils literal notranslate"><span class="pre">DEFAULT</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#call">call</a><ul>
+<li><a class="reference internal" href="#unittest.mock.call"><code class="docutils literal notranslate"><span class="pre">call()</span></code></a><ul>
+<li><a class="reference internal" href="#unittest.mock.call.call_list"><code class="docutils literal notranslate"><span class="pre">call.call_list()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#create-autospec">create_autospec</a><ul>
+<li><a class="reference internal" href="#unittest.mock.create_autospec"><code class="docutils literal notranslate"><span class="pre">create_autospec()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#any">ANY</a><ul>
+<li><a class="reference internal" href="#unittest.mock.ANY"><code class="docutils literal notranslate"><span class="pre">ANY</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#filter-dir">FILTER_DIR</a><ul>
+<li><a class="reference internal" href="#unittest.mock.FILTER_DIR"><code class="docutils literal notranslate"><span class="pre">FILTER_DIR</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#mock-open">mock_open</a><ul>
+<li><a class="reference internal" href="#unittest.mock.mock_open"><code class="docutils literal notranslate"><span class="pre">mock_open()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#autospeccing">Autospeccing</a></li>
-<li><a class="reference internal" href="#sealing-mocks">Sealing mocks</a></li>
+<li><a class="reference internal" href="#sealing-mocks">Sealing mocks</a><ul>
+<li><a class="reference internal" href="#unittest.mock.seal"><code class="docutils literal notranslate"><span class="pre">seal()</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -2974,6 +3172,10 @@ fixing part of the mock object.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -3003,7 +3205,7 @@ fixing part of the mock object.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -3014,14 +3216,21 @@ fixing part of the mock object.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -3040,11 +3249,11 @@ fixing part of the mock object.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

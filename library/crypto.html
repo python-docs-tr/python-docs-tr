@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="Cryptographic Services" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/crypto.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="The modules described in this chapter implement various algorithms of a cryptographic nature. They are available at the discretion of the installation. On Unix systems, the crypt module may also be..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>Cryptographic Services &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cryptographic Services &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="plistlib.html"
@@ -133,7 +146,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">The Python Standard Library</a> &#187;</li>
@@ -143,14 +156,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -161,7 +181,7 @@
           <div class="body" role="main">
             
   <section id="cryptographic-services">
-<span id="crypto"></span><h1>Cryptographic Services<a class="headerlink" href="#cryptographic-services" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="crypto"></span><h1>Cryptographic Services<a class="headerlink" href="#cryptographic-services" title="Permalink to this heading">¶</a></h1>
 <p id="index-0">The modules described in this chapter implement various algorithms of a
 cryptographic nature.  They are available at the discretion of the installation.
 On Unix systems, the <a class="reference internal" href="crypt.html#module-crypt" title="crypt: The crypt() function used to check Unix passwords. (kullanım dışı) (Unix)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">crypt</span></code></a> module may also be available.
@@ -170,12 +190,69 @@ Here’s an overview:</p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="hashlib.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">hashlib</span></code> — Secure hashes and message digests</a><ul>
 <li class="toctree-l2"><a class="reference internal" href="hashlib.html#hash-algorithms">Hash algorithms</a></li>
-<li class="toctree-l2"><a class="reference internal" href="hashlib.html#shake-variable-length-digests">SHAKE variable length digests</a></li>
-<li class="toctree-l2"><a class="reference internal" href="hashlib.html#file-hashing">File hashing</a></li>
-<li class="toctree-l2"><a class="reference internal" href="hashlib.html#key-derivation">Key derivation</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#usage">Usage</a></li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#constructors">Constructors</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.new"><code class="docutils literal notranslate"><span class="pre">new()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.md5"><code class="docutils literal notranslate"><span class="pre">md5()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha1"><code class="docutils literal notranslate"><span class="pre">sha1()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha224"><code class="docutils literal notranslate"><span class="pre">sha224()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha256"><code class="docutils literal notranslate"><span class="pre">sha256()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha384"><code class="docutils literal notranslate"><span class="pre">sha384()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha512"><code class="docutils literal notranslate"><span class="pre">sha512()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha3_224"><code class="docutils literal notranslate"><span class="pre">sha3_224()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha3_256"><code class="docutils literal notranslate"><span class="pre">sha3_256()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha3_384"><code class="docutils literal notranslate"><span class="pre">sha3_384()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.sha3_512"><code class="docutils literal notranslate"><span class="pre">sha3_512()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#attributes">Attributes</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.algorithms_guaranteed"><code class="docutils literal notranslate"><span class="pre">algorithms_guaranteed</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.algorithms_available"><code class="docutils literal notranslate"><span class="pre">algorithms_available</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#hash-objects">Hash Objects</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.digest_size"><code class="docutils literal notranslate"><span class="pre">hash.digest_size</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.block_size"><code class="docutils literal notranslate"><span class="pre">hash.block_size</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.name"><code class="docutils literal notranslate"><span class="pre">hash.name</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.update"><code class="docutils literal notranslate"><span class="pre">hash.update()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.digest"><code class="docutils literal notranslate"><span class="pre">hash.digest()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.hexdigest"><code class="docutils literal notranslate"><span class="pre">hash.hexdigest()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.hash.copy"><code class="docutils literal notranslate"><span class="pre">hash.copy()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#shake-variable-length-digests">SHAKE variable length digests</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.shake_128"><code class="docutils literal notranslate"><span class="pre">shake_128()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.shake_256"><code class="docutils literal notranslate"><span class="pre">shake_256()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.shake.digest"><code class="docutils literal notranslate"><span class="pre">shake.digest()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.shake.hexdigest"><code class="docutils literal notranslate"><span class="pre">shake.hexdigest()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#file-hashing">File hashing</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.file_digest"><code class="docutils literal notranslate"><span class="pre">file_digest()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="hashlib.html#key-derivation">Key derivation</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.pbkdf2_hmac"><code class="docutils literal notranslate"><span class="pre">pbkdf2_hmac()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#hashlib.scrypt"><code class="docutils literal notranslate"><span class="pre">scrypt()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="hashlib.html#blake2">BLAKE2</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="hashlib.html#creating-hash-objects">Creating hash objects</a></li>
-<li class="toctree-l3"><a class="reference internal" href="hashlib.html#constants">Constants</a></li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#creating-hash-objects">Creating hash objects</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2b"><code class="docutils literal notranslate"><span class="pre">blake2b()</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2s"><code class="docutils literal notranslate"><span class="pre">blake2s()</span></code></a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="hashlib.html#constants">Constants</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2b.SALT_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2b.SALT_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2s.SALT_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2s.SALT_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2b.PERSON_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2b.PERSON_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2s.PERSON_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2s.PERSON_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2b.MAX_KEY_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2b.MAX_KEY_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2s.MAX_KEY_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2s.MAX_KEY_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2b.MAX_DIGEST_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2b.MAX_DIGEST_SIZE</span></code></a></li>
+<li class="toctree-l4"><a class="reference internal" href="hashlib.html#hashlib.blake2s.MAX_DIGEST_SIZE"><code class="docutils literal notranslate"><span class="pre">blake2s.MAX_DIGEST_SIZE</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l3"><a class="reference internal" href="hashlib.html#examples">Examples</a><ul>
 <li class="toctree-l4"><a class="reference internal" href="hashlib.html#simple-hashing">Simple hashing</a></li>
 <li class="toctree-l4"><a class="reference internal" href="hashlib.html#using-different-digest-sizes">Using different digest sizes</a></li>
@@ -190,14 +267,38 @@ Here’s an overview:</p>
 </li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="hmac.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">hmac</span></code> — Keyed-Hashing for Message Authentication</a></li>
+<li class="toctree-l1"><a class="reference internal" href="hmac.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">hmac</span></code> — Keyed-Hashing for Message Authentication</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.new"><code class="docutils literal notranslate"><span class="pre">new()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.digest"><code class="docutils literal notranslate"><span class="pre">digest()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.update"><code class="docutils literal notranslate"><span class="pre">HMAC.update()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.digest"><code class="docutils literal notranslate"><span class="pre">HMAC.digest()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.hexdigest"><code class="docutils literal notranslate"><span class="pre">HMAC.hexdigest()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.copy"><code class="docutils literal notranslate"><span class="pre">HMAC.copy()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.digest_size"><code class="docutils literal notranslate"><span class="pre">HMAC.digest_size</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.block_size"><code class="docutils literal notranslate"><span class="pre">HMAC.block_size</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.HMAC.name"><code class="docutils literal notranslate"><span class="pre">HMAC.name</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="hmac.html#hmac.compare_digest"><code class="docutils literal notranslate"><span class="pre">compare_digest()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="secrets.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">secrets</span></code> — Generate secure random numbers for managing secrets</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="secrets.html#random-numbers">Random numbers</a></li>
+<li class="toctree-l2"><a class="reference internal" href="secrets.html#random-numbers">Random numbers</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.SystemRandom"><code class="docutils literal notranslate"><span class="pre">SystemRandom</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.choice"><code class="docutils literal notranslate"><span class="pre">choice()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.randbelow"><code class="docutils literal notranslate"><span class="pre">randbelow()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.randbits"><code class="docutils literal notranslate"><span class="pre">randbits()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="secrets.html#generating-tokens">Generating tokens</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.token_bytes"><code class="docutils literal notranslate"><span class="pre">token_bytes()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.token_hex"><code class="docutils literal notranslate"><span class="pre">token_hex()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.token_urlsafe"><code class="docutils literal notranslate"><span class="pre">token_urlsafe()</span></code></a></li>
 <li class="toctree-l3"><a class="reference internal" href="secrets.html#how-many-bytes-should-tokens-use">How many bytes should tokens use?</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="secrets.html#other-functions">Other functions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="secrets.html#other-functions">Other functions</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="secrets.html#secrets.compare_digest"><code class="docutils literal notranslate"><span class="pre">compare_digest()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="secrets.html#recipes-and-best-practices">Recipes and best practices</a></li>
 </ul>
 </li>
@@ -234,6 +335,10 @@ Here’s an overview:</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -263,7 +368,7 @@ Here’s an overview:</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -273,14 +378,21 @@ Here’s an overview:</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -299,11 +411,11 @@ Here’s an overview:</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

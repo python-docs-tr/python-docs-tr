@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="socket — Low-level networking interface" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/socket.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/socket.py This module provides access to the BSD socket interface. It is available on all modern Unix systems, Windows, MacOS, and probably additional platforms. Availability: not ..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>socket — Low-level networking interface &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>socket — Low-level networking interface &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,51 +52,195 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code> — Low-level networking interface</a><ul>
 <li><a class="reference internal" href="#socket-families">Socket families</a></li>
 <li><a class="reference internal" href="#module-contents">Module contents</a><ul>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
-<li><a class="reference internal" href="#constants">Constants</a></li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#socket.error"><code class="docutils literal notranslate"><span class="pre">error</span></code></a></li>
+<li><a class="reference internal" href="#socket.herror"><code class="docutils literal notranslate"><span class="pre">herror</span></code></a></li>
+<li><a class="reference internal" href="#socket.gaierror"><code class="docutils literal notranslate"><span class="pre">gaierror</span></code></a></li>
+<li><a class="reference internal" href="#socket.timeout"><code class="docutils literal notranslate"><span class="pre">timeout</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#constants">Constants</a><ul>
+<li><a class="reference internal" href="#socket.AF_UNIX"><code class="docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_INET"><code class="docutils literal notranslate"><span class="pre">AF_INET</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_INET6"><code class="docutils literal notranslate"><span class="pre">AF_INET6</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_STREAM"><code class="docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_DGRAM"><code class="docutils literal notranslate"><span class="pre">SOCK_DGRAM</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_RAW"><code class="docutils literal notranslate"><span class="pre">SOCK_RAW</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_RDM"><code class="docutils literal notranslate"><span class="pre">SOCK_RDM</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_SEQPACKET"><code class="docutils literal notranslate"><span class="pre">SOCK_SEQPACKET</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_CLOEXEC"><code class="docutils literal notranslate"><span class="pre">SOCK_CLOEXEC</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_NONBLOCK"><code class="docutils literal notranslate"><span class="pre">SOCK_NONBLOCK</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOMAXCONN"><code class="docutils literal notranslate"><span class="pre">SOMAXCONN</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_CAN"><code class="docutils literal notranslate"><span class="pre">AF_CAN</span></code></a></li>
+<li><a class="reference internal" href="#socket.PF_CAN"><code class="docutils literal notranslate"><span class="pre">PF_CAN</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_BCM"><code class="docutils literal notranslate"><span class="pre">CAN_BCM</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_RAW_FD_FRAMES"><code class="docutils literal notranslate"><span class="pre">CAN_RAW_FD_FRAMES</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_RAW_JOIN_FILTERS"><code class="docutils literal notranslate"><span class="pre">CAN_RAW_JOIN_FILTERS</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_ISOTP"><code class="docutils literal notranslate"><span class="pre">CAN_ISOTP</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_J1939"><code class="docutils literal notranslate"><span class="pre">CAN_J1939</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_PACKET"><code class="docutils literal notranslate"><span class="pre">AF_PACKET</span></code></a></li>
+<li><a class="reference internal" href="#socket.PF_PACKET"><code class="docutils literal notranslate"><span class="pre">PF_PACKET</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_RDS"><code class="docutils literal notranslate"><span class="pre">AF_RDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.PF_RDS"><code class="docutils literal notranslate"><span class="pre">PF_RDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOL_RDS"><code class="docutils literal notranslate"><span class="pre">SOL_RDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.SIO_RCVALL"><code class="docutils literal notranslate"><span class="pre">SIO_RCVALL</span></code></a></li>
+<li><a class="reference internal" href="#socket.SIO_KEEPALIVE_VALS"><code class="docutils literal notranslate"><span class="pre">SIO_KEEPALIVE_VALS</span></code></a></li>
+<li><a class="reference internal" href="#socket.SIO_LOOPBACK_FAST_PATH"><code class="docutils literal notranslate"><span class="pre">SIO_LOOPBACK_FAST_PATH</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_ALG"><code class="docutils literal notranslate"><span class="pre">AF_ALG</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOL_ALG"><code class="docutils literal notranslate"><span class="pre">SOL_ALG</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_VSOCK"><code class="docutils literal notranslate"><span class="pre">AF_VSOCK</span></code></a></li>
+<li><a class="reference internal" href="#socket.IOCTL_VM_SOCKETS_GET_LOCAL_CID"><code class="docutils literal notranslate"><span class="pre">IOCTL_VM_SOCKETS_GET_LOCAL_CID</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_LINK"><code class="docutils literal notranslate"><span class="pre">AF_LINK</span></code></a></li>
+<li><a class="reference internal" href="#socket.has_ipv6"><code class="docutils literal notranslate"><span class="pre">has_ipv6</span></code></a></li>
+<li><a class="reference internal" href="#socket.BDADDR_ANY"><code class="docutils literal notranslate"><span class="pre">BDADDR_ANY</span></code></a></li>
+<li><a class="reference internal" href="#socket.BDADDR_LOCAL"><code class="docutils literal notranslate"><span class="pre">BDADDR_LOCAL</span></code></a></li>
+<li><a class="reference internal" href="#socket.HCI_FILTER"><code class="docutils literal notranslate"><span class="pre">HCI_FILTER</span></code></a></li>
+<li><a class="reference internal" href="#socket.HCI_TIME_STAMP"><code class="docutils literal notranslate"><span class="pre">HCI_TIME_STAMP</span></code></a></li>
+<li><a class="reference internal" href="#socket.HCI_DATA_DIR"><code class="docutils literal notranslate"><span class="pre">HCI_DATA_DIR</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_QIPCRTR"><code class="docutils literal notranslate"><span class="pre">AF_QIPCRTR</span></code></a></li>
+<li><a class="reference internal" href="#socket.SCM_CREDS2"><code class="docutils literal notranslate"><span class="pre">SCM_CREDS2</span></code></a></li>
+<li><a class="reference internal" href="#socket.LOCAL_CREDS"><code class="docutils literal notranslate"><span class="pre">LOCAL_CREDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.LOCAL_CREDS_PERSISTENT"><code class="docutils literal notranslate"><span class="pre">LOCAL_CREDS_PERSISTENT</span></code></a></li>
+<li><a class="reference internal" href="#socket.SO_INCOMING_CPU"><code class="docutils literal notranslate"><span class="pre">SO_INCOMING_CPU</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#functions">Functions</a><ul>
-<li><a class="reference internal" href="#creating-sockets">Creating sockets</a></li>
-<li><a class="reference internal" href="#other-functions">Other functions</a></li>
+<li><a class="reference internal" href="#creating-sockets">Creating sockets</a><ul>
+<li><a class="reference internal" href="#socket.socket"><code class="docutils literal notranslate"><span class="pre">socket</span></code></a></li>
+<li><a class="reference internal" href="#socket.socketpair"><code class="docutils literal notranslate"><span class="pre">socketpair()</span></code></a></li>
+<li><a class="reference internal" href="#socket.create_connection"><code class="docutils literal notranslate"><span class="pre">create_connection()</span></code></a></li>
+<li><a class="reference internal" href="#socket.create_server"><code class="docutils literal notranslate"><span class="pre">create_server()</span></code></a></li>
+<li><a class="reference internal" href="#socket.has_dualstack_ipv6"><code class="docutils literal notranslate"><span class="pre">has_dualstack_ipv6()</span></code></a></li>
+<li><a class="reference internal" href="#socket.fromfd"><code class="docutils literal notranslate"><span class="pre">fromfd()</span></code></a></li>
+<li><a class="reference internal" href="#socket.fromshare"><code class="docutils literal notranslate"><span class="pre">fromshare()</span></code></a></li>
+<li><a class="reference internal" href="#socket.SocketType"><code class="docutils literal notranslate"><span class="pre">SocketType</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#other-functions">Other functions</a><ul>
+<li><a class="reference internal" href="#socket.close"><code class="docutils literal notranslate"><span class="pre">close()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getaddrinfo"><code class="docutils literal notranslate"><span class="pre">getaddrinfo()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getfqdn"><code class="docutils literal notranslate"><span class="pre">getfqdn()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostbyname"><code class="docutils literal notranslate"><span class="pre">gethostbyname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostbyname_ex"><code class="docutils literal notranslate"><span class="pre">gethostbyname_ex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostname"><code class="docutils literal notranslate"><span class="pre">gethostname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostbyaddr"><code class="docutils literal notranslate"><span class="pre">gethostbyaddr()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getnameinfo"><code class="docutils literal notranslate"><span class="pre">getnameinfo()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getprotobyname"><code class="docutils literal notranslate"><span class="pre">getprotobyname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getservbyname"><code class="docutils literal notranslate"><span class="pre">getservbyname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getservbyport"><code class="docutils literal notranslate"><span class="pre">getservbyport()</span></code></a></li>
+<li><a class="reference internal" href="#socket.ntohl"><code class="docutils literal notranslate"><span class="pre">ntohl()</span></code></a></li>
+<li><a class="reference internal" href="#socket.ntohs"><code class="docutils literal notranslate"><span class="pre">ntohs()</span></code></a></li>
+<li><a class="reference internal" href="#socket.htonl"><code class="docutils literal notranslate"><span class="pre">htonl()</span></code></a></li>
+<li><a class="reference internal" href="#socket.htons"><code class="docutils literal notranslate"><span class="pre">htons()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_aton"><code class="docutils literal notranslate"><span class="pre">inet_aton()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_ntoa"><code class="docutils literal notranslate"><span class="pre">inet_ntoa()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_pton"><code class="docutils literal notranslate"><span class="pre">inet_pton()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_ntop"><code class="docutils literal notranslate"><span class="pre">inet_ntop()</span></code></a></li>
+<li><a class="reference internal" href="#socket.CMSG_LEN"><code class="docutils literal notranslate"><span class="pre">CMSG_LEN()</span></code></a></li>
+<li><a class="reference internal" href="#socket.CMSG_SPACE"><code class="docutils literal notranslate"><span class="pre">CMSG_SPACE()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getdefaulttimeout"><code class="docutils literal notranslate"><span class="pre">getdefaulttimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.setdefaulttimeout"><code class="docutils literal notranslate"><span class="pre">setdefaulttimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.sethostname"><code class="docutils literal notranslate"><span class="pre">sethostname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.if_nameindex"><code class="docutils literal notranslate"><span class="pre">if_nameindex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.if_nametoindex"><code class="docutils literal notranslate"><span class="pre">if_nametoindex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.if_indextoname"><code class="docutils literal notranslate"><span class="pre">if_indextoname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.send_fds"><code class="docutils literal notranslate"><span class="pre">send_fds()</span></code></a></li>
+<li><a class="reference internal" href="#socket.recv_fds"><code class="docutils literal notranslate"><span class="pre">recv_fds()</span></code></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a class="reference internal" href="#socket-objects">Socket Objects</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#socket-objects">Socket Objects</a><ul>
+<li><a class="reference internal" href="#socket.socket.accept"><code class="docutils literal notranslate"><span class="pre">socket.accept()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.bind"><code class="docutils literal notranslate"><span class="pre">socket.bind()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.close"><code class="docutils literal notranslate"><span class="pre">socket.close()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.connect"><code class="docutils literal notranslate"><span class="pre">socket.connect()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.connect_ex"><code class="docutils literal notranslate"><span class="pre">socket.connect_ex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.detach"><code class="docutils literal notranslate"><span class="pre">socket.detach()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.dup"><code class="docutils literal notranslate"><span class="pre">socket.dup()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.fileno"><code class="docutils literal notranslate"><span class="pre">socket.fileno()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.get_inheritable"><code class="docutils literal notranslate"><span class="pre">socket.get_inheritable()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getpeername"><code class="docutils literal notranslate"><span class="pre">socket.getpeername()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getsockname"><code class="docutils literal notranslate"><span class="pre">socket.getsockname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getsockopt"><code class="docutils literal notranslate"><span class="pre">socket.getsockopt()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getblocking"><code class="docutils literal notranslate"><span class="pre">socket.getblocking()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.gettimeout"><code class="docutils literal notranslate"><span class="pre">socket.gettimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.ioctl"><code class="docutils literal notranslate"><span class="pre">socket.ioctl()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.listen"><code class="docutils literal notranslate"><span class="pre">socket.listen()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.makefile"><code class="docutils literal notranslate"><span class="pre">socket.makefile()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recv"><code class="docutils literal notranslate"><span class="pre">socket.recv()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvfrom"><code class="docutils literal notranslate"><span class="pre">socket.recvfrom()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvmsg"><code class="docutils literal notranslate"><span class="pre">socket.recvmsg()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvmsg_into"><code class="docutils literal notranslate"><span class="pre">socket.recvmsg_into()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvfrom_into"><code class="docutils literal notranslate"><span class="pre">socket.recvfrom_into()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recv_into"><code class="docutils literal notranslate"><span class="pre">socket.recv_into()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.send"><code class="docutils literal notranslate"><span class="pre">socket.send()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendall"><code class="docutils literal notranslate"><span class="pre">socket.sendall()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendto"><code class="docutils literal notranslate"><span class="pre">socket.sendto()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendmsg"><code class="docutils literal notranslate"><span class="pre">socket.sendmsg()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendmsg_afalg"><code class="docutils literal notranslate"><span class="pre">socket.sendmsg_afalg()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendfile"><code class="docutils literal notranslate"><span class="pre">socket.sendfile()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.set_inheritable"><code class="docutils literal notranslate"><span class="pre">socket.set_inheritable()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.setblocking"><code class="docutils literal notranslate"><span class="pre">socket.setblocking()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.settimeout"><code class="docutils literal notranslate"><span class="pre">socket.settimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.setsockopt"><code class="docutils literal notranslate"><span class="pre">socket.setsockopt()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.shutdown"><code class="docutils literal notranslate"><span class="pre">socket.shutdown()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.share"><code class="docutils literal notranslate"><span class="pre">socket.share()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.family"><code class="docutils literal notranslate"><span class="pre">socket.family</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.type"><code class="docutils literal notranslate"><span class="pre">socket.type</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.proto"><code class="docutils literal notranslate"><span class="pre">socket.proto</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#notes-on-socket-timeouts">Notes on socket timeouts</a><ul>
 <li><a class="reference internal" href="#timeouts-and-the-connect-method">Timeouts and the <code class="docutils literal notranslate"><span class="pre">connect</span></code> method</a></li>
 <li><a class="reference internal" href="#timeouts-and-the-accept-method">Timeouts and the <code class="docutils literal notranslate"><span class="pre">accept</span></code> method</a></li>
@@ -160,7 +304,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -171,14 +315,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -189,7 +340,7 @@
           <div class="body" role="main">
             
   <section id="module-socket">
-<span id="socket-low-level-networking-interface"></span><h1><a class="reference internal" href="#module-socket" title="socket: Low-level networking interface."><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code></a> — Low-level networking interface<a class="headerlink" href="#module-socket" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="socket-low-level-networking-interface"></span><h1><a class="reference internal" href="#module-socket" title="socket: Low-level networking interface."><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code></a> — Low-level networking interface<a class="headerlink" href="#module-socket" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/socket.py">Lib/socket.py</a></p>
 <hr class="docutils" />
 <p>This module provides access to the BSD <em>socket</em> interface. It is available on
@@ -222,7 +373,7 @@ is implicit on send operations.</p>
 </dl>
 </div>
 <section id="socket-families">
-<h2>Socket families<a class="headerlink" href="#socket-families" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Socket families<a class="headerlink" href="#socket-families" title="Permalink to this heading">¶</a></h2>
 <p>Depending on the system and the build options, various socket families
 are supported by this module.</p>
 <p>The address format required by a particular socket object is automatically
@@ -441,10 +592,10 @@ generalization of this based on timeouts is supported through
 <a class="reference internal" href="#socket.socket.settimeout" title="socket.socket.settimeout"><code class="xref py py-meth docutils literal notranslate"><span class="pre">settimeout()</span></code></a>.</p>
 </section>
 <section id="module-contents">
-<h2>Module contents<a class="headerlink" href="#module-contents" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Module contents<a class="headerlink" href="#module-contents" title="Permalink to this heading">¶</a></h2>
 <p>The module <a class="reference internal" href="#module-socket" title="socket: Low-level networking interface."><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code></a> exports the following elements.</p>
 <section id="exceptions">
-<h3>Exceptions<a class="headerlink" href="#exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Exceptions<a class="headerlink" href="#exceptions" title="Permalink to this heading">¶</a></h3>
 <dl class="py exception">
 <dt class="sig sig-object py" id="socket.error">
 <em class="property"><span class="pre">exception</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">socket.</span></span><span class="sig-name descname"><span class="pre">error</span></span><a class="headerlink" href="#socket.error" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -503,7 +654,7 @@ whose value is currently always “timed out”.</p>
 
 </section>
 <section id="constants">
-<h3>Constants<a class="headerlink" href="#constants" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Constants<a class="headerlink" href="#constants" title="Permalink to this heading">¶</a></h3>
 <blockquote>
 <div><p>The AF_* and SOCK_* constants are now <code class="xref py py-class docutils literal notranslate"><span class="pre">AddressFamily</span></code> and
 <code class="xref py py-class docutils literal notranslate"><span class="pre">SocketKind</span></code> <a class="reference internal" href="enum.html#enum.IntEnum" title="enum.IntEnum"><code class="xref py py-class docutils literal notranslate"><span class="pre">IntEnum</span></code></a> collections.</p>
@@ -898,9 +1049,9 @@ the latter for the message type.</p>
 
 </section>
 <section id="functions">
-<h3>Functions<a class="headerlink" href="#functions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Functions<a class="headerlink" href="#functions" title="Permalink to this heading">¶</a></h3>
 <section id="creating-sockets">
-<h4>Creating sockets<a class="headerlink" href="#creating-sockets" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Creating sockets<a class="headerlink" href="#creating-sockets" title="Permalink to this heading">¶</a></h4>
 <p>The following functions all create <a class="reference internal" href="#socket-objects"><span class="std std-ref">socket objects</span></a>.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="socket.socket">
@@ -1096,7 +1247,7 @@ same as <code class="docutils literal notranslate"><span class="pre">type(socket
 
 </section>
 <section id="other-functions">
-<h4>Other functions<a class="headerlink" href="#other-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Other functions<a class="headerlink" href="#other-functions" title="Permalink to this heading">¶</a></h4>
 <p>The <a class="reference internal" href="#module-socket" title="socket: Low-level networking interface."><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code></a> module also offers various network-related services:</p>
 <dl class="py function">
 <dt class="sig sig-object py" id="socket.close">
@@ -1186,7 +1337,7 @@ interface. <a class="reference internal" href="#socket.gethostbyname" title="soc
 <dt class="sig sig-object py" id="socket.gethostbyname_ex">
 <span class="sig-prename descclassname"><span class="pre">socket.</span></span><span class="sig-name descname"><span class="pre">gethostbyname_ex</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">hostname</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#socket.gethostbyname_ex" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Translate a host name to IPv4 address format, extended interface. Return a
-triple <code class="docutils literal notranslate"><span class="pre">(hostname,</span> <span class="pre">aliaslist,</span> <span class="pre">ipaddrlist)</span></code> where <em>hostname</em> is the host’s
+3-tuple <code class="docutils literal notranslate"><span class="pre">(hostname,</span> <span class="pre">aliaslist,</span> <span class="pre">ipaddrlist)</span></code> where <em>hostname</em> is the host’s
 primary host name, <em>aliaslist</em> is a (possibly
 empty) list of alternative host names for the same address, and <em>ipaddrlist</em> is
 a list of IPv4 addresses for the same interface on the same host (often but not
@@ -1215,7 +1366,7 @@ name; use <a class="reference internal" href="#socket.getfqdn" title="socket.get
 <dl class="py function">
 <dt class="sig sig-object py" id="socket.gethostbyaddr">
 <span class="sig-prename descclassname"><span class="pre">socket.</span></span><span class="sig-name descname"><span class="pre">gethostbyaddr</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">ip_address</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#socket.gethostbyaddr" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Return a triple <code class="docutils literal notranslate"><span class="pre">(hostname,</span> <span class="pre">aliaslist,</span> <span class="pre">ipaddrlist)</span></code> where <em>hostname</em> is the
+<dd><p>Return a 3-tuple <code class="docutils literal notranslate"><span class="pre">(hostname,</span> <span class="pre">aliaslist,</span> <span class="pre">ipaddrlist)</span></code> where <em>hostname</em> is the
 primary host name responding to the given <em>ip_address</em>, <em>aliaslist</em> is a
 (possibly empty) list of alternative host names for the same address, and
 <em>ipaddrlist</em> is a list of IPv4/v6 addresses for the same interface on the same
@@ -1587,7 +1738,7 @@ and <code class="xref py py-const docutils literal notranslate"><span class="pre
 </section>
 </section>
 <section id="socket-objects">
-<span id="id1"></span><h2>Socket Objects<a class="headerlink" href="#socket-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id1"></span><h2>Socket Objects<a class="headerlink" href="#socket-objects" title="Permalink to this heading">¶</a></h2>
 <p>Socket objects have the following methods.  Except for
 <a class="reference internal" href="#socket.socket.makefile" title="socket.socket.makefile"><code class="xref py py-meth docutils literal notranslate"><span class="pre">makefile()</span></code></a>, these correspond to Unix system calls applicable
 to sockets.</p>
@@ -1769,7 +1920,7 @@ to decode C structures encoded as byte strings).</p>
 <span class="sig-prename descclassname"><span class="pre">socket.</span></span><span class="sig-name descname"><span class="pre">getblocking</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#socket.socket.getblocking" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Return <code class="docutils literal notranslate"><span class="pre">True</span></code> if socket is in blocking mode, <code class="docutils literal notranslate"><span class="pre">False</span></code> if in
 non-blocking.</p>
-<p>This is equivalent to checking <code class="docutils literal notranslate"><span class="pre">socket.gettimeout()</span> <span class="pre">==</span> <span class="pre">0</span></code>.</p>
+<p>This is equivalent to checking <code class="docutils literal notranslate"><span class="pre">socket.gettimeout()</span> <span class="pre">!=</span> <span class="pre">0</span></code>.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.7 sürümünde geldi.</span></p>
 </div>
@@ -1787,7 +1938,7 @@ or <code class="docutils literal notranslate"><span class="pre">None</span></cod
 <dt class="sig sig-object py" id="socket.socket.ioctl">
 <span class="sig-prename descclassname"><span class="pre">socket.</span></span><span class="sig-name descname"><span class="pre">ioctl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">control</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">option</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#socket.socket.ioctl" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><dl class="field-list simple">
-<dt class="field-odd">Platform</dt>
+<dt class="field-odd">Platform<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Windows</p>
 </dd>
 </dl>
@@ -2037,7 +2188,7 @@ either all data has been sent or an error occurs.  <code class="docutils literal
 success.  On error, an exception is raised, and there is no way to determine how
 much data, if any, was successfully sent.</p>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.5 sürümünde değişti: </span>The socket timeout is no more reset each time data is sent successfully.
+<p><span class="versionmodified changed">3.5 sürümünde değişti: </span>The socket timeout is no longer reset each time data is sent successfully.
 The socket timeout is now the maximum total duration to send all data.</p>
 </div>
 <div class="versionchanged">
@@ -2271,7 +2422,7 @@ values given to the <a class="reference internal" href="#socket.socket" title="s
 
 </section>
 <section id="notes-on-socket-timeouts">
-<span id="socket-timeouts"></span><h2>Notes on socket timeouts<a class="headerlink" href="#notes-on-socket-timeouts" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="socket-timeouts"></span><h2>Notes on socket timeouts<a class="headerlink" href="#notes-on-socket-timeouts" title="Permalink to this heading">¶</a></h2>
 <p>A socket object can be in one of three modes: blocking, non-blocking, or
 timeout.  Sockets are by default always created in blocking mode, but this
 can be changed by calling <a class="reference internal" href="#socket.setdefaulttimeout" title="socket.setdefaulttimeout"><code class="xref py py-func docutils literal notranslate"><span class="pre">setdefaulttimeout()</span></code></a>.</p>
@@ -2280,8 +2431,8 @@ can be changed by calling <a class="reference internal" href="#socket.setdefault
 an error (such as connection timed out).</p></li>
 <li><p>In <em>non-blocking mode</em>, operations fail (with an error that is unfortunately
 system-dependent) if they cannot be completed immediately: functions from the
-<a class="reference internal" href="select.html#module-select" title="select: Wait for I/O completion on multiple streams."><code class="xref py py-mod docutils literal notranslate"><span class="pre">select</span></code></a> can be used to know when and whether a socket is available for
-reading or writing.</p></li>
+<a class="reference internal" href="select.html#module-select" title="select: Wait for I/O completion on multiple streams."><code class="xref py py-mod docutils literal notranslate"><span class="pre">select</span></code></a> module can be used to know when and whether a socket is available
+for reading or writing.</p></li>
 <li><p>In <em>timeout mode</em>, operations fail if they cannot be completed within the
 timeout specified for the socket (they raise a <a class="reference internal" href="#socket.timeout" title="socket.timeout"><code class="xref py py-exc docutils literal notranslate"><span class="pre">timeout</span></code></a> exception)
 or if the system returns an error.</p></li>
@@ -2295,7 +2446,7 @@ This implementation detail can have visible consequences if e.g. you decide
 to use the <a class="reference internal" href="#socket.socket.fileno" title="socket.socket.fileno"><code class="xref py py-meth docutils literal notranslate"><span class="pre">fileno()</span></code></a> of a socket.</p>
 </div>
 <section id="timeouts-and-the-connect-method">
-<h3>Timeouts and the <code class="docutils literal notranslate"><span class="pre">connect</span></code> method<a class="headerlink" href="#timeouts-and-the-connect-method" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Timeouts and the <code class="docutils literal notranslate"><span class="pre">connect</span></code> method<a class="headerlink" href="#timeouts-and-the-connect-method" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="#socket.socket.connect" title="socket.socket.connect"><code class="xref py py-meth docutils literal notranslate"><span class="pre">connect()</span></code></a> operation is also subject to the timeout
 setting, and in general it is recommended to call <a class="reference internal" href="#socket.socket.settimeout" title="socket.socket.settimeout"><code class="xref py py-meth docutils literal notranslate"><span class="pre">settimeout()</span></code></a>
 before calling <a class="reference internal" href="#socket.socket.connect" title="socket.socket.connect"><code class="xref py py-meth docutils literal notranslate"><span class="pre">connect()</span></code></a> or pass a timeout parameter to
@@ -2304,7 +2455,7 @@ return a connection timeout error of its own regardless of any Python socket
 timeout setting.</p>
 </section>
 <section id="timeouts-and-the-accept-method">
-<h3>Timeouts and the <code class="docutils literal notranslate"><span class="pre">accept</span></code> method<a class="headerlink" href="#timeouts-and-the-accept-method" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Timeouts and the <code class="docutils literal notranslate"><span class="pre">accept</span></code> method<a class="headerlink" href="#timeouts-and-the-accept-method" title="Permalink to this heading">¶</a></h3>
 <p>If <a class="reference internal" href="#socket.getdefaulttimeout" title="socket.getdefaulttimeout"><code class="xref py py-func docutils literal notranslate"><span class="pre">getdefaulttimeout()</span></code></a> is not <a class="reference internal" href="constants.html#None" title="None"><code class="xref py py-const docutils literal notranslate"><span class="pre">None</span></code></a>, sockets returned by
 the <a class="reference internal" href="#socket.socket.accept" title="socket.socket.accept"><code class="xref py py-meth docutils literal notranslate"><span class="pre">accept()</span></code></a> method inherit that timeout.  Otherwise, the
 behaviour depends on settings of the listening socket:</p>
@@ -2319,7 +2470,7 @@ behaviour, it is recommended you manually override this setting.</p></li>
 </section>
 </section>
 <section id="example">
-<span id="socket-example"></span><h2>Example<a class="headerlink" href="#example" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="socket-example"></span><h2>Example<a class="headerlink" href="#example" title="Permalink to this heading">¶</a></h2>
 <p>Here are four minimal example programs using the TCP/IP protocol: a server that
 echoes all data that it receives back (servicing only one client), and a client
 using it.  Note that a server must perform the sequence <code class="xref py py-func docutils literal notranslate"><span class="pre">socket()</span></code>,
@@ -2462,7 +2613,7 @@ manager protocol instead, open a socket with:</p>
 </pre></div>
 </div>
 <p>After binding (<code class="xref py py-const docutils literal notranslate"><span class="pre">CAN_RAW</span></code>) or connecting (<a class="reference internal" href="#socket.CAN_BCM" title="socket.CAN_BCM"><code class="xref py py-const docutils literal notranslate"><span class="pre">CAN_BCM</span></code></a>) the socket, you
-can use the <a class="reference internal" href="#socket.socket.send" title="socket.socket.send"><code class="xref py py-meth docutils literal notranslate"><span class="pre">socket.send()</span></code></a>, and the <a class="reference internal" href="#socket.socket.recv" title="socket.socket.recv"><code class="xref py py-meth docutils literal notranslate"><span class="pre">socket.recv()</span></code></a> operations (and
+can use the <a class="reference internal" href="#socket.socket.send" title="socket.socket.send"><code class="xref py py-meth docutils literal notranslate"><span class="pre">socket.send()</span></code></a> and <a class="reference internal" href="#socket.socket.recv" title="socket.socket.recv"><code class="xref py py-meth docutils literal notranslate"><span class="pre">socket.recv()</span></code></a> operations (and
 their counterparts) on the socket object as usual.</p>
 <p>This last example might require special privileges:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">socket</span>
@@ -2512,7 +2663,7 @@ lead to this error:</p>
 <p>This is because the previous execution has left the socket in a <code class="docutils literal notranslate"><span class="pre">TIME_WAIT</span></code>
 state, and can’t be immediately reused.</p>
 <p>There is a <a class="reference internal" href="#module-socket" title="socket: Low-level networking interface."><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code></a> flag to set, in order to prevent this,
-<code class="xref py py-data docutils literal notranslate"><span class="pre">socket.SO_REUSEADDR</span></code>:</p>
+<code class="xref py py-const docutils literal notranslate"><span class="pre">socket.SO_REUSEADDR</span></code>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">s</span> <span class="o">=</span> <span class="n">socket</span><span class="o">.</span><span class="n">socket</span><span class="p">(</span><span class="n">socket</span><span class="o">.</span><span class="n">AF_INET</span><span class="p">,</span> <span class="n">socket</span><span class="o">.</span><span class="n">SOCK_STREAM</span><span class="p">)</span>
 <span class="n">s</span><span class="o">.</span><span class="n">setsockopt</span><span class="p">(</span><span class="n">socket</span><span class="o">.</span><span class="n">SOL_SOCKET</span><span class="p">,</span> <span class="n">socket</span><span class="o">.</span><span class="n">SO_REUSEADDR</span><span class="p">,</span> <span class="mi">1</span><span class="p">)</span>
 <span class="n">s</span><span class="o">.</span><span class="n">bind</span><span class="p">((</span><span class="n">HOST</span><span class="p">,</span> <span class="n">PORT</span><span class="p">))</span>
@@ -2551,16 +2702,147 @@ want to refer to <span class="target" id="index-15"></span><a class="rfc referen
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">socket</span></code> — Low-level networking interface</a><ul>
 <li><a class="reference internal" href="#socket-families">Socket families</a></li>
 <li><a class="reference internal" href="#module-contents">Module contents</a><ul>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
-<li><a class="reference internal" href="#constants">Constants</a></li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#socket.error"><code class="docutils literal notranslate"><span class="pre">error</span></code></a></li>
+<li><a class="reference internal" href="#socket.herror"><code class="docutils literal notranslate"><span class="pre">herror</span></code></a></li>
+<li><a class="reference internal" href="#socket.gaierror"><code class="docutils literal notranslate"><span class="pre">gaierror</span></code></a></li>
+<li><a class="reference internal" href="#socket.timeout"><code class="docutils literal notranslate"><span class="pre">timeout</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#constants">Constants</a><ul>
+<li><a class="reference internal" href="#socket.AF_UNIX"><code class="docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_INET"><code class="docutils literal notranslate"><span class="pre">AF_INET</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_INET6"><code class="docutils literal notranslate"><span class="pre">AF_INET6</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_STREAM"><code class="docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_DGRAM"><code class="docutils literal notranslate"><span class="pre">SOCK_DGRAM</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_RAW"><code class="docutils literal notranslate"><span class="pre">SOCK_RAW</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_RDM"><code class="docutils literal notranslate"><span class="pre">SOCK_RDM</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_SEQPACKET"><code class="docutils literal notranslate"><span class="pre">SOCK_SEQPACKET</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_CLOEXEC"><code class="docutils literal notranslate"><span class="pre">SOCK_CLOEXEC</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOCK_NONBLOCK"><code class="docutils literal notranslate"><span class="pre">SOCK_NONBLOCK</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOMAXCONN"><code class="docutils literal notranslate"><span class="pre">SOMAXCONN</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_CAN"><code class="docutils literal notranslate"><span class="pre">AF_CAN</span></code></a></li>
+<li><a class="reference internal" href="#socket.PF_CAN"><code class="docutils literal notranslate"><span class="pre">PF_CAN</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_BCM"><code class="docutils literal notranslate"><span class="pre">CAN_BCM</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_RAW_FD_FRAMES"><code class="docutils literal notranslate"><span class="pre">CAN_RAW_FD_FRAMES</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_RAW_JOIN_FILTERS"><code class="docutils literal notranslate"><span class="pre">CAN_RAW_JOIN_FILTERS</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_ISOTP"><code class="docutils literal notranslate"><span class="pre">CAN_ISOTP</span></code></a></li>
+<li><a class="reference internal" href="#socket.CAN_J1939"><code class="docutils literal notranslate"><span class="pre">CAN_J1939</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_PACKET"><code class="docutils literal notranslate"><span class="pre">AF_PACKET</span></code></a></li>
+<li><a class="reference internal" href="#socket.PF_PACKET"><code class="docutils literal notranslate"><span class="pre">PF_PACKET</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_RDS"><code class="docutils literal notranslate"><span class="pre">AF_RDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.PF_RDS"><code class="docutils literal notranslate"><span class="pre">PF_RDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOL_RDS"><code class="docutils literal notranslate"><span class="pre">SOL_RDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.SIO_RCVALL"><code class="docutils literal notranslate"><span class="pre">SIO_RCVALL</span></code></a></li>
+<li><a class="reference internal" href="#socket.SIO_KEEPALIVE_VALS"><code class="docutils literal notranslate"><span class="pre">SIO_KEEPALIVE_VALS</span></code></a></li>
+<li><a class="reference internal" href="#socket.SIO_LOOPBACK_FAST_PATH"><code class="docutils literal notranslate"><span class="pre">SIO_LOOPBACK_FAST_PATH</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_ALG"><code class="docutils literal notranslate"><span class="pre">AF_ALG</span></code></a></li>
+<li><a class="reference internal" href="#socket.SOL_ALG"><code class="docutils literal notranslate"><span class="pre">SOL_ALG</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_VSOCK"><code class="docutils literal notranslate"><span class="pre">AF_VSOCK</span></code></a></li>
+<li><a class="reference internal" href="#socket.IOCTL_VM_SOCKETS_GET_LOCAL_CID"><code class="docutils literal notranslate"><span class="pre">IOCTL_VM_SOCKETS_GET_LOCAL_CID</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_LINK"><code class="docutils literal notranslate"><span class="pre">AF_LINK</span></code></a></li>
+<li><a class="reference internal" href="#socket.has_ipv6"><code class="docutils literal notranslate"><span class="pre">has_ipv6</span></code></a></li>
+<li><a class="reference internal" href="#socket.BDADDR_ANY"><code class="docutils literal notranslate"><span class="pre">BDADDR_ANY</span></code></a></li>
+<li><a class="reference internal" href="#socket.BDADDR_LOCAL"><code class="docutils literal notranslate"><span class="pre">BDADDR_LOCAL</span></code></a></li>
+<li><a class="reference internal" href="#socket.HCI_FILTER"><code class="docutils literal notranslate"><span class="pre">HCI_FILTER</span></code></a></li>
+<li><a class="reference internal" href="#socket.HCI_TIME_STAMP"><code class="docutils literal notranslate"><span class="pre">HCI_TIME_STAMP</span></code></a></li>
+<li><a class="reference internal" href="#socket.HCI_DATA_DIR"><code class="docutils literal notranslate"><span class="pre">HCI_DATA_DIR</span></code></a></li>
+<li><a class="reference internal" href="#socket.AF_QIPCRTR"><code class="docutils literal notranslate"><span class="pre">AF_QIPCRTR</span></code></a></li>
+<li><a class="reference internal" href="#socket.SCM_CREDS2"><code class="docutils literal notranslate"><span class="pre">SCM_CREDS2</span></code></a></li>
+<li><a class="reference internal" href="#socket.LOCAL_CREDS"><code class="docutils literal notranslate"><span class="pre">LOCAL_CREDS</span></code></a></li>
+<li><a class="reference internal" href="#socket.LOCAL_CREDS_PERSISTENT"><code class="docutils literal notranslate"><span class="pre">LOCAL_CREDS_PERSISTENT</span></code></a></li>
+<li><a class="reference internal" href="#socket.SO_INCOMING_CPU"><code class="docutils literal notranslate"><span class="pre">SO_INCOMING_CPU</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#functions">Functions</a><ul>
-<li><a class="reference internal" href="#creating-sockets">Creating sockets</a></li>
-<li><a class="reference internal" href="#other-functions">Other functions</a></li>
+<li><a class="reference internal" href="#creating-sockets">Creating sockets</a><ul>
+<li><a class="reference internal" href="#socket.socket"><code class="docutils literal notranslate"><span class="pre">socket</span></code></a></li>
+<li><a class="reference internal" href="#socket.socketpair"><code class="docutils literal notranslate"><span class="pre">socketpair()</span></code></a></li>
+<li><a class="reference internal" href="#socket.create_connection"><code class="docutils literal notranslate"><span class="pre">create_connection()</span></code></a></li>
+<li><a class="reference internal" href="#socket.create_server"><code class="docutils literal notranslate"><span class="pre">create_server()</span></code></a></li>
+<li><a class="reference internal" href="#socket.has_dualstack_ipv6"><code class="docutils literal notranslate"><span class="pre">has_dualstack_ipv6()</span></code></a></li>
+<li><a class="reference internal" href="#socket.fromfd"><code class="docutils literal notranslate"><span class="pre">fromfd()</span></code></a></li>
+<li><a class="reference internal" href="#socket.fromshare"><code class="docutils literal notranslate"><span class="pre">fromshare()</span></code></a></li>
+<li><a class="reference internal" href="#socket.SocketType"><code class="docutils literal notranslate"><span class="pre">SocketType</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#other-functions">Other functions</a><ul>
+<li><a class="reference internal" href="#socket.close"><code class="docutils literal notranslate"><span class="pre">close()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getaddrinfo"><code class="docutils literal notranslate"><span class="pre">getaddrinfo()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getfqdn"><code class="docutils literal notranslate"><span class="pre">getfqdn()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostbyname"><code class="docutils literal notranslate"><span class="pre">gethostbyname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostbyname_ex"><code class="docutils literal notranslate"><span class="pre">gethostbyname_ex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostname"><code class="docutils literal notranslate"><span class="pre">gethostname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.gethostbyaddr"><code class="docutils literal notranslate"><span class="pre">gethostbyaddr()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getnameinfo"><code class="docutils literal notranslate"><span class="pre">getnameinfo()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getprotobyname"><code class="docutils literal notranslate"><span class="pre">getprotobyname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getservbyname"><code class="docutils literal notranslate"><span class="pre">getservbyname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getservbyport"><code class="docutils literal notranslate"><span class="pre">getservbyport()</span></code></a></li>
+<li><a class="reference internal" href="#socket.ntohl"><code class="docutils literal notranslate"><span class="pre">ntohl()</span></code></a></li>
+<li><a class="reference internal" href="#socket.ntohs"><code class="docutils literal notranslate"><span class="pre">ntohs()</span></code></a></li>
+<li><a class="reference internal" href="#socket.htonl"><code class="docutils literal notranslate"><span class="pre">htonl()</span></code></a></li>
+<li><a class="reference internal" href="#socket.htons"><code class="docutils literal notranslate"><span class="pre">htons()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_aton"><code class="docutils literal notranslate"><span class="pre">inet_aton()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_ntoa"><code class="docutils literal notranslate"><span class="pre">inet_ntoa()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_pton"><code class="docutils literal notranslate"><span class="pre">inet_pton()</span></code></a></li>
+<li><a class="reference internal" href="#socket.inet_ntop"><code class="docutils literal notranslate"><span class="pre">inet_ntop()</span></code></a></li>
+<li><a class="reference internal" href="#socket.CMSG_LEN"><code class="docutils literal notranslate"><span class="pre">CMSG_LEN()</span></code></a></li>
+<li><a class="reference internal" href="#socket.CMSG_SPACE"><code class="docutils literal notranslate"><span class="pre">CMSG_SPACE()</span></code></a></li>
+<li><a class="reference internal" href="#socket.getdefaulttimeout"><code class="docutils literal notranslate"><span class="pre">getdefaulttimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.setdefaulttimeout"><code class="docutils literal notranslate"><span class="pre">setdefaulttimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.sethostname"><code class="docutils literal notranslate"><span class="pre">sethostname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.if_nameindex"><code class="docutils literal notranslate"><span class="pre">if_nameindex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.if_nametoindex"><code class="docutils literal notranslate"><span class="pre">if_nametoindex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.if_indextoname"><code class="docutils literal notranslate"><span class="pre">if_indextoname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.send_fds"><code class="docutils literal notranslate"><span class="pre">send_fds()</span></code></a></li>
+<li><a class="reference internal" href="#socket.recv_fds"><code class="docutils literal notranslate"><span class="pre">recv_fds()</span></code></a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a class="reference internal" href="#socket-objects">Socket Objects</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#socket-objects">Socket Objects</a><ul>
+<li><a class="reference internal" href="#socket.socket.accept"><code class="docutils literal notranslate"><span class="pre">socket.accept()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.bind"><code class="docutils literal notranslate"><span class="pre">socket.bind()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.close"><code class="docutils literal notranslate"><span class="pre">socket.close()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.connect"><code class="docutils literal notranslate"><span class="pre">socket.connect()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.connect_ex"><code class="docutils literal notranslate"><span class="pre">socket.connect_ex()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.detach"><code class="docutils literal notranslate"><span class="pre">socket.detach()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.dup"><code class="docutils literal notranslate"><span class="pre">socket.dup()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.fileno"><code class="docutils literal notranslate"><span class="pre">socket.fileno()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.get_inheritable"><code class="docutils literal notranslate"><span class="pre">socket.get_inheritable()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getpeername"><code class="docutils literal notranslate"><span class="pre">socket.getpeername()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getsockname"><code class="docutils literal notranslate"><span class="pre">socket.getsockname()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getsockopt"><code class="docutils literal notranslate"><span class="pre">socket.getsockopt()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.getblocking"><code class="docutils literal notranslate"><span class="pre">socket.getblocking()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.gettimeout"><code class="docutils literal notranslate"><span class="pre">socket.gettimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.ioctl"><code class="docutils literal notranslate"><span class="pre">socket.ioctl()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.listen"><code class="docutils literal notranslate"><span class="pre">socket.listen()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.makefile"><code class="docutils literal notranslate"><span class="pre">socket.makefile()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recv"><code class="docutils literal notranslate"><span class="pre">socket.recv()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvfrom"><code class="docutils literal notranslate"><span class="pre">socket.recvfrom()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvmsg"><code class="docutils literal notranslate"><span class="pre">socket.recvmsg()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvmsg_into"><code class="docutils literal notranslate"><span class="pre">socket.recvmsg_into()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recvfrom_into"><code class="docutils literal notranslate"><span class="pre">socket.recvfrom_into()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.recv_into"><code class="docutils literal notranslate"><span class="pre">socket.recv_into()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.send"><code class="docutils literal notranslate"><span class="pre">socket.send()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendall"><code class="docutils literal notranslate"><span class="pre">socket.sendall()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendto"><code class="docutils literal notranslate"><span class="pre">socket.sendto()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendmsg"><code class="docutils literal notranslate"><span class="pre">socket.sendmsg()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendmsg_afalg"><code class="docutils literal notranslate"><span class="pre">socket.sendmsg_afalg()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.sendfile"><code class="docutils literal notranslate"><span class="pre">socket.sendfile()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.set_inheritable"><code class="docutils literal notranslate"><span class="pre">socket.set_inheritable()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.setblocking"><code class="docutils literal notranslate"><span class="pre">socket.setblocking()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.settimeout"><code class="docutils literal notranslate"><span class="pre">socket.settimeout()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.setsockopt"><code class="docutils literal notranslate"><span class="pre">socket.setsockopt()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.shutdown"><code class="docutils literal notranslate"><span class="pre">socket.shutdown()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.share"><code class="docutils literal notranslate"><span class="pre">socket.share()</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.family"><code class="docutils literal notranslate"><span class="pre">socket.family</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.type"><code class="docutils literal notranslate"><span class="pre">socket.type</span></code></a></li>
+<li><a class="reference internal" href="#socket.socket.proto"><code class="docutils literal notranslate"><span class="pre">socket.proto</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#notes-on-socket-timeouts">Notes on socket timeouts</a><ul>
 <li><a class="reference internal" href="#timeouts-and-the-connect-method">Timeouts and the <code class="docutils literal notranslate"><span class="pre">connect</span></code> method</a></li>
 <li><a class="reference internal" href="#timeouts-and-the-accept-method">Timeouts and the <code class="docutils literal notranslate"><span class="pre">accept</span></code> method</a></li>
@@ -2594,6 +2876,10 @@ want to refer to <span class="target" id="index-15"></span><a class="rfc referen
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2623,7 +2909,7 @@ want to refer to <span class="target" id="index-15"></span><a class="rfc referen
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -2634,14 +2920,21 @@ want to refer to <span class="target" id="index-15"></span><a class="rfc referen
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2660,11 +2953,11 @@ want to refer to <span class="target" id="index-15"></span><a class="rfc referen
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

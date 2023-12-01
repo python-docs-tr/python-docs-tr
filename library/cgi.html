@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="cgi — Common Gateway Interface support" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/cgi.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/cgi.py Support module for Common Gateway Interface (CGI) scripts. This module defines a number of utilities for use by CGI scripts written in Python. The global variable maxlen can..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>cgi — Common Gateway Interface support &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cgi — Common Gateway Interface support &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,43 +52,70 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cgi</span></code> — Common Gateway Interface support</a><ul>
 <li><a class="reference internal" href="#introduction">Introduction</a></li>
 <li><a class="reference internal" href="#using-the-cgi-module">Using the cgi module</a></li>
-<li><a class="reference internal" href="#higher-level-interface">Higher Level Interface</a></li>
-<li><a class="reference internal" href="#functions">Functions</a></li>
+<li><a class="reference internal" href="#higher-level-interface">Higher Level Interface</a><ul>
+<li><a class="reference internal" href="#cgi.FieldStorage.getfirst"><code class="docutils literal notranslate"><span class="pre">FieldStorage.getfirst()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.FieldStorage.getlist"><code class="docutils literal notranslate"><span class="pre">FieldStorage.getlist()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#functions">Functions</a><ul>
+<li><a class="reference internal" href="#cgi.parse"><code class="docutils literal notranslate"><span class="pre">parse()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.parse_multipart"><code class="docutils literal notranslate"><span class="pre">parse_multipart()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.parse_header"><code class="docutils literal notranslate"><span class="pre">parse_header()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.test"><code class="docutils literal notranslate"><span class="pre">test()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_environ"><code class="docutils literal notranslate"><span class="pre">print_environ()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_form"><code class="docutils literal notranslate"><span class="pre">print_form()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_directory"><code class="docutils literal notranslate"><span class="pre">print_directory()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_environ_usage"><code class="docutils literal notranslate"><span class="pre">print_environ_usage()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#caring-about-security">Caring about security</a></li>
 <li><a class="reference internal" href="#installing-your-cgi-script-on-a-unix-system">Installing your CGI script on a Unix system</a></li>
 <li><a class="reference internal" href="#testing-your-cgi-script">Testing your CGI script</a></li>
@@ -151,7 +178,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -162,14 +189,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -180,7 +214,7 @@
           <div class="body" role="main">
             
   <section id="module-cgi">
-<span id="cgi-common-gateway-interface-support"></span><h1><a class="reference internal" href="#module-cgi" title="cgi: Helpers for running Python scripts via the Common Gateway Interface. (kullanım dışı)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cgi</span></code></a> — Common Gateway Interface support<a class="headerlink" href="#module-cgi" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="cgi-common-gateway-interface-support"></span><h1><a class="reference internal" href="#module-cgi" title="cgi: Helpers for running Python scripts via the Common Gateway Interface. (kullanım dışı)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cgi</span></code></a> — Common Gateway Interface support<a class="headerlink" href="#module-cgi" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/cgi.py">Lib/cgi.py</a></p>
 <div class="deprecated-removed" id="index-0">
 <p><span class="versionmodified">Sürüm 3.11 ‘den beri kullanım dışı, sürüm 3.13 ‘da kaldırılacak: </span>The <a class="reference internal" href="#module-cgi" title="cgi: Helpers for running Python scripts via the Common Gateway Interface. (kullanım dışı)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cgi</span></code></a> module is deprecated
@@ -206,7 +240,7 @@ variable is <code class="docutils literal notranslate"><span class="pre">0</span
 <a class="reference internal" href="intro.html#wasm-availability"><span class="std std-ref">WebAssembly platforms</span></a> for more information.</p>
 </div>
 <section id="introduction">
-<h2>Introduction<a class="headerlink" href="#introduction" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h2>
 <p id="cgi-intro">A CGI script is invoked by an HTTP server, usually to process user input
 submitted through an HTML <code class="docutils literal notranslate"><span class="pre">&lt;FORM&gt;</span></code> or <code class="docutils literal notranslate"><span class="pre">&lt;ISINDEX&gt;</span></code> element.</p>
 <p>Most often, CGI scripts live in the server’s special <code class="file docutils literal notranslate"><span class="pre">cgi-bin</span></code> directory.
@@ -238,7 +272,7 @@ prints a simple piece of HTML:</p>
 </div>
 </section>
 <section id="using-the-cgi-module">
-<span id="id1"></span><h2>Using the cgi module<a class="headerlink" href="#using-the-cgi-module" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id1"></span><h2>Using the cgi module<a class="headerlink" href="#using-the-cgi-module" title="Permalink to this heading">¶</a></h2>
 <p>Begin by writing <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">cgi</span></code>.</p>
 <p>When you write a new script, consider adding these lines:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">cgitb</span>
@@ -354,7 +388,7 @@ garbage collection of the creating <code class="xref py py-class docutils litera
 </div>
 </section>
 <section id="higher-level-interface">
-<h2>Higher Level Interface<a class="headerlink" href="#higher-level-interface" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Higher Level Interface<a class="headerlink" href="#higher-level-interface" title="Permalink to this heading">¶</a></h2>
 <p>The previous section explains how to read CGI form data using the
 <code class="xref py py-class docutils literal notranslate"><span class="pre">FieldStorage</span></code> class.  This section describes a higher level interface
 which was added to this class to allow one to do it in a more readable and
@@ -403,7 +437,7 @@ and <a class="reference internal" href="#cgi.FieldStorage.getlist" title="cgi.Fi
 <dd><p>This method always returns only one value associated with form field <em>name</em>.
 The method returns only the first value in case that more values were posted
 under such name.  Please note that the order in which the values are received
-may vary from browser to browser and should not be counted on. <a class="footnote-reference brackets" href="#id3" id="id2">1</a>  If no such
+may vary from browser to browser and should not be counted on. <a class="footnote-reference brackets" href="#id3" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>  If no such
 form field or value exists then the method returns the value specified by the
 optional parameter <em>default</em>.  This parameter defaults to <code class="docutils literal notranslate"><span class="pre">None</span></code> if not
 specified.</p>
@@ -427,7 +461,7 @@ The method returns an empty list if no such form field or value exists for
 </div>
 </section>
 <section id="functions">
-<span id="functions-in-cgi-module"></span><h2>Functions<a class="headerlink" href="#functions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="functions-in-cgi-module"></span><h2>Functions<a class="headerlink" href="#functions" title="Permalink to this heading">¶</a></h2>
 <p>These are useful if you want more control, or if you want to employ some of the
 algorithms implemented in this module in other circumstances.</p>
 <dl class="py function">
@@ -525,7 +559,7 @@ formats all information provided to the script in HTML format.</p>
 
 </section>
 <section id="caring-about-security">
-<span id="cgi-security"></span><h2>Caring about security<a class="headerlink" href="#caring-about-security" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="cgi-security"></span><h2>Caring about security<a class="headerlink" href="#caring-about-security" title="Permalink to this heading">¶</a></h2>
 <p id="index-2">There’s one important rule: if you invoke an external program (via
 <a class="reference internal" href="os.html#os.system" title="os.system"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.system()</span></code></a>, <a class="reference internal" href="os.html#os.popen" title="os.popen"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen()</span></code></a> or other functions with similar
 functionality), make very sure you don’t pass arbitrary strings received from
@@ -538,7 +572,7 @@ command, you should make sure the string contains only alphanumeric characters,
 dashes, underscores, and periods.</p>
 </section>
 <section id="installing-your-cgi-script-on-a-unix-system">
-<h2>Installing your CGI script on a Unix system<a class="headerlink" href="#installing-your-cgi-script-on-a-unix-system" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Installing your CGI script on a Unix system<a class="headerlink" href="#installing-your-cgi-script-on-a-unix-system" title="Permalink to this heading">¶</a></h2>
 <p>Read the documentation for your HTTP server and check with your local system
 administrator to find the directory where CGI scripts should be installed;
 usually this is in a directory <code class="file docutils literal notranslate"><span class="pre">cgi-bin</span></code> in the server tree.</p>
@@ -573,7 +607,7 @@ other modules.  For example:</p>
 documentation (it will usually have a section on CGI scripts).</p>
 </section>
 <section id="testing-your-cgi-script">
-<h2>Testing your CGI script<a class="headerlink" href="#testing-your-cgi-script" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Testing your CGI script<a class="headerlink" href="#testing-your-cgi-script" title="Permalink to this heading">¶</a></h2>
 <p>Unfortunately, a CGI script will generally not run when you try it from the
 command line, and a script that works perfectly from the command line may fail
 mysteriously when run from the server.  There’s one reason why you should still
@@ -584,7 +618,7 @@ send a cryptic error to the client.</p>
 choice but to read the next section.</p>
 </section>
 <section id="debugging-cgi-scripts">
-<h2>Debugging CGI scripts<a class="headerlink" href="#debugging-cgi-scripts" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Debugging CGI scripts<a class="headerlink" href="#debugging-cgi-scripts" title="Permalink to this heading">¶</a></h2>
 <p id="index-5">First of all, check for trivial installation errors — reading the section
 above on installing your CGI script carefully can save you a lot of time.  If
 you wonder whether you have understood the installation procedure correctly, try
@@ -644,7 +678,7 @@ will be displayed. Because no HTML interpretation is going on, the traceback
 will be readable.</p>
 </section>
 <section id="common-problems-and-solutions">
-<h2>Common problems and solutions<a class="headerlink" href="#common-problems-and-solutions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Common problems and solutions<a class="headerlink" href="#common-problems-and-solutions" title="Permalink to this heading">¶</a></h2>
 <ul class="simple">
 <li><p>Most HTTP servers buffer the output from CGI scripts until the script is
 completed.  This means that it is not possible to display a progress report on
@@ -667,14 +701,15 @@ userid for a web server’s <code class="docutils literal notranslate"><span cla
 systems, and is a security liability as well.</p></li>
 </ul>
 <p class="rubric">Footnotes</p>
-<dl class="footnote brackets">
-<dt class="label" id="id3"><span class="brackets"><a class="fn-backref" href="#id2">1</a></span></dt>
-<dd><p>Note that some recent versions of the HTML specification do state what
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id3" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">1</a><span class="fn-bracket">]</span></span>
+<p>Note that some recent versions of the HTML specification do state what
 order the field values should be supplied in, but knowing whether a request
 was received from a conforming browser, or even from a browser at all, is
 tedious and error-prone.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 
@@ -691,8 +726,22 @@ tedious and error-prone.</p>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cgi</span></code> — Common Gateway Interface support</a><ul>
 <li><a class="reference internal" href="#introduction">Introduction</a></li>
 <li><a class="reference internal" href="#using-the-cgi-module">Using the cgi module</a></li>
-<li><a class="reference internal" href="#higher-level-interface">Higher Level Interface</a></li>
-<li><a class="reference internal" href="#functions">Functions</a></li>
+<li><a class="reference internal" href="#higher-level-interface">Higher Level Interface</a><ul>
+<li><a class="reference internal" href="#cgi.FieldStorage.getfirst"><code class="docutils literal notranslate"><span class="pre">FieldStorage.getfirst()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.FieldStorage.getlist"><code class="docutils literal notranslate"><span class="pre">FieldStorage.getlist()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#functions">Functions</a><ul>
+<li><a class="reference internal" href="#cgi.parse"><code class="docutils literal notranslate"><span class="pre">parse()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.parse_multipart"><code class="docutils literal notranslate"><span class="pre">parse_multipart()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.parse_header"><code class="docutils literal notranslate"><span class="pre">parse_header()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.test"><code class="docutils literal notranslate"><span class="pre">test()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_environ"><code class="docutils literal notranslate"><span class="pre">print_environ()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_form"><code class="docutils literal notranslate"><span class="pre">print_form()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_directory"><code class="docutils literal notranslate"><span class="pre">print_directory()</span></code></a></li>
+<li><a class="reference internal" href="#cgi.print_environ_usage"><code class="docutils literal notranslate"><span class="pre">print_environ_usage()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#caring-about-security">Caring about security</a></li>
 <li><a class="reference internal" href="#installing-your-cgi-script-on-a-unix-system">Installing your CGI script on a Unix system</a></li>
 <li><a class="reference internal" href="#testing-your-cgi-script">Testing your CGI script</a></li>
@@ -725,6 +774,10 @@ tedious and error-prone.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -754,7 +807,7 @@ tedious and error-prone.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -765,14 +818,21 @@ tedious and error-prone.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -791,11 +851,11 @@ tedious and error-prone.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

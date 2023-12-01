@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="threading — Thread-based parallelism" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/threading.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/threading.py This module constructs higher-level threading interfaces on top of the lower level_thread module. CPython uygulama ayrıntısı: In CPython, due to the Global Interpreter..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>threading — Thread-based parallelism &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>threading — Thread-based parallelism &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,51 +52,157 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">threading</span></code> — Thread-based parallelism</a><ul>
-<li><a class="reference internal" href="#thread-local-data">Thread-Local Data</a></li>
-<li><a class="reference internal" href="#thread-objects">Thread Objects</a></li>
-<li><a class="reference internal" href="#lock-objects">Lock Objects</a></li>
-<li><a class="reference internal" href="#rlock-objects">RLock Objects</a></li>
-<li><a class="reference internal" href="#condition-objects">Condition Objects</a></li>
+<li><a class="reference internal" href="#threading.active_count"><code class="docutils literal notranslate"><span class="pre">active_count()</span></code></a></li>
+<li><a class="reference internal" href="#threading.current_thread"><code class="docutils literal notranslate"><span class="pre">current_thread()</span></code></a></li>
+<li><a class="reference internal" href="#threading.excepthook"><code class="docutils literal notranslate"><span class="pre">excepthook()</span></code></a></li>
+<li><a class="reference internal" href="#threading.__excepthook__"><code class="docutils literal notranslate"><span class="pre">__excepthook__</span></code></a></li>
+<li><a class="reference internal" href="#threading.get_ident"><code class="docutils literal notranslate"><span class="pre">get_ident()</span></code></a></li>
+<li><a class="reference internal" href="#threading.get_native_id"><code class="docutils literal notranslate"><span class="pre">get_native_id()</span></code></a></li>
+<li><a class="reference internal" href="#threading.enumerate"><code class="docutils literal notranslate"><span class="pre">enumerate()</span></code></a></li>
+<li><a class="reference internal" href="#threading.main_thread"><code class="docutils literal notranslate"><span class="pre">main_thread()</span></code></a></li>
+<li><a class="reference internal" href="#threading.settrace"><code class="docutils literal notranslate"><span class="pre">settrace()</span></code></a></li>
+<li><a class="reference internal" href="#threading.gettrace"><code class="docutils literal notranslate"><span class="pre">gettrace()</span></code></a></li>
+<li><a class="reference internal" href="#threading.setprofile"><code class="docutils literal notranslate"><span class="pre">setprofile()</span></code></a></li>
+<li><a class="reference internal" href="#threading.getprofile"><code class="docutils literal notranslate"><span class="pre">getprofile()</span></code></a></li>
+<li><a class="reference internal" href="#threading.stack_size"><code class="docutils literal notranslate"><span class="pre">stack_size()</span></code></a></li>
+<li><a class="reference internal" href="#threading.TIMEOUT_MAX"><code class="docutils literal notranslate"><span class="pre">TIMEOUT_MAX</span></code></a></li>
+<li><a class="reference internal" href="#thread-local-data">Thread-Local Data</a><ul>
+<li><a class="reference internal" href="#threading.local"><code class="docutils literal notranslate"><span class="pre">local</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#thread-objects">Thread Objects</a><ul>
+<li><a class="reference internal" href="#threading.Thread"><code class="docutils literal notranslate"><span class="pre">Thread</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Thread.start"><code class="docutils literal notranslate"><span class="pre">Thread.start()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.run"><code class="docutils literal notranslate"><span class="pre">Thread.run()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.join"><code class="docutils literal notranslate"><span class="pre">Thread.join()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.name"><code class="docutils literal notranslate"><span class="pre">Thread.name</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.getName"><code class="docutils literal notranslate"><span class="pre">Thread.getName()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.setName"><code class="docutils literal notranslate"><span class="pre">Thread.setName()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.ident"><code class="docutils literal notranslate"><span class="pre">Thread.ident</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.native_id"><code class="docutils literal notranslate"><span class="pre">Thread.native_id</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.is_alive"><code class="docutils literal notranslate"><span class="pre">Thread.is_alive()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.daemon"><code class="docutils literal notranslate"><span class="pre">Thread.daemon</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.isDaemon"><code class="docutils literal notranslate"><span class="pre">Thread.isDaemon()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.setDaemon"><code class="docutils literal notranslate"><span class="pre">Thread.setDaemon()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#lock-objects">Lock Objects</a><ul>
+<li><a class="reference internal" href="#threading.Lock"><code class="docutils literal notranslate"><span class="pre">Lock</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Lock.acquire"><code class="docutils literal notranslate"><span class="pre">Lock.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Lock.release"><code class="docutils literal notranslate"><span class="pre">Lock.release()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Lock.locked"><code class="docutils literal notranslate"><span class="pre">Lock.locked()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rlock-objects">RLock Objects</a><ul>
+<li><a class="reference internal" href="#threading.RLock"><code class="docutils literal notranslate"><span class="pre">RLock</span></code></a><ul>
+<li><a class="reference internal" href="#threading.RLock.acquire"><code class="docutils literal notranslate"><span class="pre">RLock.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.RLock.release"><code class="docutils literal notranslate"><span class="pre">RLock.release()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#condition-objects">Condition Objects</a><ul>
+<li><a class="reference internal" href="#threading.Condition"><code class="docutils literal notranslate"><span class="pre">Condition</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Condition.acquire"><code class="docutils literal notranslate"><span class="pre">Condition.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.release"><code class="docutils literal notranslate"><span class="pre">Condition.release()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.wait"><code class="docutils literal notranslate"><span class="pre">Condition.wait()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.wait_for"><code class="docutils literal notranslate"><span class="pre">Condition.wait_for()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.notify"><code class="docutils literal notranslate"><span class="pre">Condition.notify()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.notify_all"><code class="docutils literal notranslate"><span class="pre">Condition.notify_all()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#semaphore-objects">Semaphore Objects</a><ul>
+<li><a class="reference internal" href="#threading.Semaphore"><code class="docutils literal notranslate"><span class="pre">Semaphore</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Semaphore.acquire"><code class="docutils literal notranslate"><span class="pre">Semaphore.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Semaphore.release"><code class="docutils literal notranslate"><span class="pre">Semaphore.release()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#threading.BoundedSemaphore"><code class="docutils literal notranslate"><span class="pre">BoundedSemaphore</span></code></a></li>
 <li><a class="reference internal" href="#semaphore-example"><code class="xref py py-class docutils literal notranslate"><span class="pre">Semaphore</span></code> Example</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#event-objects">Event Objects</a></li>
-<li><a class="reference internal" href="#timer-objects">Timer Objects</a></li>
-<li><a class="reference internal" href="#barrier-objects">Barrier Objects</a></li>
+<li><a class="reference internal" href="#event-objects">Event Objects</a><ul>
+<li><a class="reference internal" href="#threading.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Event.is_set"><code class="docutils literal notranslate"><span class="pre">Event.is_set()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Event.set"><code class="docutils literal notranslate"><span class="pre">Event.set()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Event.clear"><code class="docutils literal notranslate"><span class="pre">Event.clear()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Event.wait"><code class="docutils literal notranslate"><span class="pre">Event.wait()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#timer-objects">Timer Objects</a><ul>
+<li><a class="reference internal" href="#threading.Timer"><code class="docutils literal notranslate"><span class="pre">Timer</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Timer.cancel"><code class="docutils literal notranslate"><span class="pre">Timer.cancel()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#barrier-objects">Barrier Objects</a><ul>
+<li><a class="reference internal" href="#threading.Barrier"><code class="docutils literal notranslate"><span class="pre">Barrier</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Barrier.wait"><code class="docutils literal notranslate"><span class="pre">Barrier.wait()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.reset"><code class="docutils literal notranslate"><span class="pre">Barrier.reset()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.abort"><code class="docutils literal notranslate"><span class="pre">Barrier.abort()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.parties"><code class="docutils literal notranslate"><span class="pre">Barrier.parties</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.n_waiting"><code class="docutils literal notranslate"><span class="pre">Barrier.n_waiting</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.broken"><code class="docutils literal notranslate"><span class="pre">Barrier.broken</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#threading.BrokenBarrierError"><code class="docutils literal notranslate"><span class="pre">BrokenBarrierError</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#using-locks-conditions-and-semaphores-in-the-with-statement">Using locks, conditions, and semaphores in the <code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code> statement</a></li>
 </ul>
 </li>
@@ -155,7 +261,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -166,14 +272,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -184,7 +297,7 @@
           <div class="body" role="main">
             
   <section id="module-threading">
-<span id="threading-thread-based-parallelism"></span><h1><a class="reference internal" href="#module-threading" title="threading: Thread-based parallelism."><code class="xref py py-mod docutils literal notranslate"><span class="pre">threading</span></code></a> — Thread-based parallelism<a class="headerlink" href="#module-threading" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="threading-thread-based-parallelism"></span><h1><a class="reference internal" href="#module-threading" title="threading: Thread-based parallelism."><code class="xref py py-mod docutils literal notranslate"><span class="pre">threading</span></code></a> — Thread-based parallelism<a class="headerlink" href="#module-threading" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/threading.py">Lib/threading.py</a></p>
 <hr class="docutils" />
 <p>This module constructs higher-level threading interfaces on top of the lower
@@ -416,7 +529,7 @@ suspended, resumed, or interrupted.  The static methods of Java’s Thread class
 when implemented, are mapped to module-level functions.</p>
 <p>All of the methods described below are executed atomically.</p>
 <section id="thread-local-data">
-<h2>Thread-Local Data<a class="headerlink" href="#thread-local-data" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Thread-Local Data<a class="headerlink" href="#thread-local-data" title="Permalink to this heading">¶</a></h2>
 <p>Thread-local data is data whose values are thread specific.  To manage
 thread-local data, just create an instance of <a class="reference internal" href="#threading.local" title="threading.local"><code class="xref py py-class docutils literal notranslate"><span class="pre">local</span></code></a> (or a
 subclass) and store attributes on it:</p>
@@ -430,18 +543,18 @@ subclass) and store attributes on it:</p>
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">threading.</span></span><span class="sig-name descname"><span class="pre">local</span></span><a class="headerlink" href="#threading.local" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>A class that represents thread-local data.</p>
 <p>For more details and extensive examples, see the documentation string of the
-<code class="xref py py-mod docutils literal notranslate"><span class="pre">_threading_local</span></code> module.</p>
+<code class="xref py py-mod docutils literal notranslate"><span class="pre">_threading_local</span></code> module: <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/_threading_local.py">Lib/_threading_local.py</a>.</p>
 </dd></dl>
 
 </section>
 <section id="thread-objects">
-<span id="id1"></span><h2>Thread Objects<a class="headerlink" href="#thread-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id1"></span><h2>Thread Objects<a class="headerlink" href="#thread-objects" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#threading.Thread" title="threading.Thread"><code class="xref py py-class docutils literal notranslate"><span class="pre">Thread</span></code></a> class represents an activity that is run in a separate
 thread of control.  There are two ways to specify the activity: by passing a
 callable object to the constructor, or by overriding the <a class="reference internal" href="#threading.Thread.run" title="threading.Thread.run"><code class="xref py py-meth docutils literal notranslate"><span class="pre">run()</span></code></a>
 method in a subclass.  No other methods (except for the constructor) should be
 overridden in a subclass.  In other words, <em>only</em>  override the
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">__init__()</span></code> and <a class="reference internal" href="#threading.Thread.run" title="threading.Thread.run"><code class="xref py py-meth docutils literal notranslate"><span class="pre">run()</span></code></a> methods of this class.</p>
+<code class="docutils literal notranslate"><span class="pre">__init__()</span></code> and <a class="reference internal" href="#threading.Thread.run" title="threading.Thread.run"><code class="xref py py-meth docutils literal notranslate"><span class="pre">run()</span></code></a> methods of this class.</p>
 <p>Once a thread object is created, its activity must be started by calling the
 thread’s <a class="reference internal" href="#threading.Thread.start" title="threading.Thread.start"><code class="xref py py-meth docutils literal notranslate"><span class="pre">start()</span></code></a> method.  This invokes the <a class="reference internal" href="#threading.Thread.run" title="threading.Thread.run"><code class="xref py py-meth docutils literal notranslate"><span class="pre">run()</span></code></a>
 method in a separate thread of control.</p>
@@ -650,7 +763,7 @@ property instead.</p>
 
 </section>
 <section id="lock-objects">
-<span id="id2"></span><h2>Lock Objects<a class="headerlink" href="#lock-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id2"></span><h2>Lock Objects<a class="headerlink" href="#lock-objects" title="Permalink to this heading">¶</a></h2>
 <p>A primitive lock is a synchronization primitive that is not owned by a
 particular thread when locked.  In Python, it is currently the lowest level
 synchronization primitive available, implemented directly by the <a class="reference internal" href="_thread.html#module-_thread" title="_thread: Low-level threading API."><code class="xref py py-mod docutils literal notranslate"><span class="pre">_thread</span></code></a>
@@ -682,7 +795,7 @@ of the most efficient version of the concrete Lock class that is supported
 by the platform.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="threading.Lock.acquire">
-<span class="sig-name descname"><span class="pre">acquire</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">blocking</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#threading.Lock.acquire" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">acquire</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">blocking</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#threading.Lock.acquire" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Acquire a lock, blocking or non-blocking.</p>
 <p>When invoked with the <em>blocking</em> argument set to <code class="docutils literal notranslate"><span class="pre">True</span></code> (the default),
 block until the lock is unlocked, then set it to locked and return <code class="docutils literal notranslate"><span class="pre">True</span></code>.</p>
@@ -727,7 +840,7 @@ to proceed.</p>
 
 </section>
 <section id="rlock-objects">
-<span id="id3"></span><h2>RLock Objects<a class="headerlink" href="#rlock-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id3"></span><h2>RLock Objects<a class="headerlink" href="#rlock-objects" title="Permalink to this heading">¶</a></h2>
 <p>A reentrant lock is a synchronization primitive that may be acquired multiple
 times by the same thread.  Internally, it uses the concepts of “owning thread”
 and “recursion level” in addition to the locked/unlocked state used by primitive
@@ -752,7 +865,7 @@ of the most efficient version of the concrete RLock class that is supported
 by the platform.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="threading.RLock.acquire">
-<span class="sig-name descname"><span class="pre">acquire</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">blocking</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#threading.RLock.acquire" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">acquire</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">blocking</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#threading.RLock.acquire" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Acquire a lock, blocking or non-blocking.</p>
 <p>When invoked without arguments: if this thread already owns the lock, increment
 the recursion level by one, and return immediately.  Otherwise, if another
@@ -793,7 +906,7 @@ unlocked.</p>
 
 </section>
 <section id="condition-objects">
-<span id="id4"></span><h2>Condition Objects<a class="headerlink" href="#condition-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id4"></span><h2>Condition Objects<a class="headerlink" href="#condition-objects" title="Permalink to this heading">¶</a></h2>
 <p>A condition variable is always associated with some kind of lock; this can be
 passed in or one will be created by default.  Passing one in is useful when
 several condition variables must share the same lock.  The lock is part of
@@ -959,7 +1072,7 @@ calling thread has not acquired the lock when this method is called, a
 
 </section>
 <section id="semaphore-objects">
-<span id="id5"></span><h2>Semaphore Objects<a class="headerlink" href="#semaphore-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id5"></span><h2>Semaphore Objects<a class="headerlink" href="#semaphore-objects" title="Permalink to this heading">¶</a></h2>
 <p>This is one of the oldest synchronization primitives in the history of computer
 science, invented by the early Dutch computer scientist Edsger W. Dijkstra (he
 used the names <code class="docutils literal notranslate"><span class="pre">P()</span></code> and <code class="docutils literal notranslate"><span class="pre">V()</span></code> instead of <a class="reference internal" href="#threading.Semaphore.acquire" title="threading.Semaphore.acquire"><code class="xref py py-meth docutils literal notranslate"><span class="pre">acquire()</span></code></a> and
@@ -1036,7 +1149,7 @@ it’s a sign of a bug.  If not given, <em>value</em> defaults to 1.</p>
 </dd></dl>
 
 <section id="semaphore-example">
-<span id="semaphore-examples"></span><h3><a class="reference internal" href="#threading.Semaphore" title="threading.Semaphore"><code class="xref py py-class docutils literal notranslate"><span class="pre">Semaphore</span></code></a> Example<a class="headerlink" href="#semaphore-example" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="semaphore-examples"></span><h3><a class="reference internal" href="#threading.Semaphore" title="threading.Semaphore"><code class="xref py py-class docutils literal notranslate"><span class="pre">Semaphore</span></code></a> Example<a class="headerlink" href="#semaphore-example" title="Permalink to this heading">¶</a></h3>
 <p>Semaphores are often used to guard resources with limited capacity, for example,
 a database server.  In any situation where the size of the resource is fixed,
 you should use a bounded semaphore.  Before spawning any worker threads, your
@@ -1061,7 +1174,7 @@ causes the semaphore to be released more than it’s acquired will go undetected
 </section>
 </section>
 <section id="event-objects">
-<span id="id6"></span><h2>Event Objects<a class="headerlink" href="#event-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id6"></span><h2>Event Objects<a class="headerlink" href="#event-objects" title="Permalink to this heading">¶</a></h2>
 <p>This is one of the simplest mechanisms for communication between threads: one
 thread signals an event and other threads wait for it.</p>
 <p>An event object manages an internal flag that can be set to true with the
@@ -1122,11 +1235,11 @@ times out.</p>
 
 </section>
 <section id="timer-objects">
-<span id="id7"></span><h2>Timer Objects<a class="headerlink" href="#timer-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id7"></span><h2>Timer Objects<a class="headerlink" href="#timer-objects" title="Permalink to this heading">¶</a></h2>
 <p>This class represents an action that should be run only after a certain amount
 of time has passed — a timer.  <a class="reference internal" href="#threading.Timer" title="threading.Timer"><code class="xref py py-class docutils literal notranslate"><span class="pre">Timer</span></code></a> is a subclass of <a class="reference internal" href="#threading.Thread" title="threading.Thread"><code class="xref py py-class docutils literal notranslate"><span class="pre">Thread</span></code></a>
 and as such also functions as an example of creating custom threads.</p>
-<p>Timers are started, as with threads, by calling their <code class="xref py py-meth docutils literal notranslate"><span class="pre">start()</span></code>
+<p>Timers are started, as with threads, by calling their <a class="reference internal" href="#threading.Thread.start" title="threading.Thread.start"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Timer.start</span></code></a>
 method.  The timer can be stopped (before its action has begun) by calling the
 <a class="reference internal" href="#threading.Timer.cancel" title="threading.Timer.cancel"><code class="xref py py-meth docutils literal notranslate"><span class="pre">cancel()</span></code></a> method.  The interval the timer will wait before
 executing its action may not be exactly the same as the interval specified by
@@ -1160,7 +1273,7 @@ only work if the timer is still in its waiting stage.</p>
 
 </section>
 <section id="barrier-objects">
-<h2>Barrier Objects<a class="headerlink" href="#barrier-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Barrier Objects<a class="headerlink" href="#barrier-objects" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.2 sürümünde geldi.</span></p>
 </div>
@@ -1269,11 +1382,11 @@ awry.</p>
 
 </section>
 <section id="using-locks-conditions-and-semaphores-in-the-with-statement">
-<span id="with-locks"></span><h2>Using locks, conditions, and semaphores in the <code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code> statement<a class="headerlink" href="#using-locks-conditions-and-semaphores-in-the-with-statement" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>All of the objects provided by this module that have <code class="xref py py-meth docutils literal notranslate"><span class="pre">acquire()</span></code> and
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">release()</span></code> methods can be used as context managers for a <a class="reference internal" href="../reference/compound_stmts.html#with"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code></a>
-statement.  The <code class="xref py py-meth docutils literal notranslate"><span class="pre">acquire()</span></code> method will be called when the block is
-entered, and <code class="xref py py-meth docutils literal notranslate"><span class="pre">release()</span></code> will be called when the block is exited.  Hence,
+<span id="with-locks"></span><h2>Using locks, conditions, and semaphores in the <code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code> statement<a class="headerlink" href="#using-locks-conditions-and-semaphores-in-the-with-statement" title="Permalink to this heading">¶</a></h2>
+<p>All of the objects provided by this module that have <code class="docutils literal notranslate"><span class="pre">acquire</span></code> and
+<code class="docutils literal notranslate"><span class="pre">release</span></code> methods can be used as context managers for a <a class="reference internal" href="../reference/compound_stmts.html#with"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code></a>
+statement.  The <code class="docutils literal notranslate"><span class="pre">acquire</span></code> method will be called when the block is
+entered, and <code class="docutils literal notranslate"><span class="pre">release</span></code> will be called when the block is exited.  Hence,
 the following snippet:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">with</span> <span class="n">some_lock</span><span class="p">:</span>
     <span class="c1"># do something...</span>
@@ -1304,18 +1417,111 @@ the following snippet:</p>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">threading</span></code> — Thread-based parallelism</a><ul>
-<li><a class="reference internal" href="#thread-local-data">Thread-Local Data</a></li>
-<li><a class="reference internal" href="#thread-objects">Thread Objects</a></li>
-<li><a class="reference internal" href="#lock-objects">Lock Objects</a></li>
-<li><a class="reference internal" href="#rlock-objects">RLock Objects</a></li>
-<li><a class="reference internal" href="#condition-objects">Condition Objects</a></li>
+<li><a class="reference internal" href="#threading.active_count"><code class="docutils literal notranslate"><span class="pre">active_count()</span></code></a></li>
+<li><a class="reference internal" href="#threading.current_thread"><code class="docutils literal notranslate"><span class="pre">current_thread()</span></code></a></li>
+<li><a class="reference internal" href="#threading.excepthook"><code class="docutils literal notranslate"><span class="pre">excepthook()</span></code></a></li>
+<li><a class="reference internal" href="#threading.__excepthook__"><code class="docutils literal notranslate"><span class="pre">__excepthook__</span></code></a></li>
+<li><a class="reference internal" href="#threading.get_ident"><code class="docutils literal notranslate"><span class="pre">get_ident()</span></code></a></li>
+<li><a class="reference internal" href="#threading.get_native_id"><code class="docutils literal notranslate"><span class="pre">get_native_id()</span></code></a></li>
+<li><a class="reference internal" href="#threading.enumerate"><code class="docutils literal notranslate"><span class="pre">enumerate()</span></code></a></li>
+<li><a class="reference internal" href="#threading.main_thread"><code class="docutils literal notranslate"><span class="pre">main_thread()</span></code></a></li>
+<li><a class="reference internal" href="#threading.settrace"><code class="docutils literal notranslate"><span class="pre">settrace()</span></code></a></li>
+<li><a class="reference internal" href="#threading.gettrace"><code class="docutils literal notranslate"><span class="pre">gettrace()</span></code></a></li>
+<li><a class="reference internal" href="#threading.setprofile"><code class="docutils literal notranslate"><span class="pre">setprofile()</span></code></a></li>
+<li><a class="reference internal" href="#threading.getprofile"><code class="docutils literal notranslate"><span class="pre">getprofile()</span></code></a></li>
+<li><a class="reference internal" href="#threading.stack_size"><code class="docutils literal notranslate"><span class="pre">stack_size()</span></code></a></li>
+<li><a class="reference internal" href="#threading.TIMEOUT_MAX"><code class="docutils literal notranslate"><span class="pre">TIMEOUT_MAX</span></code></a></li>
+<li><a class="reference internal" href="#thread-local-data">Thread-Local Data</a><ul>
+<li><a class="reference internal" href="#threading.local"><code class="docutils literal notranslate"><span class="pre">local</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#thread-objects">Thread Objects</a><ul>
+<li><a class="reference internal" href="#threading.Thread"><code class="docutils literal notranslate"><span class="pre">Thread</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Thread.start"><code class="docutils literal notranslate"><span class="pre">Thread.start()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.run"><code class="docutils literal notranslate"><span class="pre">Thread.run()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.join"><code class="docutils literal notranslate"><span class="pre">Thread.join()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.name"><code class="docutils literal notranslate"><span class="pre">Thread.name</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.getName"><code class="docutils literal notranslate"><span class="pre">Thread.getName()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.setName"><code class="docutils literal notranslate"><span class="pre">Thread.setName()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.ident"><code class="docutils literal notranslate"><span class="pre">Thread.ident</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.native_id"><code class="docutils literal notranslate"><span class="pre">Thread.native_id</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.is_alive"><code class="docutils literal notranslate"><span class="pre">Thread.is_alive()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.daemon"><code class="docutils literal notranslate"><span class="pre">Thread.daemon</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.isDaemon"><code class="docutils literal notranslate"><span class="pre">Thread.isDaemon()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Thread.setDaemon"><code class="docutils literal notranslate"><span class="pre">Thread.setDaemon()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#lock-objects">Lock Objects</a><ul>
+<li><a class="reference internal" href="#threading.Lock"><code class="docutils literal notranslate"><span class="pre">Lock</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Lock.acquire"><code class="docutils literal notranslate"><span class="pre">Lock.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Lock.release"><code class="docutils literal notranslate"><span class="pre">Lock.release()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Lock.locked"><code class="docutils literal notranslate"><span class="pre">Lock.locked()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rlock-objects">RLock Objects</a><ul>
+<li><a class="reference internal" href="#threading.RLock"><code class="docutils literal notranslate"><span class="pre">RLock</span></code></a><ul>
+<li><a class="reference internal" href="#threading.RLock.acquire"><code class="docutils literal notranslate"><span class="pre">RLock.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.RLock.release"><code class="docutils literal notranslate"><span class="pre">RLock.release()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#condition-objects">Condition Objects</a><ul>
+<li><a class="reference internal" href="#threading.Condition"><code class="docutils literal notranslate"><span class="pre">Condition</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Condition.acquire"><code class="docutils literal notranslate"><span class="pre">Condition.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.release"><code class="docutils literal notranslate"><span class="pre">Condition.release()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.wait"><code class="docutils literal notranslate"><span class="pre">Condition.wait()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.wait_for"><code class="docutils literal notranslate"><span class="pre">Condition.wait_for()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.notify"><code class="docutils literal notranslate"><span class="pre">Condition.notify()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Condition.notify_all"><code class="docutils literal notranslate"><span class="pre">Condition.notify_all()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#semaphore-objects">Semaphore Objects</a><ul>
+<li><a class="reference internal" href="#threading.Semaphore"><code class="docutils literal notranslate"><span class="pre">Semaphore</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Semaphore.acquire"><code class="docutils literal notranslate"><span class="pre">Semaphore.acquire()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Semaphore.release"><code class="docutils literal notranslate"><span class="pre">Semaphore.release()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#threading.BoundedSemaphore"><code class="docutils literal notranslate"><span class="pre">BoundedSemaphore</span></code></a></li>
 <li><a class="reference internal" href="#semaphore-example"><code class="xref py py-class docutils literal notranslate"><span class="pre">Semaphore</span></code> Example</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#event-objects">Event Objects</a></li>
-<li><a class="reference internal" href="#timer-objects">Timer Objects</a></li>
-<li><a class="reference internal" href="#barrier-objects">Barrier Objects</a></li>
+<li><a class="reference internal" href="#event-objects">Event Objects</a><ul>
+<li><a class="reference internal" href="#threading.Event"><code class="docutils literal notranslate"><span class="pre">Event</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Event.is_set"><code class="docutils literal notranslate"><span class="pre">Event.is_set()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Event.set"><code class="docutils literal notranslate"><span class="pre">Event.set()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Event.clear"><code class="docutils literal notranslate"><span class="pre">Event.clear()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Event.wait"><code class="docutils literal notranslate"><span class="pre">Event.wait()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#timer-objects">Timer Objects</a><ul>
+<li><a class="reference internal" href="#threading.Timer"><code class="docutils literal notranslate"><span class="pre">Timer</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Timer.cancel"><code class="docutils literal notranslate"><span class="pre">Timer.cancel()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#barrier-objects">Barrier Objects</a><ul>
+<li><a class="reference internal" href="#threading.Barrier"><code class="docutils literal notranslate"><span class="pre">Barrier</span></code></a><ul>
+<li><a class="reference internal" href="#threading.Barrier.wait"><code class="docutils literal notranslate"><span class="pre">Barrier.wait()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.reset"><code class="docutils literal notranslate"><span class="pre">Barrier.reset()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.abort"><code class="docutils literal notranslate"><span class="pre">Barrier.abort()</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.parties"><code class="docutils literal notranslate"><span class="pre">Barrier.parties</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.n_waiting"><code class="docutils literal notranslate"><span class="pre">Barrier.n_waiting</span></code></a></li>
+<li><a class="reference internal" href="#threading.Barrier.broken"><code class="docutils literal notranslate"><span class="pre">Barrier.broken</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#threading.BrokenBarrierError"><code class="docutils literal notranslate"><span class="pre">BrokenBarrierError</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#using-locks-conditions-and-semaphores-in-the-with-statement">Using locks, conditions, and semaphores in the <code class="xref std std-keyword docutils literal notranslate"><span class="pre">with</span></code> statement</a></li>
 </ul>
 </li>
@@ -1344,6 +1550,10 @@ the following snippet:</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1373,7 +1583,7 @@ the following snippet:</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1384,14 +1594,21 @@ the following snippet:</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1410,11 +1627,11 @@ the following snippet:</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

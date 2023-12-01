@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="Event Loop" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/asyncio-eventloop.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/asyncio/events.py, Lib/asyncio/base_events.py Preface The event loop is the core of every asyncio application. Event loops run asynchronous tasks and callbacks, perform network IO ..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>Event Loop &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Loop &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,62 +52,195 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#">Event Loop</a><ul>
+<li><a class="reference internal" href="#asyncio.get_running_loop"><code class="docutils literal notranslate"><span class="pre">get_running_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.get_event_loop"><code class="docutils literal notranslate"><span class="pre">get_event_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.set_event_loop"><code class="docutils literal notranslate"><span class="pre">set_event_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.new_event_loop"><code class="docutils literal notranslate"><span class="pre">new_event_loop()</span></code></a></li>
 <li><a class="reference internal" href="#event-loop-methods">Event Loop Methods</a><ul>
-<li><a class="reference internal" href="#running-and-stopping-the-loop">Running and stopping the loop</a></li>
-<li><a class="reference internal" href="#scheduling-callbacks">Scheduling callbacks</a></li>
-<li><a class="reference internal" href="#scheduling-delayed-callbacks">Scheduling delayed callbacks</a></li>
-<li><a class="reference internal" href="#creating-futures-and-tasks">Creating Futures and Tasks</a></li>
-<li><a class="reference internal" href="#opening-network-connections">Opening network connections</a></li>
-<li><a class="reference internal" href="#creating-network-servers">Creating network servers</a></li>
-<li><a class="reference internal" href="#transferring-files">Transferring files</a></li>
-<li><a class="reference internal" href="#tls-upgrade">TLS Upgrade</a></li>
-<li><a class="reference internal" href="#watching-file-descriptors">Watching file descriptors</a></li>
-<li><a class="reference internal" href="#working-with-socket-objects-directly">Working with socket objects directly</a></li>
-<li><a class="reference internal" href="#dns">DNS</a></li>
-<li><a class="reference internal" href="#working-with-pipes">Working with pipes</a></li>
-<li><a class="reference internal" href="#unix-signals">Unix signals</a></li>
-<li><a class="reference internal" href="#executing-code-in-thread-or-process-pools">Executing code in thread or process pools</a></li>
-<li><a class="reference internal" href="#error-handling-api">Error Handling API</a></li>
-<li><a class="reference internal" href="#enabling-debug-mode">Enabling debug mode</a></li>
-<li><a class="reference internal" href="#running-subprocesses">Running Subprocesses</a></li>
+<li><a class="reference internal" href="#running-and-stopping-the-loop">Running and stopping the loop</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.run_until_complete"><code class="docutils literal notranslate"><span class="pre">loop.run_until_complete()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.run_forever"><code class="docutils literal notranslate"><span class="pre">loop.run_forever()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.stop"><code class="docutils literal notranslate"><span class="pre">loop.stop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.is_running"><code class="docutils literal notranslate"><span class="pre">loop.is_running()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.is_closed"><code class="docutils literal notranslate"><span class="pre">loop.is_closed()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.close"><code class="docutils literal notranslate"><span class="pre">loop.close()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.shutdown_asyncgens"><code class="docutils literal notranslate"><span class="pre">loop.shutdown_asyncgens()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.shutdown_default_executor"><code class="docutils literal notranslate"><span class="pre">loop.shutdown_default_executor()</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#callback-handles">Callback Handles</a></li>
-<li><a class="reference internal" href="#server-objects">Server Objects</a></li>
-<li><a class="reference internal" href="#event-loop-implementations">Event Loop Implementations</a></li>
+<li><a class="reference internal" href="#scheduling-callbacks">Scheduling callbacks</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.call_soon"><code class="docutils literal notranslate"><span class="pre">loop.call_soon()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.call_soon_threadsafe"><code class="docutils literal notranslate"><span class="pre">loop.call_soon_threadsafe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#scheduling-delayed-callbacks">Scheduling delayed callbacks</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.call_later"><code class="docutils literal notranslate"><span class="pre">loop.call_later()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.call_at"><code class="docutils literal notranslate"><span class="pre">loop.call_at()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.time"><code class="docutils literal notranslate"><span class="pre">loop.time()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#creating-futures-and-tasks">Creating Futures and Tasks</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.create_future"><code class="docutils literal notranslate"><span class="pre">loop.create_future()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_task"><code class="docutils literal notranslate"><span class="pre">loop.create_task()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.set_task_factory"><code class="docutils literal notranslate"><span class="pre">loop.set_task_factory()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.get_task_factory"><code class="docutils literal notranslate"><span class="pre">loop.get_task_factory()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#opening-network-connections">Opening network connections</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.create_connection"><code class="docutils literal notranslate"><span class="pre">loop.create_connection()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_datagram_endpoint"><code class="docutils literal notranslate"><span class="pre">loop.create_datagram_endpoint()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_unix_connection"><code class="docutils literal notranslate"><span class="pre">loop.create_unix_connection()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#creating-network-servers">Creating network servers</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.create_server"><code class="docutils literal notranslate"><span class="pre">loop.create_server()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_unix_server"><code class="docutils literal notranslate"><span class="pre">loop.create_unix_server()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.connect_accepted_socket"><code class="docutils literal notranslate"><span class="pre">loop.connect_accepted_socket()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#transferring-files">Transferring files</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.sendfile"><code class="docutils literal notranslate"><span class="pre">loop.sendfile()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#tls-upgrade">TLS Upgrade</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.start_tls"><code class="docutils literal notranslate"><span class="pre">loop.start_tls()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#watching-file-descriptors">Watching file descriptors</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.add_reader"><code class="docutils literal notranslate"><span class="pre">loop.add_reader()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.remove_reader"><code class="docutils literal notranslate"><span class="pre">loop.remove_reader()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.add_writer"><code class="docutils literal notranslate"><span class="pre">loop.add_writer()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.remove_writer"><code class="docutils literal notranslate"><span class="pre">loop.remove_writer()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#working-with-socket-objects-directly">Working with socket objects directly</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.sock_recv"><code class="docutils literal notranslate"><span class="pre">loop.sock_recv()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_recv_into"><code class="docutils literal notranslate"><span class="pre">loop.sock_recv_into()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_recvfrom"><code class="docutils literal notranslate"><span class="pre">loop.sock_recvfrom()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_recvfrom_into"><code class="docutils literal notranslate"><span class="pre">loop.sock_recvfrom_into()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_sendall"><code class="docutils literal notranslate"><span class="pre">loop.sock_sendall()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_sendto"><code class="docutils literal notranslate"><span class="pre">loop.sock_sendto()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_connect"><code class="docutils literal notranslate"><span class="pre">loop.sock_connect()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_accept"><code class="docutils literal notranslate"><span class="pre">loop.sock_accept()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_sendfile"><code class="docutils literal notranslate"><span class="pre">loop.sock_sendfile()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#dns">DNS</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.getaddrinfo"><code class="docutils literal notranslate"><span class="pre">loop.getaddrinfo()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.getnameinfo"><code class="docutils literal notranslate"><span class="pre">loop.getnameinfo()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#working-with-pipes">Working with pipes</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.connect_read_pipe"><code class="docutils literal notranslate"><span class="pre">loop.connect_read_pipe()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.connect_write_pipe"><code class="docutils literal notranslate"><span class="pre">loop.connect_write_pipe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#unix-signals">Unix signals</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.add_signal_handler"><code class="docutils literal notranslate"><span class="pre">loop.add_signal_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.remove_signal_handler"><code class="docutils literal notranslate"><span class="pre">loop.remove_signal_handler()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#executing-code-in-thread-or-process-pools">Executing code in thread or process pools</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.run_in_executor"><code class="docutils literal notranslate"><span class="pre">loop.run_in_executor()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.set_default_executor"><code class="docutils literal notranslate"><span class="pre">loop.set_default_executor()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#error-handling-api">Error Handling API</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.set_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.set_exception_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.get_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.get_exception_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.default_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.default_exception_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.call_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.call_exception_handler()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enabling-debug-mode">Enabling debug mode</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.get_debug"><code class="docutils literal notranslate"><span class="pre">loop.get_debug()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.set_debug"><code class="docutils literal notranslate"><span class="pre">loop.set_debug()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#running-subprocesses">Running Subprocesses</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.subprocess_exec"><code class="docutils literal notranslate"><span class="pre">loop.subprocess_exec()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.subprocess_shell"><code class="docutils literal notranslate"><span class="pre">loop.subprocess_shell()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#callback-handles">Callback Handles</a><ul>
+<li><a class="reference internal" href="#asyncio.Handle"><code class="docutils literal notranslate"><span class="pre">Handle</span></code></a><ul>
+<li><a class="reference internal" href="#asyncio.Handle.cancel"><code class="docutils literal notranslate"><span class="pre">Handle.cancel()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Handle.cancelled"><code class="docutils literal notranslate"><span class="pre">Handle.cancelled()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#asyncio.TimerHandle"><code class="docutils literal notranslate"><span class="pre">TimerHandle</span></code></a><ul>
+<li><a class="reference internal" href="#asyncio.TimerHandle.when"><code class="docutils literal notranslate"><span class="pre">TimerHandle.when()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#server-objects">Server Objects</a><ul>
+<li><a class="reference internal" href="#asyncio.Server"><code class="docutils literal notranslate"><span class="pre">Server</span></code></a><ul>
+<li><a class="reference internal" href="#asyncio.Server.close"><code class="docutils literal notranslate"><span class="pre">Server.close()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.get_loop"><code class="docutils literal notranslate"><span class="pre">Server.get_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.start_serving"><code class="docutils literal notranslate"><span class="pre">Server.start_serving()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.serve_forever"><code class="docutils literal notranslate"><span class="pre">Server.serve_forever()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.is_serving"><code class="docutils literal notranslate"><span class="pre">Server.is_serving()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.wait_closed"><code class="docutils literal notranslate"><span class="pre">Server.wait_closed()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.sockets"><code class="docutils literal notranslate"><span class="pre">Server.sockets</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#event-loop-implementations">Event Loop Implementations</a><ul>
+<li><a class="reference internal" href="#asyncio.SelectorEventLoop"><code class="docutils literal notranslate"><span class="pre">SelectorEventLoop</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.ProactorEventLoop"><code class="docutils literal notranslate"><span class="pre">ProactorEventLoop</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.AbstractEventLoop"><code class="docutils literal notranslate"><span class="pre">AbstractEventLoop</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#examples">Examples</a><ul>
 <li><a class="reference internal" href="#hello-world-with-call-soon">Hello World with call_soon()</a></li>
 <li><a class="reference internal" href="#display-the-current-date-with-call-later">Display the current date with call_later()</a></li>
@@ -172,7 +305,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -184,14 +317,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -202,7 +342,7 @@
           <div class="body" role="main">
             
   <section id="event-loop">
-<span id="asyncio-event-loop"></span><h1>Event Loop<a class="headerlink" href="#event-loop" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="asyncio-event-loop"></span><h1>Event Loop<a class="headerlink" href="#event-loop" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/asyncio/events.py">Lib/asyncio/events.py</a>,
 <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/asyncio/base_events.py">Lib/asyncio/base_events.py</a></p>
 <hr class="docutils" />
@@ -289,9 +429,9 @@ event loop methods like <a class="reference internal" href="#asyncio.loop.create
 loop APIs.</p></li>
 </ul>
 <section id="event-loop-methods">
-<span id="asyncio-event-loop-methods"></span><h2>Event Loop Methods<a class="headerlink" href="#event-loop-methods" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="asyncio-event-loop-methods"></span><h2>Event Loop Methods<a class="headerlink" href="#event-loop-methods" title="Permalink to this heading">¶</a></h2>
 <p>Event loops have <strong>low-level</strong> APIs for the following:</p>
-<div class="contents local topic" id="contents">
+<nav class="contents local" id="contents">
 <ul class="simple">
 <li><p><a class="reference internal" href="#running-and-stopping-the-loop" id="id1">Running and stopping the loop</a></p></li>
 <li><p><a class="reference internal" href="#scheduling-callbacks" id="id2">Scheduling callbacks</a></p></li>
@@ -311,9 +451,9 @@ loop APIs.</p></li>
 <li><p><a class="reference internal" href="#enabling-debug-mode" id="id16">Enabling debug mode</a></p></li>
 <li><p><a class="reference internal" href="#running-subprocesses" id="id17">Running Subprocesses</a></p></li>
 </ul>
-</div>
+</nav>
 <section id="running-and-stopping-the-loop">
-<h3><a class="toc-backref" href="#id1">Running and stopping the loop</a><a class="headerlink" href="#running-and-stopping-the-loop" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id1" role="doc-backlink">Running and stopping the loop</a><a class="headerlink" href="#running-and-stopping-the-loop" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.run_until_complete">
 <span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">run_until_complete</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">future</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.run_until_complete" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -412,7 +552,7 @@ as the latter handles default executor shutdown automatically.</p>
 
 </section>
 <section id="scheduling-callbacks">
-<h3><a class="toc-backref" href="#id2">Scheduling callbacks</a><a class="headerlink" href="#scheduling-callbacks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id2" role="doc-backlink">Scheduling callbacks</a><a class="headerlink" href="#scheduling-callbacks" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.call_soon">
 <span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">call_soon</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">callback</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.call_soon" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -460,7 +600,7 @@ messages.</p>
 </div>
 </section>
 <section id="scheduling-delayed-callbacks">
-<span id="asyncio-delayed-calls"></span><h3><a class="toc-backref" href="#id3">Scheduling delayed callbacks</a><a class="headerlink" href="#scheduling-delayed-callbacks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="asyncio-delayed-calls"></span><h3><a class="toc-backref" href="#id3" role="doc-backlink">Scheduling delayed callbacks</a><a class="headerlink" href="#scheduling-delayed-callbacks" title="Permalink to this heading">¶</a></h3>
 <p>Event loop provides mechanisms to schedule callback functions
 to be called at some point in the future.  Event loop uses monotonic
 clocks to track time.</p>
@@ -531,7 +671,7 @@ should not exceed one day.  This has been fixed in Python 3.8.</p>
 </div>
 </section>
 <section id="creating-futures-and-tasks">
-<h3><a class="toc-backref" href="#id4">Creating Futures and Tasks</a><a class="headerlink" href="#creating-futures-and-tasks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id4" role="doc-backlink">Creating Futures and Tasks</a><a class="headerlink" href="#creating-futures-and-tasks" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.create_future">
 <span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">create_future</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.create_future" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -585,16 +725,16 @@ must return a <a class="reference internal" href="asyncio-future.html#asyncio.Fu
 
 </section>
 <section id="opening-network-connections">
-<h3><a class="toc-backref" href="#id5">Opening network connections</a><a class="headerlink" href="#opening-network-connections" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id5" role="doc-backlink">Opening network connections</a><a class="headerlink" href="#opening-network-connections" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.create_connection">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">create_connection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">protocol_factory</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">host</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">family</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">proto</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sock</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">local_addr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">server_hostname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_handshake_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_shutdown_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">happy_eyeballs_delay</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">interleave</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.create_connection" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Open a streaming transport connection to a given
 address specified by <em>host</em> and <em>port</em>.</p>
-<p>The socket family can be either <a class="reference internal" href="socket.html#socket.AF_INET" title="socket.AF_INET"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_INET</span></code></a> or
-<a class="reference internal" href="socket.html#socket.AF_INET6" title="socket.AF_INET6"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_INET6</span></code></a> depending on <em>host</em> (or the <em>family</em>
+<p>The socket family can be either <a class="reference internal" href="socket.html#socket.AF_INET" title="socket.AF_INET"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_INET</span></code></a> or
+<a class="reference internal" href="socket.html#socket.AF_INET6" title="socket.AF_INET6"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_INET6</span></code></a> depending on <em>host</em> (or the <em>family</em>
 argument, if provided).</p>
-<p>The socket type will be <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-data docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a>.</p>
+<p>The socket type will be <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-const docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a>.</p>
 <p><em>protocol_factory</em> must be a callable returning an
 <a class="reference internal" href="asyncio-protocol.html#asyncio-protocol"><span class="std std-ref">asyncio protocol</span></a> implementation.</p>
 <p>This method will try to establish the connection in the background.
@@ -675,7 +815,7 @@ to complete before aborting the connection. <code class="docutils literal notran
 <p><span class="versionmodified changed">3.5 sürümünde değişti: </span>Added support for SSL/TLS in <a class="reference internal" href="#asyncio.ProactorEventLoop" title="asyncio.ProactorEventLoop"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProactorEventLoop</span></code></a>.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.6 sürümünde değişti: </span>The socket option <code class="xref py py-data docutils literal notranslate"><span class="pre">TCP_NODELAY</span></code> is set by default
+<p><span class="versionmodified changed">3.6 sürümünde değişti: </span>The socket option <code class="xref py py-const docutils literal notranslate"><span class="pre">TCP_NODELAY</span></code> is set by default
 for all TCP connections.</p>
 </div>
 <div class="versionchanged">
@@ -691,7 +831,7 @@ IPv4-only client.  This is undesirable because it causes the
 dual-stack client to have a worse user experience.  This document
 specifies requirements for algorithms that reduce this user-visible
 delay and provides an algorithm.</p>
-<p>For more information: <a class="reference external" href="https://tools.ietf.org/html/rfc6555">https://tools.ietf.org/html/rfc6555</a></p>
+<p>For more information: <a class="reference external" href="https://datatracker.ietf.org/doc/html/rfc6555">https://datatracker.ietf.org/doc/html/rfc6555</a></p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.11 sürümünde değişti: </span>Added the <em>ssl_shutdown_timeout</em> parameter.</p>
@@ -708,10 +848,10 @@ that can be used directly in async/await code.</p>
 <dt class="sig sig-object py" id="asyncio.loop.create_datagram_endpoint">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">create_datagram_endpoint</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">protocol_factory</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">local_addr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">remote_addr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">family</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">proto</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reuse_port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_broadcast</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sock</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.create_datagram_endpoint" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Create a datagram connection.</p>
-<p>The socket family can be either <a class="reference internal" href="socket.html#socket.AF_INET" title="socket.AF_INET"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_INET</span></code></a>,
-<a class="reference internal" href="socket.html#socket.AF_INET6" title="socket.AF_INET6"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_INET6</span></code></a>, or <a class="reference internal" href="socket.html#socket.AF_UNIX" title="socket.AF_UNIX"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a>,
+<p>The socket family can be either <a class="reference internal" href="socket.html#socket.AF_INET" title="socket.AF_INET"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_INET</span></code></a>,
+<a class="reference internal" href="socket.html#socket.AF_INET6" title="socket.AF_INET6"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_INET6</span></code></a>, or <a class="reference internal" href="socket.html#socket.AF_UNIX" title="socket.AF_UNIX"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a>,
 depending on <em>host</em> (or the <em>family</em> argument, if provided).</p>
-<p>The socket type will be <a class="reference internal" href="socket.html#socket.SOCK_DGRAM" title="socket.SOCK_DGRAM"><code class="xref py py-data docutils literal notranslate"><span class="pre">SOCK_DGRAM</span></code></a>.</p>
+<p>The socket type will be <a class="reference internal" href="socket.html#socket.SOCK_DGRAM" title="socket.SOCK_DGRAM"><code class="xref py py-const docutils literal notranslate"><span class="pre">SOCK_DGRAM</span></code></a>.</p>
 <p><em>protocol_factory</em> must be a callable returning a
 <a class="reference internal" href="asyncio-protocol.html#asyncio-protocol"><span class="std std-ref">protocol</span></a> implementation.</p>
 <p>A tuple of <code class="docutils literal notranslate"><span class="pre">(transport,</span> <span class="pre">protocol)</span></code> is returned on success.</p>
@@ -730,7 +870,7 @@ corresponding <a class="reference internal" href="socket.html#module-socket" tit
 <li><p><em>reuse_port</em> tells the kernel to allow this endpoint to be bound to the
 same port as other existing endpoints are bound to, so long as they all
 set this flag when being created. This option is not supported on Windows
-and some Unixes. If the <code class="xref py py-data docutils literal notranslate"><span class="pre">SO_REUSEPORT</span></code> constant is not
+and some Unixes. If the <code class="xref py py-const docutils literal notranslate"><span class="pre">SO_REUSEPORT</span></code> constant is not
 defined then this capability is unsupported.</p></li>
 <li><p><em>allow_broadcast</em> tells the kernel to allow this endpoint to send
 messages to the broadcast address.</p></li>
@@ -754,14 +894,14 @@ transport created. To close the socket, call the transport’s
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.8.1 sürümünde değişti: </span>The <em>reuse_address</em> parameter is no longer supported, as using
-<code class="xref py py-data docutils literal notranslate"><span class="pre">SO_REUSEADDR</span></code> poses a significant security concern for
+<code class="xref py py-const docutils literal notranslate"><span class="pre">SO_REUSEADDR</span></code> poses a significant security concern for
 UDP. Explicitly passing <code class="docutils literal notranslate"><span class="pre">reuse_address=True</span></code> will raise an exception.</p>
 <p>When multiple processes with differing UIDs assign sockets to an
 identical UDP socket address with <code class="docutils literal notranslate"><span class="pre">SO_REUSEADDR</span></code>, incoming packets can
 become randomly distributed among the sockets.</p>
 <p>For supported platforms, <em>reuse_port</em> can be used as a replacement for
 similar functionality. With <em>reuse_port</em>,
-<code class="xref py py-data docutils literal notranslate"><span class="pre">SO_REUSEPORT</span></code> is used instead, which specifically
+<code class="xref py py-const docutils literal notranslate"><span class="pre">SO_REUSEPORT</span></code> is used instead, which specifically
 prevents processes with differing UIDs from assigning sockets to the same
 socket address.</p>
 </div>
@@ -778,8 +918,8 @@ socket address.</p>
 <dt class="sig sig-object py" id="asyncio.loop.create_unix_connection">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">create_unix_connection</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">protocol_factory</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sock</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">server_hostname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_handshake_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_shutdown_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.create_unix_connection" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Create a Unix connection.</p>
-<p>The socket family will be <a class="reference internal" href="socket.html#socket.AF_UNIX" title="socket.AF_UNIX"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a>; socket
-type will be <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-data docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a>.</p>
+<p>The socket family will be <a class="reference internal" href="socket.html#socket.AF_UNIX" title="socket.AF_UNIX"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a>; socket
+type will be <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-const docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a>.</p>
 <p>A tuple of <code class="docutils literal notranslate"><span class="pre">(transport,</span> <span class="pre">protocol)</span></code> is returned on success.</p>
 <p><em>path</em> is the name of a Unix domain socket and is required,
 unless a <em>sock</em> parameter is specified.  Abstract Unix sockets,
@@ -801,11 +941,11 @@ The <em>path</em> parameter can now be a <a class="reference internal" href="../
 
 </section>
 <section id="creating-network-servers">
-<h3><a class="toc-backref" href="#id6">Creating network servers</a><a class="headerlink" href="#creating-network-servers" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id6" role="doc-backlink">Creating network servers</a><a class="headerlink" href="#creating-network-servers" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.create_server">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">create_server</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">protocol_factory</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">host</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">family</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">socket.AF_UNSPEC</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">socket.AI_PASSIVE</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sock</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">backlog</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">100</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reuse_address</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">reuse_port</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_handshake_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_shutdown_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start_serving</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.create_server" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Create a TCP server (socket type <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-data docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a>) listening
+<dd><p>Create a TCP server (socket type <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-const docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a>) listening
 on <em>port</em> of the <em>host</em> address.</p>
 <p>Returns a <a class="reference internal" href="#asyncio.Server" title="asyncio.Server"><code class="xref py py-class docutils literal notranslate"><span class="pre">Server</span></code></a> object.</p>
 <p>Arguments:</p>
@@ -828,10 +968,10 @@ one for IPv4 and another one for IPv6).</p></li>
 listen on. If <code class="docutils literal notranslate"><span class="pre">0</span></code> or <code class="docutils literal notranslate"><span class="pre">None</span></code> (the default), a random unused port will
 be selected (note that if <em>host</em> resolves to multiple network interfaces,
 a different random port will be selected for each interface).</p></li>
-<li><p><em>family</em> can be set to either <a class="reference internal" href="socket.html#socket.AF_INET" title="socket.AF_INET"><code class="xref py py-data docutils literal notranslate"><span class="pre">socket.AF_INET</span></code></a> or
-<a class="reference internal" href="socket.html#socket.AF_INET6" title="socket.AF_INET6"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_INET6</span></code></a> to force the socket to use IPv4 or IPv6.
+<li><p><em>family</em> can be set to either <a class="reference internal" href="socket.html#socket.AF_INET" title="socket.AF_INET"><code class="xref py py-const docutils literal notranslate"><span class="pre">socket.AF_INET</span></code></a> or
+<a class="reference internal" href="socket.html#socket.AF_INET6" title="socket.AF_INET6"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_INET6</span></code></a> to force the socket to use IPv4 or IPv6.
 If not set, the <em>family</em> will be determined from host name
-(defaults to <code class="xref py py-data docutils literal notranslate"><span class="pre">AF_UNSPEC</span></code>).</p></li>
+(defaults to <code class="xref py py-const docutils literal notranslate"><span class="pre">AF_UNSPEC</span></code>).</p></li>
 <li><p><em>flags</em> is a bitmask for <a class="reference internal" href="#asyncio.loop.getaddrinfo" title="asyncio.loop.getaddrinfo"><code class="xref py py-meth docutils literal notranslate"><span class="pre">getaddrinfo()</span></code></a>.</p></li>
 <li><p><em>sock</em> can optionally be specified in order to use a preexisting
 socket object. If specified, <em>host</em> and <em>port</em> must not be specified.</p>
@@ -874,7 +1014,7 @@ connections.</p></li>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.6 sürümünde değişti: </span>Added <em>ssl_handshake_timeout</em> and <em>start_serving</em> parameters.
-The socket option <code class="xref py py-data docutils literal notranslate"><span class="pre">TCP_NODELAY</span></code> is set by default
+The socket option <code class="xref py py-const docutils literal notranslate"><span class="pre">TCP_NODELAY</span></code> is set by default
 for all TCP connections.</p>
 </div>
 <div class="versionchanged">
@@ -892,7 +1032,7 @@ that can be used in an async/await code.</p>
 <dt class="sig sig-object py" id="asyncio.loop.create_unix_server">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">create_unix_server</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">protocol_factory</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">path</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sock</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">backlog</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">100</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_handshake_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_shutdown_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start_serving</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.create_unix_server" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Similar to <a class="reference internal" href="#asyncio.loop.create_server" title="asyncio.loop.create_server"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.create_server()</span></code></a> but works with the
-<a class="reference internal" href="socket.html#socket.AF_UNIX" title="socket.AF_UNIX"><code class="xref py py-data docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a> socket family.</p>
+<a class="reference internal" href="socket.html#socket.AF_UNIX" title="socket.AF_UNIX"><code class="xref py py-const docutils literal notranslate"><span class="pre">AF_UNIX</span></code></a> socket family.</p>
 <p><em>path</em> is the name of a Unix domain socket, and is required,
 unless a <em>sock</em> argument is provided.  Abstract Unix sockets,
 <a class="reference internal" href="stdtypes.html#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a>, and <a class="reference internal" href="pathlib.html#pathlib.Path" title="pathlib.Path"><code class="xref py py-class docutils literal notranslate"><span class="pre">Path</span></code></a> paths
@@ -953,7 +1093,7 @@ to complete before aborting the connection. <code class="docutils literal notran
 
 </section>
 <section id="transferring-files">
-<h3><a class="toc-backref" href="#id7">Transferring files</a><a class="headerlink" href="#transferring-files" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id7" role="doc-backlink">Transferring files</a><a class="headerlink" href="#transferring-files" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.sendfile">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">sendfile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">transport</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">file</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">offset</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fallback</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.sendfile" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -979,7 +1119,7 @@ the <em>sendfile</em> syscall and <em>fallback</em> is <code class="docutils lit
 
 </section>
 <section id="tls-upgrade">
-<h3><a class="toc-backref" href="#id8">TLS Upgrade</a><a class="headerlink" href="#tls-upgrade" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id8" role="doc-backlink">TLS Upgrade</a><a class="headerlink" href="#tls-upgrade" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.start_tls">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">start_tls</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">transport</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">protocol</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sslcontext</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">server_side</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">server_hostname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_handshake_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ssl_shutdown_timeout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.start_tls" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -991,6 +1131,8 @@ protocol and <em>protocol</em>-facing transport.</p>
 must stop using the original <em>transport</em> and communicate with the returned
 object only because the coder caches <em>protocol</em>-side data and sporadically
 exchanges extra TLS session packets with <em>transport</em>.</p>
+<p>In some situations (e.g. when the passed transport is already closing) this
+may return <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
 <p>Parameters:</p>
 <ul class="simple">
 <li><p><em>transport</em> and <em>protocol</em> instances that methods like
@@ -1018,7 +1160,7 @@ to complete before aborting the connection. <code class="docutils literal notran
 
 </section>
 <section id="watching-file-descriptors">
-<h3><a class="toc-backref" href="#id9">Watching file descriptors</a><a class="headerlink" href="#watching-file-descriptors" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id9" role="doc-backlink">Watching file descriptors</a><a class="headerlink" href="#watching-file-descriptors" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.add_reader">
 <span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">add_reader</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">fd</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">callback</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.add_reader" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1054,7 +1196,7 @@ writing.</p>
 for some limitations of these methods.</p>
 </section>
 <section id="working-with-socket-objects-directly">
-<h3><a class="toc-backref" href="#id10">Working with socket objects directly</a><a class="headerlink" href="#working-with-socket-objects-directly" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id10" role="doc-backlink">Working with socket objects directly</a><a class="headerlink" href="#working-with-socket-objects-directly" title="Permalink to this heading">¶</a></h3>
 <p>In general, protocol implementations that use transport-based APIs
 such as <a class="reference internal" href="#asyncio.loop.create_connection" title="asyncio.loop.create_connection"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.create_connection()</span></code></a> and <a class="reference internal" href="#asyncio.loop.create_server" title="asyncio.loop.create_server"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.create_server()</span></code></a>
 are faster than implementations that work with sockets directly.
@@ -1213,7 +1355,7 @@ the file when the platform does not support the sendfile syscall
 
 </section>
 <section id="dns">
-<h3><a class="toc-backref" href="#id11">DNS</a><a class="headerlink" href="#dns" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id11" role="doc-backlink">DNS</a><a class="headerlink" href="#dns" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.getaddrinfo">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">getaddrinfo</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">host</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">port</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">family</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">type</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">proto</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.getaddrinfo" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1234,7 +1376,7 @@ both methods are coroutines.</p>
 </div>
 </section>
 <section id="working-with-pipes">
-<h3><a class="toc-backref" href="#id12">Working with pipes</a><a class="headerlink" href="#working-with-pipes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id12" role="doc-backlink">Working with pipes</a><a class="headerlink" href="#working-with-pipes" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.connect_read_pipe">
 <em class="property"><span class="pre">coroutine</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">connect_read_pipe</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">protocol_factory</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pipe</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.connect_read_pipe" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1275,7 +1417,7 @@ Windows.  Use <a class="reference internal" href="#asyncio.ProactorEventLoop" ti
 </div>
 </section>
 <section id="unix-signals">
-<h3><a class="toc-backref" href="#id13">Unix signals</a><a class="headerlink" href="#unix-signals" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id13" role="doc-backlink">Unix signals</a><a class="headerlink" href="#unix-signals" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.add_signal_handler">
 <span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">add_signal_handler</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">signum</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">callback</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.add_signal_handler" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1308,7 +1450,7 @@ no handler was set for the given signal.</p>
 </div>
 </section>
 <section id="executing-code-in-thread-or-process-pools">
-<h3><a class="toc-backref" href="#id14">Executing code in thread or process pools</a><a class="headerlink" href="#executing-code-in-thread-or-process-pools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id14" role="doc-backlink">Executing code in thread or process pools</a><a class="headerlink" href="#executing-code-in-thread-or-process-pools" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.run_in_executor">
 <em class="property"><span class="pre">awaitable</span> </em><span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">run_in_executor</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">executor</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">func</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.run_in_executor" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1386,7 +1528,7 @@ default.</p>
 
 </section>
 <section id="error-handling-api">
-<h3><a class="toc-backref" href="#id15">Error Handling API</a><a class="headerlink" href="#error-handling-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id15" role="doc-backlink">Error Handling API</a><a class="headerlink" href="#error-handling-api" title="Permalink to this heading">¶</a></h3>
 <p>Allows customizing how exceptions are handled in the event loop.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.set_exception_handler">
@@ -1453,7 +1595,7 @@ the <a class="reference internal" href="#asyncio.loop.set_exception_handler" tit
 
 </section>
 <section id="enabling-debug-mode">
-<h3><a class="toc-backref" href="#id16">Enabling debug mode</a><a class="headerlink" href="#enabling-debug-mode" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id16" role="doc-backlink">Enabling debug mode</a><a class="headerlink" href="#enabling-debug-mode" title="Permalink to this heading">¶</a></h3>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.loop.get_debug">
 <span class="sig-prename descclassname"><span class="pre">loop.</span></span><span class="sig-name descname"><span class="pre">get_debug</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#asyncio.loop.get_debug" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1479,7 +1621,7 @@ to enable the debug mode.</p>
 </div>
 </section>
 <section id="running-subprocesses">
-<h3><a class="toc-backref" href="#id17">Running Subprocesses</a><a class="headerlink" href="#running-subprocesses" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><a class="toc-backref" href="#id17" role="doc-backlink">Running Subprocesses</a><a class="headerlink" href="#running-subprocesses" title="Permalink to this heading">¶</a></h3>
 <p>Methods described in this subsections are low-level.  In regular
 async/await code consider using the high-level
 <a class="reference internal" href="asyncio-subprocess.html#asyncio.create_subprocess_shell" title="asyncio.create_subprocess_shell"><code class="xref py py-func docutils literal notranslate"><span class="pre">asyncio.create_subprocess_shell()</span></code></a> and
@@ -1600,7 +1742,7 @@ are going to be used to construct shell commands.</p>
 </section>
 </section>
 <section id="callback-handles">
-<h2>Callback Handles<a class="headerlink" href="#callback-handles" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Callback Handles<a class="headerlink" href="#callback-handles" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="asyncio.Handle">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">asyncio.</span></span><span class="sig-name descname"><span class="pre">Handle</span></span><a class="headerlink" href="#asyncio.Handle" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1645,11 +1787,11 @@ reference as <a class="reference internal" href="#asyncio.loop.time" title="asyn
 
 </section>
 <section id="server-objects">
-<h2>Server Objects<a class="headerlink" href="#server-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Server Objects<a class="headerlink" href="#server-objects" title="Permalink to this heading">¶</a></h2>
 <p>Server objects are created by <a class="reference internal" href="#asyncio.loop.create_server" title="asyncio.loop.create_server"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.create_server()</span></code></a>,
 <a class="reference internal" href="#asyncio.loop.create_unix_server" title="asyncio.loop.create_unix_server"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.create_unix_server()</span></code></a>, <a class="reference internal" href="asyncio-stream.html#asyncio.start_server" title="asyncio.start_server"><code class="xref py py-func docutils literal notranslate"><span class="pre">start_server()</span></code></a>,
 and <a class="reference internal" href="asyncio-stream.html#asyncio.start_unix_server" title="asyncio.start_unix_server"><code class="xref py py-func docutils literal notranslate"><span class="pre">start_unix_server()</span></code></a> functions.</p>
-<p>Do not instantiate the class directly.</p>
+<p>Do not instantiate the <a class="reference internal" href="#asyncio.Server" title="asyncio.Server"><code class="xref py py-class docutils literal notranslate"><span class="pre">Server</span></code></a> class directly.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="asyncio.Server">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">asyncio.</span></span><span class="sig-name descname"><span class="pre">Server</span></span><a class="headerlink" href="#asyncio.Server" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1667,6 +1809,9 @@ statement is completed:</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.7 sürümünde değişti: </span>Server object is an asynchronous context manager since Python 3.7.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11 sürümünde değişti: </span>This class was exposed publicly as <code class="docutils literal notranslate"><span class="pre">asyncio.Server</span></code> in Python 3.9.11, 3.10.3 and 3.11.</p>
 </div>
 <dl class="py method">
 <dt class="sig sig-object py" id="asyncio.Server.close">
@@ -1751,7 +1896,8 @@ one <em>Server</em> object.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="asyncio.Server.sockets">
 <span class="sig-name descname"><span class="pre">sockets</span></span><a class="headerlink" href="#asyncio.Server.sockets" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>List of <a class="reference internal" href="socket.html#socket.socket" title="socket.socket"><code class="xref py py-class docutils literal notranslate"><span class="pre">socket.socket</span></code></a> objects the server is listening on.</p>
+<dd><p>List of socket-like objects, <code class="docutils literal notranslate"><span class="pre">asyncio.trsock.TransportSocket</span></code>, which
+the server is listening on.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.7 sürümünde değişti: </span>Prior to Python 3.7 <code class="docutils literal notranslate"><span class="pre">Server.sockets</span></code> used to return an
 internal list of server sockets directly.  In 3.7 a copy
@@ -1763,7 +1909,7 @@ of that list is returned.</p>
 
 </section>
 <section id="event-loop-implementations">
-<span id="asyncio-event-loop-implementations"></span><span id="asyncio-event-loops"></span><h2>Event Loop Implementations<a class="headerlink" href="#event-loop-implementations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="asyncio-event-loop-implementations"></span><span id="asyncio-event-loops"></span><h2>Event Loop Implementations<a class="headerlink" href="#event-loop-implementations" title="Permalink to this heading">¶</a></h2>
 <p>asyncio ships with two different event loop implementations:
 <a class="reference internal" href="#asyncio.SelectorEventLoop" title="asyncio.SelectorEventLoop"><code class="xref py py-class docutils literal notranslate"><span class="pre">SelectorEventLoop</span></code></a> and <a class="reference internal" href="#asyncio.ProactorEventLoop" title="asyncio.ProactorEventLoop"><code class="xref py py-class docutils literal notranslate"><span class="pre">ProactorEventLoop</span></code></a>.</p>
 <p>By default asyncio is configured to use <a class="reference internal" href="#asyncio.SelectorEventLoop" title="asyncio.SelectorEventLoop"><code class="xref py py-class docutils literal notranslate"><span class="pre">SelectorEventLoop</span></code></a>
@@ -1815,14 +1961,14 @@ should have defined.</p>
 
 </section>
 <section id="examples">
-<h2>Examples<a class="headerlink" href="#examples" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Examples<a class="headerlink" href="#examples" title="Permalink to this heading">¶</a></h2>
 <p>Note that all examples in this section <strong>purposefully</strong> show how
 to use the low-level event loop APIs, such as <a class="reference internal" href="#asyncio.loop.run_forever" title="asyncio.loop.run_forever"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.run_forever()</span></code></a>
 and <a class="reference internal" href="#asyncio.loop.call_soon" title="asyncio.loop.call_soon"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.call_soon()</span></code></a>.  Modern asyncio applications rarely
 need to be written this way; consider using the high-level functions
 like <a class="reference internal" href="asyncio-runner.html#asyncio.run" title="asyncio.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">asyncio.run()</span></code></a>.</p>
 <section id="hello-world-with-call-soon">
-<span id="asyncio-example-lowlevel-helloworld"></span><h3>Hello World with call_soon()<a class="headerlink" href="#hello-world-with-call-soon" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="asyncio-example-lowlevel-helloworld"></span><h3>Hello World with call_soon()<a class="headerlink" href="#hello-world-with-call-soon" title="Permalink to this heading">¶</a></h3>
 <p>An example using the <a class="reference internal" href="#asyncio.loop.call_soon" title="asyncio.loop.call_soon"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.call_soon()</span></code></a> method to schedule a
 callback. The callback displays <code class="docutils literal notranslate"><span class="pre">&quot;Hello</span> <span class="pre">World&quot;</span></code> and then stops the
 event loop:</p>
@@ -1852,7 +1998,7 @@ example created with a coroutine and the <a class="reference internal" href="asy
 </div>
 </section>
 <section id="display-the-current-date-with-call-later">
-<span id="asyncio-example-call-later"></span><h3>Display the current date with call_later()<a class="headerlink" href="#display-the-current-date-with-call-later" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="asyncio-example-call-later"></span><h3>Display the current date with call_later()<a class="headerlink" href="#display-the-current-date-with-call-later" title="Permalink to this heading">¶</a></h3>
 <p>An example of a callback displaying the current date every second. The
 callback uses the <a class="reference internal" href="#asyncio.loop.call_later" title="asyncio.loop.call_later"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.call_later()</span></code></a> method to reschedule itself
 after 5 seconds, and then stops the event loop:</p>
@@ -1886,7 +2032,7 @@ created with a coroutine and the <a class="reference internal" href="asyncio-run
 </div>
 </section>
 <section id="watch-a-file-descriptor-for-read-events">
-<span id="asyncio-example-watch-fd"></span><h3>Watch a file descriptor for read events<a class="headerlink" href="#watch-a-file-descriptor-for-read-events" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="asyncio-example-watch-fd"></span><h3>Watch a file descriptor for read events<a class="headerlink" href="#watch-a-file-descriptor-for-read-events" title="Permalink to this heading">¶</a></h3>
 <p>Wait until a file descriptor received some data using the
 <a class="reference internal" href="#asyncio.loop.add_reader" title="asyncio.loop.add_reader"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.add_reader()</span></code></a> method and then close the event loop:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">asyncio</span>
@@ -1936,7 +2082,7 @@ and streams.</p></li>
 </div>
 </section>
 <section id="set-signal-handlers-for-sigint-and-sigterm">
-<span id="asyncio-example-unix-signals"></span><h3>Set signal handlers for SIGINT and SIGTERM<a class="headerlink" href="#set-signal-handlers-for-sigint-and-sigterm" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="asyncio-example-unix-signals"></span><h3>Set signal handlers for SIGINT and SIGTERM<a class="headerlink" href="#set-signal-handlers-for-sigint-and-sigterm" title="Permalink to this heading">¶</a></h3>
 <p>(This <code class="docutils literal notranslate"><span class="pre">signals</span></code> example only works on Unix.)</p>
 <p>Register handlers for signals <code class="xref py py-data docutils literal notranslate"><span class="pre">SIGINT</span></code> and <code class="xref py py-data docutils literal notranslate"><span class="pre">SIGTERM</span></code>
 using the <a class="reference internal" href="#asyncio.loop.add_signal_handler" title="asyncio.loop.add_signal_handler"><code class="xref py py-meth docutils literal notranslate"><span class="pre">loop.add_signal_handler()</span></code></a> method:</p>
@@ -1980,29 +2126,149 @@ using the <a class="reference internal" href="#asyncio.loop.add_signal_handler" 
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#">Event Loop</a><ul>
+<li><a class="reference internal" href="#asyncio.get_running_loop"><code class="docutils literal notranslate"><span class="pre">get_running_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.get_event_loop"><code class="docutils literal notranslate"><span class="pre">get_event_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.set_event_loop"><code class="docutils literal notranslate"><span class="pre">set_event_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.new_event_loop"><code class="docutils literal notranslate"><span class="pre">new_event_loop()</span></code></a></li>
 <li><a class="reference internal" href="#event-loop-methods">Event Loop Methods</a><ul>
-<li><a class="reference internal" href="#running-and-stopping-the-loop">Running and stopping the loop</a></li>
-<li><a class="reference internal" href="#scheduling-callbacks">Scheduling callbacks</a></li>
-<li><a class="reference internal" href="#scheduling-delayed-callbacks">Scheduling delayed callbacks</a></li>
-<li><a class="reference internal" href="#creating-futures-and-tasks">Creating Futures and Tasks</a></li>
-<li><a class="reference internal" href="#opening-network-connections">Opening network connections</a></li>
-<li><a class="reference internal" href="#creating-network-servers">Creating network servers</a></li>
-<li><a class="reference internal" href="#transferring-files">Transferring files</a></li>
-<li><a class="reference internal" href="#tls-upgrade">TLS Upgrade</a></li>
-<li><a class="reference internal" href="#watching-file-descriptors">Watching file descriptors</a></li>
-<li><a class="reference internal" href="#working-with-socket-objects-directly">Working with socket objects directly</a></li>
-<li><a class="reference internal" href="#dns">DNS</a></li>
-<li><a class="reference internal" href="#working-with-pipes">Working with pipes</a></li>
-<li><a class="reference internal" href="#unix-signals">Unix signals</a></li>
-<li><a class="reference internal" href="#executing-code-in-thread-or-process-pools">Executing code in thread or process pools</a></li>
-<li><a class="reference internal" href="#error-handling-api">Error Handling API</a></li>
-<li><a class="reference internal" href="#enabling-debug-mode">Enabling debug mode</a></li>
-<li><a class="reference internal" href="#running-subprocesses">Running Subprocesses</a></li>
+<li><a class="reference internal" href="#running-and-stopping-the-loop">Running and stopping the loop</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.run_until_complete"><code class="docutils literal notranslate"><span class="pre">loop.run_until_complete()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.run_forever"><code class="docutils literal notranslate"><span class="pre">loop.run_forever()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.stop"><code class="docutils literal notranslate"><span class="pre">loop.stop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.is_running"><code class="docutils literal notranslate"><span class="pre">loop.is_running()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.is_closed"><code class="docutils literal notranslate"><span class="pre">loop.is_closed()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.close"><code class="docutils literal notranslate"><span class="pre">loop.close()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.shutdown_asyncgens"><code class="docutils literal notranslate"><span class="pre">loop.shutdown_asyncgens()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.shutdown_default_executor"><code class="docutils literal notranslate"><span class="pre">loop.shutdown_default_executor()</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#callback-handles">Callback Handles</a></li>
-<li><a class="reference internal" href="#server-objects">Server Objects</a></li>
-<li><a class="reference internal" href="#event-loop-implementations">Event Loop Implementations</a></li>
+<li><a class="reference internal" href="#scheduling-callbacks">Scheduling callbacks</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.call_soon"><code class="docutils literal notranslate"><span class="pre">loop.call_soon()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.call_soon_threadsafe"><code class="docutils literal notranslate"><span class="pre">loop.call_soon_threadsafe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#scheduling-delayed-callbacks">Scheduling delayed callbacks</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.call_later"><code class="docutils literal notranslate"><span class="pre">loop.call_later()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.call_at"><code class="docutils literal notranslate"><span class="pre">loop.call_at()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.time"><code class="docutils literal notranslate"><span class="pre">loop.time()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#creating-futures-and-tasks">Creating Futures and Tasks</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.create_future"><code class="docutils literal notranslate"><span class="pre">loop.create_future()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_task"><code class="docutils literal notranslate"><span class="pre">loop.create_task()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.set_task_factory"><code class="docutils literal notranslate"><span class="pre">loop.set_task_factory()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.get_task_factory"><code class="docutils literal notranslate"><span class="pre">loop.get_task_factory()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#opening-network-connections">Opening network connections</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.create_connection"><code class="docutils literal notranslate"><span class="pre">loop.create_connection()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_datagram_endpoint"><code class="docutils literal notranslate"><span class="pre">loop.create_datagram_endpoint()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_unix_connection"><code class="docutils literal notranslate"><span class="pre">loop.create_unix_connection()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#creating-network-servers">Creating network servers</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.create_server"><code class="docutils literal notranslate"><span class="pre">loop.create_server()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.create_unix_server"><code class="docutils literal notranslate"><span class="pre">loop.create_unix_server()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.connect_accepted_socket"><code class="docutils literal notranslate"><span class="pre">loop.connect_accepted_socket()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#transferring-files">Transferring files</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.sendfile"><code class="docutils literal notranslate"><span class="pre">loop.sendfile()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#tls-upgrade">TLS Upgrade</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.start_tls"><code class="docutils literal notranslate"><span class="pre">loop.start_tls()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#watching-file-descriptors">Watching file descriptors</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.add_reader"><code class="docutils literal notranslate"><span class="pre">loop.add_reader()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.remove_reader"><code class="docutils literal notranslate"><span class="pre">loop.remove_reader()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.add_writer"><code class="docutils literal notranslate"><span class="pre">loop.add_writer()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.remove_writer"><code class="docutils literal notranslate"><span class="pre">loop.remove_writer()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#working-with-socket-objects-directly">Working with socket objects directly</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.sock_recv"><code class="docutils literal notranslate"><span class="pre">loop.sock_recv()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_recv_into"><code class="docutils literal notranslate"><span class="pre">loop.sock_recv_into()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_recvfrom"><code class="docutils literal notranslate"><span class="pre">loop.sock_recvfrom()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_recvfrom_into"><code class="docutils literal notranslate"><span class="pre">loop.sock_recvfrom_into()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_sendall"><code class="docutils literal notranslate"><span class="pre">loop.sock_sendall()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_sendto"><code class="docutils literal notranslate"><span class="pre">loop.sock_sendto()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_connect"><code class="docutils literal notranslate"><span class="pre">loop.sock_connect()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_accept"><code class="docutils literal notranslate"><span class="pre">loop.sock_accept()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.sock_sendfile"><code class="docutils literal notranslate"><span class="pre">loop.sock_sendfile()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#dns">DNS</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.getaddrinfo"><code class="docutils literal notranslate"><span class="pre">loop.getaddrinfo()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.getnameinfo"><code class="docutils literal notranslate"><span class="pre">loop.getnameinfo()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#working-with-pipes">Working with pipes</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.connect_read_pipe"><code class="docutils literal notranslate"><span class="pre">loop.connect_read_pipe()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.connect_write_pipe"><code class="docutils literal notranslate"><span class="pre">loop.connect_write_pipe()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#unix-signals">Unix signals</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.add_signal_handler"><code class="docutils literal notranslate"><span class="pre">loop.add_signal_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.remove_signal_handler"><code class="docutils literal notranslate"><span class="pre">loop.remove_signal_handler()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#executing-code-in-thread-or-process-pools">Executing code in thread or process pools</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.run_in_executor"><code class="docutils literal notranslate"><span class="pre">loop.run_in_executor()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.set_default_executor"><code class="docutils literal notranslate"><span class="pre">loop.set_default_executor()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#error-handling-api">Error Handling API</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.set_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.set_exception_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.get_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.get_exception_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.default_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.default_exception_handler()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.call_exception_handler"><code class="docutils literal notranslate"><span class="pre">loop.call_exception_handler()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enabling-debug-mode">Enabling debug mode</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.get_debug"><code class="docutils literal notranslate"><span class="pre">loop.get_debug()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.set_debug"><code class="docutils literal notranslate"><span class="pre">loop.set_debug()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#running-subprocesses">Running Subprocesses</a><ul>
+<li><a class="reference internal" href="#asyncio.loop.subprocess_exec"><code class="docutils literal notranslate"><span class="pre">loop.subprocess_exec()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.loop.subprocess_shell"><code class="docutils literal notranslate"><span class="pre">loop.subprocess_shell()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#callback-handles">Callback Handles</a><ul>
+<li><a class="reference internal" href="#asyncio.Handle"><code class="docutils literal notranslate"><span class="pre">Handle</span></code></a><ul>
+<li><a class="reference internal" href="#asyncio.Handle.cancel"><code class="docutils literal notranslate"><span class="pre">Handle.cancel()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Handle.cancelled"><code class="docutils literal notranslate"><span class="pre">Handle.cancelled()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#asyncio.TimerHandle"><code class="docutils literal notranslate"><span class="pre">TimerHandle</span></code></a><ul>
+<li><a class="reference internal" href="#asyncio.TimerHandle.when"><code class="docutils literal notranslate"><span class="pre">TimerHandle.when()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#server-objects">Server Objects</a><ul>
+<li><a class="reference internal" href="#asyncio.Server"><code class="docutils literal notranslate"><span class="pre">Server</span></code></a><ul>
+<li><a class="reference internal" href="#asyncio.Server.close"><code class="docutils literal notranslate"><span class="pre">Server.close()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.get_loop"><code class="docutils literal notranslate"><span class="pre">Server.get_loop()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.start_serving"><code class="docutils literal notranslate"><span class="pre">Server.start_serving()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.serve_forever"><code class="docutils literal notranslate"><span class="pre">Server.serve_forever()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.is_serving"><code class="docutils literal notranslate"><span class="pre">Server.is_serving()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.wait_closed"><code class="docutils literal notranslate"><span class="pre">Server.wait_closed()</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.Server.sockets"><code class="docutils literal notranslate"><span class="pre">Server.sockets</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#event-loop-implementations">Event Loop Implementations</a><ul>
+<li><a class="reference internal" href="#asyncio.SelectorEventLoop"><code class="docutils literal notranslate"><span class="pre">SelectorEventLoop</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.ProactorEventLoop"><code class="docutils literal notranslate"><span class="pre">ProactorEventLoop</span></code></a></li>
+<li><a class="reference internal" href="#asyncio.AbstractEventLoop"><code class="docutils literal notranslate"><span class="pre">AbstractEventLoop</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#examples">Examples</a><ul>
 <li><a class="reference internal" href="#hello-world-with-call-soon">Hello World with call_soon()</a></li>
 <li><a class="reference internal" href="#display-the-current-date-with-call-later">Display the current date with call_later()</a></li>
@@ -2037,6 +2303,10 @@ using the <a class="reference internal" href="#asyncio.loop.add_signal_handler" 
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2066,7 +2336,7 @@ using the <a class="reference internal" href="#asyncio.loop.add_signal_handler" 
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -2078,14 +2348,21 @@ using the <a class="reference internal" href="#asyncio.loop.add_signal_handler" 
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2104,11 +2381,11 @@ using the <a class="reference internal" href="#asyncio.loop.add_signal_handler" 
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

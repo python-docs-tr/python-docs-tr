@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="http.cookies — HTTP state management" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/http.cookies.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/http/cookies.py The http.cookies module defines classes for abstracting the concept of cookies, an HTTP state management mechanism. It supports both simple string-only cookies, and..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>http.cookies — HTTP state management &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>http.cookies — HTTP state management &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,41 +52,80 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.cookies</span></code> — HTTP state management</a><ul>
-<li><a class="reference internal" href="#cookie-objects">Cookie Objects</a></li>
-<li><a class="reference internal" href="#morsel-objects">Morsel Objects</a></li>
+<li><a class="reference internal" href="#http.cookies.CookieError"><code class="docutils literal notranslate"><span class="pre">CookieError</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie"><code class="docutils literal notranslate"><span class="pre">BaseCookie</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.SimpleCookie"><code class="docutils literal notranslate"><span class="pre">SimpleCookie</span></code></a></li>
+<li><a class="reference internal" href="#cookie-objects">Cookie Objects</a><ul>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.value_decode"><code class="docutils literal notranslate"><span class="pre">BaseCookie.value_decode()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.value_encode"><code class="docutils literal notranslate"><span class="pre">BaseCookie.value_encode()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.output"><code class="docutils literal notranslate"><span class="pre">BaseCookie.output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.js_output"><code class="docutils literal notranslate"><span class="pre">BaseCookie.js_output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.load"><code class="docutils literal notranslate"><span class="pre">BaseCookie.load()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#morsel-objects">Morsel Objects</a><ul>
+<li><a class="reference internal" href="#http.cookies.Morsel"><code class="docutils literal notranslate"><span class="pre">Morsel</span></code></a><ul>
+<li><a class="reference internal" href="#http.cookies.Morsel.value"><code class="docutils literal notranslate"><span class="pre">Morsel.value</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.coded_value"><code class="docutils literal notranslate"><span class="pre">Morsel.coded_value</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.key"><code class="docutils literal notranslate"><span class="pre">Morsel.key</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.set"><code class="docutils literal notranslate"><span class="pre">Morsel.set()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.isReservedKey"><code class="docutils literal notranslate"><span class="pre">Morsel.isReservedKey()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.output"><code class="docutils literal notranslate"><span class="pre">Morsel.output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.js_output"><code class="docutils literal notranslate"><span class="pre">Morsel.js_output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.OutputString"><code class="docutils literal notranslate"><span class="pre">Morsel.OutputString()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.update"><code class="docutils literal notranslate"><span class="pre">Morsel.update()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.copy"><code class="docutils literal notranslate"><span class="pre">Morsel.copy()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.setdefault"><code class="docutils literal notranslate"><span class="pre">Morsel.setdefault()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#example">Example</a></li>
 </ul>
 </li>
@@ -145,7 +184,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -156,14 +195,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -174,7 +220,7 @@
           <div class="body" role="main">
             
   <section id="module-http.cookies">
-<span id="http-cookies-http-state-management"></span><h1><a class="reference internal" href="#module-http.cookies" title="http.cookies: Support for HTTP state management (cookies)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.cookies</span></code></a> — HTTP state management<a class="headerlink" href="#module-http.cookies" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="http-cookies-http-state-management"></span><h1><a class="reference internal" href="#module-http.cookies" title="http.cookies: Support for HTTP state management (cookies)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.cookies</span></code></a> — HTTP state management<a class="headerlink" href="#module-http.cookies" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/http/cookies.py">Lib/http/cookies.py</a></p>
 <hr class="docutils" />
 <p>The <a class="reference internal" href="#module-http.cookies" title="http.cookies: Support for HTTP state management (cookies)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.cookies</span></code></a> module defines classes for abstracting the concept of
@@ -234,7 +280,7 @@ the value to a string. Values received from HTTP are kept as strings.</p>
 </dl>
 </div>
 <section id="cookie-objects">
-<span id="id1"></span><h2>Cookie Objects<a class="headerlink" href="#cookie-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id1"></span><h2>Cookie Objects<a class="headerlink" href="#cookie-objects" title="Permalink to this heading">¶</a></h2>
 <dl class="py method">
 <dt class="sig sig-object py" id="http.cookies.BaseCookie.value_decode">
 <span class="sig-prename descclassname"><span class="pre">BaseCookie.</span></span><span class="sig-name descname"><span class="pre">value_decode</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">val</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#http.cookies.BaseCookie.value_decode" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -284,7 +330,7 @@ found there as <a class="reference internal" href="#http.cookies.Morsel" title="
 
 </section>
 <section id="morsel-objects">
-<span id="id2"></span><h2>Morsel Objects<a class="headerlink" href="#morsel-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id2"></span><h2>Morsel Objects<a class="headerlink" href="#morsel-objects" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="http.cookies.Morsel">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">http.cookies.</span></span><span class="sig-name descname"><span class="pre">Morsel</span></span><a class="headerlink" href="#http.cookies.Morsel" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -407,9 +453,9 @@ behave the same as <a class="reference internal" href="stdtypes.html#dict.setdef
 
 </section>
 <section id="example">
-<span id="cookie-example"></span><h2>Example<a class="headerlink" href="#example" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="cookie-example"></span><h2>Example<a class="headerlink" href="#example" title="Permalink to this heading">¶</a></h2>
 <p>The following example demonstrates how to use the <a class="reference internal" href="#module-http.cookies" title="http.cookies: Support for HTTP state management (cookies)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.cookies</span></code></a> module.</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">http</span> <span class="kn">import</span> <span class="n">cookies</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">http</span> <span class="kn">import</span> <span class="n">cookies</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">C</span> <span class="o">=</span> <span class="n">cookies</span><span class="o">.</span><span class="n">SimpleCookie</span><span class="p">()</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">C</span><span class="p">[</span><span class="s2">&quot;fig&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;newton&quot;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">C</span><span class="p">[</span><span class="s2">&quot;sugar&quot;</span><span class="p">]</span> <span class="o">=</span> <span class="s2">&quot;wafer&quot;</span>
@@ -470,8 +516,34 @@ behave the same as <a class="reference internal" href="stdtypes.html#dict.setdef
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.cookies</span></code> — HTTP state management</a><ul>
-<li><a class="reference internal" href="#cookie-objects">Cookie Objects</a></li>
-<li><a class="reference internal" href="#morsel-objects">Morsel Objects</a></li>
+<li><a class="reference internal" href="#http.cookies.CookieError"><code class="docutils literal notranslate"><span class="pre">CookieError</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie"><code class="docutils literal notranslate"><span class="pre">BaseCookie</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.SimpleCookie"><code class="docutils literal notranslate"><span class="pre">SimpleCookie</span></code></a></li>
+<li><a class="reference internal" href="#cookie-objects">Cookie Objects</a><ul>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.value_decode"><code class="docutils literal notranslate"><span class="pre">BaseCookie.value_decode()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.value_encode"><code class="docutils literal notranslate"><span class="pre">BaseCookie.value_encode()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.output"><code class="docutils literal notranslate"><span class="pre">BaseCookie.output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.js_output"><code class="docutils literal notranslate"><span class="pre">BaseCookie.js_output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.BaseCookie.load"><code class="docutils literal notranslate"><span class="pre">BaseCookie.load()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#morsel-objects">Morsel Objects</a><ul>
+<li><a class="reference internal" href="#http.cookies.Morsel"><code class="docutils literal notranslate"><span class="pre">Morsel</span></code></a><ul>
+<li><a class="reference internal" href="#http.cookies.Morsel.value"><code class="docutils literal notranslate"><span class="pre">Morsel.value</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.coded_value"><code class="docutils literal notranslate"><span class="pre">Morsel.coded_value</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.key"><code class="docutils literal notranslate"><span class="pre">Morsel.key</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.set"><code class="docutils literal notranslate"><span class="pre">Morsel.set()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.isReservedKey"><code class="docutils literal notranslate"><span class="pre">Morsel.isReservedKey()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.output"><code class="docutils literal notranslate"><span class="pre">Morsel.output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.js_output"><code class="docutils literal notranslate"><span class="pre">Morsel.js_output()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.OutputString"><code class="docutils literal notranslate"><span class="pre">Morsel.OutputString()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.update"><code class="docutils literal notranslate"><span class="pre">Morsel.update()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.copy"><code class="docutils literal notranslate"><span class="pre">Morsel.copy()</span></code></a></li>
+<li><a class="reference internal" href="#http.cookies.Morsel.setdefault"><code class="docutils literal notranslate"><span class="pre">Morsel.setdefault()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#example">Example</a></li>
 </ul>
 </li>
@@ -500,6 +572,10 @@ behave the same as <a class="reference internal" href="stdtypes.html#dict.setdef
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -529,7 +605,7 @@ behave the same as <a class="reference internal" href="stdtypes.html#dict.setdef
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -540,14 +616,21 @@ behave the same as <a class="reference internal" href="stdtypes.html#dict.setdef
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -566,11 +649,11 @@ behave the same as <a class="reference internal" href="stdtypes.html#dict.setdef
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

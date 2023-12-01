@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="What’s New in Python 2.0" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/whatsnew/2.0.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Author, A.M. Kuchling and Moshe Zadka,. Introduction: A new release of Python, version 2.0, was released on October 16, 2000. This article covers the exciting new features in 2.0, highlights some o..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>What’s New in Python 2.0 &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What’s New in Python 2.0 &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -169,7 +182,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">What’s New in Python</a> &#187;</li>
@@ -179,14 +192,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -197,14 +217,14 @@
           <div class="body" role="main">
             
   <section id="what-s-new-in-python-2-0">
-<h1>What’s New in Python 2.0<a class="headerlink" href="#what-s-new-in-python-2-0" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<h1>What’s New in Python 2.0<a class="headerlink" href="#what-s-new-in-python-2-0" title="Permalink to this heading">¶</a></h1>
 <dl class="field-list simple">
-<dt class="field-odd">Author</dt>
+<dt class="field-odd">Author<span class="colon">:</span></dt>
 <dd class="field-odd"><p>A.M. Kuchling and Moshe Zadka</p>
 </dd>
 </dl>
 <section id="introduction">
-<h2>Introduction<a class="headerlink" href="#introduction" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h2>
 <p>A new release of Python, version 2.0, was released on October 16, 2000. This
 article covers the exciting new features in 2.0, highlights some other useful
 changes, and points out a few incompatible changes that may require rewriting
@@ -219,7 +239,7 @@ paid to spend their days fixing bugs, and also due to the improved communication
 resulting  from moving to SourceForge.</p>
 </section>
 <section id="what-about-python-1-6">
-<h2>What About Python 1.6?<a class="headerlink" href="#what-about-python-1-6" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>What About Python 1.6?<a class="headerlink" href="#what-about-python-1-6" title="Permalink to this heading">¶</a></h2>
 <p>Python 1.6 can be thought of as the Contractual Obligations Python release.
 After the core development team left CNRI in May 2000, CNRI requested that a 1.6
 release be created, containing all the work on Python that had been performed at
@@ -238,7 +258,7 @@ features described in this document are only in 2.0, because a lot of work was
 done between May and September.</p>
 </section>
 <section id="new-development-process">
-<h2>New Development Process<a class="headerlink" href="#new-development-process" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>New Development Process<a class="headerlink" href="#new-development-process" title="Permalink to this heading">¶</a></h2>
 <p>The most important change in Python 2.0 may not be to the code at all, but to
 how Python is developed: in May 2000 the Python developers began using the tools
 made available by SourceForge for storing  source code, tracking bug reports,
@@ -310,7 +330,7 @@ from <span class="target" id="index-2"></span><a class="pep reference external" 
 Operators”.</p>
 </section>
 <section id="unicode">
-<h2>Unicode<a class="headerlink" href="#unicode" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Unicode<a class="headerlink" href="#unicode" title="Permalink to this heading">¶</a></h2>
 <p>The largest new feature in Python 2.0 is a new fundamental data type: Unicode
 strings.  Unicode uses 16-bit numbers to represent characters instead of the
 8-bit number used by ASCII, meaning that 65,536 distinct characters can be
@@ -414,7 +434,7 @@ used in testing and future-proofing your Python code, since some future version
 of Python may drop support for 8-bit strings and provide only Unicode strings.</p>
 </section>
 <section id="list-comprehensions">
-<h2>List Comprehensions<a class="headerlink" href="#list-comprehensions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>List Comprehensions<a class="headerlink" href="#list-comprehensions" title="Permalink to this heading">¶</a></h2>
 <p>Lists are a workhorse data type in Python, and many programs manipulate a list
 at some point.  Two common operations on lists are to loop over them, and either
 pick out the elements that meet a certain criterion, or apply some function to
@@ -495,7 +515,7 @@ was then discussed for a seemingly endless time on the python-dev mailing list
 and kept up-to-date by Skip Montanaro.</p>
 </section>
 <section id="augmented-assignment">
-<h2>Augmented Assignment<a class="headerlink" href="#augmented-assignment" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Augmented Assignment<a class="headerlink" href="#augmented-assignment" title="Permalink to this heading">¶</a></h2>
 <p>Augmented assignment operators, another long-requested feature, have been added
 to Python 2.0.  Augmented assignment operators include <code class="docutils literal notranslate"><span class="pre">+=</span></code>, <code class="docutils literal notranslate"><span class="pre">-=</span></code>, <code class="docutils literal notranslate"><span class="pre">*=</span></code>,
 and so forth.  For example, the statement <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">+=</span> <span class="pre">2</span></code> increments the value of the
@@ -526,7 +546,7 @@ and PHP also support them.  The augmented assignment patch was implemented by
 Thomas Wouters.</p>
 </section>
 <section id="string-methods">
-<h2>String Methods<a class="headerlink" href="#string-methods" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>String Methods<a class="headerlink" href="#string-methods" title="Permalink to this heading">¶</a></h2>
 <p>Until now string-manipulation functionality was in the <a class="reference internal" href="../library/string.html#module-string" title="string: Common string operations."><code class="xref py py-mod docutils literal notranslate"><span class="pre">string</span></code></a> module,
 which was usually a front-end for the <code class="xref py py-mod docutils literal notranslate"><span class="pre">strop</span></code> module written in C.  The
 addition of Unicode posed a difficulty for the <code class="xref py py-mod docutils literal notranslate"><span class="pre">strop</span></code> module, because the
@@ -561,7 +581,7 @@ module, with the arguments reversed. In other words, <code class="docutils liter
 equivalent to the old <code class="docutils literal notranslate"><span class="pre">string.join(seq,</span> <span class="pre">s)</span></code>.</p>
 </section>
 <section id="garbage-collection-of-cycles">
-<h2>Garbage Collection of Cycles<a class="headerlink" href="#garbage-collection-of-cycles" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Garbage Collection of Cycles<a class="headerlink" href="#garbage-collection-of-cycles" title="Permalink to this heading">¶</a></h2>
 <p>The C implementation of Python uses reference counting to implement garbage
 collection.  Every Python object maintains a count of the number of references
 pointing to itself, and adjusts the count as references are created or
@@ -613,11 +633,11 @@ the relevant discussion, especially in the threads titled “Reference cycle
 collection for Python” and “Finalization again”.</p>
 </section>
 <section id="other-core-changes">
-<h2>Other Core Changes<a class="headerlink" href="#other-core-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Other Core Changes<a class="headerlink" href="#other-core-changes" title="Permalink to this heading">¶</a></h2>
 <p>Various minor changes have been made to Python’s syntax and built-in functions.
 None of the changes are very far-reaching, but they’re handy conveniences.</p>
 <section id="minor-language-changes">
-<h3>Minor Language Changes<a class="headerlink" href="#minor-language-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Minor Language Changes<a class="headerlink" href="#minor-language-changes" title="Permalink to this heading">¶</a></h3>
 <p>A new syntax makes it more convenient to call a given function with a tuple of
 arguments and/or a dictionary of keyword arguments. In Python 1.5 and earlier,
 you’d use the <code class="xref py py-func docutils literal notranslate"><span class="pre">apply()</span></code> built-in function: <code class="docutils literal notranslate"><span class="pre">apply(f,</span> <span class="pre">args,</span> <span class="pre">kw)</span></code> calls the
@@ -705,7 +725,7 @@ introduced.  They’re both subclasses of <a class="reference internal" href="..
 Python code is found to be improperly indented.</p>
 </section>
 <section id="changes-to-built-in-functions">
-<h3>Changes to Built-in Functions<a class="headerlink" href="#changes-to-built-in-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Changes to Built-in Functions<a class="headerlink" href="#changes-to-built-in-functions" title="Permalink to this heading">¶</a></h3>
 <p>A new built-in, <code class="docutils literal notranslate"><span class="pre">zip(seq1,</span> <span class="pre">seq2,</span> <span class="pre">...)</span></code>, has been added.  <a class="reference internal" href="../library/functions.html#zip" title="zip"><code class="xref py py-func docutils literal notranslate"><span class="pre">zip()</span></code></a>
 returns a list of tuples where each tuple contains the i-th element from each of
 the argument sequences.  The difference between <a class="reference internal" href="../library/functions.html#zip" title="zip"><code class="xref py py-func docutils literal notranslate"><span class="pre">zip()</span></code></a> and <code class="docutils literal notranslate"><span class="pre">map(None,</span>
@@ -744,7 +764,7 @@ value for a given platform can be found by running a new script,
 </section>
 </section>
 <section id="porting-to-2-0">
-<h2>Porting to 2.0<a class="headerlink" href="#porting-to-2-0" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Porting to 2.0<a class="headerlink" href="#porting-to-2-0" title="Permalink to this heading">¶</a></h2>
 <p>New Python releases try hard to be compatible with previous releases, and the
 record has been pretty good.  However, some changes are considered useful
 enough, usually because they fix initial design decisions that turned out to be
@@ -761,7 +781,7 @@ a list, <code class="docutils literal notranslate"><span class="pre">L.append(</
 extra set of parentheses to pass both values as a tuple:  <code class="docutils literal notranslate"><span class="pre">L.append(</span> <span class="pre">(1,2)</span> <span class="pre">)</span></code>.</p>
 <p>The earlier versions of these methods were more forgiving because they used an
 old function in Python’s C interface to parse their arguments; 2.0 modernizes
-them to use <code class="xref py py-func docutils literal notranslate"><span class="pre">PyArg_ParseTuple()</span></code>, the current argument parsing function,
+them to use <a class="reference internal" href="../c-api/arg.html#c.PyArg_ParseTuple" title="PyArg_ParseTuple"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyArg_ParseTuple()</span></code></a>, the current argument parsing function,
 which provides more helpful error messages and treats multi-argument calls as
 errors.  If you absolutely must use 2.0 but can’t fix your code, you can edit
 <code class="file docutils literal notranslate"><span class="pre">Objects/listobject.c</span></code> and define the preprocessor symbol
@@ -818,7 +838,7 @@ exceptions was translated from Python to a built-in C module, written by Barry
 Warsaw and Fredrik Lundh.</p>
 </section>
 <section id="extending-embedding-changes">
-<h2>Extending/Embedding Changes<a class="headerlink" href="#extending-embedding-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Extending/Embedding Changes<a class="headerlink" href="#extending-embedding-changes" title="Permalink to this heading">¶</a></h2>
 <p>Some of the changes are under the covers, and will only be apparent to people
 writing C extension modules or embedding a Python interpreter in a larger
 application.  If you aren’t dealing with Python’s C API, you can safely skip
@@ -842,7 +862,7 @@ directory that held various portability hacks; they’ve been merged into a sing
 file, <code class="file docutils literal notranslate"><span class="pre">Include/pyport.h</span></code>.</p>
 <p>Vladimir Marangozov’s long-awaited malloc restructuring was completed, to make
 it easy to have the Python interpreter use a custom allocator instead of C’s
-standard <code class="xref py py-func docutils literal notranslate"><span class="pre">malloc()</span></code>.  For documentation, read the comments in
+standard <code class="xref c c-func docutils literal notranslate"><span class="pre">malloc()</span></code>.  For documentation, read the comments in
 <code class="file docutils literal notranslate"><span class="pre">Include/pymem.h</span></code> and <code class="file docutils literal notranslate"><span class="pre">Include/objimpl.h</span></code>.  For the lengthy
 discussions during which the interface was hammered out, see the web archives of
 the ‘patches’ and ‘python-dev’ lists at python.org.</p>
@@ -865,17 +885,17 @@ size of literal lists and dictionaries in Python source; occasionally people who
 are generating Python code would run into this limit.  A patch by Charles G.
 Waldman raises the limit from <code class="docutils literal notranslate"><span class="pre">2**16</span></code> to <code class="docutils literal notranslate"><span class="pre">2**32</span></code>.</p>
 <p>Three new convenience functions intended for adding constants to a module’s
-dictionary at module initialization time were added: <code class="xref py py-func docutils literal notranslate"><span class="pre">PyModule_AddObject()</span></code>,
-<code class="xref py py-func docutils literal notranslate"><span class="pre">PyModule_AddIntConstant()</span></code>, and <code class="xref py py-func docutils literal notranslate"><span class="pre">PyModule_AddStringConstant()</span></code>.  Each
+dictionary at module initialization time were added: <a class="reference internal" href="../c-api/module.html#c.PyModule_AddObject" title="PyModule_AddObject"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyModule_AddObject()</span></code></a>,
+<a class="reference internal" href="../c-api/module.html#c.PyModule_AddIntConstant" title="PyModule_AddIntConstant"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyModule_AddIntConstant()</span></code></a>, and <a class="reference internal" href="../c-api/module.html#c.PyModule_AddStringConstant" title="PyModule_AddStringConstant"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyModule_AddStringConstant()</span></code></a>.  Each
 of these functions takes a module object, a null-terminated C string containing
 the name to be added, and a third argument for the value to be assigned to the
 name.  This third argument is, respectively, a Python object, a C long, or a C
 string.</p>
-<p>A wrapper API was added for Unix-style signal handlers. <code class="xref py py-func docutils literal notranslate"><span class="pre">PyOS_getsig()</span></code> gets
-a signal handler and <code class="xref py py-func docutils literal notranslate"><span class="pre">PyOS_setsig()</span></code> will set a new handler.</p>
+<p>A wrapper API was added for Unix-style signal handlers. <a class="reference internal" href="../c-api/sys.html#c.PyOS_getsig" title="PyOS_getsig"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyOS_getsig()</span></code></a> gets
+a signal handler and <a class="reference internal" href="../c-api/sys.html#c.PyOS_setsig" title="PyOS_setsig"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyOS_setsig()</span></code></a> will set a new handler.</p>
 </section>
 <section id="distutils-making-modules-easy-to-install">
-<h2>Distutils: Making Modules Easy to Install<a class="headerlink" href="#distutils-making-modules-easy-to-install" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Distutils: Making Modules Easy to Install<a class="headerlink" href="#distutils-making-modules-easy-to-install" title="Permalink to this heading">¶</a></h2>
 <p>Before Python 2.0, installing modules was a tedious affair – there was no way
 to figure out automatically where Python is installed, or what compiler options
 to use for extension modules.  Software authors had to go through an arduous
@@ -937,7 +957,7 @@ development.</p>
 joins the basic set of Python documentation.</p>
 </section>
 <section id="xml-modules">
-<h2>XML Modules<a class="headerlink" href="#xml-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>XML Modules<a class="headerlink" href="#xml-modules" title="Permalink to this heading">¶</a></h2>
 <p>Python 1.5.2 included a simple XML parser in the form of the <code class="xref py py-mod docutils literal notranslate"><span class="pre">xmllib</span></code>
 module, contributed by Sjoerd Mullender.  Since 1.5.2’s release, two different
 interfaces for processing XML have become common: SAX2 (version 2 of the Simple
@@ -950,7 +970,7 @@ overview of these new interfaces; consult the Python documentation or the source
 code for complete details. The Python XML SIG is also working on improved
 documentation.</p>
 <section id="sax2-support">
-<h3>SAX2 Support<a class="headerlink" href="#sax2-support" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>SAX2 Support<a class="headerlink" href="#sax2-support" title="Permalink to this heading">¶</a></h3>
 <p>SAX defines an event-driven interface for parsing XML.  To use SAX, you must
 write a SAX handler class.  Handler classes inherit from various classes
 provided by SAX, and override various methods that will then be called by the
@@ -987,10 +1007,10 @@ using it:</p>
 </pre></div>
 </div>
 <p>For more information, consult the Python documentation, or the XML HOWTO at
-<a class="reference external" href="http://pyxml.sourceforge.net/topics/howto/xml-howto.html">http://pyxml.sourceforge.net/topics/howto/xml-howto.html</a>.</p>
+<a class="reference external" href="https://pyxml.sourceforge.net/topics/howto/xml-howto.html">https://pyxml.sourceforge.net/topics/howto/xml-howto.html</a>.</p>
 </section>
 <section id="dom-support">
-<h3>DOM Support<a class="headerlink" href="#dom-support" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>DOM Support<a class="headerlink" href="#dom-support" title="Permalink to this heading">¶</a></h3>
 <p>The Document Object Model is a tree-based representation for an XML document.  A
 top-level <code class="xref py py-class docutils literal notranslate"><span class="pre">Document</span></code> instance is the root of the tree, and has a single
 child which is the top-level <code class="xref py py-class docutils literal notranslate"><span class="pre">Element</span></code> instance. This <code class="xref py py-class docutils literal notranslate"><span class="pre">Element</span></code>
@@ -1048,7 +1068,7 @@ its children can be easily modified by deleting, adding, or removing nodes:</p>
 the different <code class="xref py py-class docutils literal notranslate"><span class="pre">Node</span></code> classes and their various methods.</p>
 </section>
 <section id="relationship-to-pyxml">
-<h3>Relationship to PyXML<a class="headerlink" href="#relationship-to-pyxml" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Relationship to PyXML<a class="headerlink" href="#relationship-to-pyxml" title="Permalink to this heading">¶</a></h3>
 <p>The XML Special Interest Group has been working on XML-related Python code for a
 while.  Its code distribution, called PyXML, is available from the SIG’s web
 pages at <a class="reference external" href="https://www.python.org/community/sigs/current/xml-sig">https://www.python.org/community/sigs/current/xml-sig</a>. The PyXML distribution also used
@@ -1070,7 +1090,7 @@ features in PyXML include:</p>
 </section>
 </section>
 <section id="module-changes">
-<h2>Module changes<a class="headerlink" href="#module-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Module changes<a class="headerlink" href="#module-changes" title="Permalink to this heading">¶</a></h2>
 <p>Lots of improvements and bugfixes were made to Python’s extensive standard
 library; some of the affected modules include <a class="reference internal" href="../library/readline.html#module-readline" title="readline: GNU readline support for Python. (Unix)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">readline</span></code></a>,
 <code class="xref py py-mod docutils literal notranslate"><span class="pre">ConfigParser</span></code>, <a class="reference internal" href="../library/cgi.html#module-cgi" title="cgi: Helpers for running Python scripts via the Common Gateway Interface. (kullanım dışı)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cgi</span></code></a>, <a class="reference internal" href="../library/calendar.html#module-calendar" title="calendar: Functions for working with calendars, including some emulation of the Unix cal program."><code class="xref py py-mod docutils literal notranslate"><span class="pre">calendar</span></code></a>, <a class="reference internal" href="../library/posix.html#module-posix" title="posix: The most common POSIX system calls (normally used via module os). (Unix)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">posix</span></code></a>, <a class="reference internal" href="../library/readline.html#module-readline" title="readline: GNU readline support for Python. (Unix)"><code class="xref py py-mod docutils literal notranslate"><span class="pre">readline</span></code></a>,
@@ -1106,7 +1126,7 @@ partially funded by Hewlett Packard, supports matching against both 8-bit
 strings and Unicode strings.</p>
 </section>
 <section id="new-modules">
-<h2>New modules<a class="headerlink" href="#new-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>New modules<a class="headerlink" href="#new-modules" title="Permalink to this heading">¶</a></h2>
 <p>A number of new modules were added.  We’ll simply list them with brief
 descriptions; consult the 2.0 documentation for the details of a particular
 module.</p>
@@ -1166,7 +1186,7 @@ by Greg Stein, with much discussion on python-dev along the way.)</p></li>
 </ul>
 </section>
 <section id="idle-improvements">
-<h2>IDLE Improvements<a class="headerlink" href="#idle-improvements" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>IDLE Improvements<a class="headerlink" href="#idle-improvements" title="Permalink to this heading">¶</a></h2>
 <p>IDLE is the official Python cross-platform IDE, written using Tkinter. Python
 2.0 includes IDLE 0.6, which adds a number of new features and improvements.  A
 partial list:</p>
@@ -1189,7 +1209,7 @@ Run script (<kbd class="kbd compound docutils literal notranslate"><kbd class="k
 </ul>
 </section>
 <section id="deleted-and-deprecated-modules">
-<h2>Deleted and Deprecated Modules<a class="headerlink" href="#deleted-and-deprecated-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Deleted and Deprecated Modules<a class="headerlink" href="#deleted-and-deprecated-modules" title="Permalink to this heading">¶</a></h2>
 <p>A few modules have been dropped because they’re obsolete, or because there are
 now better ways to do the same thing.  The <code class="xref py py-mod docutils literal notranslate"><span class="pre">stdwin</span></code> module is gone; it was
 for a platform-independent windowing toolkit that’s no longer developed.</p>
@@ -1201,7 +1221,7 @@ for a platform-independent windowing toolkit that’s no longer developed.</p>
 back, but you’re encouraged to update any code that uses these modules.</p>
 </section>
 <section id="acknowledgements">
-<h2>Acknowledgements<a class="headerlink" href="#acknowledgements" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Acknowledgements<a class="headerlink" href="#acknowledgements" title="Permalink to this heading">¶</a></h2>
 <p>The authors would like to thank the following people for offering suggestions on
 various drafts of this article: David Bolen, Mark Hammond, Gregg Hauser, Jeremy
 Hylton, Fredrik Lundh, Detlef Lannert, Aahz Maruch, Skip Montanaro, Vladimir
@@ -1274,6 +1294,10 @@ Marangozov, Tobias Polzin, Guido van Rossum, Neil Schemenauer, and Russ Schmidt.
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1303,7 +1327,7 @@ Marangozov, Tobias Polzin, Guido van Rossum, Neil Schemenauer, and Russ Schmidt.
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >What’s New in Python</a> &#187;</li>
@@ -1313,14 +1337,21 @@ Marangozov, Tobias Polzin, Guido van Rossum, Neil Schemenauer, and Russ Schmidt.
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1339,11 +1370,11 @@ Marangozov, Tobias Polzin, Guido van Rossum, Neil Schemenauer, and Russ Schmidt.
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

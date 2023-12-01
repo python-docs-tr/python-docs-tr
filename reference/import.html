@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="5. The import system" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/reference/import.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Python code in one module gains access to the code in another module by the process of importing it. The import statement is the most common way of invoking the import machinery, but it is not the ..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>5. The import system &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5. The import system &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -102,7 +115,16 @@
 <li><a class="reference internal" href="#loaders">5.4.1. Loaders</a></li>
 <li><a class="reference internal" href="#submodules">5.4.2. Submodules</a></li>
 <li><a class="reference internal" href="#module-spec">5.4.3. Module spec</a></li>
-<li><a class="reference internal" href="#import-related-module-attributes">5.4.4. Import-related module attributes</a></li>
+<li><a class="reference internal" href="#import-related-module-attributes">5.4.4. Import-related module attributes</a><ul>
+<li><a class="reference internal" href="#name__"><code class="docutils literal notranslate"><span class="pre">__name__</span></code></a></li>
+<li><a class="reference internal" href="#loader__"><code class="docutils literal notranslate"><span class="pre">__loader__</span></code></a></li>
+<li><a class="reference internal" href="#package__"><code class="docutils literal notranslate"><span class="pre">__package__</span></code></a></li>
+<li><a class="reference internal" href="#spec__"><code class="docutils literal notranslate"><span class="pre">__spec__</span></code></a></li>
+<li><a class="reference internal" href="#path__"><code class="docutils literal notranslate"><span class="pre">__path__</span></code></a></li>
+<li><a class="reference internal" href="#file__"><code class="docutils literal notranslate"><span class="pre">__file__</span></code></a></li>
+<li><a class="reference internal" href="#cached__"><code class="docutils literal notranslate"><span class="pre">__cached__</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#module-path">5.4.5. module.__path__</a></li>
 <li><a class="reference internal" href="#module-reprs">5.4.6. Module reprs</a></li>
 <li><a class="reference internal" href="#cached-bytecode-invalidation">5.4.7. Cached bytecode invalidation</a></li>
@@ -177,7 +199,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">The Python Language Reference</a> &#187;</li>
@@ -187,14 +209,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -205,7 +234,7 @@
           <div class="body" role="main">
             
   <section id="the-import-system">
-<span id="importsystem"></span><h1><span class="section-number">5. </span>The import system<a class="headerlink" href="#the-import-system" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="importsystem"></span><h1><span class="section-number">5. </span>The import system<a class="headerlink" href="#the-import-system" title="Permalink to this heading">¶</a></h1>
 <p id="index-0">Python code in one <a class="reference internal" href="../glossary.html#term-module"><span class="xref std std-term">module</span></a> gains access to the code in another module
 by the process of <a class="reference internal" href="../glossary.html#term-importing"><span class="xref std std-term">importing</span></a> it.  The <a class="reference internal" href="simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> statement is
 the most common way of invoking the import machinery, but it is not the only
@@ -229,7 +258,7 @@ a name binding operation.</p>
 import system (such as <a class="reference internal" href="../library/importlib.html#importlib.import_module" title="importlib.import_module"><code class="xref py py-func docutils literal notranslate"><span class="pre">importlib.import_module()</span></code></a>) may choose to bypass
 <a class="reference internal" href="../library/functions.html#import__" title="__import__"><code class="xref py py-func docutils literal notranslate"><span class="pre">__import__()</span></code></a> and use their own solutions to implement import semantics.</p>
 <p>When a module is first imported, Python searches for the module and if found,
-it creates a module object <a class="footnote-reference brackets" href="#fnmo" id="id1">1</a>, initializing it.  If the named module
+it creates a module object <a class="footnote-reference brackets" href="#fnmo" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>, initializing it.  If the named module
 cannot be found, a <a class="reference internal" href="../library/exceptions.html#ModuleNotFoundError" title="ModuleNotFoundError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ModuleNotFoundError</span></code></a> is raised.  Python implements various
 strategies to search for the named module when the import machinery is
 invoked.  These strategies can be modified and extended by using various hooks
@@ -241,7 +270,7 @@ import system is exposed through <a class="reference internal" href="../library/
 native namespace package support has been implemented (see <span class="target" id="index-2"></span><a class="pep reference external" href="https://peps.python.org/pep-0420/"><strong>PEP 420</strong></a>).</p>
 </div>
 <section id="importlib">
-<h2><span class="section-number">5.1. </span><a class="reference internal" href="../library/importlib.html#module-importlib" title="importlib: The implementation of the import machinery."><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib</span></code></a><a class="headerlink" href="#importlib" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.1. </span><a class="reference internal" href="../library/importlib.html#module-importlib" title="importlib: The implementation of the import machinery."><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib</span></code></a><a class="headerlink" href="#importlib" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="../library/importlib.html#module-importlib" title="importlib: The implementation of the import machinery."><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib</span></code></a> module provides a rich API for interacting with the
 import system.  For example <a class="reference internal" href="../library/importlib.html#importlib.import_module" title="importlib.import_module"><code class="xref py py-func docutils literal notranslate"><span class="pre">importlib.import_module()</span></code></a> provides a
 recommended, simpler API than built-in <a class="reference internal" href="../library/functions.html#import__" title="__import__"><code class="xref py py-func docutils literal notranslate"><span class="pre">__import__()</span></code></a> for invoking the
@@ -249,7 +278,7 @@ import machinery.  Refer to the <a class="reference internal" href="../library/i
 additional detail.</p>
 </section>
 <section id="packages">
-<h2><span class="section-number">5.2. </span>Packages<a class="headerlink" href="#packages" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.2. </span>Packages<a class="headerlink" href="#packages" title="Permalink to this heading">¶</a></h2>
 <p id="index-3">Python has only one type of module object, and all modules are of this type,
 regardless of whether the module is implemented in Python, C, or something
 else.  To help organize modules and provide a naming hierarchy, Python has a
@@ -271,7 +300,7 @@ you might have a package called <a class="reference internal" href="../library/e
 called <a class="reference internal" href="../library/email.mime.html#module-email.mime" title="email.mime: Build MIME messages."><code class="xref py py-mod docutils literal notranslate"><span class="pre">email.mime</span></code></a> and a module within that subpackage called
 <code class="xref py py-mod docutils literal notranslate"><span class="pre">email.mime.text</span></code>.</p>
 <section id="regular-packages">
-<h3><span class="section-number">5.2.1. </span>Regular packages<a class="headerlink" href="#regular-packages" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.2.1. </span>Regular packages<a class="headerlink" href="#regular-packages" title="Permalink to this heading">¶</a></h3>
 <p id="index-4">Python defines two types of packages, <a class="reference internal" href="../glossary.html#term-regular-package"><span class="xref std std-term">regular packages</span></a> and <a class="reference internal" href="../glossary.html#term-namespace-package"><span class="xref std std-term">namespace packages</span></a>.  Regular
 packages are traditional packages as they existed in Python 3.2 and earlier.
 A regular package is typically implemented as a directory containing an
@@ -298,7 +327,7 @@ package with three subpackages:</p>
 <code class="docutils literal notranslate"><span class="pre">parent/three/__init__.py</span></code> respectively.</p>
 </section>
 <section id="namespace-packages">
-<h3><span class="section-number">5.2.2. </span>Namespace packages<a class="headerlink" href="#namespace-packages" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.2.2. </span>Namespace packages<a class="headerlink" href="#namespace-packages" title="Permalink to this heading">¶</a></h3>
 <p id="index-5">A namespace package is a composite of various <a class="reference internal" href="../glossary.html#term-portion"><span class="xref std std-term">portions</span></a>,
 where each portion contributes a subpackage to the parent package.  Portions
 may reside in different locations on the file system.  Portions may also be
@@ -321,7 +350,7 @@ its subpackages is imported.</p>
 </section>
 </section>
 <section id="searching">
-<h2><span class="section-number">5.3. </span>Searching<a class="headerlink" href="#searching" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.3. </span>Searching<a class="headerlink" href="#searching" title="Permalink to this heading">¶</a></h2>
 <p>To begin the search, Python needs the <a class="reference internal" href="../glossary.html#term-qualified-name"><span class="xref std std-term">fully qualified</span></a>
 name of the module (or package, but for the purposes of this discussion, the
 difference is immaterial) being imported.  This name may come from various
@@ -332,7 +361,7 @@ the dotted path to a submodule, e.g. <code class="docutils literal notranslate">
 first tries to import <code class="docutils literal notranslate"><span class="pre">foo</span></code>, then <code class="docutils literal notranslate"><span class="pre">foo.bar</span></code>, and finally <code class="docutils literal notranslate"><span class="pre">foo.bar.baz</span></code>.
 If any of the intermediate imports fail, a <a class="reference internal" href="../library/exceptions.html#ModuleNotFoundError" title="ModuleNotFoundError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ModuleNotFoundError</span></code></a> is raised.</p>
 <section id="the-module-cache">
-<h3><span class="section-number">5.3.1. </span>The module cache<a class="headerlink" href="#the-module-cache" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.3.1. </span>The module cache<a class="headerlink" href="#the-module-cache" title="Permalink to this heading">¶</a></h3>
 <p id="index-7">The first place checked during import search is <a class="reference internal" href="../library/sys.html#sys.modules" title="sys.modules"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.modules</span></code></a>.  This
 mapping serves as a cache of all modules that have been previously imported,
 including the intermediate paths.  So if <code class="docutils literal notranslate"><span class="pre">foo.bar.baz</span></code> was previously
@@ -357,7 +386,7 @@ named module, the two module objects will <em>not</em> be the same. By contrast,
 reinitialise the module contents by rerunning the module’s code.</p>
 </section>
 <section id="finders-and-loaders">
-<span id="id2"></span><h3><span class="section-number">5.3.2. </span>Finders and loaders<a class="headerlink" href="#finders-and-loaders" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id2"></span><h3><span class="section-number">5.3.2. </span>Finders and loaders<a class="headerlink" href="#finders-and-loaders" title="Permalink to this heading">¶</a></h3>
 <p id="index-8">If the named module is not found in <a class="reference internal" href="../library/sys.html#sys.modules" title="sys.modules"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.modules</span></code></a>, then Python’s import
 protocol is invoked to find and load the module.  This protocol consists of
 two conceptual objects, <a class="reference internal" href="../glossary.html#term-finder"><span class="xref std std-term">finders</span></a> and <a class="reference internal" href="../glossary.html#term-loader"><span class="xref std std-term">loaders</span></a>.
@@ -386,7 +415,7 @@ Loaders are still used during import but have fewer responsibilities.</p>
 </div>
 </section>
 <section id="import-hooks">
-<h3><span class="section-number">5.3.3. </span>Import hooks<a class="headerlink" href="#import-hooks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.3.3. </span>Import hooks<a class="headerlink" href="#import-hooks" title="Permalink to this heading">¶</a></h3>
 <p id="index-9">The import machinery is designed to be extensible; the primary mechanism for
 this are the <em>import hooks</em>.  There are two types of import hooks: <em>meta
 hooks</em> and <em>import path hooks</em>.</p>
@@ -401,7 +430,7 @@ item is encountered.  Import path hooks are registered by adding new callables
 to <a class="reference internal" href="../library/sys.html#sys.path_hooks" title="sys.path_hooks"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path_hooks</span></code></a> as described below.</p>
 </section>
 <section id="the-meta-path">
-<h3><span class="section-number">5.3.4. </span>The meta path<a class="headerlink" href="#the-meta-path" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.3.4. </span>The meta path<a class="headerlink" href="#the-meta-path" title="Permalink to this heading">¶</a></h3>
 <p id="index-10">When the named module is not found in <a class="reference internal" href="../library/sys.html#sys.modules" title="sys.modules"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.modules</span></code></a>, Python next
 searches <a class="reference internal" href="../library/sys.html#sys.meta_path" title="sys.meta_path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.meta_path</span></code></a>, which contains a list of meta path finder
 objects.  These finders are queried in order to see if they know how to handle
@@ -455,7 +484,7 @@ now raises <a class="reference internal" href="../library/exceptions.html#Import
 </section>
 </section>
 <section id="loading">
-<h2><span class="section-number">5.4. </span>Loading<a class="headerlink" href="#loading" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.4. </span>Loading<a class="headerlink" href="#loading" title="Permalink to this heading">¶</a></h2>
 <p>If and when a module spec is found, the import machinery will use it (and
 the loader it contains) when loading the module.  Here is an approximation
 of what happens during the loading portion of import:</p>
@@ -513,7 +542,7 @@ the pseudo-code example above), as summarized in a
 namespace gets populated.  Execution is entirely delegated to the
 loader, which gets to decide what gets populated and how.</p></li>
 <li><p>The module created during loading and passed to exec_module() may
-not be the one returned at the end of import <a class="footnote-reference brackets" href="#fnlo" id="id3">2</a>.</p></li>
+not be the one returned at the end of import <a class="footnote-reference brackets" href="#fnlo" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>.</p></li>
 </ul>
 </div></blockquote>
 <div class="versionchanged">
@@ -522,7 +551,7 @@ loaders.  These were previously performed by the
 <a class="reference internal" href="../library/importlib.html#importlib.abc.Loader.load_module" title="importlib.abc.Loader.load_module"><code class="xref py py-meth docutils literal notranslate"><span class="pre">importlib.abc.Loader.load_module()</span></code></a> method.</p>
 </div>
 <section id="loaders">
-<h3><span class="section-number">5.4.1. </span>Loaders<a class="headerlink" href="#loaders" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.4.1. </span>Loaders<a class="headerlink" href="#loaders" title="Permalink to this heading">¶</a></h3>
 <p>Module loaders provide the critical function of loading: module execution.
 The import machinery calls the <a class="reference internal" href="../library/importlib.html#importlib.abc.Loader.exec_module" title="importlib.abc.Loader.exec_module"><code class="xref py py-meth docutils literal notranslate"><span class="pre">importlib.abc.Loader.exec_module()</span></code></a>
 method with a single argument, the module object to execute.  Any value
@@ -591,7 +620,7 @@ explicitly.</p></li>
 </div>
 </section>
 <section id="submodules">
-<h3><span class="section-number">5.4.2. </span>Submodules<a class="headerlink" href="#submodules" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.4.2. </span>Submodules<a class="headerlink" href="#submodules" title="Permalink to this heading">¶</a></h3>
 <p>When a submodule is loaded using any mechanism (e.g. <code class="docutils literal notranslate"><span class="pre">importlib</span></code> APIs, the
 <code class="docutils literal notranslate"><span class="pre">import</span></code> or <code class="docutils literal notranslate"><span class="pre">import-from</span></code> statements, or built-in <code class="docutils literal notranslate"><span class="pre">__import__()</span></code>) a
 binding is placed in the parent module’s namespace to the submodule object.
@@ -623,7 +652,7 @@ holding is that if you have <code class="docutils literal notranslate"><span cla
 must appear as the <code class="docutils literal notranslate"><span class="pre">foo</span></code> attribute of the former.</p>
 </section>
 <section id="module-spec">
-<h3><span class="section-number">5.4.3. </span>Module spec<a class="headerlink" href="#module-spec" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.4.3. </span>Module spec<a class="headerlink" href="#module-spec" title="Permalink to this heading">¶</a></h3>
 <p>The import machinery uses a variety of information about each module
 during import, especially before loading.  Most of the information is
 common to all modules.  The purpose of a module’s spec is to encapsulate
@@ -641,13 +670,13 @@ the module spec.</p>
 </div>
 </section>
 <section id="import-related-module-attributes">
-<span id="import-mod-attrs"></span><h3><span class="section-number">5.4.4. </span>Import-related module attributes<a class="headerlink" href="#import-related-module-attributes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="import-mod-attrs"></span><h3><span class="section-number">5.4.4. </span>Import-related module attributes<a class="headerlink" href="#import-related-module-attributes" title="Permalink to this heading">¶</a></h3>
 <p>The import machinery fills in these attributes on each module object
 during loading, based on the module’s spec, before the loader executes
 the module.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="name__">
-<span id="__name__"></span><span class="sig-name descname"><span class="pre">__name__</span></span><a class="headerlink" href="#name__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__name__</span></span><a class="headerlink" href="#name__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>The <code class="docutils literal notranslate"><span class="pre">__name__</span></code> attribute must be set to the fully qualified name of
 the module.  This name is used to uniquely identify the module in
 the import system.</p>
@@ -655,7 +684,7 @@ the import system.</p>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="loader__">
-<span id="__loader__"></span><span class="sig-name descname"><span class="pre">__loader__</span></span><a class="headerlink" href="#loader__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__loader__</span></span><a class="headerlink" href="#loader__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>The <code class="docutils literal notranslate"><span class="pre">__loader__</span></code> attribute must be set to the loader object that
 the import machinery used when loading the module.  This is mostly
 for introspection, but can be used for additional loader-specific
@@ -664,7 +693,7 @@ functionality, for example getting data associated with a loader.</p>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="package__">
-<span id="__package__"></span><span class="sig-name descname"><span class="pre">__package__</span></span><a class="headerlink" href="#package__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__package__</span></span><a class="headerlink" href="#package__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>The module’s <code class="docutils literal notranslate"><span class="pre">__package__</span></code> attribute must be set.  Its value must
 be a string, but it can be the same value as its <code class="docutils literal notranslate"><span class="pre">__name__</span></code>.  When
 the module is a package, its <code class="docutils literal notranslate"><span class="pre">__package__</span></code> value should be set to
@@ -683,7 +712,7 @@ expected to have the same value as <code class="docutils literal notranslate"><s
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="spec__">
-<span id="__spec__"></span><span class="sig-name descname"><span class="pre">__spec__</span></span><a class="headerlink" href="#spec__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__spec__</span></span><a class="headerlink" href="#spec__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>The <code class="docutils literal notranslate"><span class="pre">__spec__</span></code> attribute must be set to the module spec that was
 used when importing the module. Setting <code class="docutils literal notranslate"><span class="pre">__spec__</span></code>
 appropriately applies equally to <a class="reference internal" href="toplevel_components.html#programs"><span class="std std-ref">modules initialized during
@@ -702,7 +731,7 @@ not defined.</p>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="path__">
-<span id="__path__"></span><span class="sig-name descname"><span class="pre">__path__</span></span><a class="headerlink" href="#path__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__path__</span></span><a class="headerlink" href="#path__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>If the module is a package (either regular or namespace), the module
 object’s <code class="docutils literal notranslate"><span class="pre">__path__</span></code> attribute must be set.  The value must be
 iterable, but may be empty if <code class="docutils literal notranslate"><span class="pre">__path__</span></code> has no further significance.
@@ -714,12 +743,12 @@ over. More details on the semantics of <code class="docutils literal notranslate
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="file__">
-<span id="__file__"></span><span class="sig-name descname"><span class="pre">__file__</span></span><a class="headerlink" href="#file__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__file__</span></span><a class="headerlink" href="#file__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd></dd></dl>
 
 <dl class="py attribute">
 <dt class="sig sig-object py" id="cached__">
-<span id="__cached__"></span><span class="sig-name descname"><span class="pre">__cached__</span></span><a class="headerlink" href="#cached__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">__cached__</span></span><a class="headerlink" href="#cached__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p><code class="docutils literal notranslate"><span class="pre">__file__</span></code> is optional (if set, value must be a string). It indicates
 the pathname of the file from which the module was loaded (if
 loaded from a file), or the pathname of the shared library file
@@ -743,7 +772,7 @@ from a file, that atypical scenario may be appropriate.</p>
 
 </section>
 <section id="module-path">
-<span id="package-path-rules"></span><h3><span class="section-number">5.4.5. </span>module.__path__<a class="headerlink" href="#module-path" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="package-path-rules"></span><h3><span class="section-number">5.4.5. </span>module.__path__<a class="headerlink" href="#module-path" title="Permalink to this heading">¶</a></h3>
 <p>By definition, if a module has a <code class="docutils literal notranslate"><span class="pre">__path__</span></code> attribute, it is a package.</p>
 <p>A package’s <code class="docutils literal notranslate"><span class="pre">__path__</span></code> attribute is used during imports of its subpackages.
 Within the import machinery, it functions much the same as <a class="reference internal" href="../library/sys.html#sys.path" title="sys.path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code></a>,
@@ -762,7 +791,7 @@ manipulation code; the import machinery automatically sets <code class="docutils
 correctly for the namespace package.</p>
 </section>
 <section id="module-reprs">
-<h3><span class="section-number">5.4.6. </span>Module reprs<a class="headerlink" href="#module-reprs" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.4.6. </span>Module reprs<a class="headerlink" href="#module-reprs" title="Permalink to this heading">¶</a></h3>
 <p>By default, all modules have a usable repr, however depending on the
 attributes set above, and in the module’s spec, you can more explicitly
 control the repr of module objects.</p>
@@ -802,7 +831,7 @@ stop in Python 3.12.</p>
 </div>
 </section>
 <section id="cached-bytecode-invalidation">
-<span id="pyc-invalidation"></span><h3><span class="section-number">5.4.7. </span>Cached bytecode invalidation<a class="headerlink" href="#cached-bytecode-invalidation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="pyc-invalidation"></span><h3><span class="section-number">5.4.7. </span>Cached bytecode invalidation<a class="headerlink" href="#cached-bytecode-invalidation" title="Permalink to this heading">¶</a></h3>
 <p>Before Python loads cached bytecode from a <code class="docutils literal notranslate"><span class="pre">.pyc</span></code> file, it checks whether the
 cache is up-to-date with the source <code class="docutils literal notranslate"><span class="pre">.py</span></code> file. By default, Python does this
 by storing the source’s last-modified timestamp and size in the cache file when
@@ -826,7 +855,7 @@ timestamp-based invalidation of bytecode caches.</p>
 </section>
 </section>
 <section id="the-path-based-finder">
-<h2><span class="section-number">5.5. </span>The Path Based Finder<a class="headerlink" href="#the-path-based-finder" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.5. </span>The Path Based Finder<a class="headerlink" href="#the-path-based-finder" title="Permalink to this heading">¶</a></h2>
 <p id="index-16">As mentioned previously, Python comes with several default meta path finders.
 One of these, called the <a class="reference internal" href="../glossary.html#term-path-based-finder"><span class="xref std std-term">path based finder</span></a>
 (<a class="reference internal" href="../library/importlib.html#importlib.machinery.PathFinder" title="importlib.machinery.PathFinder"><code class="xref py py-class docutils literal notranslate"><span class="pre">PathFinder</span></code></a>), searches an <a class="reference internal" href="../glossary.html#term-import-path"><span class="xref std std-term">import path</span></a>,
@@ -863,7 +892,7 @@ of the path based finder, and in fact, if the path based finder were to be
 removed from <a class="reference internal" href="../library/sys.html#sys.meta_path" title="sys.meta_path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.meta_path</span></code></a>, none of the path entry finder semantics
 would be invoked.</p>
 <section id="path-entry-finders">
-<h3><span class="section-number">5.5.1. </span>Path entry finders<a class="headerlink" href="#path-entry-finders" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.5.1. </span>Path entry finders<a class="headerlink" href="#path-entry-finders" title="Permalink to this heading">¶</a></h3>
 <p id="index-17">The <a class="reference internal" href="../glossary.html#term-path-based-finder"><span class="xref std std-term">path based finder</span></a> is responsible for finding and loading
 Python modules and packages whose location is specified with a string
 <a class="reference internal" href="../glossary.html#term-path-entry"><span class="xref std std-term">path entry</span></a>.  Most path entries name locations in the file system,
@@ -903,7 +932,7 @@ stores finder objects rather than being limited to <a class="reference internal"
 In this way, the expensive search for a particular <a class="reference internal" href="../glossary.html#term-path-entry"><span class="xref std std-term">path entry</span></a>
 location’s <a class="reference internal" href="../glossary.html#term-path-entry-finder"><span class="xref std std-term">path entry finder</span></a> need only be done once.  User code is
 free to remove cache entries from <a class="reference internal" href="../library/sys.html#sys.path_importer_cache" title="sys.path_importer_cache"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path_importer_cache</span></code></a> forcing
-the path based finder to perform the path entry search again <a class="footnote-reference brackets" href="#fnpic" id="id4">3</a>.</p>
+the path based finder to perform the path entry search again <a class="footnote-reference brackets" href="#fnpic" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>.</p>
 <p>If the path entry is not present in the cache, the path based finder iterates
 over every callable in <a class="reference internal" href="../library/sys.html#sys.path_hooks" title="sys.path_hooks"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path_hooks</span></code></a>.  Each of the <a class="reference internal" href="../glossary.html#term-path-entry-hook"><span class="xref std std-term">path entry
 hooks</span></a> in this list is called with a single argument, the
@@ -937,7 +966,7 @@ directory is looked up fresh for each module lookup. Third, the path used for
 working directory and not the empty string.</p>
 </section>
 <section id="path-entry-finder-protocol">
-<h3><span class="section-number">5.5.2. </span>Path entry finder protocol<a class="headerlink" href="#path-entry-finder-protocol" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.5.2. </span>Path entry finder protocol<a class="headerlink" href="#path-entry-finder-protocol" title="Permalink to this heading">¶</a></h3>
 <p>In order to support imports of modules and initialized packages and also to
 contribute portions to namespace packages, path entry finders must implement
 the <a class="reference internal" href="../library/importlib.html#importlib.abc.PathEntryFinder.find_spec" title="importlib.abc.PathEntryFinder.find_spec"><code class="xref py py-meth docutils literal notranslate"><span class="pre">find_spec()</span></code></a> method.</p>
@@ -981,7 +1010,7 @@ system will raise <a class="reference internal" href="../library/exceptions.html
 </section>
 </section>
 <section id="replacing-the-standard-import-system">
-<h2><span class="section-number">5.6. </span>Replacing the standard import system<a class="headerlink" href="#replacing-the-standard-import-system" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.6. </span>Replacing the standard import system<a class="headerlink" href="#replacing-the-standard-import-system" title="Permalink to this heading">¶</a></h2>
 <p>The most reliable mechanism for replacing the entire import system is to
 delete the default contents of <a class="reference internal" href="../library/sys.html#sys.meta_path" title="sys.meta_path"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.meta_path</span></code></a>, replacing them
 entirely with a custom meta path hook.</p>
@@ -998,7 +1027,7 @@ it is sufficient to raise <a class="reference internal" href="../library/excepti
 while raising an exception terminates it immediately.</p>
 </section>
 <section id="package-relative-imports">
-<span id="relativeimports"></span><h2><span class="section-number">5.7. </span>Package Relative Imports<a class="headerlink" href="#package-relative-imports" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="relativeimports"></span><h2><span class="section-number">5.7. </span>Package Relative Imports<a class="headerlink" href="#package-relative-imports" title="Permalink to this heading">¶</a></h2>
 <p>Relative imports use leading dots. A single leading dot indicates a relative
 import, starting with the current package. Two or more leading dots indicate a
 relative import to the parent(s) of the current package, one level per dot
@@ -1035,7 +1064,7 @@ for this is that:</p>
 not a valid expression.</p>
 </section>
 <section id="special-considerations-for-main">
-<span id="import-dunder-main"></span><h2><span class="section-number">5.8. </span>Special considerations for __main__<a class="headerlink" href="#special-considerations-for-main" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="import-dunder-main"></span><h2><span class="section-number">5.8. </span>Special considerations for __main__<a class="headerlink" href="#special-considerations-for-main" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="../library/__main__.html#module-__main__" title="__main__: The environment where top-level code is run. Covers command-line interfaces, import-time behavior, and ``__name__ == '__main__'``."><code class="xref py py-mod docutils literal notranslate"><span class="pre">__main__</span></code></a> module is a special case relative to Python’s import
 system.  As noted <a class="reference internal" href="toplevel_components.html#programs"><span class="std std-ref">elsewhere</span></a>, the <code class="docutils literal notranslate"><span class="pre">__main__</span></code> module
 is directly initialized at interpreter startup, much like <a class="reference internal" href="../library/sys.html#module-sys" title="sys: Access system-specific parameters and functions."><code class="xref py py-mod docutils literal notranslate"><span class="pre">sys</span></code></a> and
@@ -1044,7 +1073,7 @@ qualify as a built-in module.  This is because the manner in which
 <code class="docutils literal notranslate"><span class="pre">__main__</span></code> is initialized depends on the flags and other options with
 which the interpreter is invoked.</p>
 <section id="main-spec">
-<span id="id5"></span><h3><span class="section-number">5.8.1. </span>__main__.__spec__<a class="headerlink" href="#main-spec" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id5"></span><h3><span class="section-number">5.8.1. </span>__main__.__spec__<a class="headerlink" href="#main-spec" title="Permalink to this heading">¶</a></h3>
 <p>Depending on how <a class="reference internal" href="../library/__main__.html#module-__main__" title="__main__: The environment where top-level code is run. Covers command-line interfaces, import-time behavior, and ``__name__ == '__main__'``."><code class="xref py py-mod docutils literal notranslate"><span class="pre">__main__</span></code></a> is initialized, <code class="docutils literal notranslate"><span class="pre">__main__.__spec__</span></code>
 gets set appropriately or to <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
 <p>When Python is started with the <a class="reference internal" href="../using/cmdline.html#cmdoption-m"><code class="xref std std-option docutils literal notranslate"><span class="pre">-m</span></code></a> option, <code class="docutils literal notranslate"><span class="pre">__spec__</span></code> is set
@@ -1072,7 +1101,7 @@ to populate the <code class="docutils literal notranslate"><span class="pre">__m
 </section>
 </section>
 <section id="references">
-<h2><span class="section-number">5.9. </span>References<a class="headerlink" href="#references" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><span class="section-number">5.9. </span>References<a class="headerlink" href="#references" title="Permalink to this heading">¶</a></h2>
 <p>The import machinery has evolved considerably since Python’s early days.  The
 original <a class="reference external" href="https://www.python.org/doc/essays/packages/">specification for packages</a> is still available to read,
 although some details have changed since the writing of that document.</p>
@@ -1093,25 +1122,28 @@ loaders back onto the import machinery.  These changes allow the
 deprecation of several APIs in the import system and also addition of new
 methods to finders and loaders.</p>
 <p class="rubric">Footnotes</p>
-<dl class="footnote brackets">
-<dt class="label" id="fnmo"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>See <a class="reference internal" href="../library/types.html#types.ModuleType" title="types.ModuleType"><code class="xref py py-class docutils literal notranslate"><span class="pre">types.ModuleType</span></code></a>.</p>
-</dd>
-<dt class="label" id="fnlo"><span class="brackets"><a class="fn-backref" href="#id3">2</a></span></dt>
-<dd><p>The importlib implementation avoids using the return value
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="fnmo" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>See <a class="reference internal" href="../library/types.html#types.ModuleType" title="types.ModuleType"><code class="xref py py-class docutils literal notranslate"><span class="pre">types.ModuleType</span></code></a>.</p>
+</aside>
+<aside class="footnote brackets" id="fnlo" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
+<p>The importlib implementation avoids using the return value
 directly. Instead, it gets the module object by looking the module name up
 in <a class="reference internal" href="../library/sys.html#sys.modules" title="sys.modules"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.modules</span></code></a>.  The indirect effect of this is that an imported
 module may replace itself in <a class="reference internal" href="../library/sys.html#sys.modules" title="sys.modules"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.modules</span></code></a>.  This is
 implementation-specific behavior that is not guaranteed to work in other
 Python implementations.</p>
-</dd>
-<dt class="label" id="fnpic"><span class="brackets"><a class="fn-backref" href="#id4">3</a></span></dt>
-<dd><p>In legacy code, it is possible to find instances of
+</aside>
+<aside class="footnote brackets" id="fnpic" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">3</a><span class="fn-bracket">]</span></span>
+<p>In legacy code, it is possible to find instances of
 <a class="reference internal" href="../library/imp.html#imp.NullImporter" title="imp.NullImporter"><code class="xref py py-class docutils literal notranslate"><span class="pre">imp.NullImporter</span></code></a> in the <a class="reference internal" href="../library/sys.html#sys.path_importer_cache" title="sys.path_importer_cache"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path_importer_cache</span></code></a>.  It
 is recommended that code be changed to use <code class="docutils literal notranslate"><span class="pre">None</span></code> instead.  See
 <a class="reference internal" href="../whatsnew/3.3.html#portingpythoncode"><span class="std std-ref">Porting Python code</span></a> for more details.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 
@@ -1143,7 +1175,16 @@ is recommended that code be changed to use <code class="docutils literal notrans
 <li><a class="reference internal" href="#loaders">5.4.1. Loaders</a></li>
 <li><a class="reference internal" href="#submodules">5.4.2. Submodules</a></li>
 <li><a class="reference internal" href="#module-spec">5.4.3. Module spec</a></li>
-<li><a class="reference internal" href="#import-related-module-attributes">5.4.4. Import-related module attributes</a></li>
+<li><a class="reference internal" href="#import-related-module-attributes">5.4.4. Import-related module attributes</a><ul>
+<li><a class="reference internal" href="#name__"><code class="docutils literal notranslate"><span class="pre">__name__</span></code></a></li>
+<li><a class="reference internal" href="#loader__"><code class="docutils literal notranslate"><span class="pre">__loader__</span></code></a></li>
+<li><a class="reference internal" href="#package__"><code class="docutils literal notranslate"><span class="pre">__package__</span></code></a></li>
+<li><a class="reference internal" href="#spec__"><code class="docutils literal notranslate"><span class="pre">__spec__</span></code></a></li>
+<li><a class="reference internal" href="#path__"><code class="docutils literal notranslate"><span class="pre">__path__</span></code></a></li>
+<li><a class="reference internal" href="#file__"><code class="docutils literal notranslate"><span class="pre">__file__</span></code></a></li>
+<li><a class="reference internal" href="#cached__"><code class="docutils literal notranslate"><span class="pre">__cached__</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#module-path">5.4.5. module.__path__</a></li>
 <li><a class="reference internal" href="#module-reprs">5.4.6. Module reprs</a></li>
 <li><a class="reference internal" href="#cached-bytecode-invalidation">5.4.7. Cached bytecode invalidation</a></li>
@@ -1188,6 +1229,10 @@ is recommended that code be changed to use <code class="docutils literal notrans
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1217,7 +1262,7 @@ is recommended that code be changed to use <code class="docutils literal notrans
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Language Reference</a> &#187;</li>
@@ -1227,14 +1272,21 @@ is recommended that code be changed to use <code class="docutils literal notrans
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1253,11 +1305,11 @@ is recommended that code be changed to use <code class="docutils literal notrans
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

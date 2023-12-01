@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="tkinter — Python interface to Tcl/Tk" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/tkinter.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/tkinter/__init__.py The tkinter package (“Tk interface”) is the standard Python interface to the Tcl/Tk GUI toolkit. Both Tk and tkinter are available on most Unix platforms, inclu..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>tkinter — Python interface to Tcl/Tk &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tkinter — Python interface to Tcl/Tk &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,41 +52,63 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code> — Python interface to Tcl/Tk</a><ul>
 <li><a class="reference internal" href="#architecture">Architecture</a></li>
-<li><a class="reference internal" href="#tkinter-modules">Tkinter Modules</a></li>
+<li><a class="reference internal" href="#tkinter-modules">Tkinter Modules</a><ul>
+<li><a class="reference internal" href="#tkinter.Tk"><code class="docutils literal notranslate"><span class="pre">Tk</span></code></a><ul>
+<li><a class="reference internal" href="#tkinter.Tk.tk"><code class="docutils literal notranslate"><span class="pre">Tk.tk</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.Tk.master"><code class="docutils literal notranslate"><span class="pre">Tk.master</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.Tk.children"><code class="docutils literal notranslate"><span class="pre">Tk.children</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#tkinter.Tcl"><code class="docutils literal notranslate"><span class="pre">Tcl()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#tkinter-life-preserver">Tkinter Life Preserver</a><ul>
 <li><a class="reference internal" href="#a-hello-world-program">A Hello World Program</a></li>
 <li><a class="reference internal" href="#important-tk-concepts">Important Tk Concepts</a></li>
@@ -108,7 +130,14 @@
 <li><a class="reference internal" href="#images">Images</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#file-handlers">File Handlers</a></li>
+<li><a class="reference internal" href="#file-handlers">File Handlers</a><ul>
+<li><a class="reference internal" href="#tkinter.Widget.tk.createfilehandler"><code class="docutils literal notranslate"><span class="pre">Widget.tk.createfilehandler()</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.Widget.tk.deletefilehandler"><code class="docutils literal notranslate"><span class="pre">Widget.tk.deletefilehandler()</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.READABLE"><code class="docutils literal notranslate"><span class="pre">READABLE</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.WRITABLE"><code class="docutils literal notranslate"><span class="pre">WRITABLE</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.EXCEPTION"><code class="docutils literal notranslate"><span class="pre">EXCEPTION</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -166,7 +195,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -177,14 +206,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -195,7 +231,7 @@
           <div class="body" role="main">
             
   <section id="module-tkinter">
-<span id="tkinter-python-interface-to-tcl-tk"></span><h1><a class="reference internal" href="#module-tkinter" title="tkinter: Interface to Tcl/Tk for graphical user interfaces"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code></a> — Python interface to Tcl/Tk<a class="headerlink" href="#module-tkinter" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="tkinter-python-interface-to-tcl-tk"></span><h1><a class="reference internal" href="#module-tkinter" title="tkinter: Interface to Tcl/Tk for graphical user interfaces"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code></a> — Python interface to Tcl/Tk<a class="headerlink" href="#module-tkinter" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/tkinter/__init__.py">Lib/tkinter/__init__.py</a></p>
 <hr class="docutils" />
 <p>The <a class="reference internal" href="#module-tkinter" title="tkinter: Interface to Tcl/Tk for graphical user interfaces"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code></a> package (“Tk interface”) is the standard Python interface to
@@ -273,7 +309,7 @@ and illustrates recommended approaches using the modern API.</p>
 </ul>
 </div>
 <section id="architecture">
-<h2>Architecture<a class="headerlink" href="#architecture" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Architecture<a class="headerlink" href="#architecture" title="Permalink to this heading">¶</a></h2>
 <p>Tcl/Tk is not a single library but rather consists of a few distinct
 modules, each with separate functionality and its own official
 documentation. Python’s binary releases also ship an add-on module
@@ -312,7 +348,7 @@ calls the Tcl interpreter to evaluate it. The Tcl interpreter will then call int
 Tk and/or Ttk packages, which will in turn make calls to Xlib, Cocoa, or GDI.</p>
 </section>
 <section id="tkinter-modules">
-<h2>Tkinter Modules<a class="headerlink" href="#tkinter-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Tkinter Modules<a class="headerlink" href="#tkinter-modules" title="Permalink to this heading">¶</a></h2>
 <p>Support for Tkinter is spread across several modules. Most applications will need the
 main <a class="reference internal" href="#module-tkinter" title="tkinter: Interface to Tcl/Tk for graphical user interfaces"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code></a> module, as well as the <a class="reference internal" href="tkinter.ttk.html#module-tkinter.ttk" title="tkinter.ttk: Tk themed widget set"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter.ttk</span></code></a> module, which provides
 the modern themed widget set and API:</p>
@@ -358,7 +394,7 @@ to a Tk frame or toplevel that has its -container option enabled.</p>
 interpreter and calls <a class="reference internal" href="functions.html#exec" title="exec"><code class="xref py py-func docutils literal notranslate"><span class="pre">exec()</span></code></a> on the contents of
 <code class="file docutils literal notranslate"><span class="pre">.</span><em><span class="pre">className</span></em><span class="pre">.py</span></code> and <code class="file docutils literal notranslate"><span class="pre">.</span><em><span class="pre">baseName</span></em><span class="pre">.py</span></code>.  The path for the
 profile files is the <span class="target" id="index-1"></span><code class="xref std std-envvar docutils literal notranslate"><span class="pre">HOME</span></code> environment variable or, if that
-isn’t defined, then <a class="reference internal" href="os.html#os.curdir" title="os.curdir"><code class="xref py py-attr docutils literal notranslate"><span class="pre">os.curdir</span></code></a>.</p>
+isn’t defined, then <a class="reference internal" href="os.html#os.curdir" title="os.curdir"><code class="xref py py-data docutils literal notranslate"><span class="pre">os.curdir</span></code></a>.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="tkinter.Tk.tk">
 <span class="sig-name descname"><span class="pre">tk</span></span><a class="headerlink" href="#tkinter.Tk.tk" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -450,7 +486,7 @@ widgets. Better alternatives for most can be found in <a class="reference intern
 </dl>
 </section>
 <section id="tkinter-life-preserver">
-<h2>Tkinter Life Preserver<a class="headerlink" href="#tkinter-life-preserver" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Tkinter Life Preserver<a class="headerlink" href="#tkinter-life-preserver" title="Permalink to this heading">¶</a></h2>
 <p>This section is not designed to be an exhaustive tutorial on either Tk or
 Tkinter.  For that, refer to one of the external resources noted earlier.
 Instead, this section provides a very quick orientation to what a Tkinter
@@ -461,7 +497,7 @@ methods, and options you’ll need in your Tkinter application, and where to
 find more detailed documentation on them, including in the official Tcl/Tk
 reference manual.</p>
 <section id="a-hello-world-program">
-<h3>A Hello World Program<a class="headerlink" href="#a-hello-world-program" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>A Hello World Program<a class="headerlink" href="#a-hello-world-program" title="Permalink to this heading">¶</a></h3>
 <p>We’ll start by walking through a “Hello World” application in Tkinter. This
 isn’t the smallest one we could write, but has enough to illustrate some
 key concepts you’ll need to know.</p>
@@ -491,7 +527,7 @@ pressed, it will call the <code class="xref py py-meth docutils literal notransl
 responds to user input until the program terminates.</p>
 </section>
 <section id="important-tk-concepts">
-<h3>Important Tk Concepts<a class="headerlink" href="#important-tk-concepts" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Important Tk Concepts<a class="headerlink" href="#important-tk-concepts" title="Permalink to this heading">¶</a></h3>
 <p>Even this simple program illustrates the following key Tk concepts:</p>
 <dl class="simple">
 <dt>widgets</dt><dd><p>A Tkinter user interface is made up of individual <em>widgets</em>. Each widget is
@@ -518,10 +554,10 @@ isn’t running the event loop, your user interface won’t update.</p>
 </dl>
 </section>
 <section id="understanding-how-tkinter-wraps-tcl-tk">
-<h3>Understanding How Tkinter Wraps Tcl/Tk<a class="headerlink" href="#understanding-how-tkinter-wraps-tcl-tk" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Understanding How Tkinter Wraps Tcl/Tk<a class="headerlink" href="#understanding-how-tkinter-wraps-tcl-tk" title="Permalink to this heading">¶</a></h3>
 <p>When your application uses Tkinter’s classes and methods, internally Tkinter
 is assembling strings representing Tcl/Tk commands, and executing those
-commands in the Tcl interpreter attached to your applicaton’s <a class="reference internal" href="#tkinter.Tk" title="tkinter.Tk"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tk</span></code></a>
+commands in the Tcl interpreter attached to your application’s <a class="reference internal" href="#tkinter.Tk" title="tkinter.Tk"><code class="xref py py-class docutils literal notranslate"><span class="pre">Tk</span></code></a>
 instance.</p>
 <p>Whether it’s trying to navigate reference documentation, trying to find
 the right method or option, adapting some existing code, or debugging your
@@ -558,7 +594,7 @@ used in Tkinter.</p></li>
 </ul>
 </section>
 <section id="how-do-i-what-option-does">
-<h3>How do I…? What option does…?<a class="headerlink" href="#how-do-i-what-option-does" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>How do I…? What option does…?<a class="headerlink" href="#how-do-i-what-option-does" title="Permalink to this heading">¶</a></h3>
 <p>If you’re not sure how to do something in Tkinter, and you can’t immediately
 find it in the tutorial or reference documentation you’re using, there are a
 few strategies that can be helpful.</p>
@@ -595,7 +631,7 @@ is helpful.</p>
 </div>
 </section>
 <section id="navigating-the-tcl-tk-reference-manual">
-<h3>Navigating the Tcl/Tk Reference Manual<a class="headerlink" href="#navigating-the-tcl-tk-reference-manual" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Navigating the Tcl/Tk Reference Manual<a class="headerlink" href="#navigating-the-tcl-tk-reference-manual" title="Permalink to this heading">¶</a></h3>
 <p>As noted, the official <a class="reference external" href="https://www.tcl.tk/man/tcl8.6/TkCmd/contents.htm">Tk commands</a>
 reference manual (man pages) is often the most accurate description of what
 specific operations on widgets do. Even when you know the name of the option
@@ -643,7 +679,7 @@ inherit from).</p>
 </section>
 </section>
 <section id="threading-model">
-<h2>Threading model<a class="headerlink" href="#threading-model" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Threading model<a class="headerlink" href="#threading-model" title="Permalink to this heading">¶</a></h2>
 <p>Python and Tcl/Tk have very different threading models, which <a class="reference internal" href="#module-tkinter" title="tkinter: Interface to Tcl/Tk for graphical user interfaces"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code></a>
 tries to bridge. If you use threads, you may need to be aware of this.</p>
 <p>A Python interpreter may have many threads associated with it. In Tcl, multiple
@@ -689,9 +725,9 @@ called from the thread that created the Tcl interpreter.</p></li>
 </div></blockquote>
 </section>
 <section id="handy-reference">
-<h2>Handy Reference<a class="headerlink" href="#handy-reference" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Handy Reference<a class="headerlink" href="#handy-reference" title="Permalink to this heading">¶</a></h2>
 <section id="setting-options">
-<span id="tkinter-setting-options"></span><h3>Setting Options<a class="headerlink" href="#setting-options" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tkinter-setting-options"></span><h3>Setting Options<a class="headerlink" href="#setting-options" title="Permalink to this heading">¶</a></h3>
 <p>Options control things like the color and border width of a widget. Options can
 be set in three ways:</p>
 <dl>
@@ -731,11 +767,6 @@ of a shorthand option will return a 2-tuple, not 5-tuple. The 2-tuple passed
 back will contain the name of the synonym and the “real” option (such as
 <code class="docutils literal notranslate"><span class="pre">('bg',</span> <span class="pre">'background')</span></code>).</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 13%" />
-<col style="width: 61%" />
-<col style="width: 26%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Index</p></th>
 <th class="head"><p>Meaning</p></th>
@@ -775,7 +806,7 @@ lookup</p></td>
 their values.  This is meant only as an example.</p>
 </section>
 <section id="the-packer">
-<h3>The Packer<a class="headerlink" href="#the-packer" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>The Packer<a class="headerlink" href="#the-packer" title="Permalink to this heading">¶</a></h3>
 <p id="index-2">The packer is one of Tk’s geometry-management mechanisms.    Geometry managers
 are used to specify the relative positioning of widgets within their container -
 their mutual <em>master</em>.  In contrast to the more cumbersome <em>placer</em> (which is
@@ -803,7 +834,7 @@ the main application window is resized.  Here are some examples:</p>
 </div>
 </section>
 <section id="packer-options">
-<h3>Packer Options<a class="headerlink" href="#packer-options" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Packer Options<a class="headerlink" href="#packer-options" title="Permalink to this heading">¶</a></h3>
 <p>For more extensive information on the packer and the options that it can take,
 see the man pages and page 183 of John Ousterhout’s book.</p>
 <dl class="simple">
@@ -822,7 +853,7 @@ see the man pages and page 183 of John Ousterhout’s book.</p>
 </dl>
 </section>
 <section id="coupling-widget-variables">
-<h3>Coupling Widget Variables<a class="headerlink" href="#coupling-widget-variables" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Coupling Widget Variables<a class="headerlink" href="#coupling-widget-variables" title="Permalink to this heading">¶</a></h3>
 <p>The current-value setting of some widgets (like text entry widgets) can be
 connected directly to application variables by using special options.  These
 options are <code class="docutils literal notranslate"><span class="pre">variable</span></code>, <code class="docutils literal notranslate"><span class="pre">textvariable</span></code>, <code class="docutils literal notranslate"><span class="pre">onvalue</span></code>, <code class="docutils literal notranslate"><span class="pre">offvalue</span></code>, and
@@ -873,7 +904,7 @@ the variable, with no further intervention on your part.</p>
 </div>
 </section>
 <section id="the-window-manager">
-<h3>The Window Manager<a class="headerlink" href="#the-window-manager" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>The Window Manager<a class="headerlink" href="#the-window-manager" title="Permalink to this heading">¶</a></h3>
 <p id="index-3">In Tk, there is a utility command, <code class="docutils literal notranslate"><span class="pre">wm</span></code>, for interacting with the window
 manager.  Options to the <code class="docutils literal notranslate"><span class="pre">wm</span></code> command allow you to control things like titles,
 placement, icon bitmaps, and the like.  In <a class="reference internal" href="#module-tkinter" title="tkinter: Interface to Tcl/Tk for graphical user interfaces"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code></a>, these commands have
@@ -909,7 +940,7 @@ part of the implementation, and not an interface to Tk functionality.</p>
 </div>
 </section>
 <section id="tk-option-data-types">
-<h3>Tk Option Data Types<a class="headerlink" href="#tk-option-data-types" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Tk Option Data Types<a class="headerlink" href="#tk-option-data-types" title="Permalink to this heading">¶</a></h3>
 <dl id="index-4">
 <dt>anchor</dt><dd><p>Legal values are points of the compass: <code class="docutils literal notranslate"><span class="pre">&quot;n&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;ne&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;e&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;se&quot;</span></code>,
 <code class="docutils literal notranslate"><span class="pre">&quot;s&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;sw&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;w&quot;</span></code>, <code class="docutils literal notranslate"><span class="pre">&quot;nw&quot;</span></code>, and also <code class="docutils literal notranslate"><span class="pre">&quot;center&quot;</span></code>.</p>
@@ -970,7 +1001,7 @@ be any widget method that takes a single argument.</p>
 </dl>
 </section>
 <section id="bindings-and-events">
-<span id="id2"></span><h3>Bindings and Events<a class="headerlink" href="#bindings-and-events" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id2"></span><h3>Bindings and Events<a class="headerlink" href="#bindings-and-events" title="Permalink to this heading">¶</a></h3>
 <p id="index-5">The bind method from the widget command allows you to watch for certain events
 and to have a callback function trigger when that event type occurs.  The form
 of the bind method is:</p>
@@ -1005,12 +1036,6 @@ of functions bound to this event type.</p>
 event.  The following table lists the other event fields you can access, and how
 they are denoted in Tk, which can be useful when referring to the Tk man pages.</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 8%" />
-<col style="width: 42%" />
-<col style="width: 8%" />
-<col style="width: 42%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Tk</p></th>
 <th class="head"><p>Tkinter Event Field</p></th>
@@ -1063,7 +1088,7 @@ they are denoted in Tk, which can be useful when referring to the Tk man pages.<
 </table>
 </section>
 <section id="the-index-parameter">
-<h3>The index Parameter<a class="headerlink" href="#the-index-parameter" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>The index Parameter<a class="headerlink" href="#the-index-parameter" title="Permalink to this heading">¶</a></h3>
 <p>A number of widgets require “index” parameters to be passed.  These are used to
 point at a specific place in a Text widget, or to particular characters in an
 Entry widget, or to particular menu items in a Menu widget.</p>
@@ -1097,7 +1122,7 @@ literals, instead.</p></li>
 </dl>
 </section>
 <section id="images">
-<h3>Images<a class="headerlink" href="#images" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Images<a class="headerlink" href="#images" title="Permalink to this heading">¶</a></h3>
 <p>Images of different formats can be created through the corresponding subclass
 of <code class="xref py py-class docutils literal notranslate"><span class="pre">tkinter.Image</span></code>:</p>
 <ul class="simple">
@@ -1120,7 +1145,7 @@ formats such as BMP, JPEG, TIFF, and WebP, among others.</p>
 </section>
 </section>
 <section id="file-handlers">
-<span id="tkinter-file-handlers"></span><h2>File Handlers<a class="headerlink" href="#file-handlers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tkinter-file-handlers"></span><h2>File Handlers<a class="headerlink" href="#file-handlers" title="Permalink to this heading">¶</a></h2>
 <p>Tk allows you to register and unregister a callback function which will be
 called from the Tk mainloop when I/O is possible on a file descriptor.
 Only one handler may be registered per file descriptor. Example code:</p>
@@ -1184,7 +1209,16 @@ The callback is called as follows:</p>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">tkinter</span></code> — Python interface to Tcl/Tk</a><ul>
 <li><a class="reference internal" href="#architecture">Architecture</a></li>
-<li><a class="reference internal" href="#tkinter-modules">Tkinter Modules</a></li>
+<li><a class="reference internal" href="#tkinter-modules">Tkinter Modules</a><ul>
+<li><a class="reference internal" href="#tkinter.Tk"><code class="docutils literal notranslate"><span class="pre">Tk</span></code></a><ul>
+<li><a class="reference internal" href="#tkinter.Tk.tk"><code class="docutils literal notranslate"><span class="pre">Tk.tk</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.Tk.master"><code class="docutils literal notranslate"><span class="pre">Tk.master</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.Tk.children"><code class="docutils literal notranslate"><span class="pre">Tk.children</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#tkinter.Tcl"><code class="docutils literal notranslate"><span class="pre">Tcl()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#tkinter-life-preserver">Tkinter Life Preserver</a><ul>
 <li><a class="reference internal" href="#a-hello-world-program">A Hello World Program</a></li>
 <li><a class="reference internal" href="#important-tk-concepts">Important Tk Concepts</a></li>
@@ -1206,7 +1240,14 @@ The callback is called as follows:</p>
 <li><a class="reference internal" href="#images">Images</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#file-handlers">File Handlers</a></li>
+<li><a class="reference internal" href="#file-handlers">File Handlers</a><ul>
+<li><a class="reference internal" href="#tkinter.Widget.tk.createfilehandler"><code class="docutils literal notranslate"><span class="pre">Widget.tk.createfilehandler()</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.Widget.tk.deletefilehandler"><code class="docutils literal notranslate"><span class="pre">Widget.tk.deletefilehandler()</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.READABLE"><code class="docutils literal notranslate"><span class="pre">READABLE</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.WRITABLE"><code class="docutils literal notranslate"><span class="pre">WRITABLE</span></code></a></li>
+<li><a class="reference internal" href="#tkinter.EXCEPTION"><code class="docutils literal notranslate"><span class="pre">EXCEPTION</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -1234,6 +1275,10 @@ The callback is called as follows:</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1263,7 +1308,7 @@ The callback is called as follows:</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1274,14 +1319,21 @@ The callback is called as follows:</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1300,11 +1352,11 @@ The callback is called as follows:</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

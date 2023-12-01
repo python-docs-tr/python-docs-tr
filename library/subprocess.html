@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="subprocess — Subprocess management" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/subprocess.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/subprocess.py The subprocess module allows you to spawn new processes, connect to their input/output/error pipes, and obtain their return codes. This module intends to replace seve..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>subprocess — Subprocess management &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>subprocess — Subprocess management &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,52 +52,145 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code> — Subprocess management</a><ul>
 <li><a class="reference internal" href="#using-the-subprocess-module">Using the <code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code> Module</a><ul>
+<li><a class="reference internal" href="#subprocess.run"><code class="docutils literal notranslate"><span class="pre">run()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess"><code class="docutils literal notranslate"><span class="pre">CompletedProcess</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.args"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.args</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.returncode"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.returncode</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.stdout"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.stderr"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.stderr</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.check_returncode"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.check_returncode()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#subprocess.DEVNULL"><code class="docutils literal notranslate"><span class="pre">DEVNULL</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.PIPE"><code class="docutils literal notranslate"><span class="pre">PIPE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STDOUT"><code class="docutils literal notranslate"><span class="pre">STDOUT</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.SubprocessError"><code class="docutils literal notranslate"><span class="pre">SubprocessError</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.cmd"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.cmd</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.timeout"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.timeout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.output"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.output</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.stdout"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.stderr"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.stderr</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError"><code class="docutils literal notranslate"><span class="pre">CalledProcessError</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.returncode"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.returncode</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.cmd"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.cmd</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.output"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.output</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.stdout"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.stderr"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.stderr</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#frequently-used-arguments">Frequently Used Arguments</a></li>
-<li><a class="reference internal" href="#popen-constructor">Popen Constructor</a></li>
+<li><a class="reference internal" href="#popen-constructor">Popen Constructor</a><ul>
+<li><a class="reference internal" href="#subprocess.Popen"><code class="docutils literal notranslate"><span class="pre">Popen</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#exceptions">Exceptions</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#security-considerations">Security Considerations</a></li>
-<li><a class="reference internal" href="#popen-objects">Popen Objects</a></li>
-<li><a class="reference internal" href="#windows-popen-helpers">Windows Popen Helpers</a><ul>
-<li><a class="reference internal" href="#windows-constants">Windows Constants</a></li>
+<li><a class="reference internal" href="#popen-objects">Popen Objects</a><ul>
+<li><a class="reference internal" href="#subprocess.Popen.poll"><code class="docutils literal notranslate"><span class="pre">Popen.poll()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.wait"><code class="docutils literal notranslate"><span class="pre">Popen.wait()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.communicate"><code class="docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.send_signal"><code class="docutils literal notranslate"><span class="pre">Popen.send_signal()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.terminate"><code class="docutils literal notranslate"><span class="pre">Popen.terminate()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.kill"><code class="docutils literal notranslate"><span class="pre">Popen.kill()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.args"><code class="docutils literal notranslate"><span class="pre">Popen.args</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.stdin"><code class="docutils literal notranslate"><span class="pre">Popen.stdin</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.stdout"><code class="docutils literal notranslate"><span class="pre">Popen.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.stderr"><code class="docutils literal notranslate"><span class="pre">Popen.stderr</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.pid"><code class="docutils literal notranslate"><span class="pre">Popen.pid</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.returncode"><code class="docutils literal notranslate"><span class="pre">Popen.returncode</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#older-high-level-api">Older high-level API</a></li>
+<li><a class="reference internal" href="#windows-popen-helpers">Windows Popen Helpers</a><ul>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.dwFlags"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.dwFlags</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.hStdInput"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.hStdInput</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.hStdOutput"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.hStdOutput</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.hStdError"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.hStdError</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.wShowWindow"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.wShowWindow</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.lpAttributeList"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.lpAttributeList</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#windows-constants">Windows Constants</a><ul>
+<li><a class="reference internal" href="#subprocess.STD_INPUT_HANDLE"><code class="docutils literal notranslate"><span class="pre">STD_INPUT_HANDLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STD_OUTPUT_HANDLE"><code class="docutils literal notranslate"><span class="pre">STD_OUTPUT_HANDLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STD_ERROR_HANDLE"><code class="docutils literal notranslate"><span class="pre">STD_ERROR_HANDLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.SW_HIDE"><code class="docutils literal notranslate"><span class="pre">SW_HIDE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTF_USESTDHANDLES"><code class="docutils literal notranslate"><span class="pre">STARTF_USESTDHANDLES</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTF_USESHOWWINDOW"><code class="docutils literal notranslate"><span class="pre">STARTF_USESHOWWINDOW</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_NEW_CONSOLE"><code class="docutils literal notranslate"><span class="pre">CREATE_NEW_CONSOLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_NEW_PROCESS_GROUP"><code class="docutils literal notranslate"><span class="pre">CREATE_NEW_PROCESS_GROUP</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.ABOVE_NORMAL_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">ABOVE_NORMAL_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.BELOW_NORMAL_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">BELOW_NORMAL_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.HIGH_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">HIGH_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.IDLE_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">IDLE_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.NORMAL_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">NORMAL_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.REALTIME_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">REALTIME_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_NO_WINDOW"><code class="docutils literal notranslate"><span class="pre">CREATE_NO_WINDOW</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.DETACHED_PROCESS"><code class="docutils literal notranslate"><span class="pre">DETACHED_PROCESS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_DEFAULT_ERROR_MODE"><code class="docutils literal notranslate"><span class="pre">CREATE_DEFAULT_ERROR_MODE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_BREAKAWAY_FROM_JOB"><code class="docutils literal notranslate"><span class="pre">CREATE_BREAKAWAY_FROM_JOB</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#older-high-level-api">Older high-level API</a><ul>
+<li><a class="reference internal" href="#subprocess.call"><code class="docutils literal notranslate"><span class="pre">call()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.check_call"><code class="docutils literal notranslate"><span class="pre">check_call()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.check_output"><code class="docutils literal notranslate"><span class="pre">check_output()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#replacing-older-functions-with-the-subprocess-module">Replacing Older Functions with the <code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code> Module</a><ul>
 <li><a class="reference internal" href="#replacing-bin-sh-shell-command-substitution">Replacing <strong class="program">/bin/sh</strong> shell command substitution</a></li>
 <li><a class="reference internal" href="#replacing-shell-pipeline">Replacing shell pipeline</a></li>
@@ -107,7 +200,11 @@
 <li><a class="reference internal" href="#replacing-functions-from-the-popen2-module">Replacing functions from the <code class="xref py py-mod docutils literal notranslate"><span class="pre">popen2</span></code> module</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#legacy-shell-invocation-functions">Legacy Shell Invocation Functions</a></li>
+<li><a class="reference internal" href="#legacy-shell-invocation-functions">Legacy Shell Invocation Functions</a><ul>
+<li><a class="reference internal" href="#subprocess.getstatusoutput"><code class="docutils literal notranslate"><span class="pre">getstatusoutput()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.getoutput"><code class="docutils literal notranslate"><span class="pre">getoutput()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#notes">Notes</a><ul>
 <li><a class="reference internal" href="#converting-an-argument-sequence-to-a-string-on-windows">Converting an argument sequence to a string on Windows</a></li>
 <li><a class="reference internal" href="#disabling-use-of-vfork-or-posix-spawn">Disabling use of <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> or <code class="docutils literal notranslate"><span class="pre">posix_spawn()</span></code></a></li>
@@ -170,7 +267,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -181,14 +278,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -199,7 +303,7 @@
           <div class="body" role="main">
             
   <section id="module-subprocess">
-<span id="subprocess-subprocess-management"></span><h1><a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> — Subprocess management<a class="headerlink" href="#module-subprocess" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="subprocess-subprocess-management"></span><h1><a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> — Subprocess management<a class="headerlink" href="#module-subprocess" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/subprocess.py">Lib/subprocess.py</a></p>
 <hr class="docutils" />
 <p>The <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> module allows you to spawn new processes, connect to their
@@ -222,7 +326,7 @@ modules and functions can be found in the following sections.</p>
 <a class="reference internal" href="intro.html#wasm-availability"><span class="std std-ref">WebAssembly platforms</span></a> for more information.</p>
 </div>
 <section id="using-the-subprocess-module">
-<h2>Using the <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> Module<a class="headerlink" href="#using-the-subprocess-module" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Using the <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> Module<a class="headerlink" href="#using-the-subprocess-module" title="Permalink to this heading">¶</a></h2>
 <p>The recommended approach to invoking subprocesses is to use the <a class="reference internal" href="#subprocess.run" title="subprocess.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">run()</span></code></a>
 function for all use cases it can handle. For more advanced use cases, the
 underlying <a class="reference internal" href="#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-class docutils literal notranslate"><span class="pre">Popen</span></code></a> interface can be used directly.</p>
@@ -243,10 +347,13 @@ When used, the internal <a class="reference internal" href="#subprocess.Popen" t
 not be supplied at the same time as <em>capture_output</em>.  If you wish to capture
 and combine both streams into one, use <code class="docutils literal notranslate"><span class="pre">stdout=PIPE</span></code> and <code class="docutils literal notranslate"><span class="pre">stderr=STDOUT</span></code>
 instead of <em>capture_output</em>.</p>
-<p>The <em>timeout</em> argument is passed to <a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a>. If the timeout
-expires, the child process will be killed and waited for.  The
-<a class="reference internal" href="#subprocess.TimeoutExpired" title="subprocess.TimeoutExpired"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TimeoutExpired</span></code></a> exception will be re-raised after the child process
-has terminated.</p>
+<p>A <em>timeout</em> may be specified in seconds, it is internally passed on to
+<a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a>. If the timeout expires, the child process will be
+killed and waited for. The <a class="reference internal" href="#subprocess.TimeoutExpired" title="subprocess.TimeoutExpired"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TimeoutExpired</span></code></a> exception will be
+re-raised after the child process has terminated. The initial process
+creation itself cannot be interrupted on many platform APIs so you are not
+guaranteed to see a timeout exception until at least after however long
+process creation takes.</p>
 <p>The <em>input</em> argument is passed to <a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a> and thus to the
 subprocess’s stdin.  If used it must be a byte sequence, or a string if
 <em>encoding</em> or <em>errors</em> is specified or <em>text</em> is true.  When
@@ -480,7 +587,7 @@ Otherwise, <code class="docutils literal notranslate"><span class="pre">None</sp
 </dd></dl>
 
 <section id="frequently-used-arguments">
-<span id="id1"></span><h3>Frequently Used Arguments<a class="headerlink" href="#frequently-used-arguments" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id1"></span><h3>Frequently Used Arguments<a class="headerlink" href="#frequently-used-arguments" title="Permalink to this heading">¶</a></h3>
 <p>To support a wide variety of use cases, the <a class="reference internal" href="#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-class docutils literal notranslate"><span class="pre">Popen</span></code></a> constructor (and
 the convenience functions) accept a large number of optional arguments. For
 most typical use cases, many of these arguments can be safely left at their
@@ -552,14 +659,14 @@ instead of <code class="docutils literal notranslate"><span class="pre">locale.g
 detail in the <a class="reference internal" href="#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-class docutils literal notranslate"><span class="pre">Popen</span></code></a> constructor documentation.</p>
 </section>
 <section id="popen-constructor">
-<h3>Popen Constructor<a class="headerlink" href="#popen-constructor" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Popen Constructor<a class="headerlink" href="#popen-constructor" title="Permalink to this heading">¶</a></h3>
 <p>The underlying process creation and management in this module is handled by
 the <a class="reference internal" href="#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-class docutils literal notranslate"><span class="pre">Popen</span></code></a> class. It offers a lot of flexibility so that developers
 are able to handle the less common cases not covered by the convenience
 functions.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="subprocess.Popen">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">subprocess.</span></span><span class="sig-name descname"><span class="pre">Popen</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bufsize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">executable</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stdin</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stdout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stderr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">preexec_fn</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">close_fds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shell</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cwd</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">env</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">universal_newlines</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">startupinfo</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">creationflags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">restore_signals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start_new_session</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pass_fds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">group</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_groups</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">user</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">umask</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pipesize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">process_group</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#subprocess.Popen" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">subprocess.</span></span><span class="sig-name descname"><span class="pre">Popen</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bufsize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">executable</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stdin</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stdout</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stderr</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">preexec_fn</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">close_fds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">shell</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cwd</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">env</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">universal_newlines</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">startupinfo</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">creationflags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">restore_signals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start_new_session</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pass_fds</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">group</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">extra_groups</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">user</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">umask</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">text</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pipesize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">process_group</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#subprocess.Popen" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Execute a child program in a new process.  On POSIX, the class uses
 <a class="reference internal" href="os.html#os.execvpe" title="os.execvpe"><code class="xref py py-meth docutils literal notranslate"><span class="pre">os.execvpe()</span></code></a>-like behavior to execute the child program.  On Windows,
 the class uses the Windows <code class="docutils literal notranslate"><span class="pre">CreateProcess()</span></code> function.  The arguments to
@@ -656,9 +763,9 @@ into the shell (e.g. <strong class="command">dir</strong> or <strong class="comm
 <a class="reference internal" href="functions.html#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> function when creating the stdin/stdout/stderr pipe
 file objects:</p>
 <ul class="simple">
-<li><p><code class="xref py py-const docutils literal notranslate"><span class="pre">0</span></code> means unbuffered (read and write are one
+<li><p><code class="docutils literal notranslate"><span class="pre">0</span></code> means unbuffered (read and write are one
 system call and can return short)</p></li>
-<li><p><code class="xref py py-const docutils literal notranslate"><span class="pre">1</span></code> means line buffered
+<li><p><code class="docutils literal notranslate"><span class="pre">1</span></code> means line buffered
 (only usable if <code class="docutils literal notranslate"><span class="pre">text=True</span></code> or <code class="docutils literal notranslate"><span class="pre">universal_newlines=True</span></code>)</p></li>
 <li><p>any other positive value means use a buffer of approximately that
 size</p></li>
@@ -668,7 +775,7 @@ io.DEFAULT_BUFFER_SIZE will be used.</p></li>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3.1 sürümünde değişti: </span><em>bufsize</em> now defaults to -1 to enable buffering by default to match the
 behavior that most code expects.  In versions prior to Python 3.2.4 and
-3.3.1 it incorrectly defaulted to <code class="xref py py-const docutils literal notranslate"><span class="pre">0</span></code> which was unbuffered
+3.3.1 it incorrectly defaulted to <code class="docutils literal notranslate"><span class="pre">0</span></code> which was unbuffered
 and allowed short reads.  This was unintentional and did not match the
 behavior of Python 2 as most code expected.</p>
 </div>
@@ -728,8 +835,8 @@ The use of the parameter in a subinterpreter raises
 <a class="reference internal" href="exceptions.html#RuntimeError" title="RuntimeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">RuntimeError</span></code></a>. The new restriction may affect applications that
 are deployed in mod_wsgi, uWSGI, and other embedded environments.</p>
 </div>
-<p>If <em>close_fds</em> is true, all file descriptors except <code class="xref py py-const docutils literal notranslate"><span class="pre">0</span></code>, <code class="xref py py-const docutils literal notranslate"><span class="pre">1</span></code> and
-<code class="xref py py-const docutils literal notranslate"><span class="pre">2</span></code> will be closed before the child process is executed.  Otherwise
+<p>If <em>close_fds</em> is true, all file descriptors except <code class="docutils literal notranslate"><span class="pre">0</span></code>, <code class="docutils literal notranslate"><span class="pre">1</span></code> and
+<code class="docutils literal notranslate"><span class="pre">2</span></code> will be closed before the child process is executed.  Otherwise
 when <em>close_fds</em> is false, file descriptors obey their inheritable flag
 as described in <a class="reference internal" href="os.html#fd-inheritance"><span class="std std-ref">Inheritance of File Descriptors</span></a>.</p>
 <p>On Windows, if <em>close_fds</em> is true then no handles will be inherited by the
@@ -905,7 +1012,7 @@ with a non-zero <a class="reference internal" href="#subprocess.Popen.returncode
 
 </section>
 <section id="exceptions">
-<h3>Exceptions<a class="headerlink" href="#exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Exceptions<a class="headerlink" href="#exceptions" title="Permalink to this heading">¶</a></h3>
 <p>Exceptions raised in the child process, before the new program has started to
 execute, will be re-raised in the parent.</p>
 <p>The most common exception raised is <a class="reference internal" href="exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a>.  This occurs, for example,
@@ -920,7 +1027,7 @@ arguments.</p>
 <a class="reference internal" href="#subprocess.CalledProcessError" title="subprocess.CalledProcessError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">CalledProcessError</span></code></a> if the called process returns a non-zero return
 code.</p>
 <p>All of the functions and methods that accept a <em>timeout</em> parameter, such as
-<a class="reference internal" href="#subprocess.call" title="subprocess.call"><code class="xref py py-func docutils literal notranslate"><span class="pre">call()</span></code></a> and <a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a> will raise <a class="reference internal" href="#subprocess.TimeoutExpired" title="subprocess.TimeoutExpired"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TimeoutExpired</span></code></a> if
+<a class="reference internal" href="#subprocess.run" title="subprocess.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">run()</span></code></a> and <a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a> will raise <a class="reference internal" href="#subprocess.TimeoutExpired" title="subprocess.TimeoutExpired"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TimeoutExpired</span></code></a> if
 the timeout expires before the process exits.</p>
 <p>Exceptions defined in this module all inherit from <a class="reference internal" href="#subprocess.SubprocessError" title="subprocess.SubprocessError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SubprocessError</span></code></a>.</p>
 <blockquote>
@@ -931,7 +1038,7 @@ the timeout expires before the process exits.</p>
 </section>
 </section>
 <section id="security-considerations">
-<span id="subprocess-security"></span><h2>Security Considerations<a class="headerlink" href="#security-considerations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="subprocess-security"></span><h2>Security Considerations<a class="headerlink" href="#security-considerations" title="Permalink to this heading">¶</a></h2>
 <p>Unlike some other popen functions, this implementation will never
 implicitly call a system shell.  This means that all characters,
 including shell metacharacters, can safely be passed to child processes.
@@ -943,7 +1050,7 @@ vulnerabilities. On <a class="reference internal" href="shlex.html#shlex-quote-w
 to use <a class="reference internal" href="shlex.html#shlex.quote" title="shlex.quote"><code class="xref py py-func docutils literal notranslate"><span class="pre">shlex.quote()</span></code></a> for this escaping.</p>
 </section>
 <section id="popen-objects">
-<h2>Popen Objects<a class="headerlink" href="#popen-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Popen Objects<a class="headerlink" href="#popen-objects" title="Permalink to this heading">¶</a></h2>
 <p>Instances of the <a class="reference internal" href="#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-class docutils literal notranslate"><span class="pre">Popen</span></code></a> class have the following methods:</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="subprocess.Popen.poll">
@@ -1108,16 +1215,18 @@ of the spawned shell.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="subprocess.Popen.returncode">
 <span class="sig-prename descclassname"><span class="pre">Popen.</span></span><span class="sig-name descname"><span class="pre">returncode</span></span><a class="headerlink" href="#subprocess.Popen.returncode" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>The child return code, set by <a class="reference internal" href="#subprocess.Popen.poll" title="subprocess.Popen.poll"><code class="xref py py-meth docutils literal notranslate"><span class="pre">poll()</span></code></a> and <a class="reference internal" href="#subprocess.Popen.wait" title="subprocess.Popen.wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">wait()</span></code></a> (and indirectly
-by <a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">communicate()</span></code></a>).  A <code class="docutils literal notranslate"><span class="pre">None</span></code> value indicates that the process
-hasn’t terminated yet.</p>
+<dd><p>The child return code. Initially <code class="docutils literal notranslate"><span class="pre">None</span></code>, <a class="reference internal" href="#subprocess.Popen.returncode" title="subprocess.Popen.returncode"><code class="xref py py-attr docutils literal notranslate"><span class="pre">returncode</span></code></a> is set by
+a call to the <a class="reference internal" href="#subprocess.Popen.poll" title="subprocess.Popen.poll"><code class="xref py py-meth docutils literal notranslate"><span class="pre">poll()</span></code></a>, <a class="reference internal" href="#subprocess.Popen.wait" title="subprocess.Popen.wait"><code class="xref py py-meth docutils literal notranslate"><span class="pre">wait()</span></code></a>, or <a class="reference internal" href="#subprocess.Popen.communicate" title="subprocess.Popen.communicate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">communicate()</span></code></a> methods
+if they detect that the process has terminated.</p>
+<p>A <code class="docutils literal notranslate"><span class="pre">None</span></code> value indicates that the process hadn’t yet terminated at the
+time of the last method call.</p>
 <p>A negative value <code class="docutils literal notranslate"><span class="pre">-N</span></code> indicates that the child was terminated by signal
 <code class="docutils literal notranslate"><span class="pre">N</span></code> (POSIX only).</p>
 </dd></dl>
 
 </section>
 <section id="windows-popen-helpers">
-<h2>Windows Popen Helpers<a class="headerlink" href="#windows-popen-helpers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Windows Popen Helpers<a class="headerlink" href="#windows-popen-helpers" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#subprocess.STARTUPINFO" title="subprocess.STARTUPINFO"><code class="xref py py-class docutils literal notranslate"><span class="pre">STARTUPINFO</span></code></a> class and following constants are only available
 on Windows.</p>
 <dl class="py class">
@@ -1213,7 +1322,7 @@ handles.</p>
 </dd></dl>
 
 <section id="windows-constants">
-<h3>Windows Constants<a class="headerlink" href="#windows-constants" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Windows Constants<a class="headerlink" href="#windows-constants" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> module exposes the following constants.</p>
 <dl class="py data">
 <dt class="sig sig-object py" id="subprocess.STD_INPUT_HANDLE">
@@ -1384,7 +1493,7 @@ is not associated with the job.</p>
 </section>
 </section>
 <section id="older-high-level-api">
-<span id="call-function-trio"></span><h2>Older high-level API<a class="headerlink" href="#older-high-level-api" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="call-function-trio"></span><h2>Older high-level API<a class="headerlink" href="#older-high-level-api" title="Permalink to this heading">¶</a></h2>
 <p>Prior to Python 3.5, these three functions comprised the high level API to
 subprocess. You can now use <a class="reference internal" href="#subprocess.run" title="subprocess.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">run()</span></code></a> in many cases, but lots of existing code
 calls these functions.</p>
@@ -1517,7 +1626,7 @@ longer works.</p>
 
 </section>
 <section id="replacing-older-functions-with-the-subprocess-module">
-<span id="subprocess-replacements"></span><h2>Replacing Older Functions with the <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> Module<a class="headerlink" href="#replacing-older-functions-with-the-subprocess-module" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="subprocess-replacements"></span><h2>Replacing Older Functions with the <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> Module<a class="headerlink" href="#replacing-older-functions-with-the-subprocess-module" title="Permalink to this heading">¶</a></h2>
 <p>In this section, “a becomes b” means that b can be used as a replacement for a.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
@@ -1532,7 +1641,7 @@ return code. The output is still available as the
 <p>In the following examples, we assume that the relevant functions have already
 been imported from the <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> module.</p>
 <section id="replacing-bin-sh-shell-command-substitution">
-<h3>Replacing <strong class="program">/bin/sh</strong> shell command substitution<a class="headerlink" href="#replacing-bin-sh-shell-command-substitution" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Replacing <strong class="program">/bin/sh</strong> shell command substitution<a class="headerlink" href="#replacing-bin-sh-shell-command-substitution" title="Permalink to this heading">¶</a></h3>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nv">output</span><span class="o">=</span><span class="k">$(</span>mycmd<span class="w"> </span>myarg<span class="k">)</span>
 </pre></div>
 </div>
@@ -1542,7 +1651,7 @@ been imported from the <a class="reference internal" href="#module-subprocess" t
 </div>
 </section>
 <section id="replacing-shell-pipeline">
-<h3>Replacing shell pipeline<a class="headerlink" href="#replacing-shell-pipeline" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Replacing shell pipeline<a class="headerlink" href="#replacing-shell-pipeline" title="Permalink to this heading">¶</a></h3>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span><span class="nv">output</span><span class="o">=</span><span class="k">$(</span>dmesg<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>hda<span class="k">)</span>
 </pre></div>
 </div>
@@ -1566,7 +1675,7 @@ be used directly:</p>
 </div>
 </section>
 <section id="replacing-os-system">
-<h3>Replacing <a class="reference internal" href="os.html#os.system" title="os.system"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.system()</span></code></a><a class="headerlink" href="#replacing-os-system" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Replacing <a class="reference internal" href="os.html#os.system" title="os.system"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.system()</span></code></a><a class="headerlink" href="#replacing-os-system" title="Permalink to this heading">¶</a></h3>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">sts</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">system</span><span class="p">(</span><span class="s2">&quot;mycmd&quot;</span> <span class="o">+</span> <span class="s2">&quot; myarg&quot;</span><span class="p">)</span>
 <span class="c1"># becomes</span>
 <span class="n">retcode</span> <span class="o">=</span> <span class="n">call</span><span class="p">(</span><span class="s2">&quot;mycmd&quot;</span> <span class="o">+</span> <span class="s2">&quot; myarg&quot;</span><span class="p">,</span> <span class="n">shell</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
@@ -1594,7 +1703,7 @@ using the <a class="reference internal" href="#module-subprocess" title="subproc
 </div>
 </section>
 <section id="replacing-the-os-spawn-family">
-<h3>Replacing the <a class="reference internal" href="os.html#os.spawnl" title="os.spawnl"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.spawn</span></code></a> family<a class="headerlink" href="#replacing-the-os-spawn-family" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Replacing the <a class="reference internal" href="os.html#os.spawnl" title="os.spawnl"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.spawn</span></code></a> family<a class="headerlink" href="#replacing-the-os-spawn-family" title="Permalink to this heading">¶</a></h3>
 <p>P_NOWAIT example:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">pid</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">spawnlp</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">P_NOWAIT</span><span class="p">,</span> <span class="s2">&quot;/bin/mycmd&quot;</span><span class="p">,</span> <span class="s2">&quot;mycmd&quot;</span><span class="p">,</span> <span class="s2">&quot;myarg&quot;</span><span class="p">)</span>
 <span class="o">==&gt;</span>
@@ -1621,7 +1730,7 @@ using the <a class="reference internal" href="#module-subprocess" title="subproc
 </div>
 </section>
 <section id="replacing-os-popen-os-popen2-os-popen3">
-<h3>Replacing <a class="reference internal" href="os.html#os.popen" title="os.popen"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen()</span></code></a>, <code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen2()</span></code>, <code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen3()</span></code><a class="headerlink" href="#replacing-os-popen-os-popen2-os-popen3" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Replacing <a class="reference internal" href="os.html#os.popen" title="os.popen"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen()</span></code></a>, <code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen2()</span></code>, <code class="xref py py-func docutils literal notranslate"><span class="pre">os.popen3()</span></code><a class="headerlink" href="#replacing-os-popen-os-popen2-os-popen3" title="Permalink to this heading">¶</a></h3>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="n">child_stdin</span><span class="p">,</span> <span class="n">child_stdout</span><span class="p">)</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">popen2</span><span class="p">(</span><span class="n">cmd</span><span class="p">,</span> <span class="n">mode</span><span class="p">,</span> <span class="n">bufsize</span><span class="p">)</span>
 <span class="o">==&gt;</span>
 <span class="n">p</span> <span class="o">=</span> <span class="n">Popen</span><span class="p">(</span><span class="n">cmd</span><span class="p">,</span> <span class="n">shell</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">bufsize</span><span class="o">=</span><span class="n">bufsize</span><span class="p">,</span>
@@ -1663,7 +1772,7 @@ using the <a class="reference internal" href="#module-subprocess" title="subproc
 </div>
 </section>
 <section id="replacing-functions-from-the-popen2-module">
-<h3>Replacing functions from the <code class="xref py py-mod docutils literal notranslate"><span class="pre">popen2</span></code> module<a class="headerlink" href="#replacing-functions-from-the-popen2-module" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Replacing functions from the <code class="xref py py-mod docutils literal notranslate"><span class="pre">popen2</span></code> module<a class="headerlink" href="#replacing-functions-from-the-popen2-module" title="Permalink to this heading">¶</a></h3>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>If the cmd argument to popen2 functions is a string, the command is executed
@@ -1696,7 +1805,7 @@ all platforms or past Python versions.</p></li>
 </section>
 </section>
 <section id="legacy-shell-invocation-functions">
-<h2>Legacy Shell Invocation Functions<a class="headerlink" href="#legacy-shell-invocation-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Legacy Shell Invocation Functions<a class="headerlink" href="#legacy-shell-invocation-functions" title="Permalink to this heading">¶</a></h2>
 <p>This module also provides the following legacy functions from the 2.x
 <code class="docutils literal notranslate"><span class="pre">commands</span></code> module. These operations implicitly invoke the system shell and
 none of the guarantees described above regarding security and exception
@@ -1759,9 +1868,9 @@ value is a string containing the command’s output.  Example:</p>
 
 </section>
 <section id="notes">
-<h2>Notes<a class="headerlink" href="#notes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Notes<a class="headerlink" href="#notes" title="Permalink to this heading">¶</a></h2>
 <section id="converting-an-argument-sequence-to-a-string-on-windows">
-<span id="converting-argument-sequence"></span><h3>Converting an argument sequence to a string on Windows<a class="headerlink" href="#converting-an-argument-sequence-to-a-string-on-windows" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="converting-argument-sequence"></span><h3>Converting an argument sequence to a string on Windows<a class="headerlink" href="#converting-an-argument-sequence-to-a-string-on-windows" title="Permalink to this heading">¶</a></h3>
 <p>On Windows, an <em>args</em> sequence is converted to a string that can be parsed
 using the following rules (which correspond to the rules used by the MS C
 runtime):</p>
@@ -1791,19 +1900,19 @@ described in rule 3.</p></li>
 </div>
 </section>
 <section id="disabling-use-of-vfork-or-posix-spawn">
-<span id="disable-posix-spawn"></span><span id="disable-vfork"></span><h3>Disabling use of <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> or <code class="docutils literal notranslate"><span class="pre">posix_spawn()</span></code><a class="headerlink" href="#disabling-use-of-vfork-or-posix-spawn" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="disable-posix-spawn"></span><span id="disable-vfork"></span><h3>Disabling use of <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> or <code class="docutils literal notranslate"><span class="pre">posix_spawn()</span></code><a class="headerlink" href="#disabling-use-of-vfork-or-posix-spawn" title="Permalink to this heading">¶</a></h3>
 <p>On Linux, <a class="reference internal" href="#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> defaults to using the <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> system call
 internally when it is safe to do so rather than <code class="docutils literal notranslate"><span class="pre">fork()</span></code>. This greatly
 improves performance.</p>
 <p>If you ever encounter a presumed highly unusual situation where you need to
 prevent <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> from being used by Python, you can set the
-<code class="xref py py-attr docutils literal notranslate"><span class="pre">subprocess._USE_VFORK</span></code> attribute to a false value.</p>
+<code class="xref py py-const docutils literal notranslate"><span class="pre">subprocess._USE_VFORK</span></code> attribute to a false value.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">subprocess</span><span class="o">.</span><span class="n">_USE_VFORK</span> <span class="o">=</span> <span class="kc">False</span>  <span class="c1"># See CPython issue gh-NNNNNN.</span>
 </pre></div>
 </div>
 <p>Setting this has no impact on use of <code class="docutils literal notranslate"><span class="pre">posix_spawn()</span></code> which could use
 <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> internally within its libc implementation.  There is a similar
-<code class="xref py py-attr docutils literal notranslate"><span class="pre">subprocess._USE_POSIX_SPAWN</span></code> attribute if you need to prevent use of
+<code class="xref py py-const docutils literal notranslate"><span class="pre">subprocess._USE_POSIX_SPAWN</span></code> attribute if you need to prevent use of
 that.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">subprocess</span><span class="o">.</span><span class="n">_USE_POSIX_SPAWN</span> <span class="o">=</span> <span class="kc">False</span>  <span class="c1"># See CPython issue gh-NNNNNN.</span>
 </pre></div>
@@ -1811,7 +1920,7 @@ that.</p>
 <p>It is safe to set these to false on any Python version. They will have no
 effect on older versions when unsupported. Do not assume the attributes are
 available to read. Despite their names, a true value does not indicate that the
-corresponding function will be used, only that that it may be.</p>
+corresponding function will be used, only that it may be.</p>
 <p>Please file issues any time you have to use these private knobs with a way to
 reproduce the issue you were seeing. Link to that issue from a comment in your
 code.</p>
@@ -1837,18 +1946,98 @@ code.</p>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code> — Subprocess management</a><ul>
 <li><a class="reference internal" href="#using-the-subprocess-module">Using the <code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code> Module</a><ul>
+<li><a class="reference internal" href="#subprocess.run"><code class="docutils literal notranslate"><span class="pre">run()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess"><code class="docutils literal notranslate"><span class="pre">CompletedProcess</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.args"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.args</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.returncode"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.returncode</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.stdout"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.stderr"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.stderr</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CompletedProcess.check_returncode"><code class="docutils literal notranslate"><span class="pre">CompletedProcess.check_returncode()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#subprocess.DEVNULL"><code class="docutils literal notranslate"><span class="pre">DEVNULL</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.PIPE"><code class="docutils literal notranslate"><span class="pre">PIPE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STDOUT"><code class="docutils literal notranslate"><span class="pre">STDOUT</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.SubprocessError"><code class="docutils literal notranslate"><span class="pre">SubprocessError</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.cmd"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.cmd</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.timeout"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.timeout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.output"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.output</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.stdout"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.TimeoutExpired.stderr"><code class="docutils literal notranslate"><span class="pre">TimeoutExpired.stderr</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError"><code class="docutils literal notranslate"><span class="pre">CalledProcessError</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.returncode"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.returncode</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.cmd"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.cmd</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.output"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.output</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.stdout"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CalledProcessError.stderr"><code class="docutils literal notranslate"><span class="pre">CalledProcessError.stderr</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#frequently-used-arguments">Frequently Used Arguments</a></li>
-<li><a class="reference internal" href="#popen-constructor">Popen Constructor</a></li>
+<li><a class="reference internal" href="#popen-constructor">Popen Constructor</a><ul>
+<li><a class="reference internal" href="#subprocess.Popen"><code class="docutils literal notranslate"><span class="pre">Popen</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#exceptions">Exceptions</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#security-considerations">Security Considerations</a></li>
-<li><a class="reference internal" href="#popen-objects">Popen Objects</a></li>
-<li><a class="reference internal" href="#windows-popen-helpers">Windows Popen Helpers</a><ul>
-<li><a class="reference internal" href="#windows-constants">Windows Constants</a></li>
+<li><a class="reference internal" href="#popen-objects">Popen Objects</a><ul>
+<li><a class="reference internal" href="#subprocess.Popen.poll"><code class="docutils literal notranslate"><span class="pre">Popen.poll()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.wait"><code class="docutils literal notranslate"><span class="pre">Popen.wait()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.communicate"><code class="docutils literal notranslate"><span class="pre">Popen.communicate()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.send_signal"><code class="docutils literal notranslate"><span class="pre">Popen.send_signal()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.terminate"><code class="docutils literal notranslate"><span class="pre">Popen.terminate()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.kill"><code class="docutils literal notranslate"><span class="pre">Popen.kill()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.args"><code class="docutils literal notranslate"><span class="pre">Popen.args</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.stdin"><code class="docutils literal notranslate"><span class="pre">Popen.stdin</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.stdout"><code class="docutils literal notranslate"><span class="pre">Popen.stdout</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.stderr"><code class="docutils literal notranslate"><span class="pre">Popen.stderr</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.pid"><code class="docutils literal notranslate"><span class="pre">Popen.pid</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.Popen.returncode"><code class="docutils literal notranslate"><span class="pre">Popen.returncode</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#older-high-level-api">Older high-level API</a></li>
+<li><a class="reference internal" href="#windows-popen-helpers">Windows Popen Helpers</a><ul>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO</span></code></a><ul>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.dwFlags"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.dwFlags</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.hStdInput"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.hStdInput</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.hStdOutput"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.hStdOutput</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.hStdError"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.hStdError</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.wShowWindow"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.wShowWindow</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTUPINFO.lpAttributeList"><code class="docutils literal notranslate"><span class="pre">STARTUPINFO.lpAttributeList</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#windows-constants">Windows Constants</a><ul>
+<li><a class="reference internal" href="#subprocess.STD_INPUT_HANDLE"><code class="docutils literal notranslate"><span class="pre">STD_INPUT_HANDLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STD_OUTPUT_HANDLE"><code class="docutils literal notranslate"><span class="pre">STD_OUTPUT_HANDLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STD_ERROR_HANDLE"><code class="docutils literal notranslate"><span class="pre">STD_ERROR_HANDLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.SW_HIDE"><code class="docutils literal notranslate"><span class="pre">SW_HIDE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTF_USESTDHANDLES"><code class="docutils literal notranslate"><span class="pre">STARTF_USESTDHANDLES</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.STARTF_USESHOWWINDOW"><code class="docutils literal notranslate"><span class="pre">STARTF_USESHOWWINDOW</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_NEW_CONSOLE"><code class="docutils literal notranslate"><span class="pre">CREATE_NEW_CONSOLE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_NEW_PROCESS_GROUP"><code class="docutils literal notranslate"><span class="pre">CREATE_NEW_PROCESS_GROUP</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.ABOVE_NORMAL_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">ABOVE_NORMAL_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.BELOW_NORMAL_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">BELOW_NORMAL_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.HIGH_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">HIGH_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.IDLE_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">IDLE_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.NORMAL_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">NORMAL_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.REALTIME_PRIORITY_CLASS"><code class="docutils literal notranslate"><span class="pre">REALTIME_PRIORITY_CLASS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_NO_WINDOW"><code class="docutils literal notranslate"><span class="pre">CREATE_NO_WINDOW</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.DETACHED_PROCESS"><code class="docutils literal notranslate"><span class="pre">DETACHED_PROCESS</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_DEFAULT_ERROR_MODE"><code class="docutils literal notranslate"><span class="pre">CREATE_DEFAULT_ERROR_MODE</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.CREATE_BREAKAWAY_FROM_JOB"><code class="docutils literal notranslate"><span class="pre">CREATE_BREAKAWAY_FROM_JOB</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#older-high-level-api">Older high-level API</a><ul>
+<li><a class="reference internal" href="#subprocess.call"><code class="docutils literal notranslate"><span class="pre">call()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.check_call"><code class="docutils literal notranslate"><span class="pre">check_call()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.check_output"><code class="docutils literal notranslate"><span class="pre">check_output()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#replacing-older-functions-with-the-subprocess-module">Replacing Older Functions with the <code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code> Module</a><ul>
 <li><a class="reference internal" href="#replacing-bin-sh-shell-command-substitution">Replacing <strong class="program">/bin/sh</strong> shell command substitution</a></li>
 <li><a class="reference internal" href="#replacing-shell-pipeline">Replacing shell pipeline</a></li>
@@ -1858,7 +2047,11 @@ code.</p>
 <li><a class="reference internal" href="#replacing-functions-from-the-popen2-module">Replacing functions from the <code class="xref py py-mod docutils literal notranslate"><span class="pre">popen2</span></code> module</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#legacy-shell-invocation-functions">Legacy Shell Invocation Functions</a></li>
+<li><a class="reference internal" href="#legacy-shell-invocation-functions">Legacy Shell Invocation Functions</a><ul>
+<li><a class="reference internal" href="#subprocess.getstatusoutput"><code class="docutils literal notranslate"><span class="pre">getstatusoutput()</span></code></a></li>
+<li><a class="reference internal" href="#subprocess.getoutput"><code class="docutils literal notranslate"><span class="pre">getoutput()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#notes">Notes</a><ul>
 <li><a class="reference internal" href="#converting-an-argument-sequence-to-a-string-on-windows">Converting an argument sequence to a string on Windows</a></li>
 <li><a class="reference internal" href="#disabling-use-of-vfork-or-posix-spawn">Disabling use of <code class="docutils literal notranslate"><span class="pre">vfork()</span></code> or <code class="docutils literal notranslate"><span class="pre">posix_spawn()</span></code></a></li>
@@ -1891,6 +2084,10 @@ code.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1920,7 +2117,7 @@ code.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1931,14 +2128,21 @@ code.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1957,11 +2161,11 @@ code.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

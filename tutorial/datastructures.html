@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="5. Veri Yapıları" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/tutorial/datastructures.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Bu bölüm, daha önce öğrendiğiniz bazı şeyleri daha ayrıntılı olarak açıklamakta ve bazı yeni şeyler de eklemektedir. Listeler Üzerine: Liste veri türünün bazı yöntemleri daha vardır. Liste nesneler..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>5. Veri Yapıları &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5. Veri Yapıları &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -156,7 +169,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">Python Öğreticisi</a> &#187;</li>
@@ -166,14 +179,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -184,10 +204,10 @@
           <div class="body" role="main">
             
   <section id="data-structures">
-<span id="tut-structures"></span><h1><span class="section-number">5. </span>Veri Yapıları<a class="headerlink" href="#data-structures" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="tut-structures"></span><h1><span class="section-number">5. </span>Veri Yapıları<a class="headerlink" href="#data-structures" title="Permalink to this heading">¶</a></h1>
 <p>Bu bölüm, daha önce öğrendiğiniz bazı şeyleri daha ayrıntılı olarak açıklamakta ve bazı yeni şeyler de eklemektedir.</p>
 <section id="more-on-lists">
-<span id="tut-morelists"></span><h2><span class="section-number">5.1. </span>Listeler Üzerine<a class="headerlink" href="#more-on-lists" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-morelists"></span><h2><span class="section-number">5.1. </span>Listeler Üzerine<a class="headerlink" href="#more-on-lists" title="Permalink to this heading">¶</a></h2>
 <p>Liste veri türünün bazı yöntemleri daha vardır.  Liste nesnelerinin tüm metotları şunlardır:</p>
 <dl class="py method">
 <dt class="sig sig-object py">
@@ -279,11 +299,14 @@
 <span class="go">&#39;pear&#39;</span>
 </pre></div>
 </div>
-<p>Listeyi yalnızca değiştiren <code class="docutils literal notranslate"><span class="pre">insert</span></code>, <code class="docutils literal notranslate"><span class="pre">remove</span></code> veya <code class="docutils literal notranslate"><span class="pre">sort</span></code> gibi yöntemlerin hiçbir dönüş değeri yazdırmadığını fark etmiş olabilirsiniz – onlar varsayılan <code class="docutils literal notranslate"><span class="pre">None</span></code> değerini döndürürler. <a class="footnote-reference brackets" href="#id2" id="id1">1</a>  Bu, Python’daki tüm değiştirilebilir veri yapıları için bir tasarım ilkesidir.</p>
+<p>Listeyi yalnızca değiştiren <code class="docutils literal notranslate"><span class="pre">insert</span></code>, <code class="docutils literal notranslate"><span class="pre">remove</span></code> veya <code class="docutils literal notranslate"><span class="pre">sort</span></code> gibi yöntemlerin hiçbir dönüş değeri yazdırmadığını fark etmiş olabilirsiniz – onlar varsayılan <code class="docutils literal notranslate"><span class="pre">None</span></code> değerini döndürürler. <a class="footnote-reference brackets" href="#id2" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>  Bu, Python’daki tüm değiştirilebilir veri yapıları için bir tasarım ilkesidir.</p>
 <p>Fark edebileceğiniz bir başka şey de tüm verilerin sıralanamayacağı veya karşılaştırılamayacağıdır.  Örneğin, <code class="docutils literal notranslate"><span class="pre">[None,</span> <span class="pre">'hello',</span> <span class="pre">10]</span></code> sıralanamaz çünkü tamsayılar dizelerle karşılaştırılamaz ve <em>None</em> diğer türlerle karşılaştırılamaz.  Ayrıca, tanımlanmış bir sıralama ilişkisine sahip olmayan bazı türler de vardır.  Örneğin, <code class="docutils literal notranslate"><span class="pre">3+4j</span> <span class="pre">&lt;</span> <span class="pre">5+7j</span></code> geçerli bir karşılaştırma değildir.</p>
 <section id="using-lists-as-stacks">
-<span id="tut-lists-as-stacks"></span><h3><span class="section-number">5.1.1. </span>Listeleri Yığın Olarak Kullanma<a class="headerlink" href="#using-lists-as-stacks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>Liste yöntemleri, bir listeyi, eklenen son öğenin alınan ilk öğe olduğu bir yığın olarak kullanmayı çok kolaylaştırır (“son giren ilk çıkar”).  Yığının en üstüne bir öğe eklemek için <code class="xref py py-meth docutils literal notranslate"><span class="pre">append()</span></code> kullanın.  Yığının en üstünden bir öğe almak için, açık bir indeks olmadan <code class="xref py py-meth docutils literal notranslate"><span class="pre">pop()</span></code> kullanın.  Örneğin:</p>
+<span id="tut-lists-as-stacks"></span><h3><span class="section-number">5.1.1. </span>Listeleri Yığın Olarak Kullanma<a class="headerlink" href="#using-lists-as-stacks" title="Permalink to this heading">¶</a></h3>
+<p>The list methods make it very easy to use a list as a stack, where the last
+element added is the first element retrieved (“last-in, first-out”).  To add an
+item to the top of the stack, use <code class="xref py py-meth docutils literal notranslate"><span class="pre">append()</span></code>.  To retrieve an item from the
+top of the stack, use <code class="xref py py-meth docutils literal notranslate"><span class="pre">pop()</span></code> without an explicit index.  For example:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">stack</span> <span class="o">=</span> <span class="p">[</span><span class="mi">3</span><span class="p">,</span> <span class="mi">4</span><span class="p">,</span> <span class="mi">5</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stack</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">6</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">stack</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="mi">7</span><span class="p">)</span>
@@ -303,7 +326,7 @@
 </div>
 </section>
 <section id="using-lists-as-queues">
-<span id="tut-lists-as-queues"></span><h3><span class="section-number">5.1.2. </span>Listeleri Kuyruk Olarak Kullanma<a class="headerlink" href="#using-lists-as-queues" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-lists-as-queues"></span><h3><span class="section-number">5.1.2. </span>Listeleri Kuyruk Olarak Kullanma<a class="headerlink" href="#using-lists-as-queues" title="Permalink to this heading">¶</a></h3>
 <p>Bir listeyi, eklenen ilk elemanın alınan ilk eleman olduğu bir kuyruk olarak kullanmak da mümkündür (“ilk giren ilk çıkar”); ancak listeler bu amaç için verimli değildir.  Listenin sonundan ekleme ve çıkarma işlemleri hızlıyken, listenin başından ekleme veya çıkarma yapmak yavaştır (çünkü diğer tüm öğelerin bir adım kaydırılması gerekir).</p>
 <p>Bir kuyruk uygulamak için, her iki uçtan da hızlı ekleme ve çıkarma yapmak üzere tasarlanmış <a class="reference internal" href="../library/collections.html#collections.deque" title="collections.deque"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.deque</span></code></a> kullanın.  Örneğin:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">collections</span> <span class="kn">import</span> <span class="n">deque</span>
@@ -320,7 +343,7 @@
 </div>
 </section>
 <section id="list-comprehensions">
-<span id="tut-listcomps"></span><h3><span class="section-number">5.1.3. </span>Liste Kavramaları<a class="headerlink" href="#list-comprehensions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-listcomps"></span><h3><span class="section-number">5.1.3. </span>Liste Kavramaları<a class="headerlink" href="#list-comprehensions" title="Permalink to this heading">¶</a></h3>
 <p>Liste kavramaları, listeler oluşturmak için kısa bir yol sağlar. Yaygın uygulamalar, her bir öğenin başka bir dizinin veya yinelenebilir öğenin her bir üyesine uygulanan bazı işlemlerin sonucu olduğu yeni listeler oluşturmak veya belirli bir koşulu karşılayan öğelerin bir alt dizisini oluşturmaktır.</p>
 <p>Örneğin, aşağıdaki gibi bir kareler listesi oluşturmak istediğimizi varsayalım:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">squares</span> <span class="o">=</span> <span class="p">[]</span>
@@ -395,7 +418,7 @@
 </div>
 </section>
 <section id="nested-list-comprehensions">
-<h3><span class="section-number">5.1.4. </span>İç İçe Liste Kavramaları<a class="headerlink" href="#nested-list-comprehensions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">5.1.4. </span>İç İçe Liste Kavramaları<a class="headerlink" href="#nested-list-comprehensions" title="Permalink to this heading">¶</a></h3>
 <p>Bir liste kavrayışındaki ilk ifade, başka bir liste kavrayışı da dahil olmak üzere rastgele herhangi bir ifade olabilir.</p>
 <p>Uzunluğu 4 olan 3 listeden oluşan bir liste olarak uygulanan 3x4’lük bir matrisin aşağıdaki örneğini düşünün:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">matrix</span> <span class="o">=</span> <span class="p">[</span>
@@ -441,8 +464,12 @@
 </section>
 </section>
 <section id="the-del-statement">
-<span id="tut-del"></span><h2><span class="section-number">5.2. </span><code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code> ifadesi<a class="headerlink" href="#the-del-statement" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Değer yerine indeksi verilen bir öğeyi listeden kaldırmanın bir yolu vardır: <a class="reference internal" href="../reference/simple_stmts.html#del"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code></a> ifadesi.  Bu, bir değer döndüren <code class="xref py py-meth docutils literal notranslate"><span class="pre">pop()</span></code> yönteminden farklıdır. <code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code> ifadesi ayrıca bir listeden dilimleri kaldırmak veya tüm listeyi temizlemek için de kullanılabilir (bunu daha önce dilime boş bir liste atayarak yapmıştık).  Örneğin:</p>
+<span id="tut-del"></span><h2><span class="section-number">5.2. </span><code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code> ifadesi<a class="headerlink" href="#the-del-statement" title="Permalink to this heading">¶</a></h2>
+<p>There is a way to remove an item from a list given its index instead of its
+value: the <a class="reference internal" href="../reference/simple_stmts.html#del"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code></a> statement.  This differs from the <code class="xref py py-meth docutils literal notranslate"><span class="pre">pop()</span></code> method
+which returns a value.  The <code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code> statement can also be used to remove
+slices from a list or clear the entire list (which we did earlier by assignment
+of an empty list to the slice).  For example:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">a</span> <span class="o">=</span> <span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mf">66.25</span><span class="p">,</span> <span class="mi">333</span><span class="p">,</span> <span class="mi">333</span><span class="p">,</span> <span class="mf">1234.5</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">del</span> <span class="n">a</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">a</span>
@@ -462,7 +489,7 @@
 <p>Bundan sonra <code class="docutils literal notranslate"><span class="pre">a</span></code> ismine referans vermek bir hatadır (en azından ona başka bir değer atanana kadar).  Daha sonra <a class="reference internal" href="../reference/simple_stmts.html#del"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">del</span></code></a> için başka kullanımlar bulacağız.</p>
 </section>
 <section id="tuples-and-sequences">
-<span id="tut-tuples"></span><h2><span class="section-number">5.3. </span>Veri Grupları ve Diziler<a class="headerlink" href="#tuples-and-sequences" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-tuples"></span><h2><span class="section-number">5.3. </span>Veri Grupları ve Diziler<a class="headerlink" href="#tuples-and-sequences" title="Permalink to this heading">¶</a></h2>
 <p>Listelerin ve dizelerin indeksleme ve dilimleme işlemleri gibi birçok ortak özelliğe sahip olduğunu gördük.  Bunlar <em>dizi</em> veri tiplerinin iki örneğidir (bkz. <a class="reference internal" href="../library/stdtypes.html#typesseq"><span class="std std-ref">Dizi Tipleri — list, tuple, range</span></a>).  Python gelişen bir dil olduğu için başka dizi veri tipleri de eklenebilir.  Ayrıca başka bir standart dizi veri tipi daha vardır: <em>tuple</em>.</p>
 <p>Bir veri grubu, virgülle ayrılmış bir dizi değerden oluşur, örneğin:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">t</span> <span class="o">=</span> <span class="mi">12345</span><span class="p">,</span> <span class="mi">54321</span><span class="p">,</span> <span class="s1">&#39;hello!&#39;</span>
@@ -505,7 +532,7 @@
 <p>Buna uygun bir şekilde <em>dizi açma (sequence unpacking)</em> denir ve sağ taraftaki herhangi bir dizi için çalışır.  Dizi açma, eşittir işaretinin sol tarafında dizideki eleman sayısı kadar değişken olmasını gerektirir.  Çoklu atamanın aslında tuple paketleme ve dizi açmanın bir kombinasyonu olduğunu unutmayın.</p>
 </section>
 <section id="sets">
-<span id="tut-sets"></span><h2><span class="section-number">5.4. </span>Kümeler<a class="headerlink" href="#sets" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-sets"></span><h2><span class="section-number">5.4. </span>Kümeler<a class="headerlink" href="#sets" title="Permalink to this heading">¶</a></h2>
 <p>Python ayrıca <em>kümeler</em> için bir veri türü içerir.  Bir küme, yinelenen öğeleri olmayan sırasız bir koleksiyondur.  Temel kullanımları içerisinde üyelik testi ve yinelenen girdilerin elenmesi yer alır.  Küme nesneleri ayrıca birleşim, kesişim, fark ve simetrik fark gibi matematiksel işlemleri de destekler.</p>
 <p>Küme oluşturmak için küme parantezleri veya <a class="reference internal" href="../library/stdtypes.html#set" title="set"><code class="xref py py-func docutils literal notranslate"><span class="pre">set()</span></code></a> fonksiyonu kullanılabilir.  Not: boş bir küme oluşturmak için <code class="docutils literal notranslate"><span class="pre">{}</span></code> değil <code class="docutils literal notranslate"><span class="pre">set()</span></code> kullanmanız gerekir, çünkü birincisi boş bir sözlük oluşturur, ki bu da bir sonraki bölümde tartışacağımız bir veri yapısıdır.</p>
 <p>İşte kısa bir gösterim:</p>
@@ -541,8 +568,17 @@
 </div>
 </section>
 <section id="dictionaries">
-<span id="tut-dictionaries"></span><h2><span class="section-number">5.5. </span>Sözlükler<a class="headerlink" href="#dictionaries" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Python’da yerleşik olarak bulunan bir başka kullanışlı veri türü de <em>sözlüktür</em> (bkz <a class="reference internal" href="../library/stdtypes.html#typesmapping"><span class="std std-ref">Mapping Types — dict</span></a>). Sözlükler bazen diğer dillerde “ilişkisel bellekler” veya “ilişkisel diziler” olarak bulunur.  Bir sayı aralığı ile indekslenen dizilerin aksine, sözlükler herhangi bir değişmez tip olabilen <em>anahtarlar</em> ile indekslenir, ki dizgiler ve sayılar her zaman birer anahtar olabilir.  Veri grupları yalnızca dizgi, sayı ya da veri grubu içeriyorsa anahtar olarak kullanılabilir. Ancak bir veri grubu doğrudan ya da dolaylı olarak değişebilir herhangi bir nesne içeriyorsa anahtar olarak kullanılamaz. Listeler; dizin atamaları, dilim atamaları veya <code class="xref py py-meth docutils literal notranslate"><span class="pre">append()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">extend()</span></code> gibi yöntemler kullanılarak yerinde değiştirilebildiğinden listeleri anahtar olarak kullanamazsınız.</p>
+<span id="tut-dictionaries"></span><h2><span class="section-number">5.5. </span>Sözlükler<a class="headerlink" href="#dictionaries" title="Permalink to this heading">¶</a></h2>
+<p>Another useful data type built into Python is the <em>dictionary</em> (see
+<a class="reference internal" href="../library/stdtypes.html#typesmapping"><span class="std std-ref">Mapping Types — dict</span></a>). Dictionaries are sometimes found in other languages as
+“associative memories” or “associative arrays”.  Unlike sequences, which are
+indexed by a range of numbers, dictionaries are indexed by <em>keys</em>, which can be
+any immutable type; strings and numbers can always be keys.  Tuples can be used
+as keys if they contain only strings, numbers, or tuples; if a tuple contains
+any mutable object either directly or indirectly, it cannot be used as a key.
+You can’t use lists as keys, since lists can be modified in place using index
+assignments, slice assignments, or methods like <code class="xref py py-meth docutils literal notranslate"><span class="pre">append()</span></code> and
+<code class="xref py py-meth docutils literal notranslate"><span class="pre">extend()</span></code>.</p>
 <p>Bir sözlüğü <em>anahtar: değer</em> çiftleri olarak düşünmek en iyisidir. Bir sözlük içerisindeki her anahtarın benzersiz olması gerektiğini ise unutmayın. Bir çift parantez boş bir sözlük oluşturur: <code class="docutils literal notranslate"><span class="pre">{}</span></code>. Anahtar:değer çiftlerinin virgülle ayrılmış bir listesini parantezler içine yerleştirmek sözlüğe ilk anahtar:değer çiftlerini ekler; sözlükler çıktıda da aynı bu şekilde görünürler.</p>
 <p>Bir sözlük üzerindeki ana işlemler, bir değeri bir anahtarla depolamak ve anahtarı verilen değeri geri çıkarmaktır.  Ayrıca <code class="docutils literal notranslate"><span class="pre">del</span></code> ile bir anahtar:değer çiftini silmek de mümkündür. Zaten bir değeri kullanımda olan bir anahtar kullanarak saklarsanız, bu anahtarla ilişkili eski değer unutulur.  Var olmayan bir anahtar kullanarak değer çıkarmak bir hatadır.</p>
 <p>Bir sözlük üzerinde <code class="docutils literal notranslate"><span class="pre">list(d)</span></code> işlemini gerçekleştirmek, sözlükte kullanılan tüm anahtarların bir listesini eklenme sırasına göre döndürür (başka bir düzenle sıralanmasını istiyorsanız, bunun yerine <code class="docutils literal notranslate"><span class="pre">sorted(d)</span></code> kullanın). Tek bir anahtarın sözlükte olup olmadığını kontrol etmek için <a class="reference internal" href="../reference/expressions.html#in"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">in</span></code></a> anahtar sözcüğünü kullanın.</p>
@@ -584,8 +620,9 @@
 </div>
 </section>
 <section id="looping-techniques">
-<span id="tut-loopidioms"></span><h2><span class="section-number">5.6. </span>Döngü Teknikleri<a class="headerlink" href="#looping-techniques" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Sözlükler arasında döngü yaparken, <code class="xref py py-meth docutils literal notranslate"><span class="pre">items()</span></code> yöntemi kullanılarak anahtar ve karşılık gelen değer aynı anda alınabilir.</p>
+<span id="tut-loopidioms"></span><h2><span class="section-number">5.6. </span>Döngü Teknikleri<a class="headerlink" href="#looping-techniques" title="Permalink to this heading">¶</a></h2>
+<p>When looping through dictionaries, the key and corresponding value can be
+retrieved at the same time using the <a class="reference internal" href="../library/stdtypes.html#dict.items" title="dict.items"><code class="xref py py-meth docutils literal notranslate"><span class="pre">items()</span></code></a> method.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">knights</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;gallahad&#39;</span><span class="p">:</span> <span class="s1">&#39;the pure&#39;</span><span class="p">,</span> <span class="s1">&#39;robin&#39;</span><span class="p">:</span> <span class="s1">&#39;the brave&#39;</span><span class="p">}</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">k</span><span class="p">,</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">knights</span><span class="o">.</span><span class="n">items</span><span class="p">():</span>
 <span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="n">k</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span>
@@ -663,7 +700,7 @@
 </div>
 </section>
 <section id="more-on-conditions">
-<span id="tut-conditions"></span><h2><span class="section-number">5.7. </span>Koşullar Üzerine<a class="headerlink" href="#more-on-conditions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-conditions"></span><h2><span class="section-number">5.7. </span>Koşullar Üzerine<a class="headerlink" href="#more-on-conditions" title="Permalink to this heading">¶</a></h2>
 <p><code class="docutils literal notranslate"><span class="pre">while</span></code> ve <code class="docutils literal notranslate"><span class="pre">if</span></code> deyimlerinde kullanılan koşullar sadece karşılaştırma değil, herhangi bir operatör içerebilir.</p>
 <p>Karşılaştırma operatörleri <code class="docutils literal notranslate"><span class="pre">in</span></code> ve <code class="docutils literal notranslate"><span class="pre">not</span> <span class="pre">in</span></code> bir değerin bir dizide olup olmadığını kontrol eder.  <code class="docutils literal notranslate"><span class="pre">is</span></code> ve <code class="docutils literal notranslate"><span class="pre">is</span> <span class="pre">not</span></code> operatörleri iki nesnenin gerçekten aynı nesne olup olmadığını karşılaştırır.  Tüm karşılaştırma operatörleri aynı önceliğe sahiptir, bu öncelik ise tüm sayısal operatörlerden daha düşüktür.</p>
 <p>Karşılaştırmalar art arda zincirlenebilir.  Örneğin, <code class="docutils literal notranslate"><span class="pre">a</span> <span class="pre">&lt;</span> <span class="pre">b</span> <span class="pre">==</span> <span class="pre">c</span></code> ifadesi <code class="docutils literal notranslate"><span class="pre">a</span></code> değerinin <code class="docutils literal notranslate"><span class="pre">b</span></code> değerinden küçük olup olmadığını test ederken aynı zamanda <code class="docutils literal notranslate"><span class="pre">b</span></code> değerinin <code class="docutils literal notranslate"><span class="pre">c</span></code> değerine eşit olup olmadığını test eder.</p>
@@ -679,7 +716,7 @@
 <p>Python’da, C’den farklı olarak, ifadelerin içindeki atamanın <a class="reference internal" href="../faq/design.html#why-can-t-i-use-an-assignment-in-an-expression"><span class="std std-ref">walrus operatörü</span></a> <code class="docutils literal notranslate"><span class="pre">=</span></code> ile açıkça yapılması gerektiğini unutmayın. Bu, C programlarında karşılaşılan yaygın bir sorunu önler: <code class="docutils literal notranslate"><span class="pre">==</span></code> yazmak isterken <code class="docutils literal notranslate"><span class="pre">=</span></code> yazmak.</p>
 </section>
 <section id="comparing-sequences-and-other-types">
-<span id="tut-comparing"></span><h2><span class="section-number">5.8. </span>Diziler ile Diğer Veri Tiplerinin Karşılaştırılması<a class="headerlink" href="#comparing-sequences-and-other-types" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-comparing"></span><h2><span class="section-number">5.8. </span>Diziler ile Diğer Veri Tiplerinin Karşılaştırılması<a class="headerlink" href="#comparing-sequences-and-other-types" title="Permalink to this heading">¶</a></h2>
 <p>Dizi nesneleri tipik olarak aynı dizi türüne sahip diğer nesnelerle karşılaştırılabilir. Karşılaştırmada <em>sözlüksel</em> sıralama kullanılır: önce ilk iki öğe karşılaştırılır ve farklılarsa bu karşılaştırmanın sonucunu belirler; eşitlerse, sonraki iki öğe karşılaştırılır ve her iki dizi de tükenene kadar böyle devam eder. Karşılaştırılacak iki öğenin kendileri de aynı türden diziler ise, sözlükbilimsel karşılaştırma özyinelemeli olarak gerçekleştirilir.  İki dizinin tüm öğeleri eşit çıkarsa, diziler eşit kabul edilir. Eğer dizilerden biri diğerinin alt dizisi ise, daha kısa olan dizi daha küçük (küçük) olandır.  Dizgiler için sözlükbilimsel sıralama, tek tek karakterleri sıralamak için Unicode kod noktası numarasını kullanır. Aynı türdeki diziler arasındaki karşılaştırmalara bazı örnekler:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span>              <span class="o">&lt;</span> <span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span>
 <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">3</span><span class="p">]</span>              <span class="o">&lt;</span> <span class="p">[</span><span class="mi">1</span><span class="p">,</span> <span class="mi">2</span><span class="p">,</span> <span class="mi">4</span><span class="p">]</span>
@@ -692,11 +729,12 @@
 </div>
 <p>Nesnelerin uygun karşılaştırma yöntemlerine sahip olması koşuluyla, farklı türlerdeki nesnelerin <code class="docutils literal notranslate"><span class="pre">&lt;</span></code> veya <code class="docutils literal notranslate"><span class="pre">&gt;</span></code> ile karşılaştırılabileceğini unutmayın.  Örneğin, karışık sayısal türler sayısal değerlerine göre karşılaştırılır, bu nedenle 0 eşittir 0.0, vb.  Bu türler uygun yöntemlere sahip değillerse, yorumlayıcı rastgele bir sıralama döndürmek yerine <a class="reference internal" href="../library/exceptions.html#TypeError" title="TypeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TypeError</span></code></a> hatası verir.</p>
 <p class="rubric">Dipnotlar</p>
-<dl class="footnote brackets">
-<dt class="label" id="id2"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>Diğer diller, <code class="docutils literal notranslate"><span class="pre">d-&gt;insert(&quot;a&quot;)-&gt;remove(&quot;b&quot;)-&gt;sort();</span></code> gibi yöntem zincirlemesine izin veren değiştirilmiş nesneyi döndürebilir.</p>
-</dd>
-</dl>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id2" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>Diğer diller, <code class="docutils literal notranslate"><span class="pre">d-&gt;insert(&quot;a&quot;)-&gt;remove(&quot;b&quot;)-&gt;sort();</span></code> gibi yöntem zincirlemesine izin veren değiştirilmiş nesneyi döndürebilir.</p>
+</aside>
+</aside>
 </section>
 </section>
 
@@ -752,6 +790,10 @@
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -781,7 +823,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >Python Öğreticisi</a> &#187;</li>
@@ -791,14 +833,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -817,11 +866,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

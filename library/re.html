@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="re — Regular expression operations" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/re.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/re/ This module provides regular expression matching operations similar to those found in Perl. Both patterns and strings to be searched can be Unicode strings ( str) as well as 8-..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>re — Regular expression operations &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>re — Regular expression operations &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,48 +52,139 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">re</span></code> — Regular expression operations</a><ul>
 <li><a class="reference internal" href="#regular-expression-syntax">Regular Expression Syntax</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
-<li><a class="reference internal" href="#flags">Flags</a></li>
-<li><a class="reference internal" href="#functions">Functions</a></li>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
+<li><a class="reference internal" href="#flags">Flags</a><ul>
+<li><a class="reference internal" href="#re.RegexFlag"><code class="docutils literal notranslate"><span class="pre">RegexFlag</span></code></a></li>
+<li><a class="reference internal" href="#re.A"><code class="docutils literal notranslate"><span class="pre">A</span></code></a></li>
+<li><a class="reference internal" href="#re.ASCII"><code class="docutils literal notranslate"><span class="pre">ASCII</span></code></a></li>
+<li><a class="reference internal" href="#re.DEBUG"><code class="docutils literal notranslate"><span class="pre">DEBUG</span></code></a></li>
+<li><a class="reference internal" href="#re.I"><code class="docutils literal notranslate"><span class="pre">I</span></code></a></li>
+<li><a class="reference internal" href="#re.IGNORECASE"><code class="docutils literal notranslate"><span class="pre">IGNORECASE</span></code></a></li>
+<li><a class="reference internal" href="#re.L"><code class="docutils literal notranslate"><span class="pre">L</span></code></a></li>
+<li><a class="reference internal" href="#re.LOCALE"><code class="docutils literal notranslate"><span class="pre">LOCALE</span></code></a></li>
+<li><a class="reference internal" href="#re.M"><code class="docutils literal notranslate"><span class="pre">M</span></code></a></li>
+<li><a class="reference internal" href="#re.MULTILINE"><code class="docutils literal notranslate"><span class="pre">MULTILINE</span></code></a></li>
+<li><a class="reference internal" href="#re.NOFLAG"><code class="docutils literal notranslate"><span class="pre">NOFLAG</span></code></a></li>
+<li><a class="reference internal" href="#re.S"><code class="docutils literal notranslate"><span class="pre">S</span></code></a></li>
+<li><a class="reference internal" href="#re.DOTALL"><code class="docutils literal notranslate"><span class="pre">DOTALL</span></code></a></li>
+<li><a class="reference internal" href="#re.U"><code class="docutils literal notranslate"><span class="pre">U</span></code></a></li>
+<li><a class="reference internal" href="#re.UNICODE"><code class="docutils literal notranslate"><span class="pre">UNICODE</span></code></a></li>
+<li><a class="reference internal" href="#re.X"><code class="docutils literal notranslate"><span class="pre">X</span></code></a></li>
+<li><a class="reference internal" href="#re.VERBOSE"><code class="docutils literal notranslate"><span class="pre">VERBOSE</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#regular-expression-objects">Regular Expression Objects</a></li>
-<li><a class="reference internal" href="#match-objects">Match Objects</a></li>
+<li><a class="reference internal" href="#functions">Functions</a><ul>
+<li><a class="reference internal" href="#re.compile"><code class="docutils literal notranslate"><span class="pre">compile()</span></code></a></li>
+<li><a class="reference internal" href="#re.search"><code class="docutils literal notranslate"><span class="pre">search()</span></code></a></li>
+<li><a class="reference internal" href="#re.match"><code class="docutils literal notranslate"><span class="pre">match()</span></code></a></li>
+<li><a class="reference internal" href="#re.fullmatch"><code class="docutils literal notranslate"><span class="pre">fullmatch()</span></code></a></li>
+<li><a class="reference internal" href="#re.split"><code class="docutils literal notranslate"><span class="pre">split()</span></code></a></li>
+<li><a class="reference internal" href="#re.findall"><code class="docutils literal notranslate"><span class="pre">findall()</span></code></a></li>
+<li><a class="reference internal" href="#re.finditer"><code class="docutils literal notranslate"><span class="pre">finditer()</span></code></a></li>
+<li><a class="reference internal" href="#re.sub"><code class="docutils literal notranslate"><span class="pre">sub()</span></code></a></li>
+<li><a class="reference internal" href="#re.subn"><code class="docutils literal notranslate"><span class="pre">subn()</span></code></a></li>
+<li><a class="reference internal" href="#re.escape"><code class="docutils literal notranslate"><span class="pre">escape()</span></code></a></li>
+<li><a class="reference internal" href="#re.purge"><code class="docutils literal notranslate"><span class="pre">purge()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#re.error"><code class="docutils literal notranslate"><span class="pre">error</span></code></a><ul>
+<li><a class="reference internal" href="#re.error.msg"><code class="docutils literal notranslate"><span class="pre">error.msg</span></code></a></li>
+<li><a class="reference internal" href="#re.error.pattern"><code class="docutils literal notranslate"><span class="pre">error.pattern</span></code></a></li>
+<li><a class="reference internal" href="#re.error.pos"><code class="docutils literal notranslate"><span class="pre">error.pos</span></code></a></li>
+<li><a class="reference internal" href="#re.error.lineno"><code class="docutils literal notranslate"><span class="pre">error.lineno</span></code></a></li>
+<li><a class="reference internal" href="#re.error.colno"><code class="docutils literal notranslate"><span class="pre">error.colno</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#regular-expression-objects">Regular Expression Objects</a><ul>
+<li><a class="reference internal" href="#re.Pattern"><code class="docutils literal notranslate"><span class="pre">Pattern</span></code></a><ul>
+<li><a class="reference internal" href="#re.Pattern.search"><code class="docutils literal notranslate"><span class="pre">Pattern.search()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.match"><code class="docutils literal notranslate"><span class="pre">Pattern.match()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.fullmatch"><code class="docutils literal notranslate"><span class="pre">Pattern.fullmatch()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.split"><code class="docutils literal notranslate"><span class="pre">Pattern.split()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.findall"><code class="docutils literal notranslate"><span class="pre">Pattern.findall()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.finditer"><code class="docutils literal notranslate"><span class="pre">Pattern.finditer()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.sub"><code class="docutils literal notranslate"><span class="pre">Pattern.sub()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.subn"><code class="docutils literal notranslate"><span class="pre">Pattern.subn()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.flags"><code class="docutils literal notranslate"><span class="pre">Pattern.flags</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.groups"><code class="docutils literal notranslate"><span class="pre">Pattern.groups</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.groupindex"><code class="docutils literal notranslate"><span class="pre">Pattern.groupindex</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.pattern"><code class="docutils literal notranslate"><span class="pre">Pattern.pattern</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#match-objects">Match Objects</a><ul>
+<li><a class="reference internal" href="#re.Match"><code class="docutils literal notranslate"><span class="pre">Match</span></code></a><ul>
+<li><a class="reference internal" href="#re.Match.expand"><code class="docutils literal notranslate"><span class="pre">Match.expand()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.group"><code class="docutils literal notranslate"><span class="pre">Match.group()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.__getitem__"><code class="docutils literal notranslate"><span class="pre">Match.__getitem__()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.groups"><code class="docutils literal notranslate"><span class="pre">Match.groups()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.groupdict"><code class="docutils literal notranslate"><span class="pre">Match.groupdict()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.start"><code class="docutils literal notranslate"><span class="pre">Match.start()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.end"><code class="docutils literal notranslate"><span class="pre">Match.end()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.span"><code class="docutils literal notranslate"><span class="pre">Match.span()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.pos"><code class="docutils literal notranslate"><span class="pre">Match.pos</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.endpos"><code class="docutils literal notranslate"><span class="pre">Match.endpos</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.lastindex"><code class="docutils literal notranslate"><span class="pre">Match.lastindex</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.lastgroup"><code class="docutils literal notranslate"><span class="pre">Match.lastgroup</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.re"><code class="docutils literal notranslate"><span class="pre">Match.re</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.string"><code class="docutils literal notranslate"><span class="pre">Match.string</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#regular-expression-examples">Regular Expression Examples</a><ul>
 <li><a class="reference internal" href="#checking-for-a-pair">Checking for a Pair</a></li>
 <li><a class="reference internal" href="#simulating-scanf">Simulating scanf()</a></li>
@@ -163,7 +254,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -174,14 +265,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -192,7 +290,7 @@
           <div class="body" role="main">
             
   <section id="module-re">
-<span id="re-regular-expression-operations"></span><h1><a class="reference internal" href="#module-re" title="re: Regular expression operations."><code class="xref py py-mod docutils literal notranslate"><span class="pre">re</span></code></a> — Regular expression operations<a class="headerlink" href="#module-re" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="re-regular-expression-operations"></span><h1><a class="reference internal" href="#module-re" title="re: Regular expression operations."><code class="xref py py-mod docutils literal notranslate"><span class="pre">re</span></code></a> — Regular expression operations<a class="headerlink" href="#module-re" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/re/">Lib/re/</a></p>
 <hr class="docutils" />
 <p>This module provides regular expression matching operations similar to
@@ -232,7 +330,7 @@ which has an API compatible with the standard library <a class="reference intern
 but offers additional functionality and a more thorough Unicode support.</p>
 </div>
 <section id="regular-expression-syntax">
-<span id="re-syntax"></span><h2>Regular Expression Syntax<a class="headerlink" href="#regular-expression-syntax" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="re-syntax"></span><h2>Regular Expression Syntax<a class="headerlink" href="#regular-expression-syntax" title="Permalink to this heading">¶</a></h2>
 <p>A regular expression (or RE) specifies a set of strings that matches it; the
 functions in this module let you check if a particular string matches a given
 regular expression (or if a given regular expression matches a particular
@@ -463,7 +561,7 @@ currently supported extensions.</p>
 letters set the corresponding flags: <a class="reference internal" href="#re.A" title="re.A"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.A</span></code></a> (ASCII-only matching),
 <a class="reference internal" href="#re.I" title="re.I"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.I</span></code></a> (ignore case), <a class="reference internal" href="#re.L" title="re.L"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.L</span></code></a> (locale dependent),
 <a class="reference internal" href="#re.M" title="re.M"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.M</span></code></a> (multi-line), <a class="reference internal" href="#re.S" title="re.S"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.S</span></code></a> (dot matches all),
-<code class="xref py py-const docutils literal notranslate"><span class="pre">re.U</span></code> (Unicode matching), and <a class="reference internal" href="#re.X" title="re.X"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.X</span></code></a> (verbose),
+<a class="reference internal" href="#re.U" title="re.U"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.U</span></code></a> (Unicode matching), and <a class="reference internal" href="#re.X" title="re.X"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.X</span></code></a> (verbose),
 for the entire regular expression.
 (The flags are described in <a class="reference internal" href="#contents-of-module-re"><span class="std std-ref">Module Contents</span></a>.)
 This is useful if you wish to include the flags as part of the
@@ -487,7 +585,7 @@ one or more letters from the <code class="docutils literal notranslate"><span cl
 The letters set or remove the corresponding flags:
 <a class="reference internal" href="#re.A" title="re.A"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.A</span></code></a> (ASCII-only matching), <a class="reference internal" href="#re.I" title="re.I"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.I</span></code></a> (ignore case),
 <a class="reference internal" href="#re.L" title="re.L"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.L</span></code></a> (locale dependent), <a class="reference internal" href="#re.M" title="re.M"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.M</span></code></a> (multi-line),
-<a class="reference internal" href="#re.S" title="re.S"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.S</span></code></a> (dot matches all), <code class="xref py py-const docutils literal notranslate"><span class="pre">re.U</span></code> (Unicode matching),
+<a class="reference internal" href="#re.S" title="re.S"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.S</span></code></a> (dot matches all), <a class="reference internal" href="#re.U" title="re.U"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.U</span></code></a> (Unicode matching),
 and <a class="reference internal" href="#re.X" title="re.X"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.X</span></code></a> (verbose), for the part of the expression.
 (The flags are described in <a class="reference internal" href="#contents-of-module-re"><span class="std std-ref">Module Contents</span></a>.)</p>
 <p>The letters <code class="docutils literal notranslate"><span class="pre">'a'</span></code>, <code class="docutils literal notranslate"><span class="pre">'L'</span></code> and <code class="docutils literal notranslate"><span class="pre">'u'</span></code> are mutually exclusive when used
@@ -532,10 +630,6 @@ the group were not named.</p>
 <code class="docutils literal notranslate"><span class="pre">(?P&lt;quote&gt;['&quot;]).*?(?P=quote)</span></code> (i.e. matching a string quoted with either
 single or double quotes):</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 53%" />
-<col style="width: 47%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Context of reference to group “quote”</p></th>
 <th class="head"><p>Ways to reference it</p></th>
@@ -568,7 +662,8 @@ argument of <code class="docutils literal notranslate"><span class="pre">re.sub(
 </tbody>
 </table>
 <div class="deprecated">
-<p><span class="versionmodified deprecated">3.11 sürümünden beri kullanım dışı: </span>Group names containing non-ASCII characters in bytes patterns.</p>
+<p><span class="versionmodified deprecated">3.11 sürümünden beri kullanım dışı: </span>Group <em>name</em> containing characters outside the ASCII range
+(<code class="docutils literal notranslate"><span class="pre">b'\x00'</span></code>-<code class="docutils literal notranslate"><span class="pre">b'\x7f'</span></code>) in <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> patterns.</p>
 </div>
 </dd>
 </dl>
@@ -636,11 +731,13 @@ optional and can be omitted. For example,
 will match with <code class="docutils literal notranslate"><span class="pre">'&lt;user&#64;host.com&gt;'</span></code> as well as <code class="docutils literal notranslate"><span class="pre">'user&#64;host.com'</span></code>, but
 not with <code class="docutils literal notranslate"><span class="pre">'&lt;user&#64;host.com'</span></code> nor <code class="docutils literal notranslate"><span class="pre">'user&#64;host.com&gt;'</span></code>.</p>
 <div class="deprecated">
-<p><span class="versionmodified deprecated">3.11 sürümünden beri kullanım dışı: </span>Group <em>id</em> containing anything except ASCII digits.</p>
+<p><span class="versionmodified deprecated">3.11 sürümünden beri kullanım dışı: </span>Group <em>id</em> containing anything except ASCII digits.
+Group <em>name</em> containing characters outside the ASCII range
+(<code class="docutils literal notranslate"><span class="pre">b'\x00'</span></code>-<code class="docutils literal notranslate"><span class="pre">b'\x7f'</span></code>) in <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> replacement strings.</p>
 </div>
 </dd>
 </dl>
-<p>The special sequences consist of <code class="docutils literal notranslate"><span class="pre">'\'</span></code> and a character from the list below.
+<p id="re-special-sequences">The special sequences consist of <code class="docutils literal notranslate"><span class="pre">'\'</span></code> and a character from the list below.
 If the ordinary character is not an ASCII digit or an ASCII letter, then the
 resulting RE will match the second character.  For example, <code class="docutils literal notranslate"><span class="pre">\$</span></code> matches the
 character <code class="docutils literal notranslate"><span class="pre">'$'</span></code>.</p>
@@ -775,13 +872,13 @@ it expands to the named Unicode character (e.g. <code class="docutils literal no
 </div>
 </section>
 <section id="module-contents">
-<span id="contents-of-module-re"></span><h2>Module Contents<a class="headerlink" href="#module-contents" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="contents-of-module-re"></span><h2>Module Contents<a class="headerlink" href="#module-contents" title="Permalink to this heading">¶</a></h2>
 <p>The module defines several functions, constants, and an exception. Some of the
 functions are simplified versions of the full featured methods for compiled
 regular expressions.  Most non-trivial applications always use the compiled
 form.</p>
 <section id="flags">
-<h3>Flags<a class="headerlink" href="#flags" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Flags<a class="headerlink" href="#flags" title="Permalink to this heading">¶</a></h3>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.6 sürümünde değişti: </span>Flag constants are now instances of <a class="reference internal" href="#re.RegexFlag" title="re.RegexFlag"><code class="xref py py-class docutils literal notranslate"><span class="pre">RegexFlag</span></code></a>, which is a subclass of
 <a class="reference internal" href="enum.html#enum.IntFlag" title="enum.IntFlag"><code class="xref py py-class docutils literal notranslate"><span class="pre">enum.IntFlag</span></code></a>.</p>
@@ -804,8 +901,8 @@ form.</p>
 perform ASCII-only matching instead of full Unicode matching.  This is only
 meaningful for Unicode patterns, and is ignored for byte patterns.
 Corresponds to the inline flag <code class="docutils literal notranslate"><span class="pre">(?a)</span></code>.</p>
-<p>Note that for backward compatibility, the <code class="xref py py-const docutils literal notranslate"><span class="pre">re.U</span></code> flag still
-exists (as well as its synonym <code class="xref py py-const docutils literal notranslate"><span class="pre">re.UNICODE</span></code> and its embedded
+<p>Note that for backward compatibility, the <a class="reference internal" href="#re.U" title="re.U"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.U</span></code></a> flag still
+exists (as well as its synonym <a class="reference internal" href="#re.UNICODE" title="re.UNICODE"><code class="xref py py-const docutils literal notranslate"><span class="pre">re.UNICODE</span></code></a> and its embedded
 counterpart <code class="docutils literal notranslate"><span class="pre">(?u)</span></code>), but these are redundant in Python 3 since
 matches are Unicode by default for strings (and Unicode matching
 isn’t allowed for bytes).</p>
@@ -903,6 +1000,18 @@ Corresponds to the inline flag <code class="docutils literal notranslate"><span 
 </dd></dl>
 
 <dl class="py data">
+<dt class="sig sig-object py" id="re.U">
+<span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">U</span></span><a class="headerlink" href="#re.U" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dt class="sig sig-object py" id="re.UNICODE">
+<span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">UNICODE</span></span><a class="headerlink" href="#re.UNICODE" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>In Python 2, this flag made <a class="reference internal" href="#re-special-sequences"><span class="std std-ref">special sequences</span></a>
+include Unicode characters in matches. Since Python 3, Unicode characters
+are matched by default.</p>
+<p>See <a class="reference internal" href="#re.A" title="re.A"><code class="xref py py-const docutils literal notranslate"><span class="pre">A</span></code></a> for restricting matching on ASCII characters instead.</p>
+<p>This flag is only kept for backward compatibility.</p>
+</dd></dl>
+
+<dl class="py data">
 <dt class="sig sig-object py" id="re.X">
 <span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">X</span></span><a class="headerlink" href="#re.X" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dt class="sig sig-object py" id="re.VERBOSE">
@@ -929,7 +1038,7 @@ decimal number are functionally equal:</p>
 
 </section>
 <section id="functions">
-<h3>Functions<a class="headerlink" href="#functions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Functions<a class="headerlink" href="#functions" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="re.compile">
 <span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">compile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pattern</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.compile" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -964,17 +1073,18 @@ about compiling regular expressions.</p>
 <dt class="sig sig-object py" id="re.search">
 <span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">search</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pattern</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">string</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.search" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Scan through <em>string</em> looking for the first location where the regular expression
-<em>pattern</em> produces a match, and return a corresponding <a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if no position in the string matches the
-pattern; note that this is different from finding a zero-length match at some
-point in the string.</p>
+<em>pattern</em> produces a match, and return a corresponding <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a>. Return
+<code class="docutils literal notranslate"><span class="pre">None</span></code> if no position in the string matches the pattern; note that this is
+different from finding a zero-length match at some point in the string.</p>
 </dd></dl>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="re.match">
 <span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">match</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pattern</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">string</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.match" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>If zero or more characters at the beginning of <em>string</em> match the regular
-expression <em>pattern</em>, return a corresponding <a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the string does not match the pattern;
-note that this is different from a zero-length match.</p>
+expression <em>pattern</em>, return a corresponding <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a>.  Return
+<code class="docutils literal notranslate"><span class="pre">None</span></code> if the string does not match the pattern; note that this is
+different from a zero-length match.</p>
 <p>Note that even in <a class="reference internal" href="#re.MULTILINE" title="re.MULTILINE"><code class="xref py py-const docutils literal notranslate"><span class="pre">MULTILINE</span></code></a> mode, <a class="reference internal" href="#re.match" title="re.match"><code class="xref py py-func docutils literal notranslate"><span class="pre">re.match()</span></code></a> will only match
 at the beginning of the string and not at the beginning of each line.</p>
 <p>If you want to locate a match anywhere in <em>string</em>, use <a class="reference internal" href="#re.search" title="re.search"><code class="xref py py-func docutils literal notranslate"><span class="pre">search()</span></code></a>
@@ -985,9 +1095,8 @@ instead (see also <a class="reference internal" href="#search-vs-match"><span cl
 <dt class="sig sig-object py" id="re.fullmatch">
 <span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">fullmatch</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pattern</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">string</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.fullmatch" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>If the whole <em>string</em> matches the regular expression <em>pattern</em>, return a
-corresponding <a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the
-string does not match the pattern; note that this is different from a
-zero-length match.</p>
+corresponding <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the string does not match
+the pattern; note that this is different from a zero-length match.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.4 sürümünde geldi.</span></p>
 </div>
@@ -1064,7 +1173,7 @@ affect the form of the result.</p>
 <dl class="py function">
 <dt class="sig sig-object py" id="re.finditer">
 <span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">finditer</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">pattern</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">string</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.finditer" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Return an <a class="reference internal" href="../glossary.html#term-iterator"><span class="xref std std-term">iterator</span></a> yielding <a class="reference internal" href="#match-objects"><span class="std std-ref">match objects</span></a> over
+<dd><p>Return an <a class="reference internal" href="../glossary.html#term-iterator"><span class="xref std std-term">iterator</span></a> yielding <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a> objects over
 all non-overlapping matches for the RE <em>pattern</em> in <em>string</em>.  The <em>string</em>
 is scanned left-to-right, and matches are returned in the order found.  Empty
 matches are included in the result.</p>
@@ -1093,8 +1202,8 @@ For example:</p>
 </pre></div>
 </div>
 <p>If <em>repl</em> is a function, it is called for every non-overlapping occurrence of
-<em>pattern</em>.  The function takes a single <a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>
-argument, and returns the replacement string.  For example:</p>
+<em>pattern</em>.  The function takes a single <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a> argument, and returns
+the replacement string.  For example:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">def</span> <span class="nf">dashrepl</span><span class="p">(</span><span class="n">matchobj</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="k">if</span> <span class="n">matchobj</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">==</span> <span class="s1">&#39;-&#39;</span><span class="p">:</span> <span class="k">return</span> <span class="s1">&#39; &#39;</span>
 <span class="gp">... </span>    <span class="k">else</span><span class="p">:</span> <span class="k">return</span> <span class="s1">&#39;-&#39;</span>
@@ -1104,7 +1213,7 @@ argument, and returns the replacement string.  For example:</p>
 <span class="go">&#39;Baked Beans &amp; Spam&#39;</span>
 </pre></div>
 </div>
-<p>The pattern may be a string or a <a class="reference internal" href="#re-objects"><span class="std std-ref">pattern object</span></a>.</p>
+<p>The pattern may be a string or a <a class="reference internal" href="#re.Pattern" title="re.Pattern"><code class="xref py py-class docutils literal notranslate"><span class="pre">Pattern</span></code></a>.</p>
 <p>The optional argument <em>count</em> is the maximum number of pattern occurrences to be
 replaced; <em>count</em> must be a non-negative integer.  If omitted or zero, all
 occurrences will be replaced. Empty matches for the pattern are replaced only
@@ -1139,7 +1248,8 @@ non-empty match.</p>
 </div>
 <div class="deprecated">
 <p><span class="versionmodified deprecated">3.11 sürümünden beri kullanım dışı: </span>Group <em>id</em> containing anything except ASCII digits.
-Group names containing non-ASCII characters in bytes replacement strings.</p>
+Group <em>name</em> containing characters outside the ASCII range
+(<code class="docutils literal notranslate"><span class="pre">b'\x00'</span></code>-<code class="docutils literal notranslate"><span class="pre">b'\x7f'</span></code>) in <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> replacement strings.</p>
 </div>
 </dd></dl>
 
@@ -1201,7 +1311,7 @@ are escaped. As a result, <code class="docutils literal notranslate"><span class
 
 </section>
 <section id="exceptions">
-<h3>Exceptions<a class="headerlink" href="#exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Exceptions<a class="headerlink" href="#exceptions" title="Permalink to this heading">¶</a></h3>
 <dl class="py exception">
 <dt class="sig sig-object py" id="re.error">
 <em class="property"><span class="pre">exception</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">error</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">msg</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pattern</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pos</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.error" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1248,16 +1358,24 @@ the following additional attributes:</p>
 </section>
 </section>
 <section id="regular-expression-objects">
-<span id="re-objects"></span><h2>Regular Expression Objects<a class="headerlink" href="#regular-expression-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Compiled regular expression objects support the following methods and
-attributes:</p>
+<span id="re-objects"></span><h2>Regular Expression Objects<a class="headerlink" href="#regular-expression-objects" title="Permalink to this heading">¶</a></h2>
+<dl class="py class">
+<dt class="sig sig-object py" id="re.Pattern">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">Pattern</span></span><a class="headerlink" href="#re.Pattern" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>Compiled regular expression object returned by <a class="reference internal" href="#re.compile" title="re.compile"><code class="xref py py-func docutils literal notranslate"><span class="pre">re.compile()</span></code></a>.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span><a class="reference internal" href="#re.Pattern" title="re.Pattern"><code class="xref py py-class docutils literal notranslate"><span class="pre">re.Pattern</span></code></a> supports <code class="docutils literal notranslate"><span class="pre">[]</span></code> to indicate a Unicode (str) or bytes pattern.
+See <a class="reference internal" href="stdtypes.html#types-genericalias"><span class="std std-ref">Genel Takma Ad Türü</span></a>.</p>
+</div>
+</dd></dl>
+
 <dl class="py method">
 <dt class="sig sig-object py" id="re.Pattern.search">
 <span class="sig-prename descclassname"><span class="pre">Pattern.</span></span><span class="sig-name descname"><span class="pre">search</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">string</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">pos</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">endpos</span></span></em><span class="optional">]</span><span class="optional">]</span><span class="sig-paren">)</span><a class="headerlink" href="#re.Pattern.search" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Scan through <em>string</em> looking for the first location where this regular
-expression produces a match, and return a corresponding <a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if no position in the string matches the
-pattern; note that this is different from finding a zero-length match at some
-point in the string.</p>
+expression produces a match, and return a corresponding <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a>.
+Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if no position in the string matches the pattern; note that
+this is different from finding a zero-length match at some point in the string.</p>
 <p>The optional second parameter <em>pos</em> gives an index in the string where the
 search is to start; it defaults to <code class="docutils literal notranslate"><span class="pre">0</span></code>.  This is not completely equivalent to
 slicing the string; the <code class="docutils literal notranslate"><span class="pre">'^'</span></code> pattern character matches at the real beginning
@@ -1281,9 +1399,9 @@ expression object, <code class="docutils literal notranslate"><span class="pre">
 <dt class="sig sig-object py" id="re.Pattern.match">
 <span class="sig-prename descclassname"><span class="pre">Pattern.</span></span><span class="sig-name descname"><span class="pre">match</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">string</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">pos</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">endpos</span></span></em><span class="optional">]</span><span class="optional">]</span><span class="sig-paren">)</span><a class="headerlink" href="#re.Pattern.match" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>If zero or more characters at the <em>beginning</em> of <em>string</em> match this regular
-expression, return a corresponding <a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>.
-Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the string does not match the pattern; note that this is
-different from a zero-length match.</p>
+expression, return a corresponding <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a>. Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the
+string does not match the pattern; note that this is different from a
+zero-length match.</p>
 <p>The optional <em>pos</em> and <em>endpos</em> parameters have the same meaning as for the
 <a class="reference internal" href="#re.Pattern.search" title="re.Pattern.search"><code class="xref py py-meth docutils literal notranslate"><span class="pre">search()</span></code></a> method.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">&quot;o&quot;</span><span class="p">)</span>
@@ -1300,8 +1418,8 @@ different from a zero-length match.</p>
 <dt class="sig sig-object py" id="re.Pattern.fullmatch">
 <span class="sig-prename descclassname"><span class="pre">Pattern.</span></span><span class="sig-name descname"><span class="pre">fullmatch</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">string</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">pos</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">endpos</span></span></em><span class="optional">]</span><span class="optional">]</span><span class="sig-paren">)</span><a class="headerlink" href="#re.Pattern.fullmatch" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>If the whole <em>string</em> matches this regular expression, return a corresponding
-<a class="reference internal" href="#match-objects"><span class="std std-ref">match object</span></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the string does not
-match the pattern; note that this is different from a zero-length match.</p>
+<a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a>.  Return <code class="docutils literal notranslate"><span class="pre">None</span></code> if the string does not match the pattern;
+note that this is different from a zero-length match.</p>
 <p>The optional <em>pos</em> and <em>endpos</em> parameters have the same meaning as for the
 <a class="reference internal" href="#re.Pattern.search" title="re.Pattern.search"><code class="xref py py-meth docutils literal notranslate"><span class="pre">search()</span></code></a> method.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">pattern</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="s2">&quot;o[gh]&quot;</span><span class="p">)</span>
@@ -1355,7 +1473,7 @@ region like for <a class="reference internal" href="#re.search" title="re.search
 <span class="sig-prename descclassname"><span class="pre">Pattern.</span></span><span class="sig-name descname"><span class="pre">flags</span></span><a class="headerlink" href="#re.Pattern.flags" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>The regex matching flags.  This is a combination of the flags given to
 <a class="reference internal" href="#re.compile" title="re.compile"><code class="xref py py-func docutils literal notranslate"><span class="pre">compile()</span></code></a>, any <code class="docutils literal notranslate"><span class="pre">(?...)</span></code> inline flags in the pattern, and implicit
-flags such as <code class="xref py py-data docutils literal notranslate"><span class="pre">UNICODE</span></code> if the pattern is a Unicode string.</p>
+flags such as <a class="reference internal" href="#re.UNICODE" title="re.UNICODE"><code class="xref py py-data docutils literal notranslate"><span class="pre">UNICODE</span></code></a> if the pattern is a Unicode string.</p>
 </dd></dl>
 
 <dl class="py attribute">
@@ -1384,7 +1502,7 @@ regular expression objects are considered atomic.</p>
 </div>
 </section>
 <section id="match-objects">
-<span id="id2"></span><h2>Match Objects<a class="headerlink" href="#match-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id2"></span><h2>Match Objects<a class="headerlink" href="#match-objects" title="Permalink to this heading">¶</a></h2>
 <p>Match objects always have a boolean value of <code class="docutils literal notranslate"><span class="pre">True</span></code>.
 Since <a class="reference internal" href="#re.Pattern.match" title="re.Pattern.match"><code class="xref py py-meth docutils literal notranslate"><span class="pre">match()</span></code></a> and <a class="reference internal" href="#re.Pattern.search" title="re.Pattern.search"><code class="xref py py-meth docutils literal notranslate"><span class="pre">search()</span></code></a> return <code class="docutils literal notranslate"><span class="pre">None</span></code>
 when there is no match, you can test whether there was a match with a simple
@@ -1394,7 +1512,16 @@ when there is no match, you can test whether there was a match with a simple
     <span class="n">process</span><span class="p">(</span><span class="n">match</span><span class="p">)</span>
 </pre></div>
 </div>
-<p>Match objects support the following methods and attributes:</p>
+<dl class="py class">
+<dt class="sig sig-object py" id="re.Match">
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">re.</span></span><span class="sig-name descname"><span class="pre">Match</span></span><a class="headerlink" href="#re.Match" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>Match object returned by successful <code class="docutils literal notranslate"><span class="pre">match</span></code>es and <code class="docutils literal notranslate"><span class="pre">search</span></code>es.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span><a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">re.Match</span></code></a> supports <code class="docutils literal notranslate"><span class="pre">[]</span></code> to indicate a Unicode (str) or bytes match.
+See <a class="reference internal" href="stdtypes.html#types-genericalias"><span class="std std-ref">Genel Takma Ad Türü</span></a>.</p>
+</div>
+</dd></dl>
+
 <dl class="py method">
 <dt class="sig sig-object py" id="re.Match.expand">
 <span class="sig-prename descclassname"><span class="pre">Match.</span></span><span class="sig-name descname"><span class="pre">expand</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">template</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#re.Match.expand" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1611,9 +1738,9 @@ are considered atomic.</p>
 </div>
 </section>
 <section id="regular-expression-examples">
-<span id="re-examples"></span><h2>Regular Expression Examples<a class="headerlink" href="#regular-expression-examples" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="re-examples"></span><h2>Regular Expression Examples<a class="headerlink" href="#regular-expression-examples" title="Permalink to this heading">¶</a></h2>
 <section id="checking-for-a-pair">
-<h3>Checking for a Pair<a class="headerlink" href="#checking-for-a-pair" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Checking for a Pair<a class="headerlink" href="#checking-for-a-pair" title="Permalink to this heading">¶</a></h3>
 <p>In this example, we’ll use the following helper function to display match
 objects a little more gracefully:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">displaymatch</span><span class="p">(</span><span class="n">match</span><span class="p">):</span>
@@ -1665,17 +1792,13 @@ To match this with a regular expression, one could use backreferences as such:</
 </div>
 </section>
 <section id="simulating-scanf">
-<h3>Simulating scanf()<a class="headerlink" href="#simulating-scanf" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Simulating scanf()<a class="headerlink" href="#simulating-scanf" title="Permalink to this heading">¶</a></h3>
 <p id="index-40">Python does not currently have an equivalent to <code class="xref c c-func docutils literal notranslate"><span class="pre">scanf()</span></code>.  Regular
 expressions are generally more powerful, though also more verbose, than
 <code class="xref c c-func docutils literal notranslate"><span class="pre">scanf()</span></code> format strings.  The table below offers some more-or-less
 equivalent mappings between <code class="xref c c-func docutils literal notranslate"><span class="pre">scanf()</span></code> format tokens and regular
 expressions.</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 42%" />
-<col style="width: 58%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p><code class="xref c c-func docutils literal notranslate"><span class="pre">scanf()</span></code> Token</p></th>
 <th class="head"><p>Regular Expression</p></th>
@@ -1725,7 +1848,7 @@ expressions.</p>
 </div>
 </section>
 <section id="search-vs-match">
-<span id="id3"></span><h3>search() vs. match()<a class="headerlink" href="#search-vs-match" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id3"></span><h3>search() vs. match()<a class="headerlink" href="#search-vs-match" title="Permalink to this heading">¶</a></h3>
 <p>Python offers different primitive operations based on regular expressions:</p>
 <ul class="simple">
 <li><p><a class="reference internal" href="#re.match" title="re.match"><code class="xref py py-func docutils literal notranslate"><span class="pre">re.match()</span></code></a> checks for a match only at the beginning of the string</p></li>
@@ -1760,14 +1883,14 @@ beginning with <code class="docutils literal notranslate"><span class="pre">'^'<
 </div>
 </section>
 <section id="making-a-phonebook">
-<h3>Making a Phonebook<a class="headerlink" href="#making-a-phonebook" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Making a Phonebook<a class="headerlink" href="#making-a-phonebook" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="#re.split" title="re.split"><code class="xref py py-func docutils literal notranslate"><span class="pre">split()</span></code></a> splits a string into a list delimited by the passed pattern.  The
 method is invaluable for converting textual data into data structures that can be
 easily read and modified by Python as demonstrated in the following example that
 creates a phonebook.</p>
 <p>First, here is the input.  Normally it may come from a file, here we are using
 triple-quoted string syntax</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;Ross McFluff: 834.345.1254 155 Elm Street</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;&quot;&quot;Ross McFluff: 834.345.1254 155 Elm Street</span>
 <span class="gp">...</span>
 <span class="gp">... </span><span class="s2">Ronald Heathmore: 892.345.3428 436 Finley Avenue</span>
 <span class="gp">... </span><span class="s2">Frank Burger: 925.541.7625 662 South Dogwood Way</span>
@@ -1778,7 +1901,7 @@ triple-quoted string syntax</p>
 </div>
 <p>The entries are separated by one or more newlines. Now we convert the string
 into a list with each nonempty line having its own entry:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">entries</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">+&quot;</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">entries</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;</span><span class="se">\n</span><span class="s2">+&quot;</span><span class="p">,</span> <span class="n">text</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">entries</span>
 <span class="go">[&#39;Ross McFluff: 834.345.1254 155 Elm Street&#39;,</span>
 <span class="go">&#39;Ronald Heathmore: 892.345.3428 436 Finley Avenue&#39;,</span>
@@ -1789,7 +1912,7 @@ into a list with each nonempty line having its own entry:</p>
 <p>Finally, split each entry into a list with first name, last name, telephone
 number, and address.  We use the <code class="docutils literal notranslate"><span class="pre">maxsplit</span></code> parameter of <a class="reference internal" href="#re.split" title="re.split"><code class="xref py py-func docutils literal notranslate"><span class="pre">split()</span></code></a>
 because the address has spaces, our splitting pattern, in it:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;:? &quot;</span><span class="p">,</span> <span class="n">entry</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">entries</span><span class="p">]</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;:? &quot;</span><span class="p">,</span> <span class="n">entry</span><span class="p">,</span> <span class="mi">3</span><span class="p">)</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">entries</span><span class="p">]</span>
 <span class="go">[[&#39;Ross&#39;, &#39;McFluff&#39;, &#39;834.345.1254&#39;, &#39;155 Elm Street&#39;],</span>
 <span class="go">[&#39;Ronald&#39;, &#39;Heathmore&#39;, &#39;892.345.3428&#39;, &#39;436 Finley Avenue&#39;],</span>
 <span class="go">[&#39;Frank&#39;, &#39;Burger&#39;, &#39;925.541.7625&#39;, &#39;662 South Dogwood Way&#39;],</span>
@@ -1799,7 +1922,7 @@ because the address has spaces, our splitting pattern, in it:</p>
 <p>The <code class="docutils literal notranslate"><span class="pre">:?</span></code> pattern matches the colon after the last name, so that it does not
 occur in the result list.  With a <code class="docutils literal notranslate"><span class="pre">maxsplit</span></code> of <code class="docutils literal notranslate"><span class="pre">4</span></code>, we could separate the
 house number from the street name:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;:? &quot;</span><span class="p">,</span> <span class="n">entry</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">entries</span><span class="p">]</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="p">[</span><span class="n">re</span><span class="o">.</span><span class="n">split</span><span class="p">(</span><span class="s2">&quot;:? &quot;</span><span class="p">,</span> <span class="n">entry</span><span class="p">,</span> <span class="mi">4</span><span class="p">)</span> <span class="k">for</span> <span class="n">entry</span> <span class="ow">in</span> <span class="n">entries</span><span class="p">]</span>
 <span class="go">[[&#39;Ross&#39;, &#39;McFluff&#39;, &#39;834.345.1254&#39;, &#39;155&#39;, &#39;Elm Street&#39;],</span>
 <span class="go">[&#39;Ronald&#39;, &#39;Heathmore&#39;, &#39;892.345.3428&#39;, &#39;436&#39;, &#39;Finley Avenue&#39;],</span>
 <span class="go">[&#39;Frank&#39;, &#39;Burger&#39;, &#39;925.541.7625&#39;, &#39;662&#39;, &#39;South Dogwood Way&#39;],</span>
@@ -1808,7 +1931,7 @@ house number from the street name:</p>
 </div>
 </section>
 <section id="text-munging">
-<h3>Text Munging<a class="headerlink" href="#text-munging" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Text Munging<a class="headerlink" href="#text-munging" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="#re.sub" title="re.sub"><code class="xref py py-func docutils literal notranslate"><span class="pre">sub()</span></code></a> replaces every occurrence of a pattern with a string or the
 result of a function.  This example demonstrates using <a class="reference internal" href="#re.sub" title="re.sub"><code class="xref py py-func docutils literal notranslate"><span class="pre">sub()</span></code></a> with
 a function to “munge” text, or randomize the order of all the characters
@@ -1826,7 +1949,7 @@ in each word of a sentence except for the first and last characters:</p>
 </div>
 </section>
 <section id="finding-all-adverbs">
-<h3>Finding all Adverbs<a class="headerlink" href="#finding-all-adverbs" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Finding all Adverbs<a class="headerlink" href="#finding-all-adverbs" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="#re.findall" title="re.findall"><code class="xref py py-func docutils literal notranslate"><span class="pre">findall()</span></code></a> matches <em>all</em> occurrences of a pattern, not just the first
 one as <a class="reference internal" href="#re.search" title="re.search"><code class="xref py py-func docutils literal notranslate"><span class="pre">search()</span></code></a> does.  For example, if a writer wanted to
 find all of the adverbs in some text, they might use <a class="reference internal" href="#re.findall" title="re.findall"><code class="xref py py-func docutils literal notranslate"><span class="pre">findall()</span></code></a> in
@@ -1838,11 +1961,12 @@ the following manner:</p>
 </div>
 </section>
 <section id="finding-all-adverbs-and-their-positions">
-<h3>Finding all Adverbs and their Positions<a class="headerlink" href="#finding-all-adverbs-and-their-positions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Finding all Adverbs and their Positions<a class="headerlink" href="#finding-all-adverbs-and-their-positions" title="Permalink to this heading">¶</a></h3>
 <p>If one wants more information about all matches of a pattern than the matched
-text, <a class="reference internal" href="#re.finditer" title="re.finditer"><code class="xref py py-func docutils literal notranslate"><span class="pre">finditer()</span></code></a> is useful as it provides <a class="reference internal" href="#match-objects"><span class="std std-ref">match objects</span></a> instead of strings.  Continuing with the previous example, if
-a writer wanted to find all of the adverbs <em>and their positions</em> in
-some text, they would use <a class="reference internal" href="#re.finditer" title="re.finditer"><code class="xref py py-func docutils literal notranslate"><span class="pre">finditer()</span></code></a> in the following manner:</p>
+text, <a class="reference internal" href="#re.finditer" title="re.finditer"><code class="xref py py-func docutils literal notranslate"><span class="pre">finditer()</span></code></a> is useful as it provides <a class="reference internal" href="#re.Match" title="re.Match"><code class="xref py py-class docutils literal notranslate"><span class="pre">Match</span></code></a> objects
+instead of strings.  Continuing with the previous example, if a writer wanted
+to find all of the adverbs <em>and their positions</em> in some text, they would use
+<a class="reference internal" href="#re.finditer" title="re.finditer"><code class="xref py py-func docutils literal notranslate"><span class="pre">finditer()</span></code></a> in the following manner:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">text</span> <span class="o">=</span> <span class="s2">&quot;He was carefully disguised but captured quickly by police.&quot;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">re</span><span class="o">.</span><span class="n">finditer</span><span class="p">(</span><span class="sa">r</span><span class="s2">&quot;\w+ly\b&quot;</span><span class="p">,</span> <span class="n">text</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="s1">&#39;</span><span class="si">%02d</span><span class="s1">-</span><span class="si">%02d</span><span class="s1">: </span><span class="si">%s</span><span class="s1">&#39;</span> <span class="o">%</span> <span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">start</span><span class="p">(),</span> <span class="n">m</span><span class="o">.</span><span class="n">end</span><span class="p">(),</span> <span class="n">m</span><span class="o">.</span><span class="n">group</span><span class="p">(</span><span class="mi">0</span><span class="p">)))</span>
@@ -1852,7 +1976,7 @@ some text, they would use <a class="reference internal" href="#re.finditer" titl
 </div>
 </section>
 <section id="raw-string-notation">
-<h3>Raw String Notation<a class="headerlink" href="#raw-string-notation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Raw String Notation<a class="headerlink" href="#raw-string-notation" title="Permalink to this heading">¶</a></h3>
 <p>Raw string notation (<code class="docutils literal notranslate"><span class="pre">r&quot;text&quot;</span></code>) keeps regular expressions sane.  Without it,
 every backslash (<code class="docutils literal notranslate"><span class="pre">'\'</span></code>) in a regular expression would have to be prefixed with
 another one to escape it.  For example, the two following lines of code are
@@ -1875,7 +1999,7 @@ functionally identical:</p>
 </div>
 </section>
 <section id="writing-a-tokenizer">
-<h3>Writing a Tokenizer<a class="headerlink" href="#writing-a-tokenizer" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Writing a Tokenizer<a class="headerlink" href="#writing-a-tokenizer" title="Permalink to this heading">¶</a></h3>
 <p>A <a class="reference external" href="https://en.wikipedia.org/wiki/Lexical_analysis">tokenizer or scanner</a>
 analyzes a string to categorize groups of characters.  This is a useful first
 step in writing a compiler or interpreter.</p>
@@ -1957,14 +2081,15 @@ successive matches:</p>
 <span class="n">Token</span><span class="p">(</span><span class="nb">type</span><span class="o">=</span><span class="s1">&#39;END&#39;</span><span class="p">,</span> <span class="n">value</span><span class="o">=</span><span class="s1">&#39;;&#39;</span><span class="p">,</span> <span class="n">line</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">column</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
 </pre></div>
 </div>
-<dl class="citation">
-<dt class="label" id="frie09"><span class="brackets"><a class="fn-backref" href="#id1">Frie09</a></span></dt>
-<dd><p>Friedl, Jeffrey. Mastering Regular Expressions. 3rd ed., O’Reilly
+<div role="list" class="citation-list">
+<div class="citation" id="frie09" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">Frie09</a><span class="fn-bracket">]</span></span>
+<p>Friedl, Jeffrey. Mastering Regular Expressions. 3rd ed., O’Reilly
 Media, 2009. The third edition of the book no longer covers Python at all,
 but the first edition covered writing good regular expression patterns in
 great detail.</p>
-</dd>
-</dl>
+</div>
+</div>
 </section>
 </section>
 </section>
@@ -1982,13 +2107,91 @@ great detail.</p>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">re</span></code> — Regular expression operations</a><ul>
 <li><a class="reference internal" href="#regular-expression-syntax">Regular Expression Syntax</a></li>
 <li><a class="reference internal" href="#module-contents">Module Contents</a><ul>
-<li><a class="reference internal" href="#flags">Flags</a></li>
-<li><a class="reference internal" href="#functions">Functions</a></li>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
+<li><a class="reference internal" href="#flags">Flags</a><ul>
+<li><a class="reference internal" href="#re.RegexFlag"><code class="docutils literal notranslate"><span class="pre">RegexFlag</span></code></a></li>
+<li><a class="reference internal" href="#re.A"><code class="docutils literal notranslate"><span class="pre">A</span></code></a></li>
+<li><a class="reference internal" href="#re.ASCII"><code class="docutils literal notranslate"><span class="pre">ASCII</span></code></a></li>
+<li><a class="reference internal" href="#re.DEBUG"><code class="docutils literal notranslate"><span class="pre">DEBUG</span></code></a></li>
+<li><a class="reference internal" href="#re.I"><code class="docutils literal notranslate"><span class="pre">I</span></code></a></li>
+<li><a class="reference internal" href="#re.IGNORECASE"><code class="docutils literal notranslate"><span class="pre">IGNORECASE</span></code></a></li>
+<li><a class="reference internal" href="#re.L"><code class="docutils literal notranslate"><span class="pre">L</span></code></a></li>
+<li><a class="reference internal" href="#re.LOCALE"><code class="docutils literal notranslate"><span class="pre">LOCALE</span></code></a></li>
+<li><a class="reference internal" href="#re.M"><code class="docutils literal notranslate"><span class="pre">M</span></code></a></li>
+<li><a class="reference internal" href="#re.MULTILINE"><code class="docutils literal notranslate"><span class="pre">MULTILINE</span></code></a></li>
+<li><a class="reference internal" href="#re.NOFLAG"><code class="docutils literal notranslate"><span class="pre">NOFLAG</span></code></a></li>
+<li><a class="reference internal" href="#re.S"><code class="docutils literal notranslate"><span class="pre">S</span></code></a></li>
+<li><a class="reference internal" href="#re.DOTALL"><code class="docutils literal notranslate"><span class="pre">DOTALL</span></code></a></li>
+<li><a class="reference internal" href="#re.U"><code class="docutils literal notranslate"><span class="pre">U</span></code></a></li>
+<li><a class="reference internal" href="#re.UNICODE"><code class="docutils literal notranslate"><span class="pre">UNICODE</span></code></a></li>
+<li><a class="reference internal" href="#re.X"><code class="docutils literal notranslate"><span class="pre">X</span></code></a></li>
+<li><a class="reference internal" href="#re.VERBOSE"><code class="docutils literal notranslate"><span class="pre">VERBOSE</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#regular-expression-objects">Regular Expression Objects</a></li>
-<li><a class="reference internal" href="#match-objects">Match Objects</a></li>
+<li><a class="reference internal" href="#functions">Functions</a><ul>
+<li><a class="reference internal" href="#re.compile"><code class="docutils literal notranslate"><span class="pre">compile()</span></code></a></li>
+<li><a class="reference internal" href="#re.search"><code class="docutils literal notranslate"><span class="pre">search()</span></code></a></li>
+<li><a class="reference internal" href="#re.match"><code class="docutils literal notranslate"><span class="pre">match()</span></code></a></li>
+<li><a class="reference internal" href="#re.fullmatch"><code class="docutils literal notranslate"><span class="pre">fullmatch()</span></code></a></li>
+<li><a class="reference internal" href="#re.split"><code class="docutils literal notranslate"><span class="pre">split()</span></code></a></li>
+<li><a class="reference internal" href="#re.findall"><code class="docutils literal notranslate"><span class="pre">findall()</span></code></a></li>
+<li><a class="reference internal" href="#re.finditer"><code class="docutils literal notranslate"><span class="pre">finditer()</span></code></a></li>
+<li><a class="reference internal" href="#re.sub"><code class="docutils literal notranslate"><span class="pre">sub()</span></code></a></li>
+<li><a class="reference internal" href="#re.subn"><code class="docutils literal notranslate"><span class="pre">subn()</span></code></a></li>
+<li><a class="reference internal" href="#re.escape"><code class="docutils literal notranslate"><span class="pre">escape()</span></code></a></li>
+<li><a class="reference internal" href="#re.purge"><code class="docutils literal notranslate"><span class="pre">purge()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#re.error"><code class="docutils literal notranslate"><span class="pre">error</span></code></a><ul>
+<li><a class="reference internal" href="#re.error.msg"><code class="docutils literal notranslate"><span class="pre">error.msg</span></code></a></li>
+<li><a class="reference internal" href="#re.error.pattern"><code class="docutils literal notranslate"><span class="pre">error.pattern</span></code></a></li>
+<li><a class="reference internal" href="#re.error.pos"><code class="docutils literal notranslate"><span class="pre">error.pos</span></code></a></li>
+<li><a class="reference internal" href="#re.error.lineno"><code class="docutils literal notranslate"><span class="pre">error.lineno</span></code></a></li>
+<li><a class="reference internal" href="#re.error.colno"><code class="docutils literal notranslate"><span class="pre">error.colno</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#regular-expression-objects">Regular Expression Objects</a><ul>
+<li><a class="reference internal" href="#re.Pattern"><code class="docutils literal notranslate"><span class="pre">Pattern</span></code></a><ul>
+<li><a class="reference internal" href="#re.Pattern.search"><code class="docutils literal notranslate"><span class="pre">Pattern.search()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.match"><code class="docutils literal notranslate"><span class="pre">Pattern.match()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.fullmatch"><code class="docutils literal notranslate"><span class="pre">Pattern.fullmatch()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.split"><code class="docutils literal notranslate"><span class="pre">Pattern.split()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.findall"><code class="docutils literal notranslate"><span class="pre">Pattern.findall()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.finditer"><code class="docutils literal notranslate"><span class="pre">Pattern.finditer()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.sub"><code class="docutils literal notranslate"><span class="pre">Pattern.sub()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.subn"><code class="docutils literal notranslate"><span class="pre">Pattern.subn()</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.flags"><code class="docutils literal notranslate"><span class="pre">Pattern.flags</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.groups"><code class="docutils literal notranslate"><span class="pre">Pattern.groups</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.groupindex"><code class="docutils literal notranslate"><span class="pre">Pattern.groupindex</span></code></a></li>
+<li><a class="reference internal" href="#re.Pattern.pattern"><code class="docutils literal notranslate"><span class="pre">Pattern.pattern</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#match-objects">Match Objects</a><ul>
+<li><a class="reference internal" href="#re.Match"><code class="docutils literal notranslate"><span class="pre">Match</span></code></a><ul>
+<li><a class="reference internal" href="#re.Match.expand"><code class="docutils literal notranslate"><span class="pre">Match.expand()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.group"><code class="docutils literal notranslate"><span class="pre">Match.group()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.__getitem__"><code class="docutils literal notranslate"><span class="pre">Match.__getitem__()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.groups"><code class="docutils literal notranslate"><span class="pre">Match.groups()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.groupdict"><code class="docutils literal notranslate"><span class="pre">Match.groupdict()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.start"><code class="docutils literal notranslate"><span class="pre">Match.start()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.end"><code class="docutils literal notranslate"><span class="pre">Match.end()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.span"><code class="docutils literal notranslate"><span class="pre">Match.span()</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.pos"><code class="docutils literal notranslate"><span class="pre">Match.pos</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.endpos"><code class="docutils literal notranslate"><span class="pre">Match.endpos</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.lastindex"><code class="docutils literal notranslate"><span class="pre">Match.lastindex</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.lastgroup"><code class="docutils literal notranslate"><span class="pre">Match.lastgroup</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.re"><code class="docutils literal notranslate"><span class="pre">Match.re</span></code></a></li>
+<li><a class="reference internal" href="#re.Match.string"><code class="docutils literal notranslate"><span class="pre">Match.string</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#regular-expression-examples">Regular Expression Examples</a><ul>
 <li><a class="reference internal" href="#checking-for-a-pair">Checking for a Pair</a></li>
 <li><a class="reference internal" href="#simulating-scanf">Simulating scanf()</a></li>
@@ -2028,6 +2231,10 @@ great detail.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2057,7 +2264,7 @@ great detail.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -2068,14 +2275,21 @@ great detail.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2094,11 +2308,11 @@ great detail.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

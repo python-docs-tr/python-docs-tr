@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="http.client — HTTP protocol client" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/http.client.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/http/client.py This module defines classes that implement the client side of the HTTP and HTTPS protocols. It is normally not used directly — the module urllib.request uses it to h..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>http.client — HTTP protocol client &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>http.client — HTTP protocol client &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,41 +52,106 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.client</span></code> — HTTP protocol client</a><ul>
-<li><a class="reference internal" href="#httpconnection-objects">HTTPConnection Objects</a></li>
-<li><a class="reference internal" href="#httpresponse-objects">HTTPResponse Objects</a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection"><code class="docutils literal notranslate"><span class="pre">HTTPConnection</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPSConnection"><code class="docutils literal notranslate"><span class="pre">HTTPSConnection</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse"><code class="docutils literal notranslate"><span class="pre">HTTPResponse</span></code></a></li>
+<li><a class="reference internal" href="#http.client.parse_headers"><code class="docutils literal notranslate"><span class="pre">parse_headers()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPException"><code class="docutils literal notranslate"><span class="pre">HTTPException</span></code></a></li>
+<li><a class="reference internal" href="#http.client.NotConnected"><code class="docutils literal notranslate"><span class="pre">NotConnected</span></code></a></li>
+<li><a class="reference internal" href="#http.client.InvalidURL"><code class="docutils literal notranslate"><span class="pre">InvalidURL</span></code></a></li>
+<li><a class="reference internal" href="#http.client.UnknownProtocol"><code class="docutils literal notranslate"><span class="pre">UnknownProtocol</span></code></a></li>
+<li><a class="reference internal" href="#http.client.UnknownTransferEncoding"><code class="docutils literal notranslate"><span class="pre">UnknownTransferEncoding</span></code></a></li>
+<li><a class="reference internal" href="#http.client.UnimplementedFileMode"><code class="docutils literal notranslate"><span class="pre">UnimplementedFileMode</span></code></a></li>
+<li><a class="reference internal" href="#http.client.IncompleteRead"><code class="docutils literal notranslate"><span class="pre">IncompleteRead</span></code></a></li>
+<li><a class="reference internal" href="#http.client.ImproperConnectionState"><code class="docutils literal notranslate"><span class="pre">ImproperConnectionState</span></code></a></li>
+<li><a class="reference internal" href="#http.client.CannotSendRequest"><code class="docutils literal notranslate"><span class="pre">CannotSendRequest</span></code></a></li>
+<li><a class="reference internal" href="#http.client.CannotSendHeader"><code class="docutils literal notranslate"><span class="pre">CannotSendHeader</span></code></a></li>
+<li><a class="reference internal" href="#http.client.ResponseNotReady"><code class="docutils literal notranslate"><span class="pre">ResponseNotReady</span></code></a></li>
+<li><a class="reference internal" href="#http.client.BadStatusLine"><code class="docutils literal notranslate"><span class="pre">BadStatusLine</span></code></a></li>
+<li><a class="reference internal" href="#http.client.LineTooLong"><code class="docutils literal notranslate"><span class="pre">LineTooLong</span></code></a></li>
+<li><a class="reference internal" href="#http.client.RemoteDisconnected"><code class="docutils literal notranslate"><span class="pre">RemoteDisconnected</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTP_PORT"><code class="docutils literal notranslate"><span class="pre">HTTP_PORT</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPS_PORT"><code class="docutils literal notranslate"><span class="pre">HTTPS_PORT</span></code></a></li>
+<li><a class="reference internal" href="#http.client.responses"><code class="docutils literal notranslate"><span class="pre">responses</span></code></a></li>
+<li><a class="reference internal" href="#httpconnection-objects">HTTPConnection Objects</a><ul>
+<li><a class="reference internal" href="#http.client.HTTPConnection.request"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.request()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.getresponse"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.getresponse()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.set_debuglevel"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.set_debuglevel()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.set_tunnel"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.set_tunnel()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.connect"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.connect()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.close"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.close()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.blocksize"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.blocksize</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.putrequest"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.putrequest()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.putheader"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.putheader()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.endheaders"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.endheaders()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.send"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.send()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#httpresponse-objects">HTTPResponse Objects</a><ul>
+<li><a class="reference internal" href="#http.client.HTTPResponse.read"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.read()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.readinto"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.readinto()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.getheader"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.getheader()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.getheaders"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.getheaders()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.fileno"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.fileno()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.msg"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.msg</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.version"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.version</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.url"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.url</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.headers"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.headers</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.status"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.status</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.reason"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.reason</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.debuglevel"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.debuglevel</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.closed"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.closed</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.geturl"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.geturl()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.info"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.info()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.getcode"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.getcode()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#examples">Examples</a></li>
 <li><a class="reference internal" href="#httpmessage-objects">HTTPMessage Objects</a></li>
 </ul>
@@ -146,7 +211,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -157,14 +222,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -175,7 +247,7 @@
           <div class="body" role="main">
             
   <section id="module-http.client">
-<span id="http-client-http-protocol-client"></span><h1><a class="reference internal" href="#module-http.client" title="http.client: HTTP and HTTPS protocol client (requires sockets)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.client</span></code></a> — HTTP protocol client<a class="headerlink" href="#module-http.client" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="http-client-http-protocol-client"></span><h1><a class="reference internal" href="#module-http.client" title="http.client: HTTP and HTTPS protocol client (requires sockets)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.client</span></code></a> — HTTP protocol client<a class="headerlink" href="#module-http.client" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/http/client.py">Lib/http/client.py</a></p>
 <span class="target" id="index-0"></span><hr class="docutils" id="index-1" />
 <p>This module defines classes that implement the client side of the HTTP and
@@ -245,7 +317,7 @@ options.</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.2 sürümünde değişti: </span>This class now supports HTTPS virtual hosts if possible (that is,
-if <a class="reference internal" href="ssl.html#ssl.HAS_SNI" title="ssl.HAS_SNI"><code class="xref py py-data docutils literal notranslate"><span class="pre">ssl.HAS_SNI</span></code></a> is true).</p>
+if <a class="reference internal" href="ssl.html#ssl.HAS_SNI" title="ssl.HAS_SNI"><code class="xref py py-const docutils literal notranslate"><span class="pre">ssl.HAS_SNI</span></code></a> is true).</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.4 sürümünde değişti: </span>The <em>strict</em> parameter was removed. HTTP 0.9-style “Simple Responses” are
@@ -428,13 +500,16 @@ has closed the connection.</p>
 <p>See <a class="reference internal" href="http.html#http-status-codes"><span class="std std-ref">HTTP status codes</span></a> for a list of HTTP status codes that are
 available in this module as constants.</p>
 <section id="httpconnection-objects">
-<span id="id1"></span><h2>HTTPConnection Objects<a class="headerlink" href="#httpconnection-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id1"></span><h2>HTTPConnection Objects<a class="headerlink" href="#httpconnection-objects" title="Permalink to this heading">¶</a></h2>
 <p><a class="reference internal" href="#http.client.HTTPConnection" title="http.client.HTTPConnection"><code class="xref py py-class docutils literal notranslate"><span class="pre">HTTPConnection</span></code></a> instances have the following methods:</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="http.client.HTTPConnection.request">
 <span class="sig-prename descclassname"><span class="pre">HTTPConnection.</span></span><span class="sig-name descname"><span class="pre">request</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">method</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">url</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">body</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">headers</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">{}</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encode_chunked</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#http.client.HTTPConnection.request" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>This will send a request to the server using the HTTP request
-method <em>method</em> and the selector <em>url</em>.</p>
+method <em>method</em> and the request URI <em>url</em>. The provided <em>url</em> must be
+an absolute path to conform with <span class="target" id="index-3"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc2616.html#section-5.1.2"><strong>RFC 2616 §5.1.2</strong></a>
+(unless connecting to an HTTP proxy server or using the <code class="docutils literal notranslate"><span class="pre">OPTIONS</span></code> or
+<code class="docutils literal notranslate"><span class="pre">CONNECT</span></code> methods).</p>
 <p>If <em>body</em> is specified, the specified data is sent after the headers are
 finished.  It may be a <a class="reference internal" href="stdtypes.html#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>, a <a class="reference internal" href="../glossary.html#term-bytes-like-object"><span class="xref std std-term">bytes-like object</span></a>, an
 open <a class="reference internal" href="../glossary.html#term-file-object"><span class="xref std std-term">file object</span></a>, or an iterable of <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a>.  If <em>body</em>
@@ -447,7 +522,10 @@ method will be encoded as ISO-8859-1, otherwise the data returned by
 <code class="docutils literal notranslate"><span class="pre">read()</span></code> is sent as is.  If <em>body</em> is an iterable, the elements of the
 iterable are sent as is until the iterable is exhausted.</p>
 <p>The <em>headers</em> argument should be a mapping of extra HTTP headers to send
-with the request.</p>
+with the request. A <span class="target" id="index-4"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc2616.html#section-14.23"><strong>Host header</strong></a>
+must be provided to conform with <span class="target" id="index-5"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc2616.html#section-5.1.2"><strong>RFC 2616 §5.1.2</strong></a>
+(unless connecting to an HTTP proxy server or using the <code class="docutils literal notranslate"><span class="pre">OPTIONS</span></code> or
+<code class="docutils literal notranslate"><span class="pre">CONNECT</span></code> methods).</p>
 <p>If <em>headers</em> contains neither Content-Length nor Transfer-Encoding,
 but there is a request body, one of those
 header fields will be added automatically.  If
@@ -463,6 +541,16 @@ Content-Length.</p>
 specified in <em>headers</em>.  If <em>encode_chunked</em> is <code class="docutils literal notranslate"><span class="pre">False</span></code>, the
 HTTPConnection object assumes that all encoding is handled by the
 calling code.  If it is <code class="docutils literal notranslate"><span class="pre">True</span></code>, the body will be chunk-encoded.</p>
+<p>For example, to perform a <code class="docutils literal notranslate"><span class="pre">GET</span></code> request to <code class="docutils literal notranslate"><span class="pre">https://docs.python.org/3/</span></code>:</p>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">http.client</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">host</span> <span class="o">=</span> <span class="s2">&quot;docs.python.org&quot;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">conn</span> <span class="o">=</span> <span class="n">http</span><span class="o">.</span><span class="n">client</span><span class="o">.</span><span class="n">HTTPSConnection</span><span class="p">(</span><span class="n">host</span><span class="p">)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">conn</span><span class="o">.</span><span class="n">request</span><span class="p">(</span><span class="s2">&quot;GET&quot;</span><span class="p">,</span> <span class="s2">&quot;/3/&quot;</span><span class="p">,</span> <span class="n">headers</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;Host&quot;</span><span class="p">:</span> <span class="n">host</span><span class="p">})</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">response</span> <span class="o">=</span> <span class="n">conn</span><span class="o">.</span><span class="n">getresponse</span><span class="p">()</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="n">response</span><span class="o">.</span><span class="n">status</span><span class="p">,</span> <span class="n">response</span><span class="o">.</span><span class="n">reason</span><span class="p">)</span>
+<span class="go">200 OK</span>
+</pre></div>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>Chunked transfer encoding has been added to the HTTP protocol
@@ -577,7 +665,7 @@ with non-False values.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="http.client.HTTPConnection.putheader">
 <span class="sig-prename descclassname"><span class="pre">HTTPConnection.</span></span><span class="sig-name descname"><span class="pre">putheader</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">header</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">argument</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">...</span></span></em><span class="optional">]</span><span class="sig-paren">)</span><a class="headerlink" href="#http.client.HTTPConnection.putheader" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Send an <span class="target" id="index-3"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc822.html"><strong>RFC 822</strong></a>-style header to the server.  It sends a line to the server
+<dd><p>Send an <span class="target" id="index-6"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc822.html"><strong>RFC 822</strong></a>-style header to the server.  It sends a line to the server
 consisting of the header, a colon and a space, and the first argument.  If more
 arguments are given, continuation lines are sent, each consisting of a tab and
 an argument.</p>
@@ -590,7 +678,7 @@ an argument.</p>
 optional <em>message_body</em> argument can be used to pass a message body
 associated with the request.</p>
 <p>If <em>encode_chunked</em> is <code class="docutils literal notranslate"><span class="pre">True</span></code>, the result of each iteration of
-<em>message_body</em> will be chunk-encoded as specified in <span class="target" id="index-4"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc7230.html"><strong>RFC 7230</strong></a>,
+<em>message_body</em> will be chunk-encoded as specified in <span class="target" id="index-7"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc7230.html"><strong>RFC 7230</strong></a>,
 Section 3.3.1.  How the data is encoded is dependent on the type of
 <em>message_body</em>.  If <em>message_body</em> implements the <a class="reference internal" href="../c-api/buffer.html#bufferobjects"><span class="std std-ref">buffer interface</span></a> the encoding will result in a single chunk.
 If <em>message_body</em> is a <a class="reference internal" href="collections.abc.html#collections.abc.Iterable" title="collections.abc.Iterable"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.abc.Iterable</span></code></a>, each iteration
@@ -622,7 +710,7 @@ called.</p>
 
 </section>
 <section id="httpresponse-objects">
-<span id="id2"></span><h2>HTTPResponse Objects<a class="headerlink" href="#httpresponse-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id2"></span><h2>HTTPResponse Objects<a class="headerlink" href="#httpresponse-objects" title="Permalink to this heading">¶</a></h2>
 <p>An <a class="reference internal" href="#http.client.HTTPResponse" title="http.client.HTTPResponse"><code class="xref py py-class docutils literal notranslate"><span class="pre">HTTPResponse</span></code></a> instance wraps the HTTP response from the
 server.  It provides access to the request headers and the entity
 body.  The response is an iterable object and can be used in a with
@@ -745,7 +833,7 @@ will be printed to stdout as the response is read and parsed.</p>
 
 </section>
 <section id="examples">
-<h2>Examples<a class="headerlink" href="#examples" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Examples<a class="headerlink" href="#examples" title="Permalink to this heading">¶</a></h2>
 <p>Here is an example session that uses the <code class="docutils literal notranslate"><span class="pre">GET</span></code> method:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">http.client</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">conn</span> <span class="o">=</span> <span class="n">http</span><span class="o">.</span><span class="n">client</span><span class="o">.</span><span class="n">HTTPSConnection</span><span class="p">(</span><span class="s2">&quot;www.python.org&quot;</span><span class="p">)</span>
@@ -822,7 +910,7 @@ method attribute. Here is an example session that uses the <code class="docutils
 </div>
 </section>
 <section id="httpmessage-objects">
-<span id="id3"></span><h2>HTTPMessage Objects<a class="headerlink" href="#httpmessage-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id3"></span><h2>HTTPMessage Objects<a class="headerlink" href="#httpmessage-objects" title="Permalink to this heading">¶</a></h2>
 <p>An <code class="xref py py-class docutils literal notranslate"><span class="pre">http.client.HTTPMessage</span></code> instance holds the headers from an HTTP
 response.  It is implemented using the <a class="reference internal" href="email.compat32-message.html#email.message.Message" title="email.message.Message"><code class="xref py py-class docutils literal notranslate"><span class="pre">email.message.Message</span></code></a> class.</p>
 </section>
@@ -839,8 +927,60 @@ response.  It is implemented using the <a class="reference internal" href="email
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.client</span></code> — HTTP protocol client</a><ul>
-<li><a class="reference internal" href="#httpconnection-objects">HTTPConnection Objects</a></li>
-<li><a class="reference internal" href="#httpresponse-objects">HTTPResponse Objects</a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection"><code class="docutils literal notranslate"><span class="pre">HTTPConnection</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPSConnection"><code class="docutils literal notranslate"><span class="pre">HTTPSConnection</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse"><code class="docutils literal notranslate"><span class="pre">HTTPResponse</span></code></a></li>
+<li><a class="reference internal" href="#http.client.parse_headers"><code class="docutils literal notranslate"><span class="pre">parse_headers()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPException"><code class="docutils literal notranslate"><span class="pre">HTTPException</span></code></a></li>
+<li><a class="reference internal" href="#http.client.NotConnected"><code class="docutils literal notranslate"><span class="pre">NotConnected</span></code></a></li>
+<li><a class="reference internal" href="#http.client.InvalidURL"><code class="docutils literal notranslate"><span class="pre">InvalidURL</span></code></a></li>
+<li><a class="reference internal" href="#http.client.UnknownProtocol"><code class="docutils literal notranslate"><span class="pre">UnknownProtocol</span></code></a></li>
+<li><a class="reference internal" href="#http.client.UnknownTransferEncoding"><code class="docutils literal notranslate"><span class="pre">UnknownTransferEncoding</span></code></a></li>
+<li><a class="reference internal" href="#http.client.UnimplementedFileMode"><code class="docutils literal notranslate"><span class="pre">UnimplementedFileMode</span></code></a></li>
+<li><a class="reference internal" href="#http.client.IncompleteRead"><code class="docutils literal notranslate"><span class="pre">IncompleteRead</span></code></a></li>
+<li><a class="reference internal" href="#http.client.ImproperConnectionState"><code class="docutils literal notranslate"><span class="pre">ImproperConnectionState</span></code></a></li>
+<li><a class="reference internal" href="#http.client.CannotSendRequest"><code class="docutils literal notranslate"><span class="pre">CannotSendRequest</span></code></a></li>
+<li><a class="reference internal" href="#http.client.CannotSendHeader"><code class="docutils literal notranslate"><span class="pre">CannotSendHeader</span></code></a></li>
+<li><a class="reference internal" href="#http.client.ResponseNotReady"><code class="docutils literal notranslate"><span class="pre">ResponseNotReady</span></code></a></li>
+<li><a class="reference internal" href="#http.client.BadStatusLine"><code class="docutils literal notranslate"><span class="pre">BadStatusLine</span></code></a></li>
+<li><a class="reference internal" href="#http.client.LineTooLong"><code class="docutils literal notranslate"><span class="pre">LineTooLong</span></code></a></li>
+<li><a class="reference internal" href="#http.client.RemoteDisconnected"><code class="docutils literal notranslate"><span class="pre">RemoteDisconnected</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTP_PORT"><code class="docutils literal notranslate"><span class="pre">HTTP_PORT</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPS_PORT"><code class="docutils literal notranslate"><span class="pre">HTTPS_PORT</span></code></a></li>
+<li><a class="reference internal" href="#http.client.responses"><code class="docutils literal notranslate"><span class="pre">responses</span></code></a></li>
+<li><a class="reference internal" href="#httpconnection-objects">HTTPConnection Objects</a><ul>
+<li><a class="reference internal" href="#http.client.HTTPConnection.request"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.request()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.getresponse"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.getresponse()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.set_debuglevel"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.set_debuglevel()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.set_tunnel"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.set_tunnel()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.connect"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.connect()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.close"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.close()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.blocksize"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.blocksize</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.putrequest"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.putrequest()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.putheader"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.putheader()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.endheaders"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.endheaders()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPConnection.send"><code class="docutils literal notranslate"><span class="pre">HTTPConnection.send()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#httpresponse-objects">HTTPResponse Objects</a><ul>
+<li><a class="reference internal" href="#http.client.HTTPResponse.read"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.read()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.readinto"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.readinto()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.getheader"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.getheader()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.getheaders"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.getheaders()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.fileno"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.fileno()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.msg"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.msg</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.version"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.version</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.url"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.url</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.headers"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.headers</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.status"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.status</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.reason"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.reason</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.debuglevel"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.debuglevel</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.closed"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.closed</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.geturl"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.geturl()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.info"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.info()</span></code></a></li>
+<li><a class="reference internal" href="#http.client.HTTPResponse.getcode"><code class="docutils literal notranslate"><span class="pre">HTTPResponse.getcode()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#examples">Examples</a></li>
 <li><a class="reference internal" href="#httpmessage-objects">HTTPMessage Objects</a></li>
 </ul>
@@ -870,6 +1010,10 @@ response.  It is implemented using the <a class="reference internal" href="email
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -899,7 +1043,7 @@ response.  It is implemented using the <a class="reference internal" href="email
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -910,14 +1054,21 @@ response.  It is implemented using the <a class="reference internal" href="email
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -936,11 +1087,11 @@ response.  It is implemented using the <a class="reference internal" href="email
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

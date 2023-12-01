@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="enum — Support for enumerations" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/enum.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/enum.py Important: This page contains the API reference information. For tutorial information and discussion of more advanced topics, see Basic Tutorial, Advanced Tutorial, Enum Co..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>enum — Support for enumerations &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>enum — Support for enumerations &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,46 +52,118 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">enum</span></code> — Support for enumerations</a><ul>
 <li><a class="reference internal" href="#module-contents">Module Contents</a></li>
 <li><a class="reference internal" href="#data-types">Data Types</a><ul>
+<li><a class="reference internal" href="#enum.EnumType"><code class="docutils literal notranslate"><span class="pre">EnumType</span></code></a><ul>
+<li><a class="reference internal" href="#enum.EnumType.__call__"><code class="docutils literal notranslate"><span class="pre">EnumType.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__contains__"><code class="docutils literal notranslate"><span class="pre">EnumType.__contains__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__dir__"><code class="docutils literal notranslate"><span class="pre">EnumType.__dir__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__getattr__"><code class="docutils literal notranslate"><span class="pre">EnumType.__getattr__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__getitem__"><code class="docutils literal notranslate"><span class="pre">EnumType.__getitem__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__iter__"><code class="docutils literal notranslate"><span class="pre">EnumType.__iter__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__len__"><code class="docutils literal notranslate"><span class="pre">EnumType.__len__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__reversed__"><code class="docutils literal notranslate"><span class="pre">EnumType.__reversed__()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.Enum"><code class="docutils literal notranslate"><span class="pre">Enum</span></code></a><ul>
+<li><a class="reference internal" href="#enum.Enum.name"><code class="docutils literal notranslate"><span class="pre">Enum.name</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.value"><code class="docutils literal notranslate"><span class="pre">Enum.value</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum._ignore_"><code class="docutils literal notranslate"><span class="pre">Enum._ignore_</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__dir__"><code class="docutils literal notranslate"><span class="pre">Enum.__dir__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum._generate_next_value_"><code class="docutils literal notranslate"><span class="pre">Enum._generate_next_value_()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__init_subclass__"><code class="docutils literal notranslate"><span class="pre">Enum.__init_subclass__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum._missing_"><code class="docutils literal notranslate"><span class="pre">Enum._missing_()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__repr__"><code class="docutils literal notranslate"><span class="pre">Enum.__repr__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__str__"><code class="docutils literal notranslate"><span class="pre">Enum.__str__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__format__"><code class="docutils literal notranslate"><span class="pre">Enum.__format__()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.IntEnum"><code class="docutils literal notranslate"><span class="pre">IntEnum</span></code></a></li>
+<li><a class="reference internal" href="#enum.StrEnum"><code class="docutils literal notranslate"><span class="pre">StrEnum</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag"><code class="docutils literal notranslate"><span class="pre">Flag</span></code></a><ul>
+<li><a class="reference internal" href="#enum.Flag.__contains__"><code class="docutils literal notranslate"><span class="pre">Flag.__contains__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag.__or__"><code class="docutils literal notranslate"><span class="pre">Flag.__or__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag.__and__"><code class="docutils literal notranslate"><span class="pre">Flag.__and__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag.__xor__"><code class="docutils literal notranslate"><span class="pre">Flag.__xor__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag._numeric_repr_"><code class="docutils literal notranslate"><span class="pre">Flag._numeric_repr_()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.IntFlag"><code class="docutils literal notranslate"><span class="pre">IntFlag</span></code></a></li>
+<li><a class="reference internal" href="#enum.ReprEnum"><code class="docutils literal notranslate"><span class="pre">ReprEnum</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumCheck"><code class="docutils literal notranslate"><span class="pre">EnumCheck</span></code></a><ul>
+<li><a class="reference internal" href="#enum.EnumCheck.UNIQUE"><code class="docutils literal notranslate"><span class="pre">EnumCheck.UNIQUE</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumCheck.CONTINUOUS"><code class="docutils literal notranslate"><span class="pre">EnumCheck.CONTINUOUS</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumCheck.NAMED_FLAGS"><code class="docutils literal notranslate"><span class="pre">EnumCheck.NAMED_FLAGS</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.FlagBoundary"><code class="docutils literal notranslate"><span class="pre">FlagBoundary</span></code></a><ul>
+<li><a class="reference internal" href="#enum.FlagBoundary.STRICT"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.STRICT</span></code></a></li>
+<li><a class="reference internal" href="#enum.FlagBoundary.CONFORM"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.CONFORM</span></code></a></li>
+<li><a class="reference internal" href="#enum.FlagBoundary.EJECT"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.EJECT</span></code></a></li>
+<li><a class="reference internal" href="#enum.FlagBoundary.KEEP"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.KEEP</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#supported-dunder-names">Supported <code class="docutils literal notranslate"><span class="pre">__dunder__</span></code> names</a></li>
 <li><a class="reference internal" href="#supported-sunder-names">Supported <code class="docutils literal notranslate"><span class="pre">_sunder_</span></code> names</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#utilities-and-decorators">Utilities and Decorators</a></li>
+<li><a class="reference internal" href="#utilities-and-decorators">Utilities and Decorators</a><ul>
+<li><a class="reference internal" href="#enum.auto"><code class="docutils literal notranslate"><span class="pre">auto</span></code></a></li>
+<li><a class="reference internal" href="#enum.property"><code class="docutils literal notranslate"><span class="pre">property()</span></code></a></li>
+<li><a class="reference internal" href="#enum.unique"><code class="docutils literal notranslate"><span class="pre">unique()</span></code></a></li>
+<li><a class="reference internal" href="#enum.verify"><code class="docutils literal notranslate"><span class="pre">verify()</span></code></a></li>
+<li><a class="reference internal" href="#enum.member"><code class="docutils literal notranslate"><span class="pre">member()</span></code></a></li>
+<li><a class="reference internal" href="#enum.nonmember"><code class="docutils literal notranslate"><span class="pre">nonmember()</span></code></a></li>
+<li><a class="reference internal" href="#enum.global_enum"><code class="docutils literal notranslate"><span class="pre">global_enum()</span></code></a></li>
+<li><a class="reference internal" href="#enum.show_flag_values"><code class="docutils literal notranslate"><span class="pre">show_flag_values()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#notes">Notes</a></li>
 </ul>
 </li>
@@ -150,7 +222,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -161,14 +233,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -179,7 +258,7 @@
           <div class="body" role="main">
             
   <section id="module-enum">
-<span id="enum-support-for-enumerations"></span><h1><a class="reference internal" href="#module-enum" title="enum: Implementation of an enumeration class."><code class="xref py py-mod docutils literal notranslate"><span class="pre">enum</span></code></a> — Support for enumerations<a class="headerlink" href="#module-enum" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="enum-support-for-enumerations"></span><h1><a class="reference internal" href="#module-enum" title="enum: Implementation of an enumeration class."><code class="xref py py-mod docutils literal notranslate"><span class="pre">enum</span></code></a> — Support for enumerations<a class="headerlink" href="#module-enum" title="Permalink to this heading">¶</a></h1>
 <div class="versionadded">
 <p><span class="versionmodified added">3.4 sürümünde geldi.</span></p>
 </div>
@@ -234,7 +313,7 @@ are not normal Python classes.  See
 </div>
 <hr class="docutils" />
 <section id="module-contents">
-<h2>Module Contents<a class="headerlink" href="#module-contents" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Module Contents<a class="headerlink" href="#module-contents" title="Permalink to this heading">¶</a></h2>
 <blockquote>
 <div><p><a class="reference internal" href="#enum.EnumType" title="enum.EnumType"><code class="xref py py-class docutils literal notranslate"><span class="pre">EnumType</span></code></a></p>
 <blockquote>
@@ -313,9 +392,8 @@ enumeration.</p>
 <p><a class="reference internal" href="#enum.global_enum" title="enum.global_enum"><code class="xref py py-func docutils literal notranslate"><span class="pre">global_enum()</span></code></a></p>
 <blockquote>
 <div><p>Modify the <a class="reference internal" href="stdtypes.html#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str()</span></code></a> and <a class="reference internal" href="functions.html#repr" title="repr"><code class="xref py py-func docutils literal notranslate"><span class="pre">repr()</span></code></a> of an enum
-to show its members as belonging to the module instead of its class.
-Should only be used if the enum members will be exported to the
-module global namespace.</p>
+to show its members as belonging to the module instead of its class,
+and export the enum members to the global namespace.</p>
 </div></blockquote>
 <p><a class="reference internal" href="#enum.show_flag_values" title="enum.show_flag_values"><code class="xref py py-func docutils literal notranslate"><span class="pre">show_flag_values()</span></code></a></p>
 <blockquote>
@@ -331,7 +409,7 @@ module global namespace.</p>
 </section>
 <hr class="docutils" />
 <section id="data-types">
-<h2>Data Types<a class="headerlink" href="#data-types" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Data Types<a class="headerlink" href="#data-types" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="enum.EnumType">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">enum.</span></span><span class="sig-name descname"><span class="pre">EnumType</span></span><a class="headerlink" href="#enum.EnumType" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -342,6 +420,57 @@ for details.</p>
 <code class="xref py py-meth docutils literal notranslate"><span class="pre">__str__()</span></code>, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__format__()</span></code>, and <code class="xref py py-meth docutils literal notranslate"><span class="pre">__reduce__()</span></code> methods on the
 final <em>enum</em>, as well as creating the enum members, properly handling
 duplicates, providing iteration over the enum class, etc.</p>
+<dl class="py method">
+<dt class="sig sig-object py" id="enum.EnumType.__call__">
+<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cls</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qualname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">type</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">boundary</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#enum.EnumType.__call__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>This method is called in two different ways:</p>
+<ul>
+<li><p>to look up an existing member:</p>
+<blockquote>
+<div><dl class="field-list simple">
+<dt class="field-odd">cls<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The enum class being called.</p>
+</dd>
+<dt class="field-even">value<span class="colon">:</span></dt>
+<dd class="field-even"><p>The value to lookup.</p>
+</dd>
+</dl>
+</div></blockquote>
+</li>
+<li><p>to use the <code class="docutils literal notranslate"><span class="pre">cls</span></code> enum to create a new enum (only if the existing enum
+does not have any members):</p>
+<blockquote>
+<div><dl class="field-list simple">
+<dt class="field-odd">cls<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The enum class being called.</p>
+</dd>
+<dt class="field-even">value<span class="colon">:</span></dt>
+<dd class="field-even"><p>The name of the new Enum to create.</p>
+</dd>
+<dt class="field-odd">names<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The names/values of the members for the new Enum.</p>
+</dd>
+<dt class="field-even">module<span class="colon">:</span></dt>
+<dd class="field-even"><p>The name of the module the new Enum is created in.</p>
+</dd>
+<dt class="field-odd">qualname<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The actual location in the module where this Enum can be found.</p>
+</dd>
+<dt class="field-even">type<span class="colon">:</span></dt>
+<dd class="field-even"><p>A mix-in type for the new Enum.</p>
+</dd>
+<dt class="field-odd">start<span class="colon">:</span></dt>
+<dd class="field-odd"><p>The first integer value for the Enum (used by <a class="reference internal" href="#enum.auto" title="enum.auto"><code class="xref py py-class docutils literal notranslate"><span class="pre">auto</span></code></a>).</p>
+</dd>
+<dt class="field-even">boundary<span class="colon">:</span></dt>
+<dd class="field-even"><p>How to handle out-of-range values from bit operations (<a class="reference internal" href="#enum.Flag" title="enum.Flag"><code class="xref py py-class docutils literal notranslate"><span class="pre">Flag</span></code></a> only).</p>
+</dd>
+</dl>
+</div></blockquote>
+</li>
+</ul>
+</dd></dl>
+
 <dl class="py method">
 <dt class="sig sig-object py" id="enum.EnumType.__contains__">
 <span class="sig-name descname"><span class="pre">__contains__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cls</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">member</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#enum.EnumType.__contains__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -420,6 +549,9 @@ names of the members in <em>cls</em>:</p>
 </div>
 </dd></dl>
 
+<div class="versionadded">
+<p><span class="versionmodified added">3.11 sürümünde geldi: </span>Before 3.11 <code class="docutils literal notranslate"><span class="pre">enum</span></code> used <code class="docutils literal notranslate"><span class="pre">EnumMeta</span></code> type, which is kept as an alias.</p>
+</div>
 </dd></dl>
 
 <dl class="py class">
@@ -465,56 +597,6 @@ names will also be removed from the completed enumeration.  See
 </dd></dl>
 
 <dl class="py method">
-<dt class="sig sig-object py" id="enum.Enum.__call__">
-<span class="sig-name descname"><span class="pre">__call__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cls</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">names</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">module</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">qualname</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">type</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">boundary</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#enum.Enum.__call__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>This method is called in two different ways:</p>
-<ul>
-<li><p>to look up an existing member:</p>
-<blockquote>
-<div><dl class="field-list simple">
-<dt class="field-odd">cls</dt>
-<dd class="field-odd"><p>The enum class being called.</p>
-</dd>
-<dt class="field-even">value</dt>
-<dd class="field-even"><p>The value to lookup.</p>
-</dd>
-</dl>
-</div></blockquote>
-</li>
-<li><p>to use the <code class="docutils literal notranslate"><span class="pre">cls</span></code> enum to create a new enum:</p>
-<blockquote>
-<div><dl class="field-list simple">
-<dt class="field-odd">cls</dt>
-<dd class="field-odd"><p>The enum class being called.</p>
-</dd>
-<dt class="field-even">value</dt>
-<dd class="field-even"><p>The name of the new Enum to create.</p>
-</dd>
-<dt class="field-odd">names</dt>
-<dd class="field-odd"><p>The names/values of the members for the new Enum.</p>
-</dd>
-<dt class="field-even">module</dt>
-<dd class="field-even"><p>The name of the module the new Enum is created in.</p>
-</dd>
-<dt class="field-odd">qualname</dt>
-<dd class="field-odd"><p>The actual location in the module where this Enum can be found.</p>
-</dd>
-<dt class="field-even">type</dt>
-<dd class="field-even"><p>A mix-in type for the new Enum.</p>
-</dd>
-<dt class="field-odd">start</dt>
-<dd class="field-odd"><p>The first integer value for the Enum (used by <a class="reference internal" href="#enum.auto" title="enum.auto"><code class="xref py py-class docutils literal notranslate"><span class="pre">auto</span></code></a>).</p>
-</dd>
-<dt class="field-even">boundary</dt>
-<dd class="field-even"><p>How to handle out-of-range values from bit operations (<a class="reference internal" href="#enum.Flag" title="enum.Flag"><code class="xref py py-class docutils literal notranslate"><span class="pre">Flag</span></code></a> only).</p>
-</dd>
-</dl>
-</div></blockquote>
-</li>
-</ul>
-</dd></dl>
-
-<dl class="py method">
 <dt class="sig sig-object py" id="enum.Enum.__dir__">
 <span class="sig-name descname"><span class="pre">__dir__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">self</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#enum.Enum.__dir__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Returns <code class="docutils literal notranslate"><span class="pre">['__class__',</span> <span class="pre">'__doc__',</span> <span class="pre">'__module__',</span> <span class="pre">'name',</span> <span class="pre">'value']</span></code> and
@@ -542,16 +624,16 @@ any public methods defined on <em>self.__class__</em>:</p>
 <span class="sig-name descname"><span class="pre">_generate_next_value_</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">count</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">last_values</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#enum.Enum._generate_next_value_" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><blockquote>
 <div><dl class="field-list simple">
-<dt class="field-odd">name</dt>
+<dt class="field-odd">name<span class="colon">:</span></dt>
 <dd class="field-odd"><p>The name of the member being defined (e.g. ‘RED’).</p>
 </dd>
-<dt class="field-even">start</dt>
+<dt class="field-even">start<span class="colon">:</span></dt>
 <dd class="field-even"><p>The start value for the Enum; the default is 1.</p>
 </dd>
-<dt class="field-odd">count</dt>
+<dt class="field-odd">count<span class="colon">:</span></dt>
 <dd class="field-odd"><p>The number of members currently defined, not including this one.</p>
 </dd>
-<dt class="field-even">last_values</dt>
+<dt class="field-even">last_values<span class="colon">:</span></dt>
 <dd class="field-even"><p>A list of the previous values.</p>
 </dd>
 </dl>
@@ -668,17 +750,18 @@ starting with <code class="docutils literal notranslate"><span class="pre">1</sp
 used anywhere that an integer can be used.  If any integer operation is performed
 with an <em>IntEnum</em> member, the resulting value loses its enumeration status.</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">enum</span> <span class="kn">import</span> <span class="n">IntEnum</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">Numbers</span><span class="p">(</span><span class="n">IntEnum</span><span class="p">):</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">Number</span><span class="p">(</span><span class="n">IntEnum</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">ONE</span> <span class="o">=</span> <span class="mi">1</span>
 <span class="gp">... </span>    <span class="n">TWO</span> <span class="o">=</span> <span class="mi">2</span>
 <span class="gp">... </span>    <span class="n">THREE</span> <span class="o">=</span> <span class="mi">3</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Numbers</span><span class="o">.</span><span class="n">THREE</span>
-<span class="go">&lt;Numbers.THREE: 3&gt;</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Numbers</span><span class="o">.</span><span class="n">ONE</span> <span class="o">+</span> <span class="n">Numbers</span><span class="o">.</span><span class="n">TWO</span>
+<span class="gp">...</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Number</span><span class="o">.</span><span class="n">THREE</span>
+<span class="go">&lt;Number.THREE: 3&gt;</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Number</span><span class="o">.</span><span class="n">ONE</span> <span class="o">+</span> <span class="n">Number</span><span class="o">.</span><span class="n">TWO</span>
 <span class="go">3</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Numbers</span><span class="o">.</span><span class="n">THREE</span> <span class="o">+</span> <span class="mi">5</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Number</span><span class="o">.</span><span class="n">THREE</span> <span class="o">+</span> <span class="mi">5</span>
 <span class="go">8</span>
-<span class="gp">&gt;&gt;&gt; </span><span class="n">Numbers</span><span class="o">.</span><span class="n">THREE</span> <span class="o">==</span> <span class="mi">3</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">Number</span><span class="o">.</span><span class="n">THREE</span> <span class="o">==</span> <span class="mi">3</span>
 <span class="go">True</span>
 </pre></div>
 </div>
@@ -1010,7 +1093,8 @@ subclasses.</p>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enum.FlagBoundary.STRICT">
 <span class="sig-name descname"><span class="pre">STRICT</span></span><a class="headerlink" href="#enum.FlagBoundary.STRICT" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Out-of-range values cause a <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> to be raised:</p>
+<dd><p>Out-of-range values cause a <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> to be raised. This is the
+default for <a class="reference internal" href="#enum.Flag" title="enum.Flag"><code class="xref py py-class docutils literal notranslate"><span class="pre">Flag</span></code></a>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">enum</span> <span class="kn">import</span> <span class="n">Flag</span><span class="p">,</span> <span class="n">STRICT</span><span class="p">,</span> <span class="n">auto</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">StrictFlag</span><span class="p">(</span><span class="n">Flag</span><span class="p">,</span> <span class="n">boundary</span><span class="o">=</span><span class="n">STRICT</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">RED</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span>
@@ -1030,7 +1114,7 @@ subclasses.</p>
 <dt class="sig sig-object py" id="enum.FlagBoundary.CONFORM">
 <span class="sig-name descname"><span class="pre">CONFORM</span></span><a class="headerlink" href="#enum.FlagBoundary.CONFORM" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Out-of-range values have invalid values removed, leaving a valid <em>Flag</em>
-value. This is the default for <a class="reference internal" href="#enum.Flag" title="enum.Flag"><code class="xref py py-class docutils literal notranslate"><span class="pre">Flag</span></code></a>:</p>
+value:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">enum</span> <span class="kn">import</span> <span class="n">Flag</span><span class="p">,</span> <span class="n">CONFORM</span><span class="p">,</span> <span class="n">auto</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">ConformFlag</span><span class="p">(</span><span class="n">Flag</span><span class="p">,</span> <span class="n">boundary</span><span class="o">=</span><span class="n">CONFORM</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">RED</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span>
@@ -1045,9 +1129,8 @@ value. This is the default for <a class="reference internal" href="#enum.Flag" t
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enum.FlagBoundary.EJECT">
 <span class="sig-name descname"><span class="pre">EJECT</span></span><a class="headerlink" href="#enum.FlagBoundary.EJECT" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Out-of-range values lose their <em>Flag</em> membership and revert to <a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>.
-This is the default for <a class="reference internal" href="#enum.IntFlag" title="enum.IntFlag"><code class="xref py py-class docutils literal notranslate"><span class="pre">IntFlag</span></code></a>:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">enum</span> <span class="kn">import</span> <span class="n">Flag</span><span class="p">,</span> <span class="n">EJECT</span><span class="p">,</span> <span class="n">auto</span>
+<dd><p>Out-of-range values lose their <em>Flag</em> membership and revert to <a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>.</p>
+<div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">enum</span> <span class="kn">import</span> <span class="n">Flag</span><span class="p">,</span> <span class="n">EJECT</span><span class="p">,</span> <span class="n">auto</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">EjectFlag</span><span class="p">(</span><span class="n">Flag</span><span class="p">,</span> <span class="n">boundary</span><span class="o">=</span><span class="n">EJECT</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">RED</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span>
 <span class="gp">... </span>    <span class="n">GREEN</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span>
@@ -1061,8 +1144,8 @@ This is the default for <a class="reference internal" href="#enum.IntFlag" title
 <dl class="py attribute">
 <dt class="sig sig-object py" id="enum.FlagBoundary.KEEP">
 <span class="sig-name descname"><span class="pre">KEEP</span></span><a class="headerlink" href="#enum.FlagBoundary.KEEP" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Out-of-range values are kept, and the <em>Flag</em> membership is kept. This is
-used for some stdlib flags:</p>
+<dd><p>Out-of-range values are kept, and the <em>Flag</em> membership is kept.
+This is the default for <a class="reference internal" href="#enum.IntFlag" title="enum.IntFlag"><code class="xref py py-class docutils literal notranslate"><span class="pre">IntFlag</span></code></a>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">enum</span> <span class="kn">import</span> <span class="n">Flag</span><span class="p">,</span> <span class="n">KEEP</span><span class="p">,</span> <span class="n">auto</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">KeepFlag</span><span class="p">(</span><span class="n">Flag</span><span class="p">,</span> <span class="n">boundary</span><span class="o">=</span><span class="n">KEEP</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="n">RED</span> <span class="o">=</span> <span class="n">auto</span><span class="p">()</span>
@@ -1081,7 +1164,7 @@ used for some stdlib flags:</p>
 </div>
 <hr class="docutils" />
 <section id="supported-dunder-names">
-<h3>Supported <code class="docutils literal notranslate"><span class="pre">__dunder__</span></code> names<a class="headerlink" href="#supported-dunder-names" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Supported <code class="docutils literal notranslate"><span class="pre">__dunder__</span></code> names<a class="headerlink" href="#supported-dunder-names" title="Permalink to this heading">¶</a></h3>
 <p><code class="xref py py-attr docutils literal notranslate"><span class="pre">__members__</span></code> is a read-only ordered mapping of <code class="docutils literal notranslate"><span class="pre">member_name</span></code>:<code class="docutils literal notranslate"><span class="pre">member</span></code>
 items.  It is only available on the class.</p>
 <p><a class="reference internal" href="../reference/datamodel.html#object.__new__" title="object.__new__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__new__()</span></code></a>, if specified, must create and return the enum members; it is
@@ -1089,7 +1172,7 @@ also a very good idea to set the member’s <code class="xref py py-attr docutil
 all the members are created it is no longer used.</p>
 </section>
 <section id="supported-sunder-names">
-<h3>Supported <code class="docutils literal notranslate"><span class="pre">_sunder_</span></code> names<a class="headerlink" href="#supported-sunder-names" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Supported <code class="docutils literal notranslate"><span class="pre">_sunder_</span></code> names<a class="headerlink" href="#supported-sunder-names" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p><code class="docutils literal notranslate"><span class="pre">_name_</span></code> – name of the member</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">_value_</span></code> – value of the member; can be set / modified in <code class="docutils literal notranslate"><span class="pre">__new__</span></code></p></li>
@@ -1123,7 +1206,7 @@ power-of-two, regardless of the last value seen.</p>
 </section>
 <hr class="docutils" />
 <section id="utilities-and-decorators">
-<h2>Utilities and Decorators<a class="headerlink" href="#utilities-and-decorators" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Utilities and Decorators<a class="headerlink" href="#utilities-and-decorators" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="enum.auto">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">enum.</span></span><span class="sig-name descname"><span class="pre">auto</span></span><a class="headerlink" href="#enum.auto" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1253,7 +1336,7 @@ to the module global namespace (see <a class="reference internal" href="re.html#
 </section>
 <hr class="docutils" />
 <section id="notes">
-<h2>Notes<a class="headerlink" href="#notes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Notes<a class="headerlink" href="#notes" title="Permalink to this heading">¶</a></h2>
 <p><a class="reference internal" href="#enum.IntEnum" title="enum.IntEnum"><code class="xref py py-class docutils literal notranslate"><span class="pre">IntEnum</span></code></a>, <a class="reference internal" href="#enum.StrEnum" title="enum.StrEnum"><code class="xref py py-class docutils literal notranslate"><span class="pre">StrEnum</span></code></a>, and <a class="reference internal" href="#enum.IntFlag" title="enum.IntFlag"><code class="xref py py-class docutils literal notranslate"><span class="pre">IntFlag</span></code></a></p>
 <blockquote>
 <div><p>These three enum types are designed to be drop-in replacements for existing
@@ -1293,11 +1376,70 @@ base class by mixing in the <code class="docutils literal notranslate"><span cla
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">enum</span></code> — Support for enumerations</a><ul>
 <li><a class="reference internal" href="#module-contents">Module Contents</a></li>
 <li><a class="reference internal" href="#data-types">Data Types</a><ul>
+<li><a class="reference internal" href="#enum.EnumType"><code class="docutils literal notranslate"><span class="pre">EnumType</span></code></a><ul>
+<li><a class="reference internal" href="#enum.EnumType.__call__"><code class="docutils literal notranslate"><span class="pre">EnumType.__call__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__contains__"><code class="docutils literal notranslate"><span class="pre">EnumType.__contains__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__dir__"><code class="docutils literal notranslate"><span class="pre">EnumType.__dir__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__getattr__"><code class="docutils literal notranslate"><span class="pre">EnumType.__getattr__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__getitem__"><code class="docutils literal notranslate"><span class="pre">EnumType.__getitem__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__iter__"><code class="docutils literal notranslate"><span class="pre">EnumType.__iter__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__len__"><code class="docutils literal notranslate"><span class="pre">EnumType.__len__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumType.__reversed__"><code class="docutils literal notranslate"><span class="pre">EnumType.__reversed__()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.Enum"><code class="docutils literal notranslate"><span class="pre">Enum</span></code></a><ul>
+<li><a class="reference internal" href="#enum.Enum.name"><code class="docutils literal notranslate"><span class="pre">Enum.name</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.value"><code class="docutils literal notranslate"><span class="pre">Enum.value</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum._ignore_"><code class="docutils literal notranslate"><span class="pre">Enum._ignore_</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__dir__"><code class="docutils literal notranslate"><span class="pre">Enum.__dir__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum._generate_next_value_"><code class="docutils literal notranslate"><span class="pre">Enum._generate_next_value_()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__init_subclass__"><code class="docutils literal notranslate"><span class="pre">Enum.__init_subclass__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum._missing_"><code class="docutils literal notranslate"><span class="pre">Enum._missing_()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__repr__"><code class="docutils literal notranslate"><span class="pre">Enum.__repr__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__str__"><code class="docutils literal notranslate"><span class="pre">Enum.__str__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Enum.__format__"><code class="docutils literal notranslate"><span class="pre">Enum.__format__()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.IntEnum"><code class="docutils literal notranslate"><span class="pre">IntEnum</span></code></a></li>
+<li><a class="reference internal" href="#enum.StrEnum"><code class="docutils literal notranslate"><span class="pre">StrEnum</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag"><code class="docutils literal notranslate"><span class="pre">Flag</span></code></a><ul>
+<li><a class="reference internal" href="#enum.Flag.__contains__"><code class="docutils literal notranslate"><span class="pre">Flag.__contains__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag.__or__"><code class="docutils literal notranslate"><span class="pre">Flag.__or__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag.__and__"><code class="docutils literal notranslate"><span class="pre">Flag.__and__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag.__xor__"><code class="docutils literal notranslate"><span class="pre">Flag.__xor__()</span></code></a></li>
+<li><a class="reference internal" href="#enum.Flag._numeric_repr_"><code class="docutils literal notranslate"><span class="pre">Flag._numeric_repr_()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.IntFlag"><code class="docutils literal notranslate"><span class="pre">IntFlag</span></code></a></li>
+<li><a class="reference internal" href="#enum.ReprEnum"><code class="docutils literal notranslate"><span class="pre">ReprEnum</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumCheck"><code class="docutils literal notranslate"><span class="pre">EnumCheck</span></code></a><ul>
+<li><a class="reference internal" href="#enum.EnumCheck.UNIQUE"><code class="docutils literal notranslate"><span class="pre">EnumCheck.UNIQUE</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumCheck.CONTINUOUS"><code class="docutils literal notranslate"><span class="pre">EnumCheck.CONTINUOUS</span></code></a></li>
+<li><a class="reference internal" href="#enum.EnumCheck.NAMED_FLAGS"><code class="docutils literal notranslate"><span class="pre">EnumCheck.NAMED_FLAGS</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#enum.FlagBoundary"><code class="docutils literal notranslate"><span class="pre">FlagBoundary</span></code></a><ul>
+<li><a class="reference internal" href="#enum.FlagBoundary.STRICT"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.STRICT</span></code></a></li>
+<li><a class="reference internal" href="#enum.FlagBoundary.CONFORM"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.CONFORM</span></code></a></li>
+<li><a class="reference internal" href="#enum.FlagBoundary.EJECT"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.EJECT</span></code></a></li>
+<li><a class="reference internal" href="#enum.FlagBoundary.KEEP"><code class="docutils literal notranslate"><span class="pre">FlagBoundary.KEEP</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#supported-dunder-names">Supported <code class="docutils literal notranslate"><span class="pre">__dunder__</span></code> names</a></li>
 <li><a class="reference internal" href="#supported-sunder-names">Supported <code class="docutils literal notranslate"><span class="pre">_sunder_</span></code> names</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#utilities-and-decorators">Utilities and Decorators</a></li>
+<li><a class="reference internal" href="#utilities-and-decorators">Utilities and Decorators</a><ul>
+<li><a class="reference internal" href="#enum.auto"><code class="docutils literal notranslate"><span class="pre">auto</span></code></a></li>
+<li><a class="reference internal" href="#enum.property"><code class="docutils literal notranslate"><span class="pre">property()</span></code></a></li>
+<li><a class="reference internal" href="#enum.unique"><code class="docutils literal notranslate"><span class="pre">unique()</span></code></a></li>
+<li><a class="reference internal" href="#enum.verify"><code class="docutils literal notranslate"><span class="pre">verify()</span></code></a></li>
+<li><a class="reference internal" href="#enum.member"><code class="docutils literal notranslate"><span class="pre">member()</span></code></a></li>
+<li><a class="reference internal" href="#enum.nonmember"><code class="docutils literal notranslate"><span class="pre">nonmember()</span></code></a></li>
+<li><a class="reference internal" href="#enum.global_enum"><code class="docutils literal notranslate"><span class="pre">global_enum()</span></code></a></li>
+<li><a class="reference internal" href="#enum.show_flag_values"><code class="docutils literal notranslate"><span class="pre">show_flag_values()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#notes">Notes</a></li>
 </ul>
 </li>
@@ -1326,6 +1468,10 @@ base class by mixing in the <code class="docutils literal notranslate"><span cla
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1355,7 +1501,7 @@ base class by mixing in the <code class="docutils literal notranslate"><span cla
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1366,14 +1512,21 @@ base class by mixing in the <code class="docutils literal notranslate"><span cla
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1392,11 +1545,11 @@ base class by mixing in the <code class="docutils literal notranslate"><span cla
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

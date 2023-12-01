@@ -6,21 +6,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dizin &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizin &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css" />
     
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
     <script src="_static/translations.js"></script>
     
     <script src="_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="about.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
@@ -39,35 +39,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+<link rel="stylesheet" href="_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="_static/py.svg" />
             <script type="text/javascript" src="_static/copybutton.js"></script>
-            <script type="text/javascript" src="_static/menu.js"></script> 
+            <script type="text/javascript" src="_static/menu.js"></script>
+            <script type="text/javascript" src="_static/search-focus.js"></script>
+            <script type="text/javascript" src="_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
         </nav>
     </div>
 </div>
@@ -93,7 +106,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -102,14 +115,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -141,6 +161,46 @@
       <li><a href="library/base64.html#base64.a85decode">a85decode() (base64 modülü içinde)</a>
 </li>
       <li><a href="library/base64.html#base64.a85encode">a85encode() (base64 modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_ALTCHARSET">A_ALTCHARSET (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_ATTRIBUTES">A_ATTRIBUTES (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_BLINK">A_BLINK (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_BOLD">A_BOLD (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_CHARTEXT">A_CHARTEXT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_COLOR">A_COLOR (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_DIM">A_DIM (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_HORIZONTAL">A_HORIZONTAL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_INVIS">A_INVIS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_ITALIC">A_ITALIC (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_LEFT">A_LEFT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_LOW">A_LOW (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_NORMAL">A_NORMAL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_PROTECT">A_PROTECT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_REVERSE">A_REVERSE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_RIGHT">A_RIGHT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_STANDOUT">A_STANDOUT (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_TOP">A_TOP (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_UNDERLINE">A_UNDERLINE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.A_VERTICAL">A_VERTICAL (curses modülü içinde)</a>
 </li>
       <li>
     abc
@@ -179,7 +239,7 @@
     abs
 
       <ul>
-        <li><a href="c-api/number.html#index-2">yerleşik işlev</a>, <a href="reference/datamodel.html#index-100">[1]</a>
+        <li><a href="c-api/number.html#index-2">built-in function</a>, <a href="reference/datamodel.html#index-101">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -196,6 +256,10 @@
 </li>
       </ul></li>
       <li><a href="library/pathlib.html#pathlib.Path.absolute">absolute() (pathlib.Path yöntemi)</a>
+</li>
+      <li><a href="library/tarfile.html#tarfile.AbsoluteLinkError">AbsoluteLinkError</a>
+</li>
+      <li><a href="library/tarfile.html#tarfile.AbsolutePathError">AbsolutePathError</a>
 </li>
       <li><a href="library/os.path.html#os.path.abspath">abspath() (os.path modülü içinde)</a>
 </li>
@@ -234,6 +298,8 @@
       <li><a href="library/os.html#os.access">access() (os modülü içinde)</a>
 </li>
       <li><a href="library/itertools.html#itertools.accumulate">accumulate() (itertools modülü içinde)</a>
+</li>
+      <li><a href="library/curses.ascii.html#curses.ascii.ACK">ACK (curses.ascii modülü içinde)</a>
 </li>
       <li><a href="reference/expressions.html#agen.aclose">aclose() (agen yöntemi)</a>
 
@@ -280,6 +346,92 @@
 </li>
       </ul></li>
       <li><a href="library/imp.html#imp.acquire_lock">acquire_lock() (imp modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BBSS">ACS_BBSS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BLOCK">ACS_BLOCK (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BOARD">ACS_BOARD (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BSBS">ACS_BSBS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BSSB">ACS_BSSB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BSSS">ACS_BSSS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BTEE">ACS_BTEE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_BULLET">ACS_BULLET (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_CKBOARD">ACS_CKBOARD (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_DARROW">ACS_DARROW (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_DEGREE">ACS_DEGREE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_DIAMOND">ACS_DIAMOND (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_GEQUAL">ACS_GEQUAL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_HLINE">ACS_HLINE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_LANTERN">ACS_LANTERN (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_LARROW">ACS_LARROW (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_LEQUAL">ACS_LEQUAL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_LLCORNER">ACS_LLCORNER (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_LRCORNER">ACS_LRCORNER (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_LTEE">ACS_LTEE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_NEQUAL">ACS_NEQUAL (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_PI">ACS_PI (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_PLMINUS">ACS_PLMINUS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_PLUS">ACS_PLUS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_RARROW">ACS_RARROW (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_RTEE">ACS_RTEE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_S1">ACS_S1 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_S3">ACS_S3 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_S7">ACS_S7 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_S9">ACS_S9 (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SBBS">ACS_SBBS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SBSB">ACS_SBSB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SBSS">ACS_SBSS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SSBB">ACS_SSBB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SSBS">ACS_SSBS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SSSB">ACS_SSSB (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_SSSS">ACS_SSSS (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_STERLING">ACS_STERLING (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_TTEE">ACS_TTEE (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_UARROW">ACS_UARROW (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_ULCORNER">ACS_ULCORNER (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_URCORNER">ACS_URCORNER (curses modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.ACS_VLINE">ACS_VLINE (curses modülü içinde)</a>
 </li>
       <li><a href="library/argparse.html#argparse.Action">Action (argparse içindeki sınıf)</a>
 </li>
@@ -603,6 +755,8 @@
 </li>
       <li><a href="library/ssl.html#ssl.AlertDescription">AlertDescription (ssl içindeki sınıf)</a>
 </li>
+      <li><a href="library/sys.html#sys.hash_info.algorithm">algorithm (sys.hash_info özniteliği)</a>
+</li>
       <li><a href="library/hashlib.html#hashlib.algorithms_available">algorithms_available (hashlib modülü içinde)</a>
 </li>
       <li><a href="library/hashlib.html#hashlib.algorithms_guaranteed">algorithms_guaranteed (hashlib modülü içinde)</a>
@@ -663,43 +817,14 @@
 </li>
       <li><a href="library/optparse.html#optparse.Option.ALWAYS_TYPED_ACTIONS">ALWAYS_TYPED_ACTIONS (optparse.Option özniteliği)</a>
 </li>
+      <li><a href="library/optparse.html#optparse.AmbiguousOptionError">AmbiguousOptionError</a>
+</li>
       <li><a href="library/token.html#token.AMPER">AMPER (token modülü içinde)</a>
 </li>
       <li><a href="library/token.html#token.AMPEREQUAL">AMPEREQUAL (token modülü içinde)</a>
 </li>
       <li><a href="glossary.html#term-key-function"><strong>anahtar işlev</strong></a>
 </li>
-      <li>
-    anahtar kelime
-
-      <ul>
-        <li><a href="reference/compound_stmts.html#index-16">as</a>, <a href="reference/compound_stmts.html#index-18">[1]</a>, <a href="reference/compound_stmts.html#index-9">[2]</a>, <a href="reference/simple_stmts.html#index-34">[3]</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-47">async</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-47">await</a>, <a href="reference/expressions.html#index-57">[1]</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-18"><strong>case</strong></a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-3">elif</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-13">else</a>, <a href="reference/compound_stmts.html#index-3">[1]</a>, <a href="reference/compound_stmts.html#index-4">[2]</a>, <a href="reference/compound_stmts.html#index-6">[3]</a>, <a href="reference/compound_stmts.html#index-9">[4]</a>, <a href="reference/simple_stmts.html#index-31">[5]</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-9">except</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-12">except_star</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-14">finally</a>, <a href="reference/compound_stmts.html#index-9">[1]</a>, <a href="reference/simple_stmts.html#index-25">[2]</a>, <a href="reference/simple_stmts.html#index-32">[3]</a>, <a href="reference/simple_stmts.html#index-33">[4]</a>
-</li>
-        <li><a href="reference/expressions.html#index-23">from</a>, <a href="reference/simple_stmts.html#index-34">[1]</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-18">if</a>
-</li>
-        <li><a href="reference/compound_stmts.html#index-6">in</a>
-</li>
-        <li><a href="reference/expressions.html#index-23">yield</a>
-</li>
-      </ul></li>
       <li><a href="glossary.html#term-keyword-argument"><strong>anahtar kelime argümanı</strong></a>
 </li>
       <li><a href="library/pathlib.html#pathlib.PurePath.anchor">anchor (pathlib.PurePath özniteliği)</a>
@@ -710,13 +835,15 @@
       <ul>
         <li><a href="reference/expressions.html#index-74">bitwise</a>
 </li>
-        <li><a href="library/stdtypes.html#index-4">işleç</a>, <a href="library/stdtypes.html#index-6">[1]</a>, <a href="reference/expressions.html#index-84">[2]</a>
+        <li><a href="library/stdtypes.html#index-4">operator</a>, <a href="library/stdtypes.html#index-6">[1]</a>, <a href="reference/expressions.html#index-84">[2]</a>
 </li>
       </ul></li>
       <li><a href="library/ast.html#ast.And">And (ast içindeki sınıf)</a>
 </li>
       <li><a href="library/operator.html#operator.and_">and_() (operator modülü içinde)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li>
     anext()
 
@@ -829,8 +956,6 @@
 </li>
       <li><a href="library/ast.html#ast.arg">arg (ast içindeki sınıf)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li>
     argparse
 
@@ -866,14 +991,14 @@
 </li>
         <li><a href="faq/programming.html#index-1">difference from parameter</a>
 </li>
-        <li><a href="reference/datamodel.html#index-32">function</a>
+        <li><a href="reference/datamodel.html#index-33">function</a>
 </li>
         <li><a href="reference/compound_stmts.html#index-31">function definition</a>
 </li>
       </ul></li>
       <li><a href="library/argparse.html#argparse.ArgumentDefaultsHelpFormatter">ArgumentDefaultsHelpFormatter (argparse içindeki sınıf)</a>
 </li>
-      <li><a href="library/ctypes.html#ctypes.ArgumentError">ArgumentError</a>
+      <li><a href="library/argparse.html#argparse.ArgumentError">ArgumentError</a>, <a href="library/ctypes.html#ctypes.ArgumentError">[1]</a>
 </li>
       <li><a href="library/argparse.html#argparse.ArgumentParser">ArgumentParser (argparse içindeki sınıf)</a>
 </li>
@@ -883,9 +1008,11 @@
         <li><a href="library/inspect.html#inspect.BoundArguments.arguments">(inspect.BoundArguments özniteliği)</a>
 </li>
       </ul></li>
+      <li><a href="library/argparse.html#argparse.ArgumentTypeError">ArgumentTypeError</a>
+</li>
       <li><a href="glossary.html#term-argument"><strong>argüman</strong></a>
 </li>
-      <li><a href="c-api/init.html#index-30">argv (in module sys)</a>
+      <li><a href="c-api/init.html#index-29">argv (in module sys)</a>
 
       <ul>
         <li><a href="library/sys.html#sys.argv">(sys modülü içinde)</a>
@@ -907,7 +1034,9 @@
     array
 
       <ul>
-        <li><a href="library/array.html#module-array">modülü</a>, <a href="library/stdtypes.html#index-39">[1]</a>, <a href="reference/datamodel.html#index-25">[2]</a>
+        <li><a href="library/stdtypes.html#index-39">module</a>, <a href="reference/datamodel.html#index-23">[1]</a>
+</li>
+        <li><a href="library/array.html#module-array">modülü</a>
 </li>
       </ul></li>
       <li><a href="library/array.html#array.array">array (array içindeki sınıf)</a>
@@ -932,11 +1061,11 @@
     as
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-16">anahtar kelime</a>, <a href="reference/compound_stmts.html#index-18">[1]</a>, <a href="reference/compound_stmts.html#index-9">[2]</a>, <a href="reference/simple_stmts.html#index-34">[3]</a>
-</li>
         <li><a href="reference/compound_stmts.html#index-10">except clause</a>
 </li>
         <li><a href="reference/simple_stmts.html#index-35">import statement</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-16">keyword</a>, <a href="reference/compound_stmts.html#index-18">[1]</a>, <a href="reference/compound_stmts.html#index-9">[2]</a>, <a href="reference/simple_stmts.html#index-34">[3]</a>
 </li>
         <li><a href="reference/compound_stmts.html#index-18">match statement</a>
 </li>
@@ -989,7 +1118,7 @@
       <ul>
         <li><a href="library/re.html#re.ASCII">(re modülü içinde)</a>
 </li>
-        <li><a href="c-api/object.html#index-1">yerleşik işlev</a>
+        <li><a href="c-api/object.html#index-1">built-in function</a>
 </li>
       </ul></li>
       <li>
@@ -1069,7 +1198,7 @@
     assert
 
       <ul>
-        <li><a href="reference/simple_stmts.html#index-18"><strong>ifade</strong></a>, <a href="library/exceptions.html#index-3">[1]</a>
+        <li><a href="reference/simple_stmts.html#index-18"><strong>statement</strong></a>, <a href="library/exceptions.html#index-3">[1]</a>
 </li>
       </ul></li>
       <li><a href="library/ast.html#ast.Assert">Assert (ast içindeki sınıf)</a>
@@ -1131,7 +1260,7 @@
       <li><a href="library/exceptions.html#AssertionError">AssertionError</a>
 
       <ul>
-        <li><a href="reference/simple_stmts.html#index-19">özel durum</a>
+        <li><a href="reference/simple_stmts.html#index-19">exception</a>
 </li>
       </ul></li>
       <li>
@@ -1207,9 +1336,9 @@
 </li>
         <li><a href="reference/simple_stmts.html#index-14">augmented</a>
 </li>
-        <li><a href="reference/datamodel.html#index-46">class attribute</a>
+        <li><a href="reference/datamodel.html#index-47">class attribute</a>
 </li>
-        <li><a href="reference/datamodel.html#index-50">class instance attribute</a>
+        <li><a href="reference/datamodel.html#index-51">class instance attribute</a>
 </li>
         <li><a href="library/stdtypes.html#index-23">slice</a>
 </li>
@@ -1266,7 +1395,7 @@
     async
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-47">anahtar kelime</a>
+        <li><a href="reference/compound_stmts.html#index-47">keyword</a>
 </li>
       </ul></li>
       <li><a href="library/token.html#token.ASYNC">ASYNC (token modülü içinde)</a>
@@ -1275,23 +1404,23 @@
     async def
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-46">ifade</a>
+        <li><a href="reference/compound_stmts.html#index-46">statement</a>
 </li>
       </ul></li>
       <li>
     async for
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-48">ifade</a>
-</li>
         <li><a href="reference/expressions.html#index-12">in comprehensions</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-48">statement</a>
 </li>
       </ul></li>
       <li>
     async with
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-49">ifade</a>
+        <li><a href="reference/compound_stmts.html#index-49">statement</a>
 </li>
       </ul></li>
       <li><a href="library/asynchat.html#asynchat.async_chat">async_chat (asynchat içindeki sınıf)</a>
@@ -1333,16 +1462,16 @@
     asynchronous generator
 
       <ul>
-        <li><a href="reference/datamodel.html#index-39">asynchronous iterator</a>
+        <li><a href="reference/datamodel.html#index-40">asynchronous iterator</a>
 </li>
-        <li><a href="reference/datamodel.html#index-39">function</a>
+        <li><a href="reference/datamodel.html#index-40">function</a>
 </li>
       </ul></li>
       <li>
     asynchronous-generator
 
       <ul>
-        <li><a href="reference/expressions.html#index-35">nesne</a>
+        <li><a href="reference/expressions.html#index-35">object</a>
 </li>
       </ul></li>
       <li>
@@ -1443,13 +1572,13 @@
       <ul>
         <li><a href="reference/simple_stmts.html#index-4">assignment</a>, <a href="reference/simple_stmts.html#index-8">[1]</a>
 </li>
-        <li><a href="reference/datamodel.html#index-46">assignment, class</a>
+        <li><a href="reference/datamodel.html#index-47">assignment, class</a>
 </li>
-        <li><a href="reference/datamodel.html#index-50">assignment, class instance</a>
+        <li><a href="reference/datamodel.html#index-51">assignment, class instance</a>
 </li>
-        <li><a href="reference/datamodel.html#index-45">class</a>
+        <li><a href="reference/datamodel.html#index-46">class</a>
 </li>
-        <li><a href="reference/datamodel.html#index-49">class instance</a>
+        <li><a href="reference/datamodel.html#index-50">class instance</a>
 </li>
         <li><a href="reference/simple_stmts.html#index-23">deletion</a>
 </li>
@@ -1465,7 +1594,7 @@
       <li><a href="library/exceptions.html#AttributeError">AttributeError</a>
 
       <ul>
-        <li><a href="reference/expressions.html#index-40">özel durum</a>
+        <li><a href="reference/expressions.html#index-40">exception</a>
 </li>
       </ul></li>
       <li><a href="library/xml.dom.html#xml.dom.Node.attributes">attributes (xml.dom.Node özniteliği)</a>
@@ -1562,9 +1691,9 @@
     await
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-47">anahtar kelime</a>, <a href="reference/expressions.html#index-57">[1]</a>
-</li>
         <li><a href="reference/expressions.html#index-13">in comprehensions</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-47">keyword</a>, <a href="reference/expressions.html#index-57">[1]</a>
 </li>
       </ul></li>
       <li><a href="library/ast.html#ast.Await">Await (ast içindeki sınıf)</a>
@@ -1594,6 +1723,10 @@
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1617,7 +1750,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -1626,14 +1759,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1652,11 +1792,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

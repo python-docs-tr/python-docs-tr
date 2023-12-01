@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="ssl — TLS/SSL wrapper for socket objects" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/ssl.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/ssl.py This module provides access to Transport Layer Security (often known as “Secure Sockets Layer”) encryption and peer authentication facilities for network sockets, both clien..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>ssl — TLS/SSL wrapper for socket objects &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ssl — TLS/SSL wrapper for socket objects &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,50 +52,231 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ssl</span></code> — TLS/SSL wrapper for socket objects</a><ul>
 <li><a class="reference internal" href="#functions-constants-and-exceptions">Functions, Constants, and Exceptions</a><ul>
 <li><a class="reference internal" href="#socket-creation">Socket creation</a></li>
-<li><a class="reference internal" href="#context-creation">Context creation</a></li>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
-<li><a class="reference internal" href="#random-generation">Random generation</a></li>
-<li><a class="reference internal" href="#certificate-handling">Certificate handling</a></li>
-<li><a class="reference internal" href="#constants">Constants</a></li>
+<li><a class="reference internal" href="#context-creation">Context creation</a><ul>
+<li><a class="reference internal" href="#ssl.create_default_context"><code class="docutils literal notranslate"><span class="pre">create_default_context()</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#ssl-sockets">SSL Sockets</a></li>
-<li><a class="reference internal" href="#ssl-contexts">SSL Contexts</a></li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#ssl.SSLError"><code class="docutils literal notranslate"><span class="pre">SSLError</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLError.library"><code class="docutils literal notranslate"><span class="pre">SSLError.library</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLError.reason"><code class="docutils literal notranslate"><span class="pre">SSLError.reason</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl.SSLZeroReturnError"><code class="docutils literal notranslate"><span class="pre">SSLZeroReturnError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLWantReadError"><code class="docutils literal notranslate"><span class="pre">SSLWantReadError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLWantWriteError"><code class="docutils literal notranslate"><span class="pre">SSLWantWriteError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSyscallError"><code class="docutils literal notranslate"><span class="pre">SSLSyscallError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLEOFError"><code class="docutils literal notranslate"><span class="pre">SSLEOFError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLCertVerificationError"><code class="docutils literal notranslate"><span class="pre">SSLCertVerificationError</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLCertVerificationError.verify_code"><code class="docutils literal notranslate"><span class="pre">SSLCertVerificationError.verify_code</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLCertVerificationError.verify_message"><code class="docutils literal notranslate"><span class="pre">SSLCertVerificationError.verify_message</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl.CertificateError"><code class="docutils literal notranslate"><span class="pre">CertificateError</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#random-generation">Random generation</a><ul>
+<li><a class="reference internal" href="#ssl.RAND_bytes"><code class="docutils literal notranslate"><span class="pre">RAND_bytes()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.RAND_pseudo_bytes"><code class="docutils literal notranslate"><span class="pre">RAND_pseudo_bytes()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.RAND_status"><code class="docutils literal notranslate"><span class="pre">RAND_status()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.RAND_add"><code class="docutils literal notranslate"><span class="pre">RAND_add()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#certificate-handling">Certificate handling</a><ul>
+<li><a class="reference internal" href="#ssl.match_hostname"><code class="docutils literal notranslate"><span class="pre">match_hostname()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.cert_time_to_seconds"><code class="docutils literal notranslate"><span class="pre">cert_time_to_seconds()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.get_server_certificate"><code class="docutils literal notranslate"><span class="pre">get_server_certificate()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.DER_cert_to_PEM_cert"><code class="docutils literal notranslate"><span class="pre">DER_cert_to_PEM_cert()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PEM_cert_to_DER_cert"><code class="docutils literal notranslate"><span class="pre">PEM_cert_to_DER_cert()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.get_default_verify_paths"><code class="docutils literal notranslate"><span class="pre">get_default_verify_paths()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.enum_certificates"><code class="docutils literal notranslate"><span class="pre">enum_certificates()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.enum_crls"><code class="docutils literal notranslate"><span class="pre">enum_crls()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.wrap_socket"><code class="docutils literal notranslate"><span class="pre">wrap_socket()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#constants">Constants</a><ul>
+<li><a class="reference internal" href="#ssl.CERT_NONE"><code class="docutils literal notranslate"><span class="pre">CERT_NONE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.CERT_OPTIONAL"><code class="docutils literal notranslate"><span class="pre">CERT_OPTIONAL</span></code></a></li>
+<li><a class="reference internal" href="#ssl.CERT_REQUIRED"><code class="docutils literal notranslate"><span class="pre">CERT_REQUIRED</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VerifyMode"><code class="docutils literal notranslate"><span class="pre">VerifyMode</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_DEFAULT"><code class="docutils literal notranslate"><span class="pre">VERIFY_DEFAULT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_CRL_CHECK_LEAF"><code class="docutils literal notranslate"><span class="pre">VERIFY_CRL_CHECK_LEAF</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_CRL_CHECK_CHAIN"><code class="docutils literal notranslate"><span class="pre">VERIFY_CRL_CHECK_CHAIN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_X509_STRICT"><code class="docutils literal notranslate"><span class="pre">VERIFY_X509_STRICT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_ALLOW_PROXY_CERTS"><code class="docutils literal notranslate"><span class="pre">VERIFY_ALLOW_PROXY_CERTS</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_X509_TRUSTED_FIRST"><code class="docutils literal notranslate"><span class="pre">VERIFY_X509_TRUSTED_FIRST</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_X509_PARTIAL_CHAIN"><code class="docutils literal notranslate"><span class="pre">VERIFY_X509_PARTIAL_CHAIN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VerifyFlags"><code class="docutils literal notranslate"><span class="pre">VerifyFlags</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLS"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLS</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLS_CLIENT"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLS_SERVER"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLS_SERVER</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_SSLv23"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_SSLv23</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_SSLv2"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_SSLv2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_SSLv3"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLSv1"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLSv1_1"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLSv1_2"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_ALL"><code class="docutils literal notranslate"><span class="pre">OP_ALL</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_SSLv2"><code class="docutils literal notranslate"><span class="pre">OP_NO_SSLv2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_SSLv3"><code class="docutils literal notranslate"><span class="pre">OP_NO_SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1_1"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1_2"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1_3"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1_3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_RENEGOTIATION"><code class="docutils literal notranslate"><span class="pre">OP_NO_RENEGOTIATION</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_CIPHER_SERVER_PREFERENCE"><code class="docutils literal notranslate"><span class="pre">OP_CIPHER_SERVER_PREFERENCE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_SINGLE_DH_USE"><code class="docutils literal notranslate"><span class="pre">OP_SINGLE_DH_USE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_SINGLE_ECDH_USE"><code class="docutils literal notranslate"><span class="pre">OP_SINGLE_ECDH_USE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_ENABLE_MIDDLEBOX_COMPAT"><code class="docutils literal notranslate"><span class="pre">OP_ENABLE_MIDDLEBOX_COMPAT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_COMPRESSION"><code class="docutils literal notranslate"><span class="pre">OP_NO_COMPRESSION</span></code></a></li>
+<li><a class="reference internal" href="#ssl.Options"><code class="docutils literal notranslate"><span class="pre">Options</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TICKET"><code class="docutils literal notranslate"><span class="pre">OP_NO_TICKET</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_IGNORE_UNEXPECTED_EOF"><code class="docutils literal notranslate"><span class="pre">OP_IGNORE_UNEXPECTED_EOF</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_ALPN"><code class="docutils literal notranslate"><span class="pre">HAS_ALPN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_NEVER_CHECK_COMMON_NAME"><code class="docutils literal notranslate"><span class="pre">HAS_NEVER_CHECK_COMMON_NAME</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_ECDH"><code class="docutils literal notranslate"><span class="pre">HAS_ECDH</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_SNI"><code class="docutils literal notranslate"><span class="pre">HAS_SNI</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_NPN"><code class="docutils literal notranslate"><span class="pre">HAS_NPN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_SSLv2"><code class="docutils literal notranslate"><span class="pre">HAS_SSLv2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_SSLv3"><code class="docutils literal notranslate"><span class="pre">HAS_SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1_1"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1_2"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1_3"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1_3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.CHANNEL_BINDING_TYPES"><code class="docutils literal notranslate"><span class="pre">CHANNEL_BINDING_TYPES</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OPENSSL_VERSION"><code class="docutils literal notranslate"><span class="pre">OPENSSL_VERSION</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OPENSSL_VERSION_INFO"><code class="docutils literal notranslate"><span class="pre">OPENSSL_VERSION_INFO</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OPENSSL_VERSION_NUMBER"><code class="docutils literal notranslate"><span class="pre">OPENSSL_VERSION_NUMBER</span></code></a></li>
+<li><a class="reference internal" href="#ssl.ALERT_DESCRIPTION_HANDSHAKE_FAILURE"><code class="docutils literal notranslate"><span class="pre">ALERT_DESCRIPTION_HANDSHAKE_FAILURE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.ALERT_DESCRIPTION_INTERNAL_ERROR"><code class="docutils literal notranslate"><span class="pre">ALERT_DESCRIPTION_INTERNAL_ERROR</span></code></a></li>
+<li><a class="reference internal" href="#ssl.AlertDescription"><code class="docutils literal notranslate"><span class="pre">AlertDescription</span></code></a></li>
+<li><a class="reference internal" href="#ssl.Purpose.SERVER_AUTH"><code class="docutils literal notranslate"><span class="pre">Purpose.SERVER_AUTH</span></code></a></li>
+<li><a class="reference internal" href="#ssl.Purpose.CLIENT_AUTH"><code class="docutils literal notranslate"><span class="pre">Purpose.CLIENT_AUTH</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLErrorNumber"><code class="docutils literal notranslate"><span class="pre">SSLErrorNumber</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion"><code class="docutils literal notranslate"><span class="pre">TLSVersion</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.TLSVersion.MINIMUM_SUPPORTED"><code class="docutils literal notranslate"><span class="pre">TLSVersion.MINIMUM_SUPPORTED</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.MAXIMUM_SUPPORTED"><code class="docutils literal notranslate"><span class="pre">TLSVersion.MAXIMUM_SUPPORTED</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.SSLv3"><code class="docutils literal notranslate"><span class="pre">TLSVersion.SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1_1"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1_2"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1_3"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1_3</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl-sockets">SSL Sockets</a><ul>
+<li><a class="reference internal" href="#ssl.SSLSocket"><code class="docutils literal notranslate"><span class="pre">SSLSocket</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLSocket.read"><code class="docutils literal notranslate"><span class="pre">SSLSocket.read()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.write"><code class="docutils literal notranslate"><span class="pre">SSLSocket.write()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.do_handshake"><code class="docutils literal notranslate"><span class="pre">SSLSocket.do_handshake()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.getpeercert"><code class="docutils literal notranslate"><span class="pre">SSLSocket.getpeercert()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.cipher"><code class="docutils literal notranslate"><span class="pre">SSLSocket.cipher()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.shared_ciphers"><code class="docutils literal notranslate"><span class="pre">SSLSocket.shared_ciphers()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.compression"><code class="docutils literal notranslate"><span class="pre">SSLSocket.compression()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.get_channel_binding"><code class="docutils literal notranslate"><span class="pre">SSLSocket.get_channel_binding()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.selected_alpn_protocol"><code class="docutils literal notranslate"><span class="pre">SSLSocket.selected_alpn_protocol()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.selected_npn_protocol"><code class="docutils literal notranslate"><span class="pre">SSLSocket.selected_npn_protocol()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.unwrap"><code class="docutils literal notranslate"><span class="pre">SSLSocket.unwrap()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.verify_client_post_handshake"><code class="docutils literal notranslate"><span class="pre">SSLSocket.verify_client_post_handshake()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.version"><code class="docutils literal notranslate"><span class="pre">SSLSocket.version()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.pending"><code class="docutils literal notranslate"><span class="pre">SSLSocket.pending()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.context"><code class="docutils literal notranslate"><span class="pre">SSLSocket.context</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.server_side"><code class="docutils literal notranslate"><span class="pre">SSLSocket.server_side</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.server_hostname"><code class="docutils literal notranslate"><span class="pre">SSLSocket.server_hostname</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.session"><code class="docutils literal notranslate"><span class="pre">SSLSocket.session</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.session_reused"><code class="docutils literal notranslate"><span class="pre">SSLSocket.session_reused</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl-contexts">SSL Contexts</a><ul>
+<li><a class="reference internal" href="#ssl.SSLContext"><code class="docutils literal notranslate"><span class="pre">SSLContext</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLContext.cert_store_stats"><code class="docutils literal notranslate"><span class="pre">SSLContext.cert_store_stats()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_cert_chain"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_cert_chain()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_default_certs"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_default_certs()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_verify_locations"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_verify_locations()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.get_ca_certs"><code class="docutils literal notranslate"><span class="pre">SSLContext.get_ca_certs()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.get_ciphers"><code class="docutils literal notranslate"><span class="pre">SSLContext.get_ciphers()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_default_verify_paths"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_default_verify_paths()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_ciphers"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_ciphers()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_alpn_protocols"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_alpn_protocols()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_npn_protocols"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_npn_protocols()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.sni_callback"><code class="docutils literal notranslate"><span class="pre">SSLContext.sni_callback</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_servername_callback"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_servername_callback</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_dh_params"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_dh_params()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_ecdh_curve"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_ecdh_curve()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.wrap_socket"><code class="docutils literal notranslate"><span class="pre">SSLContext.wrap_socket()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.sslsocket_class"><code class="docutils literal notranslate"><span class="pre">SSLContext.sslsocket_class</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.wrap_bio"><code class="docutils literal notranslate"><span class="pre">SSLContext.wrap_bio()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.sslobject_class"><code class="docutils literal notranslate"><span class="pre">SSLContext.sslobject_class</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.session_stats"><code class="docutils literal notranslate"><span class="pre">SSLContext.session_stats()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.check_hostname"><code class="docutils literal notranslate"><span class="pre">SSLContext.check_hostname</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.keylog_filename"><code class="docutils literal notranslate"><span class="pre">SSLContext.keylog_filename</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.maximum_version"><code class="docutils literal notranslate"><span class="pre">SSLContext.maximum_version</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.minimum_version"><code class="docutils literal notranslate"><span class="pre">SSLContext.minimum_version</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.num_tickets"><code class="docutils literal notranslate"><span class="pre">SSLContext.num_tickets</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.options"><code class="docutils literal notranslate"><span class="pre">SSLContext.options</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.post_handshake_auth"><code class="docutils literal notranslate"><span class="pre">SSLContext.post_handshake_auth</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.protocol"><code class="docutils literal notranslate"><span class="pre">SSLContext.protocol</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.hostname_checks_common_name"><code class="docutils literal notranslate"><span class="pre">SSLContext.hostname_checks_common_name</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.security_level"><code class="docutils literal notranslate"><span class="pre">SSLContext.security_level</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.verify_flags"><code class="docutils literal notranslate"><span class="pre">SSLContext.verify_flags</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.verify_mode"><code class="docutils literal notranslate"><span class="pre">SSLContext.verify_mode</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#certificates">Certificates</a><ul>
 <li><a class="reference internal" href="#certificate-chains">Certificate chains</a></li>
 <li><a class="reference internal" href="#ca-certificates">CA certificates</a></li>
@@ -110,8 +291,29 @@
 </ul>
 </li>
 <li><a class="reference internal" href="#notes-on-non-blocking-sockets">Notes on non-blocking sockets</a></li>
-<li><a class="reference internal" href="#memory-bio-support">Memory BIO Support</a></li>
-<li><a class="reference internal" href="#ssl-session">SSL session</a></li>
+<li><a class="reference internal" href="#memory-bio-support">Memory BIO Support</a><ul>
+<li><a class="reference internal" href="#ssl.SSLObject"><code class="docutils literal notranslate"><span class="pre">SSLObject</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO"><code class="docutils literal notranslate"><span class="pre">MemoryBIO</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.MemoryBIO.pending"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.pending</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.eof"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.eof</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.read"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.read()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.write"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.write()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.write_eof"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.write_eof()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl-session">SSL session</a><ul>
+<li><a class="reference internal" href="#ssl.SSLSession"><code class="docutils literal notranslate"><span class="pre">SSLSession</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLSession.id"><code class="docutils literal notranslate"><span class="pre">SSLSession.id</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.time"><code class="docutils literal notranslate"><span class="pre">SSLSession.time</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.timeout"><code class="docutils literal notranslate"><span class="pre">SSLSession.timeout</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.ticket_lifetime_hint"><code class="docutils literal notranslate"><span class="pre">SSLSession.ticket_lifetime_hint</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.has_ticket"><code class="docutils literal notranslate"><span class="pre">SSLSession.has_ticket</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#security-considerations">Security considerations</a><ul>
 <li><a class="reference internal" href="#best-defaults">Best defaults</a></li>
 <li><a class="reference internal" href="#manual-settings">Manual settings</a><ul>
@@ -181,7 +383,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -192,14 +394,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -210,7 +419,7 @@
           <div class="body" role="main">
             
   <section id="module-ssl">
-<span id="ssl-tls-ssl-wrapper-for-socket-objects"></span><h1><a class="reference internal" href="#module-ssl" title="ssl: TLS/SSL wrapper for socket objects"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ssl</span></code></a> — TLS/SSL wrapper for socket objects<a class="headerlink" href="#module-ssl" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="ssl-tls-ssl-wrapper-for-socket-objects"></span><h1><a class="reference internal" href="#module-ssl" title="ssl: TLS/SSL wrapper for socket objects"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ssl</span></code></a> — TLS/SSL wrapper for socket objects<a class="headerlink" href="#module-ssl" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/ssl.py">Lib/ssl.py</a></p>
 <span class="target" id="index-0"></span><hr class="docutils" id="index-1" />
 <p>This module provides access to Transport Layer Security (often known as “Secure
@@ -263,9 +472,9 @@ or newer.</p>
 <p>Use of deprecated constants and functions result in deprecation warnings.</p>
 </div>
 <section id="functions-constants-and-exceptions">
-<h2>Functions, Constants, and Exceptions<a class="headerlink" href="#functions-constants-and-exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Functions, Constants, and Exceptions<a class="headerlink" href="#functions-constants-and-exceptions" title="Permalink to this heading">¶</a></h2>
 <section id="socket-creation">
-<h3>Socket creation<a class="headerlink" href="#socket-creation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Socket creation<a class="headerlink" href="#socket-creation" title="Permalink to this heading">¶</a></h3>
 <p>Since Python 3.2 and 2.7.9, it is recommended to use the
 <a class="reference internal" href="#ssl.SSLContext.wrap_socket" title="ssl.SSLContext.wrap_socket"><code class="xref py py-meth docutils literal notranslate"><span class="pre">SSLContext.wrap_socket()</span></code></a> of an <a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> instance to wrap
 sockets as <a class="reference internal" href="#ssl.SSLSocket" title="ssl.SSLSocket"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLSocket</span></code></a> objects. The helper functions
@@ -310,7 +519,7 @@ hostname matching.</p>
 </div>
 </section>
 <section id="context-creation">
-<h3>Context creation<a class="headerlink" href="#context-creation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Context creation<a class="headerlink" href="#context-creation" title="Permalink to this heading">¶</a></h3>
 <p>A convenience function helps create <a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> objects for common
 purposes.</p>
 <dl class="py function">
@@ -328,7 +537,7 @@ CA certificates instead.</p>
 <p>The settings are: <a class="reference internal" href="#ssl.PROTOCOL_TLS_CLIENT" title="ssl.PROTOCOL_TLS_CLIENT"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a> or
 <a class="reference internal" href="#ssl.PROTOCOL_TLS_SERVER" title="ssl.PROTOCOL_TLS_SERVER"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS_SERVER</span></code></a>, <a class="reference internal" href="#ssl.OP_NO_SSLv2" title="ssl.OP_NO_SSLv2"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_NO_SSLv2</span></code></a>, and <a class="reference internal" href="#ssl.OP_NO_SSLv3" title="ssl.OP_NO_SSLv3"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_NO_SSLv3</span></code></a>
 with high encryption cipher suites without RC4 and
-without unauthenticated cipher suites. Passing <a class="reference internal" href="#ssl.Purpose.SERVER_AUTH" title="ssl.Purpose.SERVER_AUTH"><code class="xref py py-data docutils literal notranslate"><span class="pre">SERVER_AUTH</span></code></a>
+without unauthenticated cipher suites. Passing <a class="reference internal" href="#ssl.Purpose.SERVER_AUTH" title="ssl.Purpose.SERVER_AUTH"><code class="xref py py-const docutils literal notranslate"><span class="pre">SERVER_AUTH</span></code></a>
 as <em>purpose</em> sets <a class="reference internal" href="#ssl.SSLContext.verify_mode" title="ssl.SSLContext.verify_mode"><code class="xref py py-data docutils literal notranslate"><span class="pre">verify_mode</span></code></a> to <a class="reference internal" href="#ssl.CERT_REQUIRED" title="ssl.CERT_REQUIRED"><code class="xref py py-data docutils literal notranslate"><span class="pre">CERT_REQUIRED</span></code></a>
 and either loads CA certificates (when at least one of <em>cafile</em>, <em>capath</em> or
 <em>cadata</em> is given) or uses <a class="reference internal" href="#ssl.SSLContext.load_default_certs" title="ssl.SSLContext.load_default_certs"><code class="xref py py-meth docutils literal notranslate"><span class="pre">SSLContext.load_default_certs()</span></code></a> to load
@@ -380,7 +589,7 @@ them using:</p>
 
 </section>
 <section id="exceptions">
-<h3>Exceptions<a class="headerlink" href="#exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Exceptions<a class="headerlink" href="#exceptions" title="Permalink to this heading">¶</a></h3>
 <dl class="py exception">
 <dt class="sig sig-object py" id="ssl.SSLError">
 <em class="property"><span class="pre">exception</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ssl.</span></span><span class="sig-name descname"><span class="pre">SSLError</span></span><a class="headerlink" href="#ssl.SSLError" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -505,7 +714,7 @@ failed.</p>
 
 </section>
 <section id="random-generation">
-<h3>Random generation<a class="headerlink" href="#random-generation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Random generation<a class="headerlink" href="#random-generation" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="ssl.RAND_bytes">
 <span class="sig-prename descclassname"><span class="pre">ssl.</span></span><span class="sig-name descname"><span class="pre">RAND_bytes</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">num</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#ssl.RAND_bytes" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -558,7 +767,7 @@ the pseudo-random number generator.</p>
 <span class="sig-prename descclassname"><span class="pre">ssl.</span></span><span class="sig-name descname"><span class="pre">RAND_add</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">bytes</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">entropy</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#ssl.RAND_add" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Mix the given <em>bytes</em> into the SSL pseudo-random number generator.  The
 parameter <em>entropy</em> (a float) is a lower bound on the entropy contained in
-string (so you can always use <code class="xref py py-const docutils literal notranslate"><span class="pre">0.0</span></code>).  See <span class="target" id="index-5"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc1750.html"><strong>RFC 1750</strong></a> for more
+string (so you can always use <code class="docutils literal notranslate"><span class="pre">0.0</span></code>).  See <span class="target" id="index-5"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc1750.html"><strong>RFC 1750</strong></a> for more
 information on sources of entropy.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.5 sürümünde değişti: </span>Writable <a class="reference internal" href="../glossary.html#term-bytes-like-object"><span class="xref std std-term">bytes-like object</span></a> is now accepted.</p>
@@ -567,7 +776,7 @@ information on sources of entropy.</p>
 
 </section>
 <section id="certificate-handling">
-<h3>Certificate handling<a class="headerlink" href="#certificate-handling" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Certificate handling<a class="headerlink" href="#certificate-handling" title="Permalink to this heading">¶</a></h3>
 <dl class="py function">
 <dt class="sig sig-object py" id="ssl.match_hostname">
 <span class="sig-prename descclassname"><span class="pre">ssl.</span></span><span class="sig-name descname"><span class="pre">match_hostname</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">cert</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">hostname</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#ssl.match_hostname" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -622,7 +831,7 @@ string representing the “notBefore” or “notAfter” date from a
 certificate in <code class="docutils literal notranslate"><span class="pre">&quot;%b</span> <span class="pre">%d</span> <span class="pre">%H:%M:%S</span> <span class="pre">%Y</span> <span class="pre">%Z&quot;</span></code> strptime format (C
 locale).</p>
 <p>Here’s an example:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">ssl</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">ssl</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">timestamp</span> <span class="o">=</span> <span class="n">ssl</span><span class="o">.</span><span class="n">cert_time_to_seconds</span><span class="p">(</span><span class="s2">&quot;Jan  5 09:34:43 2018 GMT&quot;</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">timestamp</span>  
 <span class="go">1515144883</span>
@@ -769,7 +978,7 @@ without server name indication or hostname matching.</p>
 
 </section>
 <section id="constants">
-<h3>Constants<a class="headerlink" href="#constants" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Constants<a class="headerlink" href="#constants" title="Permalink to this heading">¶</a></h3>
 <blockquote>
 <div><p>All constants are now <a class="reference internal" href="enum.html#enum.IntEnum" title="enum.IntEnum"><code class="xref py py-class docutils literal notranslate"><span class="pre">enum.IntEnum</span></code></a> or <a class="reference internal" href="enum.html#enum.IntFlag" title="enum.IntFlag"><code class="xref py py-class docutils literal notranslate"><span class="pre">enum.IntFlag</span></code></a> collections.</p>
 <div class="versionadded">
@@ -1500,7 +1709,7 @@ TLS/SSL versions.</p>
 </section>
 </section>
 <section id="ssl-sockets">
-<h2>SSL Sockets<a class="headerlink" href="#ssl-sockets" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>SSL Sockets<a class="headerlink" href="#ssl-sockets" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="ssl.SSLSocket">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">ssl.</span></span><span class="sig-name descname"><span class="pre">SSLSocket</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">socket.socket</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#ssl.SSLSocket" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1709,7 +1918,7 @@ bits being used.  If no connection has been established, returns <code class="do
 <dl class="py method">
 <dt class="sig sig-object py" id="ssl.SSLSocket.shared_ciphers">
 <span class="sig-prename descclassname"><span class="pre">SSLSocket.</span></span><span class="sig-name descname"><span class="pre">shared_ciphers</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#ssl.SSLSocket.shared_ciphers" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Return the list of ciphers shared by the client during the handshake.  Each
+<dd><p>Return the list of ciphers available in both the client and server.  Each
 entry of the returned list is a three-value tuple containing the name of the
 cipher, the version of the SSL protocol that defines its use, and the number
 of secret bits the cipher uses.  <a class="reference internal" href="#ssl.SSLSocket.shared_ciphers" title="ssl.SSLSocket.shared_ciphers"><code class="xref py py-meth docutils literal notranslate"><span class="pre">shared_ciphers()</span></code></a> returns
@@ -1887,7 +2096,7 @@ performed. For client sockets the session can be set before
 
 </section>
 <section id="ssl-contexts">
-<h2>SSL Contexts<a class="headerlink" href="#ssl-contexts" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>SSL Contexts<a class="headerlink" href="#ssl-contexts" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.2 sürümünde geldi.</span></p>
 </div>
@@ -1910,20 +2119,11 @@ versions.</p>
 to which versions in a server (along the top):</p>
 <blockquote>
 <div><table class="docutils align-default">
-<colgroup>
-<col style="width: 26%" />
-<col style="width: 13%" />
-<col style="width: 13%" />
-<col style="width: 14%" />
-<col style="width: 10%" />
-<col style="width: 12%" />
-<col style="width: 12%" />
-</colgroup>
 <tbody>
 <tr class="row-odd"><td><p><em>client</em> / <strong>server</strong></p></td>
 <td><p><strong>SSLv2</strong></p></td>
 <td><p><strong>SSLv3</strong></p></td>
-<td><p><strong>TLS</strong> <a class="footnote-reference brackets" href="#id9" id="id1">3</a></p></td>
+<td><p><strong>TLS</strong> <a class="footnote-reference brackets" href="#id9" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a></p></td>
 <td><p><strong>TLSv1</strong></p></td>
 <td><p><strong>TLSv1.1</strong></p></td>
 <td><p><strong>TLSv1.2</strong></p></td>
@@ -1931,7 +2131,7 @@ to which versions in a server (along the top):</p>
 <tr class="row-even"><td><p><em>SSLv2</em></p></td>
 <td><p>yes</p></td>
 <td><p>no</p></td>
-<td><p>no <a class="footnote-reference brackets" href="#id7" id="id2">1</a></p></td>
+<td><p>no <a class="footnote-reference brackets" href="#id7" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
@@ -1939,14 +2139,14 @@ to which versions in a server (along the top):</p>
 <tr class="row-odd"><td><p><em>SSLv3</em></p></td>
 <td><p>no</p></td>
 <td><p>yes</p></td>
-<td><p>no <a class="footnote-reference brackets" href="#id8" id="id3">2</a></p></td>
+<td><p>no <a class="footnote-reference brackets" href="#id8" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 <td><p>no</p></td>
 </tr>
-<tr class="row-even"><td><p><em>TLS</em> (<em>SSLv23</em>) <a class="footnote-reference brackets" href="#id9" id="id4">3</a></p></td>
-<td><p>no <a class="footnote-reference brackets" href="#id7" id="id5">1</a></p></td>
-<td><p>no <a class="footnote-reference brackets" href="#id8" id="id6">2</a></p></td>
+<tr class="row-even"><td><p><em>TLS</em> (<em>SSLv23</em>) <a class="footnote-reference brackets" href="#id9" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a></p></td>
+<td><p>no <a class="footnote-reference brackets" href="#id7" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a></p></td>
+<td><p>no <a class="footnote-reference brackets" href="#id8" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a></p></td>
 <td><p>yes</p></td>
 <td><p>yes</p></td>
 <td><p>yes</p></td>
@@ -1980,19 +2180,25 @@ to which versions in a server (along the top):</p>
 </table>
 </div></blockquote>
 <p class="rubric">Footnotes</p>
-<dl class="footnote brackets">
-<dt class="label" id="id7"><span class="brackets">1</span><span class="fn-backref">(<a href="#id2">1</a>,<a href="#id5">2</a>)</span></dt>
-<dd><p><a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> disables SSLv2 with <a class="reference internal" href="#ssl.OP_NO_SSLv2" title="ssl.OP_NO_SSLv2"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_NO_SSLv2</span></code></a> by default.</p>
-</dd>
-<dt class="label" id="id8"><span class="brackets">2</span><span class="fn-backref">(<a href="#id3">1</a>,<a href="#id6">2</a>)</span></dt>
-<dd><p><a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> disables SSLv3 with <a class="reference internal" href="#ssl.OP_NO_SSLv3" title="ssl.OP_NO_SSLv3"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_NO_SSLv3</span></code></a> by default.</p>
-</dd>
-<dt class="label" id="id9"><span class="brackets">3</span><span class="fn-backref">(<a href="#id1">1</a>,<a href="#id4">2</a>)</span></dt>
-<dd><p>TLS 1.3 protocol will be available with <a class="reference internal" href="#ssl.PROTOCOL_TLS" title="ssl.PROTOCOL_TLS"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS</span></code></a> in
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id7" role="note">
+<span class="label"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id2">1</a>,<a role="doc-backlink" href="#id5">2</a>)</span>
+<p><a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> disables SSLv2 with <a class="reference internal" href="#ssl.OP_NO_SSLv2" title="ssl.OP_NO_SSLv2"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_NO_SSLv2</span></code></a> by default.</p>
+</aside>
+<aside class="footnote brackets" id="id8" role="note">
+<span class="label"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id3">1</a>,<a role="doc-backlink" href="#id6">2</a>)</span>
+<p><a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> disables SSLv3 with <a class="reference internal" href="#ssl.OP_NO_SSLv3" title="ssl.OP_NO_SSLv3"><code class="xref py py-data docutils literal notranslate"><span class="pre">OP_NO_SSLv3</span></code></a> by default.</p>
+</aside>
+<aside class="footnote brackets" id="id9" role="note">
+<span class="label"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></span>
+<span class="backrefs">(<a role="doc-backlink" href="#id1">1</a>,<a role="doc-backlink" href="#id4">2</a>)</span>
+<p>TLS 1.3 protocol will be available with <a class="reference internal" href="#ssl.PROTOCOL_TLS" title="ssl.PROTOCOL_TLS"><code class="xref py py-data docutils literal notranslate"><span class="pre">PROTOCOL_TLS</span></code></a> in
 OpenSSL &gt;= 1.1.1. There is no dedicated PROTOCOL constant for just
 TLS 1.3.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 <div class="admonition seealso">
 <p class="admonition-title">Ayrıca bakınız</p>
 <p><a class="reference internal" href="#ssl.create_default_context" title="ssl.create_default_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">create_default_context()</span></code></a> lets the <a class="reference internal" href="#module-ssl" title="ssl: TLS/SSL wrapper for socket objects"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ssl</span></code></a> module choose
@@ -2077,9 +2283,9 @@ default locations. On Windows it loads CA certs from the <code class="docutils l
 <a class="reference internal" href="#ssl.SSLContext.set_default_verify_paths" title="ssl.SSLContext.set_default_verify_paths"><code class="xref py py-meth docutils literal notranslate"><span class="pre">SSLContext.set_default_verify_paths()</span></code></a>. In the future the method may
 load CA certificates from other locations, too.</p>
 <p>The <em>purpose</em> flag specifies what kind of CA certificates are loaded. The
-default settings <a class="reference internal" href="#ssl.Purpose.SERVER_AUTH" title="ssl.Purpose.SERVER_AUTH"><code class="xref py py-data docutils literal notranslate"><span class="pre">Purpose.SERVER_AUTH</span></code></a> loads certificates, that are
+default settings <a class="reference internal" href="#ssl.Purpose.SERVER_AUTH" title="ssl.Purpose.SERVER_AUTH"><code class="xref py py-const docutils literal notranslate"><span class="pre">Purpose.SERVER_AUTH</span></code></a> loads certificates, that are
 flagged and trusted for TLS web server authentication (client side
-sockets). <a class="reference internal" href="#ssl.Purpose.CLIENT_AUTH" title="ssl.Purpose.CLIENT_AUTH"><code class="xref py py-data docutils literal notranslate"><span class="pre">Purpose.CLIENT_AUTH</span></code></a> loads CA certificates for client
+sockets). <a class="reference internal" href="#ssl.Purpose.CLIENT_AUTH" title="ssl.Purpose.CLIENT_AUTH"><code class="xref py py-const docutils literal notranslate"><span class="pre">Purpose.CLIENT_AUTH</span></code></a> loads CA certificates for client
 certificate verification on the server side.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.4 sürümünde geldi.</span></p>
@@ -2324,7 +2530,7 @@ supported curve.</p>
 <div class="admonition seealso">
 <p class="admonition-title">Ayrıca bakınız</p>
 <dl class="simple">
-<dt><a class="reference external" href="https://vincent.bernat.im/en/blog/2011-ssl-perfect-forward-secrecy">SSL/TLS &amp; Perfect Forward Secrecy</a></dt><dd><p>Vincent Bernat.</p>
+<dt><a class="reference external" href="https://vincent.bernat.ch/en/blog/2011-ssl-perfect-forward-secrecy">SSL/TLS &amp; Perfect Forward Secrecy</a></dt><dd><p>Vincent Bernat.</p>
 </dd>
 </dl>
 </div>
@@ -2336,7 +2542,7 @@ supported curve.</p>
 <dd><p>Wrap an existing Python socket <em>sock</em> and return an instance of
 <a class="reference internal" href="#ssl.SSLContext.sslsocket_class" title="ssl.SSLContext.sslsocket_class"><code class="xref py py-attr docutils literal notranslate"><span class="pre">SSLContext.sslsocket_class</span></code></a> (default <a class="reference internal" href="#ssl.SSLSocket" title="ssl.SSLSocket"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLSocket</span></code></a>). The
 returned SSL socket is tied to the context, its settings and certificates.
-<em>sock</em> must be a <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-data docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a> socket; other
+<em>sock</em> must be a <a class="reference internal" href="socket.html#socket.SOCK_STREAM" title="socket.SOCK_STREAM"><code class="xref py py-const docutils literal notranslate"><span class="pre">SOCK_STREAM</span></code></a> socket; other
 socket types are unsupported.</p>
 <p>The parameter <code class="docutils literal notranslate"><span class="pre">server_side</span></code> is a boolean which identifies whether
 server-side or client-side behavior is desired from this socket.</p>
@@ -2629,7 +2835,7 @@ if verification fails.  This attribute must be one of
 
 <span class="target" id="index-18"></span></section>
 <section id="certificates">
-<span id="ssl-certificates"></span><span id="index-19"></span><h2>Certificates<a class="headerlink" href="#certificates" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="ssl-certificates"></span><span id="index-19"></span><h2>Certificates<a class="headerlink" href="#certificates" title="Permalink to this heading">¶</a></h2>
 <p>Certificates in general are part of a public-key / private-key system.  In this
 system, each <em>principal</em>, (which may be a machine, or a person, or an
 organization) is assigned a unique two-part encryption key.  One part of the key
@@ -2664,7 +2870,7 @@ and a footer line:</p>
 </pre></div>
 </div>
 <section id="certificate-chains">
-<h3>Certificate chains<a class="headerlink" href="#certificate-chains" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Certificate chains<a class="headerlink" href="#certificate-chains" title="Permalink to this heading">¶</a></h3>
 <p>The Python files which contain certificates can contain a sequence of
 certificates, sometimes called a <em>certificate chain</em>.  This chain should start
 with the specific certificate for the principal who “is” the client or server,
@@ -2690,7 +2896,7 @@ certification authority’s certificate:</p>
 </div>
 </section>
 <section id="ca-certificates">
-<h3>CA certificates<a class="headerlink" href="#ca-certificates" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>CA certificates<a class="headerlink" href="#ca-certificates" title="Permalink to this heading">¶</a></h3>
 <p>If you are going to require validation of the other side of the connection’s
 certificate, you need to provide a “CA certs” file, filled with the certificate
 chains for each issuer you are willing to trust.  Again, this file just contains
@@ -2700,7 +2906,7 @@ be used by calling <a class="reference internal" href="#ssl.SSLContext.load_defa
 automatically with <a class="reference internal" href="#ssl.create_default_context" title="ssl.create_default_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">create_default_context()</span></code></a>.</p>
 </section>
 <section id="combined-key-and-certificate">
-<h3>Combined key and certificate<a class="headerlink" href="#combined-key-and-certificate" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Combined key and certificate<a class="headerlink" href="#combined-key-and-certificate" title="Permalink to this heading">¶</a></h3>
 <p>Often the private key is stored in the same file as the certificate; in this
 case, only the <code class="docutils literal notranslate"><span class="pre">certfile</span></code> parameter to <a class="reference internal" href="#ssl.SSLContext.load_cert_chain" title="ssl.SSLContext.load_cert_chain"><code class="xref py py-meth docutils literal notranslate"><span class="pre">SSLContext.load_cert_chain()</span></code></a>
 and <a class="reference internal" href="#ssl.wrap_socket" title="ssl.wrap_socket"><code class="xref py py-func docutils literal notranslate"><span class="pre">wrap_socket()</span></code></a> needs to be passed.  If the private key is stored
@@ -2716,7 +2922,7 @@ the certificate chain:</p>
 </div>
 </section>
 <section id="self-signed-certificates">
-<h3>Self-signed certificates<a class="headerlink" href="#self-signed-certificates" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Self-signed certificates<a class="headerlink" href="#self-signed-certificates" title="Permalink to this heading">¶</a></h3>
 <p>If you are going to create a server that provides SSL-encrypted connection
 services, you will need to acquire a certificate for that service.  There are
 many ways of acquiring appropriate certificates, such as buying one from a
@@ -2752,9 +2958,9 @@ root certificates.</p>
 </section>
 </section>
 <section id="examples">
-<h2>Examples<a class="headerlink" href="#examples" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Examples<a class="headerlink" href="#examples" title="Permalink to this heading">¶</a></h2>
 <section id="testing-for-ssl-support">
-<h3>Testing for SSL support<a class="headerlink" href="#testing-for-ssl-support" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Testing for SSL support<a class="headerlink" href="#testing-for-ssl-support" title="Permalink to this heading">¶</a></h3>
 <p>To test for the presence of SSL support in a Python installation, user code
 should use the following idiom:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">try</span><span class="p">:</span>
@@ -2767,7 +2973,7 @@ should use the following idiom:</p>
 </div>
 </section>
 <section id="client-side-operation">
-<h3>Client-side operation<a class="headerlink" href="#client-side-operation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Client-side operation<a class="headerlink" href="#client-side-operation" title="Permalink to this heading">¶</a></h3>
 <p>This example creates a SSL context with the recommended security settings
 for client sockets, including automatic certificate verification:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">context</span> <span class="o">=</span> <span class="n">ssl</span><span class="o">.</span><span class="n">create_default_context</span><span class="p">()</span>
@@ -2870,7 +3076,7 @@ proceed to talk with the server:</p>
 <p>See the discussion of <a class="reference internal" href="#ssl-security"><span class="std std-ref">Security considerations</span></a> below.</p>
 </section>
 <section id="server-side-operation">
-<h3>Server-side operation<a class="headerlink" href="#server-side-operation" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Server-side operation<a class="headerlink" href="#server-side-operation" title="Permalink to this heading">¶</a></h3>
 <p>For server operation, typically you’ll need to have a server certificate, and
 private key, each in a file.  You’ll first create a context holding the key
 and the certificate, so that clients can check your authenticity.  Then
@@ -2919,7 +3125,7 @@ the sockets in <a class="reference internal" href="#ssl-nonblocking"><span class
 </section>
 </section>
 <section id="notes-on-non-blocking-sockets">
-<span id="ssl-nonblocking"></span><h2>Notes on non-blocking sockets<a class="headerlink" href="#notes-on-non-blocking-sockets" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="ssl-nonblocking"></span><h2>Notes on non-blocking sockets<a class="headerlink" href="#notes-on-non-blocking-sockets" title="Permalink to this heading">¶</a></h2>
 <p>SSL sockets behave slightly different than regular sockets in
 non-blocking mode. When working with non-blocking sockets, there are
 thus several things you need to be aware of:</p>
@@ -2979,7 +3185,7 @@ as well.</p>
 </div>
 </section>
 <section id="memory-bio-support">
-<h2>Memory BIO Support<a class="headerlink" href="#memory-bio-support" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Memory BIO Support<a class="headerlink" href="#memory-bio-support" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.5 sürümünde geldi.</span></p>
 </div>
@@ -3097,7 +3303,7 @@ position.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="ssl.MemoryBIO.read">
-<span class="sig-name descname"><span class="pre">read</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#ssl.MemoryBIO.read" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">read</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">n</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#ssl.MemoryBIO.read" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Read up to <em>n</em> bytes from the memory buffer. If <em>n</em> is not specified or
 negative, all bytes are returned.</p>
 </dd></dl>
@@ -3123,7 +3329,7 @@ become true after all data currently in the buffer has been read.</p>
 
 </section>
 <section id="ssl-session">
-<h2>SSL session<a class="headerlink" href="#ssl-session" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>SSL session<a class="headerlink" href="#ssl-session" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.6 sürümünde geldi.</span></p>
 </div>
@@ -3160,9 +3366,9 @@ become true after all data currently in the buffer has been read.</p>
 
 </section>
 <section id="security-considerations">
-<span id="ssl-security"></span><h2>Security considerations<a class="headerlink" href="#security-considerations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="ssl-security"></span><h2>Security considerations<a class="headerlink" href="#security-considerations" title="Permalink to this heading">¶</a></h2>
 <section id="best-defaults">
-<h3>Best defaults<a class="headerlink" href="#best-defaults" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Best defaults<a class="headerlink" href="#best-defaults" title="Permalink to this heading">¶</a></h3>
 <p>For <strong>client use</strong>, if you don’t have any special requirements for your
 security policy, it is highly recommended that you use the
 <a class="reference internal" href="#ssl.create_default_context" title="ssl.create_default_context"><code class="xref py py-func docutils literal notranslate"><span class="pre">create_default_context()</span></code></a> function to create your SSL context.
@@ -3186,9 +3392,9 @@ checking enabled by default.  If you do so, please read the paragraphs below
 to achieve a good security level.</p>
 </section>
 <section id="manual-settings">
-<h3>Manual settings<a class="headerlink" href="#manual-settings" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Manual settings<a class="headerlink" href="#manual-settings" title="Permalink to this heading">¶</a></h3>
 <section id="verifying-certificates">
-<h4>Verifying certificates<a class="headerlink" href="#verifying-certificates" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Verifying certificates<a class="headerlink" href="#verifying-certificates" title="Permalink to this heading">¶</a></h4>
 <p>When calling the <a class="reference internal" href="#ssl.SSLContext" title="ssl.SSLContext"><code class="xref py py-class docutils literal notranslate"><span class="pre">SSLContext</span></code></a> constructor directly,
 <a class="reference internal" href="#ssl.CERT_NONE" title="ssl.CERT_NONE"><code class="xref py py-const docutils literal notranslate"><span class="pre">CERT_NONE</span></code></a> is the default.  Since it does not authenticate the other
 peer, it can be insecure, especially in client mode where most of time you
@@ -3210,7 +3416,7 @@ enabled.</p>
 to specify <a class="reference internal" href="#ssl.CERT_REQUIRED" title="ssl.CERT_REQUIRED"><code class="xref py py-const docutils literal notranslate"><span class="pre">CERT_REQUIRED</span></code></a> and similarly check the client certificate.</p>
 </section>
 <section id="protocol-versions">
-<h4>Protocol versions<a class="headerlink" href="#protocol-versions" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Protocol versions<a class="headerlink" href="#protocol-versions" title="Permalink to this heading">¶</a></h4>
 <p>SSL versions 2 and 3 are considered insecure and are therefore dangerous to
 use.  If you want maximum compatibility between clients and servers, it is
 recommended to use <a class="reference internal" href="#ssl.PROTOCOL_TLS_CLIENT" title="ssl.PROTOCOL_TLS_CLIENT"><code class="xref py py-const docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a> or
@@ -3221,13 +3427,13 @@ disabled by default.</p>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">client_context</span><span class="o">.</span><span class="n">maximum_version</span> <span class="o">=</span> <span class="n">ssl</span><span class="o">.</span><span class="n">TLSVersion</span><span class="o">.</span><span class="n">TLSv1_3</span>
 </pre></div>
 </div>
-<p>The SSL context created above will only allow TLSv1.2 and later (if
+<p>The SSL context created above will only allow TLSv1.3 and later (if
 supported by your system) connections to a server. <a class="reference internal" href="#ssl.PROTOCOL_TLS_CLIENT" title="ssl.PROTOCOL_TLS_CLIENT"><code class="xref py py-const docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a>
 implies certificate validation and hostname checks by default. You have to
 load certificates into the context.</p>
 </section>
 <section id="cipher-selection">
-<h4>Cipher selection<a class="headerlink" href="#cipher-selection" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Cipher selection<a class="headerlink" href="#cipher-selection" title="Permalink to this heading">¶</a></h4>
 <p>If you have advanced security requirements, fine-tuning of the ciphers
 enabled when negotiating a SSL session is possible through the
 <a class="reference internal" href="#ssl.SSLContext.set_ciphers" title="ssl.SSLContext.set_ciphers"><code class="xref py py-meth docutils literal notranslate"><span class="pre">SSLContext.set_ciphers()</span></code></a> method.  Starting from Python 3.2.3, the
@@ -3240,7 +3446,7 @@ system.</p>
 </section>
 </section>
 <section id="multi-processing">
-<h3>Multi-processing<a class="headerlink" href="#multi-processing" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Multi-processing<a class="headerlink" href="#multi-processing" title="Permalink to this heading">¶</a></h3>
 <p>If using this module as part of a multi-processed application (using,
 for example the <a class="reference internal" href="multiprocessing.html#module-multiprocessing" title="multiprocessing: Process-based parallelism."><code class="xref py py-mod docutils literal notranslate"><span class="pre">multiprocessing</span></code></a> or <a class="reference internal" href="concurrent.futures.html#module-concurrent.futures" title="concurrent.futures: Execute computations concurrently using threads or processes."><code class="xref py py-mod docutils literal notranslate"><span class="pre">concurrent.futures</span></code></a> modules),
 be aware that OpenSSL’s internal random number generator does not properly
@@ -3251,7 +3457,7 @@ successful call of <a class="reference internal" href="#ssl.RAND_add" title="ssl
 </section>
 </section>
 <section id="tls-1-3">
-<span id="ssl-tlsv1-3"></span><h2>TLS 1.3<a class="headerlink" href="#tls-1-3" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="ssl-tlsv1-3"></span><h2>TLS 1.3<a class="headerlink" href="#tls-1-3" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.7 sürümünde geldi.</span></p>
 </div>
@@ -3313,15 +3519,183 @@ signature algorithm configuration, and rekeying are not supported yet.</p></li>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ssl</span></code> — TLS/SSL wrapper for socket objects</a><ul>
 <li><a class="reference internal" href="#functions-constants-and-exceptions">Functions, Constants, and Exceptions</a><ul>
 <li><a class="reference internal" href="#socket-creation">Socket creation</a></li>
-<li><a class="reference internal" href="#context-creation">Context creation</a></li>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
-<li><a class="reference internal" href="#random-generation">Random generation</a></li>
-<li><a class="reference internal" href="#certificate-handling">Certificate handling</a></li>
-<li><a class="reference internal" href="#constants">Constants</a></li>
+<li><a class="reference internal" href="#context-creation">Context creation</a><ul>
+<li><a class="reference internal" href="#ssl.create_default_context"><code class="docutils literal notranslate"><span class="pre">create_default_context()</span></code></a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#ssl-sockets">SSL Sockets</a></li>
-<li><a class="reference internal" href="#ssl-contexts">SSL Contexts</a></li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#ssl.SSLError"><code class="docutils literal notranslate"><span class="pre">SSLError</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLError.library"><code class="docutils literal notranslate"><span class="pre">SSLError.library</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLError.reason"><code class="docutils literal notranslate"><span class="pre">SSLError.reason</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl.SSLZeroReturnError"><code class="docutils literal notranslate"><span class="pre">SSLZeroReturnError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLWantReadError"><code class="docutils literal notranslate"><span class="pre">SSLWantReadError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLWantWriteError"><code class="docutils literal notranslate"><span class="pre">SSLWantWriteError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSyscallError"><code class="docutils literal notranslate"><span class="pre">SSLSyscallError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLEOFError"><code class="docutils literal notranslate"><span class="pre">SSLEOFError</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLCertVerificationError"><code class="docutils literal notranslate"><span class="pre">SSLCertVerificationError</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLCertVerificationError.verify_code"><code class="docutils literal notranslate"><span class="pre">SSLCertVerificationError.verify_code</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLCertVerificationError.verify_message"><code class="docutils literal notranslate"><span class="pre">SSLCertVerificationError.verify_message</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl.CertificateError"><code class="docutils literal notranslate"><span class="pre">CertificateError</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#random-generation">Random generation</a><ul>
+<li><a class="reference internal" href="#ssl.RAND_bytes"><code class="docutils literal notranslate"><span class="pre">RAND_bytes()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.RAND_pseudo_bytes"><code class="docutils literal notranslate"><span class="pre">RAND_pseudo_bytes()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.RAND_status"><code class="docutils literal notranslate"><span class="pre">RAND_status()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.RAND_add"><code class="docutils literal notranslate"><span class="pre">RAND_add()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#certificate-handling">Certificate handling</a><ul>
+<li><a class="reference internal" href="#ssl.match_hostname"><code class="docutils literal notranslate"><span class="pre">match_hostname()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.cert_time_to_seconds"><code class="docutils literal notranslate"><span class="pre">cert_time_to_seconds()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.get_server_certificate"><code class="docutils literal notranslate"><span class="pre">get_server_certificate()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.DER_cert_to_PEM_cert"><code class="docutils literal notranslate"><span class="pre">DER_cert_to_PEM_cert()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PEM_cert_to_DER_cert"><code class="docutils literal notranslate"><span class="pre">PEM_cert_to_DER_cert()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.get_default_verify_paths"><code class="docutils literal notranslate"><span class="pre">get_default_verify_paths()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.enum_certificates"><code class="docutils literal notranslate"><span class="pre">enum_certificates()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.enum_crls"><code class="docutils literal notranslate"><span class="pre">enum_crls()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.wrap_socket"><code class="docutils literal notranslate"><span class="pre">wrap_socket()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#constants">Constants</a><ul>
+<li><a class="reference internal" href="#ssl.CERT_NONE"><code class="docutils literal notranslate"><span class="pre">CERT_NONE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.CERT_OPTIONAL"><code class="docutils literal notranslate"><span class="pre">CERT_OPTIONAL</span></code></a></li>
+<li><a class="reference internal" href="#ssl.CERT_REQUIRED"><code class="docutils literal notranslate"><span class="pre">CERT_REQUIRED</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VerifyMode"><code class="docutils literal notranslate"><span class="pre">VerifyMode</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_DEFAULT"><code class="docutils literal notranslate"><span class="pre">VERIFY_DEFAULT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_CRL_CHECK_LEAF"><code class="docutils literal notranslate"><span class="pre">VERIFY_CRL_CHECK_LEAF</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_CRL_CHECK_CHAIN"><code class="docutils literal notranslate"><span class="pre">VERIFY_CRL_CHECK_CHAIN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_X509_STRICT"><code class="docutils literal notranslate"><span class="pre">VERIFY_X509_STRICT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_ALLOW_PROXY_CERTS"><code class="docutils literal notranslate"><span class="pre">VERIFY_ALLOW_PROXY_CERTS</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_X509_TRUSTED_FIRST"><code class="docutils literal notranslate"><span class="pre">VERIFY_X509_TRUSTED_FIRST</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VERIFY_X509_PARTIAL_CHAIN"><code class="docutils literal notranslate"><span class="pre">VERIFY_X509_PARTIAL_CHAIN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.VerifyFlags"><code class="docutils literal notranslate"><span class="pre">VerifyFlags</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLS"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLS</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLS_CLIENT"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLS_CLIENT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLS_SERVER"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLS_SERVER</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_SSLv23"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_SSLv23</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_SSLv2"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_SSLv2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_SSLv3"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLSv1"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLSv1_1"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.PROTOCOL_TLSv1_2"><code class="docutils literal notranslate"><span class="pre">PROTOCOL_TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_ALL"><code class="docutils literal notranslate"><span class="pre">OP_ALL</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_SSLv2"><code class="docutils literal notranslate"><span class="pre">OP_NO_SSLv2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_SSLv3"><code class="docutils literal notranslate"><span class="pre">OP_NO_SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1_1"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1_2"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TLSv1_3"><code class="docutils literal notranslate"><span class="pre">OP_NO_TLSv1_3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_RENEGOTIATION"><code class="docutils literal notranslate"><span class="pre">OP_NO_RENEGOTIATION</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_CIPHER_SERVER_PREFERENCE"><code class="docutils literal notranslate"><span class="pre">OP_CIPHER_SERVER_PREFERENCE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_SINGLE_DH_USE"><code class="docutils literal notranslate"><span class="pre">OP_SINGLE_DH_USE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_SINGLE_ECDH_USE"><code class="docutils literal notranslate"><span class="pre">OP_SINGLE_ECDH_USE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_ENABLE_MIDDLEBOX_COMPAT"><code class="docutils literal notranslate"><span class="pre">OP_ENABLE_MIDDLEBOX_COMPAT</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_COMPRESSION"><code class="docutils literal notranslate"><span class="pre">OP_NO_COMPRESSION</span></code></a></li>
+<li><a class="reference internal" href="#ssl.Options"><code class="docutils literal notranslate"><span class="pre">Options</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_NO_TICKET"><code class="docutils literal notranslate"><span class="pre">OP_NO_TICKET</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OP_IGNORE_UNEXPECTED_EOF"><code class="docutils literal notranslate"><span class="pre">OP_IGNORE_UNEXPECTED_EOF</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_ALPN"><code class="docutils literal notranslate"><span class="pre">HAS_ALPN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_NEVER_CHECK_COMMON_NAME"><code class="docutils literal notranslate"><span class="pre">HAS_NEVER_CHECK_COMMON_NAME</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_ECDH"><code class="docutils literal notranslate"><span class="pre">HAS_ECDH</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_SNI"><code class="docutils literal notranslate"><span class="pre">HAS_SNI</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_NPN"><code class="docutils literal notranslate"><span class="pre">HAS_NPN</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_SSLv2"><code class="docutils literal notranslate"><span class="pre">HAS_SSLv2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_SSLv3"><code class="docutils literal notranslate"><span class="pre">HAS_SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1_1"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1_2"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.HAS_TLSv1_3"><code class="docutils literal notranslate"><span class="pre">HAS_TLSv1_3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.CHANNEL_BINDING_TYPES"><code class="docutils literal notranslate"><span class="pre">CHANNEL_BINDING_TYPES</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OPENSSL_VERSION"><code class="docutils literal notranslate"><span class="pre">OPENSSL_VERSION</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OPENSSL_VERSION_INFO"><code class="docutils literal notranslate"><span class="pre">OPENSSL_VERSION_INFO</span></code></a></li>
+<li><a class="reference internal" href="#ssl.OPENSSL_VERSION_NUMBER"><code class="docutils literal notranslate"><span class="pre">OPENSSL_VERSION_NUMBER</span></code></a></li>
+<li><a class="reference internal" href="#ssl.ALERT_DESCRIPTION_HANDSHAKE_FAILURE"><code class="docutils literal notranslate"><span class="pre">ALERT_DESCRIPTION_HANDSHAKE_FAILURE</span></code></a></li>
+<li><a class="reference internal" href="#ssl.ALERT_DESCRIPTION_INTERNAL_ERROR"><code class="docutils literal notranslate"><span class="pre">ALERT_DESCRIPTION_INTERNAL_ERROR</span></code></a></li>
+<li><a class="reference internal" href="#ssl.AlertDescription"><code class="docutils literal notranslate"><span class="pre">AlertDescription</span></code></a></li>
+<li><a class="reference internal" href="#ssl.Purpose.SERVER_AUTH"><code class="docutils literal notranslate"><span class="pre">Purpose.SERVER_AUTH</span></code></a></li>
+<li><a class="reference internal" href="#ssl.Purpose.CLIENT_AUTH"><code class="docutils literal notranslate"><span class="pre">Purpose.CLIENT_AUTH</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLErrorNumber"><code class="docutils literal notranslate"><span class="pre">SSLErrorNumber</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion"><code class="docutils literal notranslate"><span class="pre">TLSVersion</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.TLSVersion.MINIMUM_SUPPORTED"><code class="docutils literal notranslate"><span class="pre">TLSVersion.MINIMUM_SUPPORTED</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.MAXIMUM_SUPPORTED"><code class="docutils literal notranslate"><span class="pre">TLSVersion.MAXIMUM_SUPPORTED</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.SSLv3"><code class="docutils literal notranslate"><span class="pre">TLSVersion.SSLv3</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1_1"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1_1</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1_2"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1_2</span></code></a></li>
+<li><a class="reference internal" href="#ssl.TLSVersion.TLSv1_3"><code class="docutils literal notranslate"><span class="pre">TLSVersion.TLSv1_3</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl-sockets">SSL Sockets</a><ul>
+<li><a class="reference internal" href="#ssl.SSLSocket"><code class="docutils literal notranslate"><span class="pre">SSLSocket</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLSocket.read"><code class="docutils literal notranslate"><span class="pre">SSLSocket.read()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.write"><code class="docutils literal notranslate"><span class="pre">SSLSocket.write()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.do_handshake"><code class="docutils literal notranslate"><span class="pre">SSLSocket.do_handshake()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.getpeercert"><code class="docutils literal notranslate"><span class="pre">SSLSocket.getpeercert()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.cipher"><code class="docutils literal notranslate"><span class="pre">SSLSocket.cipher()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.shared_ciphers"><code class="docutils literal notranslate"><span class="pre">SSLSocket.shared_ciphers()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.compression"><code class="docutils literal notranslate"><span class="pre">SSLSocket.compression()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.get_channel_binding"><code class="docutils literal notranslate"><span class="pre">SSLSocket.get_channel_binding()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.selected_alpn_protocol"><code class="docutils literal notranslate"><span class="pre">SSLSocket.selected_alpn_protocol()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.selected_npn_protocol"><code class="docutils literal notranslate"><span class="pre">SSLSocket.selected_npn_protocol()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.unwrap"><code class="docutils literal notranslate"><span class="pre">SSLSocket.unwrap()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.verify_client_post_handshake"><code class="docutils literal notranslate"><span class="pre">SSLSocket.verify_client_post_handshake()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.version"><code class="docutils literal notranslate"><span class="pre">SSLSocket.version()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.pending"><code class="docutils literal notranslate"><span class="pre">SSLSocket.pending()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.context"><code class="docutils literal notranslate"><span class="pre">SSLSocket.context</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.server_side"><code class="docutils literal notranslate"><span class="pre">SSLSocket.server_side</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.server_hostname"><code class="docutils literal notranslate"><span class="pre">SSLSocket.server_hostname</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.session"><code class="docutils literal notranslate"><span class="pre">SSLSocket.session</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSocket.session_reused"><code class="docutils literal notranslate"><span class="pre">SSLSocket.session_reused</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl-contexts">SSL Contexts</a><ul>
+<li><a class="reference internal" href="#ssl.SSLContext"><code class="docutils literal notranslate"><span class="pre">SSLContext</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLContext.cert_store_stats"><code class="docutils literal notranslate"><span class="pre">SSLContext.cert_store_stats()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_cert_chain"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_cert_chain()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_default_certs"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_default_certs()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_verify_locations"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_verify_locations()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.get_ca_certs"><code class="docutils literal notranslate"><span class="pre">SSLContext.get_ca_certs()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.get_ciphers"><code class="docutils literal notranslate"><span class="pre">SSLContext.get_ciphers()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_default_verify_paths"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_default_verify_paths()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_ciphers"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_ciphers()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_alpn_protocols"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_alpn_protocols()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_npn_protocols"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_npn_protocols()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.sni_callback"><code class="docutils literal notranslate"><span class="pre">SSLContext.sni_callback</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_servername_callback"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_servername_callback</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.load_dh_params"><code class="docutils literal notranslate"><span class="pre">SSLContext.load_dh_params()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.set_ecdh_curve"><code class="docutils literal notranslate"><span class="pre">SSLContext.set_ecdh_curve()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.wrap_socket"><code class="docutils literal notranslate"><span class="pre">SSLContext.wrap_socket()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.sslsocket_class"><code class="docutils literal notranslate"><span class="pre">SSLContext.sslsocket_class</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.wrap_bio"><code class="docutils literal notranslate"><span class="pre">SSLContext.wrap_bio()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.sslobject_class"><code class="docutils literal notranslate"><span class="pre">SSLContext.sslobject_class</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.session_stats"><code class="docutils literal notranslate"><span class="pre">SSLContext.session_stats()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.check_hostname"><code class="docutils literal notranslate"><span class="pre">SSLContext.check_hostname</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.keylog_filename"><code class="docutils literal notranslate"><span class="pre">SSLContext.keylog_filename</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.maximum_version"><code class="docutils literal notranslate"><span class="pre">SSLContext.maximum_version</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.minimum_version"><code class="docutils literal notranslate"><span class="pre">SSLContext.minimum_version</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.num_tickets"><code class="docutils literal notranslate"><span class="pre">SSLContext.num_tickets</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.options"><code class="docutils literal notranslate"><span class="pre">SSLContext.options</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.post_handshake_auth"><code class="docutils literal notranslate"><span class="pre">SSLContext.post_handshake_auth</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.protocol"><code class="docutils literal notranslate"><span class="pre">SSLContext.protocol</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.hostname_checks_common_name"><code class="docutils literal notranslate"><span class="pre">SSLContext.hostname_checks_common_name</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.security_level"><code class="docutils literal notranslate"><span class="pre">SSLContext.security_level</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.verify_flags"><code class="docutils literal notranslate"><span class="pre">SSLContext.verify_flags</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLContext.verify_mode"><code class="docutils literal notranslate"><span class="pre">SSLContext.verify_mode</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#certificates">Certificates</a><ul>
 <li><a class="reference internal" href="#certificate-chains">Certificate chains</a></li>
 <li><a class="reference internal" href="#ca-certificates">CA certificates</a></li>
@@ -3336,8 +3710,29 @@ signature algorithm configuration, and rekeying are not supported yet.</p></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#notes-on-non-blocking-sockets">Notes on non-blocking sockets</a></li>
-<li><a class="reference internal" href="#memory-bio-support">Memory BIO Support</a></li>
-<li><a class="reference internal" href="#ssl-session">SSL session</a></li>
+<li><a class="reference internal" href="#memory-bio-support">Memory BIO Support</a><ul>
+<li><a class="reference internal" href="#ssl.SSLObject"><code class="docutils literal notranslate"><span class="pre">SSLObject</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO"><code class="docutils literal notranslate"><span class="pre">MemoryBIO</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.MemoryBIO.pending"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.pending</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.eof"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.eof</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.read"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.read()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.write"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.write()</span></code></a></li>
+<li><a class="reference internal" href="#ssl.MemoryBIO.write_eof"><code class="docutils literal notranslate"><span class="pre">MemoryBIO.write_eof()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ssl-session">SSL session</a><ul>
+<li><a class="reference internal" href="#ssl.SSLSession"><code class="docutils literal notranslate"><span class="pre">SSLSession</span></code></a><ul>
+<li><a class="reference internal" href="#ssl.SSLSession.id"><code class="docutils literal notranslate"><span class="pre">SSLSession.id</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.time"><code class="docutils literal notranslate"><span class="pre">SSLSession.time</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.timeout"><code class="docutils literal notranslate"><span class="pre">SSLSession.timeout</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.ticket_lifetime_hint"><code class="docutils literal notranslate"><span class="pre">SSLSession.ticket_lifetime_hint</span></code></a></li>
+<li><a class="reference internal" href="#ssl.SSLSession.has_ticket"><code class="docutils literal notranslate"><span class="pre">SSLSession.has_ticket</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#security-considerations">Security considerations</a><ul>
 <li><a class="reference internal" href="#best-defaults">Best defaults</a></li>
 <li><a class="reference internal" href="#manual-settings">Manual settings</a><ul>
@@ -3377,6 +3772,10 @@ signature algorithm configuration, and rekeying are not supported yet.</p></li>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -3406,7 +3805,7 @@ signature algorithm configuration, and rekeying are not supported yet.</p></li>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -3417,14 +3816,21 @@ signature algorithm configuration, and rekeying are not supported yet.</p></li>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -3443,11 +3849,11 @@ signature algorithm configuration, and rekeying are not supported yet.</p></li>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="test — Regression tests package for Python" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/test.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="The test package contains all regression tests for Python as well as the modules test.support and test.regrtest. test.support is used to enhance your tests while test.regrtest drives the testing su..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>test — Regression tests package for Python &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test — Regression tests package for Python &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -89,14 +102,208 @@
 <li><a class="reference internal" href="#running-tests-using-the-command-line-interface">Running tests using the command-line interface</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#module-test.support"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code> — Utilities for the Python test suite</a></li>
-<li><a class="reference internal" href="#module-test.support.socket_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code> — Utilities for socket tests</a></li>
-<li><a class="reference internal" href="#module-test.support.script_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code> — Utilities for the Python execution tests</a></li>
-<li><a class="reference internal" href="#module-test.support.bytecode_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code> — Support tools for testing correct bytecode generation</a></li>
-<li><a class="reference internal" href="#module-test.support.threading_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code> — Utilities for threading tests</a></li>
-<li><a class="reference internal" href="#module-test.support.os_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code> — Utilities for os tests</a></li>
-<li><a class="reference internal" href="#module-test.support.import_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code> — Utilities for import tests</a></li>
-<li><a class="reference internal" href="#module-test.support.warnings_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code> — Utilities for warnings tests</a></li>
+<li><a class="reference internal" href="#module-test.support"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code> — Utilities for the Python test suite</a><ul>
+<li><a class="reference internal" href="#test.support.TestFailed"><code class="docutils literal notranslate"><span class="pre">TestFailed</span></code></a></li>
+<li><a class="reference internal" href="#test.support.ResourceDenied"><code class="docutils literal notranslate"><span class="pre">ResourceDenied</span></code></a></li>
+<li><a class="reference internal" href="#test.support.verbose"><code class="docutils literal notranslate"><span class="pre">verbose</span></code></a></li>
+<li><a class="reference internal" href="#test.support.is_jython"><code class="docutils literal notranslate"><span class="pre">is_jython</span></code></a></li>
+<li><a class="reference internal" href="#test.support.is_android"><code class="docutils literal notranslate"><span class="pre">is_android</span></code></a></li>
+<li><a class="reference internal" href="#test.support.unix_shell"><code class="docutils literal notranslate"><span class="pre">unix_shell</span></code></a></li>
+<li><a class="reference internal" href="#test.support.LOOPBACK_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">LOOPBACK_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.INTERNET_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">INTERNET_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SHORT_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">SHORT_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.LONG_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">LONG_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.PGO"><code class="docutils literal notranslate"><span class="pre">PGO</span></code></a></li>
+<li><a class="reference internal" href="#test.support.PIPE_MAX_SIZE"><code class="docutils literal notranslate"><span class="pre">PIPE_MAX_SIZE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SOCK_MAX_SIZE"><code class="docutils literal notranslate"><span class="pre">SOCK_MAX_SIZE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_SUPPORT_DIR"><code class="docutils literal notranslate"><span class="pre">TEST_SUPPORT_DIR</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_HOME_DIR"><code class="docutils literal notranslate"><span class="pre">TEST_HOME_DIR</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_DATA_DIR"><code class="docutils literal notranslate"><span class="pre">TEST_DATA_DIR</span></code></a></li>
+<li><a class="reference internal" href="#test.support.MAX_Py_ssize_t"><code class="docutils literal notranslate"><span class="pre">MAX_Py_ssize_t</span></code></a></li>
+<li><a class="reference internal" href="#test.support.max_memuse"><code class="docutils literal notranslate"><span class="pre">max_memuse</span></code></a></li>
+<li><a class="reference internal" href="#test.support.real_max_memuse"><code class="docutils literal notranslate"><span class="pre">real_max_memuse</span></code></a></li>
+<li><a class="reference internal" href="#test.support.MISSING_C_DOCSTRINGS"><code class="docutils literal notranslate"><span class="pre">MISSING_C_DOCSTRINGS</span></code></a></li>
+<li><a class="reference internal" href="#test.support.HAVE_DOCSTRINGS"><code class="docutils literal notranslate"><span class="pre">HAVE_DOCSTRINGS</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_HTTP_URL"><code class="docutils literal notranslate"><span class="pre">TEST_HTTP_URL</span></code></a></li>
+<li><a class="reference internal" href="#test.support.ALWAYS_EQ"><code class="docutils literal notranslate"><span class="pre">ALWAYS_EQ</span></code></a></li>
+<li><a class="reference internal" href="#test.support.NEVER_EQ"><code class="docutils literal notranslate"><span class="pre">NEVER_EQ</span></code></a></li>
+<li><a class="reference internal" href="#test.support.LARGEST"><code class="docutils literal notranslate"><span class="pre">LARGEST</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SMALLEST"><code class="docutils literal notranslate"><span class="pre">SMALLEST</span></code></a></li>
+<li><a class="reference internal" href="#test.support.is_resource_enabled"><code class="docutils literal notranslate"><span class="pre">is_resource_enabled()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.python_is_optimized"><code class="docutils literal notranslate"><span class="pre">python_is_optimized()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.with_pymalloc"><code class="docutils literal notranslate"><span class="pre">with_pymalloc()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires"><code class="docutils literal notranslate"><span class="pre">requires()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.sortdict"><code class="docutils literal notranslate"><span class="pre">sortdict()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.findfile"><code class="docutils literal notranslate"><span class="pre">findfile()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.match_test"><code class="docutils literal notranslate"><span class="pre">match_test()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.set_match_tests"><code class="docutils literal notranslate"><span class="pre">set_match_tests()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_unittest"><code class="docutils literal notranslate"><span class="pre">run_unittest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_doctest"><code class="docutils literal notranslate"><span class="pre">run_doctest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.setswitchinterval"><code class="docutils literal notranslate"><span class="pre">setswitchinterval()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_impl_detail"><code class="docutils literal notranslate"><span class="pre">check_impl_detail()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.set_memlimit"><code class="docutils literal notranslate"><span class="pre">set_memlimit()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.record_original_stdout"><code class="docutils literal notranslate"><span class="pre">record_original_stdout()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.get_original_stdout"><code class="docutils literal notranslate"><span class="pre">get_original_stdout()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.args_from_interpreter_flags"><code class="docutils literal notranslate"><span class="pre">args_from_interpreter_flags()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.optim_args_from_interpreter_flags"><code class="docutils literal notranslate"><span class="pre">optim_args_from_interpreter_flags()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.captured_stdin"><code class="docutils literal notranslate"><span class="pre">captured_stdin()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.captured_stdout"><code class="docutils literal notranslate"><span class="pre">captured_stdout()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.captured_stderr"><code class="docutils literal notranslate"><span class="pre">captured_stderr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.disable_faulthandler"><code class="docutils literal notranslate"><span class="pre">disable_faulthandler()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.gc_collect"><code class="docutils literal notranslate"><span class="pre">gc_collect()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.disable_gc"><code class="docutils literal notranslate"><span class="pre">disable_gc()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.swap_attr"><code class="docutils literal notranslate"><span class="pre">swap_attr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.swap_item"><code class="docutils literal notranslate"><span class="pre">swap_item()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.flush_std_streams"><code class="docutils literal notranslate"><span class="pre">flush_std_streams()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.print_warning"><code class="docutils literal notranslate"><span class="pre">print_warning()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.wait_process"><code class="docutils literal notranslate"><span class="pre">wait_process()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.calcobjsize"><code class="docutils literal notranslate"><span class="pre">calcobjsize()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.calcvobjsize"><code class="docutils literal notranslate"><span class="pre">calcvobjsize()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.checksizeof"><code class="docutils literal notranslate"><span class="pre">checksizeof()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.anticipate_failure"><code class="docutils literal notranslate"><span class="pre">anticipate_failure()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.system_must_validate_cert"><code class="docutils literal notranslate"><span class="pre">system_must_validate_cert()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_with_locale"><code class="docutils literal notranslate"><span class="pre">run_with_locale()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_with_tz"><code class="docutils literal notranslate"><span class="pre">run_with_tz()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_freebsd_version"><code class="docutils literal notranslate"><span class="pre">requires_freebsd_version()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_linux_version"><code class="docutils literal notranslate"><span class="pre">requires_linux_version()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_mac_version"><code class="docutils literal notranslate"><span class="pre">requires_mac_version()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_IEEE_754"><code class="docutils literal notranslate"><span class="pre">requires_IEEE_754()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_zlib"><code class="docutils literal notranslate"><span class="pre">requires_zlib()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_gzip"><code class="docutils literal notranslate"><span class="pre">requires_gzip()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_bz2"><code class="docutils literal notranslate"><span class="pre">requires_bz2()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_lzma"><code class="docutils literal notranslate"><span class="pre">requires_lzma()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_resource"><code class="docutils literal notranslate"><span class="pre">requires_resource()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_docstrings"><code class="docutils literal notranslate"><span class="pre">requires_docstrings()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.cpython_only"><code class="docutils literal notranslate"><span class="pre">cpython_only()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.impl_detail"><code class="docutils literal notranslate"><span class="pre">impl_detail()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.no_tracing"><code class="docutils literal notranslate"><span class="pre">no_tracing()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.refcount_test"><code class="docutils literal notranslate"><span class="pre">refcount_test()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bigmemtest"><code class="docutils literal notranslate"><span class="pre">bigmemtest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bigaddrspacetest"><code class="docutils literal notranslate"><span class="pre">bigaddrspacetest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_syntax_error"><code class="docutils literal notranslate"><span class="pre">check_syntax_error()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.open_urlresource"><code class="docutils literal notranslate"><span class="pre">open_urlresource()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.reap_children"><code class="docutils literal notranslate"><span class="pre">reap_children()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.get_attribute"><code class="docutils literal notranslate"><span class="pre">get_attribute()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.catch_unraisable_exception"><code class="docutils literal notranslate"><span class="pre">catch_unraisable_exception()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.load_package_tests"><code class="docutils literal notranslate"><span class="pre">load_package_tests()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.detect_api_mismatch"><code class="docutils literal notranslate"><span class="pre">detect_api_mismatch()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.patch"><code class="docutils literal notranslate"><span class="pre">patch()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_in_subinterp"><code class="docutils literal notranslate"><span class="pre">run_in_subinterp()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_free_after_iterating"><code class="docutils literal notranslate"><span class="pre">check_free_after_iterating()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.missing_compiler_executable"><code class="docutils literal notranslate"><span class="pre">missing_compiler_executable()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check__all__"><code class="docutils literal notranslate"><span class="pre">check__all__()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.skip_if_broken_multiprocessing_synchronize"><code class="docutils literal notranslate"><span class="pre">skip_if_broken_multiprocessing_synchronize()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_disallow_instantiation"><code class="docutils literal notranslate"><span class="pre">check_disallow_instantiation()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.adjust_int_max_str_digits"><code class="docutils literal notranslate"><span class="pre">adjust_int_max_str_digits()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SuppressCrashReport"><code class="docutils literal notranslate"><span class="pre">SuppressCrashReport</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SaveSignals"><code class="docutils literal notranslate"><span class="pre">SaveSignals</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.SaveSignals.save"><code class="docutils literal notranslate"><span class="pre">SaveSignals.save()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SaveSignals.restore"><code class="docutils literal notranslate"><span class="pre">SaveSignals.restore()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#test.support.Matcher"><code class="docutils literal notranslate"><span class="pre">Matcher</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.Matcher.matches"><code class="docutils literal notranslate"><span class="pre">Matcher.matches()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.Matcher.match_value"><code class="docutils literal notranslate"><span class="pre">Matcher.match_value()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#test.support.BasicTestRunner"><code class="docutils literal notranslate"><span class="pre">BasicTestRunner</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.BasicTestRunner.run"><code class="docutils literal notranslate"><span class="pre">BasicTestRunner.run()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.socket_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code> — Utilities for socket tests</a><ul>
+<li><a class="reference internal" href="#test.support.socket_helper.IPV6_ENABLED"><code class="docutils literal notranslate"><span class="pre">IPV6_ENABLED</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.find_unused_port"><code class="docutils literal notranslate"><span class="pre">find_unused_port()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.bind_port"><code class="docutils literal notranslate"><span class="pre">bind_port()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.bind_unix_socket"><code class="docutils literal notranslate"><span class="pre">bind_unix_socket()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.skip_unless_bind_unix_socket"><code class="docutils literal notranslate"><span class="pre">skip_unless_bind_unix_socket()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.transient_internet"><code class="docutils literal notranslate"><span class="pre">transient_internet()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.script_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code> — Utilities for the Python execution tests</a><ul>
+<li><a class="reference internal" href="#test.support.script_helper.interpreter_requires_environment"><code class="docutils literal notranslate"><span class="pre">interpreter_requires_environment()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.run_python_until_end"><code class="docutils literal notranslate"><span class="pre">run_python_until_end()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.assert_python_ok"><code class="docutils literal notranslate"><span class="pre">assert_python_ok()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.assert_python_failure"><code class="docutils literal notranslate"><span class="pre">assert_python_failure()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.spawn_python"><code class="docutils literal notranslate"><span class="pre">spawn_python()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.kill_python"><code class="docutils literal notranslate"><span class="pre">kill_python()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_script"><code class="docutils literal notranslate"><span class="pre">make_script()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_zip_script"><code class="docutils literal notranslate"><span class="pre">make_zip_script()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_pkg"><code class="docutils literal notranslate"><span class="pre">make_pkg()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_zip_pkg"><code class="docutils literal notranslate"><span class="pre">make_zip_pkg()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.bytecode_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code> — Support tools for testing correct bytecode generation</a><ul>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase.get_disassembly_as_string"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase.get_disassembly_as_string()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase.assertInBytecode"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase.assertInBytecode()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase.assertNotInBytecode"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase.assertNotInBytecode()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.threading_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code> — Utilities for threading tests</a><ul>
+<li><a class="reference internal" href="#test.support.threading_helper.join_thread"><code class="docutils literal notranslate"><span class="pre">join_thread()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.reap_threads"><code class="docutils literal notranslate"><span class="pre">reap_threads()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.start_threads"><code class="docutils literal notranslate"><span class="pre">start_threads()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.threading_cleanup"><code class="docutils literal notranslate"><span class="pre">threading_cleanup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.threading_setup"><code class="docutils literal notranslate"><span class="pre">threading_setup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.wait_threads_exit"><code class="docutils literal notranslate"><span class="pre">wait_threads_exit()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.catch_threading_exception"><code class="docutils literal notranslate"><span class="pre">catch_threading_exception()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.os_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code> — Utilities for os tests</a><ul>
+<li><a class="reference internal" href="#test.support.os_helper.FS_NONASCII"><code class="docutils literal notranslate"><span class="pre">FS_NONASCII</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.SAVEDCWD"><code class="docutils literal notranslate"><span class="pre">SAVEDCWD</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN"><code class="docutils literal notranslate"><span class="pre">TESTFN</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_NONASCII"><code class="docutils literal notranslate"><span class="pre">TESTFN_NONASCII</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_UNENCODABLE"><code class="docutils literal notranslate"><span class="pre">TESTFN_UNENCODABLE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_UNDECODABLE"><code class="docutils literal notranslate"><span class="pre">TESTFN_UNDECODABLE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_UNICODE"><code class="docutils literal notranslate"><span class="pre">TESTFN_UNICODE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.EnvironmentVarGuard"><code class="docutils literal notranslate"><span class="pre">EnvironmentVarGuard</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.os_helper.EnvironmentVarGuard.set"><code class="docutils literal notranslate"><span class="pre">EnvironmentVarGuard.set()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.EnvironmentVarGuard.unset"><code class="docutils literal notranslate"><span class="pre">EnvironmentVarGuard.unset()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#test.support.os_helper.FakePath"><code class="docutils literal notranslate"><span class="pre">FakePath</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.can_symlink"><code class="docutils literal notranslate"><span class="pre">can_symlink()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.can_xattr"><code class="docutils literal notranslate"><span class="pre">can_xattr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.change_cwd"><code class="docutils literal notranslate"><span class="pre">change_cwd()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.create_empty_file"><code class="docutils literal notranslate"><span class="pre">create_empty_file()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.fd_count"><code class="docutils literal notranslate"><span class="pre">fd_count()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.fs_is_case_insensitive"><code class="docutils literal notranslate"><span class="pre">fs_is_case_insensitive()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.make_bad_fd"><code class="docutils literal notranslate"><span class="pre">make_bad_fd()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.rmdir"><code class="docutils literal notranslate"><span class="pre">rmdir()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.rmtree"><code class="docutils literal notranslate"><span class="pre">rmtree()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.skip_unless_symlink"><code class="docutils literal notranslate"><span class="pre">skip_unless_symlink()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.skip_unless_xattr"><code class="docutils literal notranslate"><span class="pre">skip_unless_xattr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.temp_cwd"><code class="docutils literal notranslate"><span class="pre">temp_cwd()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.temp_dir"><code class="docutils literal notranslate"><span class="pre">temp_dir()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.temp_umask"><code class="docutils literal notranslate"><span class="pre">temp_umask()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.unlink"><code class="docutils literal notranslate"><span class="pre">unlink()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.import_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code> — Utilities for import tests</a><ul>
+<li><a class="reference internal" href="#test.support.import_helper.forget"><code class="docutils literal notranslate"><span class="pre">forget()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.import_fresh_module"><code class="docutils literal notranslate"><span class="pre">import_fresh_module()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.import_module"><code class="docutils literal notranslate"><span class="pre">import_module()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.modules_setup"><code class="docutils literal notranslate"><span class="pre">modules_setup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.modules_cleanup"><code class="docutils literal notranslate"><span class="pre">modules_cleanup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.unload"><code class="docutils literal notranslate"><span class="pre">unload()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.make_legacy_pyc"><code class="docutils literal notranslate"><span class="pre">make_legacy_pyc()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.CleanImport"><code class="docutils literal notranslate"><span class="pre">CleanImport</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.DirsOnSysPath"><code class="docutils literal notranslate"><span class="pre">DirsOnSysPath</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.warnings_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code> — Utilities for warnings tests</a><ul>
+<li><a class="reference internal" href="#test.support.warnings_helper.ignore_warnings"><code class="docutils literal notranslate"><span class="pre">ignore_warnings()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.check_no_resource_warning"><code class="docutils literal notranslate"><span class="pre">check_no_resource_warning()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.check_syntax_warning"><code class="docutils literal notranslate"><span class="pre">check_syntax_warning()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.check_warnings"><code class="docutils literal notranslate"><span class="pre">check_warnings()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.WarningsRecorder"><code class="docutils literal notranslate"><span class="pre">WarningsRecorder</span></code></a></li>
+</ul>
+</li>
 </ul>
 
   </div>
@@ -152,7 +359,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -163,14 +370,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -181,7 +395,7 @@
           <div class="body" role="main">
             
   <section id="module-test">
-<span id="test-regression-tests-package-for-python"></span><h1><a class="reference internal" href="#module-test" title="test: Regression tests package containing the testing suite for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test</span></code></a> — Regression tests package for Python<a class="headerlink" href="#module-test" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-regression-tests-package-for-python"></span><h1><a class="reference internal" href="#module-test" title="test: Regression tests package containing the testing suite for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test</span></code></a> — Regression tests package for Python<a class="headerlink" href="#module-test" title="Permalink to this heading">¶</a></h1>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>The <a class="reference internal" href="#module-test" title="test: Regression tests package containing the testing suite for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test</span></code></a> package is meant for internal use by Python only. It is
@@ -210,7 +424,7 @@ written using a “traditional” testing style that compares output printed to
 </dl>
 </div>
 <section id="writing-unit-tests-for-the-test-package">
-<span id="writing-tests"></span><h2>Writing Unit Tests for the <a class="reference internal" href="#module-test" title="test: Regression tests package containing the testing suite for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test</span></code></a> package<a class="headerlink" href="#writing-unit-tests-for-the-test-package" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="writing-tests"></span><h2>Writing Unit Tests for the <a class="reference internal" href="#module-test" title="test: Regression tests package containing the testing suite for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test</span></code></a> package<a class="headerlink" href="#writing-unit-tests-for-the-test-package" title="Permalink to this heading">¶</a></h2>
 <p>It is preferred that tests that use the <a class="reference internal" href="unittest.html#module-unittest" title="unittest: Unit testing framework for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest</span></code></a> module follow a few
 guidelines. One is to name the test module by starting it with <code class="docutils literal notranslate"><span class="pre">test_</span></code> and end
 it with the name of the module being tested. The test methods in the test module
@@ -317,7 +531,7 @@ inherit from <a class="reference internal" href="unittest.html#unittest.TestCase
 </div>
 </section>
 <section id="running-tests-using-the-command-line-interface">
-<span id="regrtest"></span><h2>Running tests using the command-line interface<a class="headerlink" href="#running-tests-using-the-command-line-interface" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="regrtest"></span><h2>Running tests using the command-line interface<a class="headerlink" href="#running-tests-using-the-command-line-interface" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#module-test" title="test: Regression tests package containing the testing suite for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test</span></code></a> package can be run as a script to drive Python’s regression
 test suite, thanks to the <a class="reference internal" href="../using/cmdline.html#cmdoption-m"><code class="xref std std-option docutils literal notranslate"><span class="pre">-m</span></code></a> option: <strong class="program">python -m test</strong>. Under
 the hood, it uses <code class="xref py py-mod docutils literal notranslate"><span class="pre">test.regrtest</span></code>; the call <strong class="program">python -m
@@ -348,7 +562,7 @@ regression tests.</p>
 </section>
 </section>
 <section id="module-test.support">
-<span id="test-support-utilities-for-the-python-test-suite"></span><h1><a class="reference internal" href="#module-test.support" title="test.support: Support for Python's regression test suite."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code></a> — Utilities for the Python test suite<a class="headerlink" href="#module-test.support" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-utilities-for-the-python-test-suite"></span><h1><a class="reference internal" href="#module-test.support" title="test.support: Support for Python's regression test suite."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code></a> — Utilities for the Python test suite<a class="headerlink" href="#module-test.support" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support" title="test.support: Support for Python's regression test suite."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code></a> module provides support for Python’s regression
 test suite.</p>
 <div class="admonition note">
@@ -578,7 +792,7 @@ tests.</p>
 <dl class="py function">
 <dt class="sig sig-object py" id="test.support.with_pymalloc">
 <span class="sig-prename descclassname"><span class="pre">test.support.</span></span><span class="sig-name descname"><span class="pre">with_pymalloc</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#test.support.with_pymalloc" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Return <code class="xref py py-data docutils literal notranslate"><span class="pre">_testcapi.WITH_PYMALLOC</span></code>.</p>
+<dd><p>Return <code class="xref py py-const docutils literal notranslate"><span class="pre">_testcapi.WITH_PYMALLOC</span></code>.</p>
 </dd></dl>
 
 <dl class="py function">
@@ -1187,7 +1401,7 @@ are expected to crash a subprocess.</p>
 <p>On Windows, it disables Windows Error Reporting dialogs using
 <a class="reference external" href="https://msdn.microsoft.com/en-us/library/windows/desktop/ms680621.aspx">SetErrorMode</a>.</p>
 <p>On UNIX, <a class="reference internal" href="resource.html#resource.setrlimit" title="resource.setrlimit"><code class="xref py py-func docutils literal notranslate"><span class="pre">resource.setrlimit()</span></code></a> is used to set
-<a class="reference internal" href="resource.html#resource.RLIMIT_CORE" title="resource.RLIMIT_CORE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">resource.RLIMIT_CORE</span></code></a>’s soft limit to 0 to prevent coredump file
+<a class="reference internal" href="resource.html#resource.RLIMIT_CORE" title="resource.RLIMIT_CORE"><code class="xref py py-const docutils literal notranslate"><span class="pre">resource.RLIMIT_CORE</span></code></a>’s soft limit to 0 to prevent coredump file
 creation.</p>
 <p>On both platforms, the old value is restored by <code class="xref py py-meth docutils literal notranslate"><span class="pre">__exit__()</span></code>.</p>
 </dd></dl>
@@ -1243,7 +1457,7 @@ handler.</p>
 
 </section>
 <section id="module-test.support.socket_helper">
-<span id="test-support-socket-helper-utilities-for-socket-tests"></span><h1><a class="reference internal" href="#module-test.support.socket_helper" title="test.support.socket_helper: Support for socket tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code></a> — Utilities for socket tests<a class="headerlink" href="#module-test.support.socket_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-socket-helper-utilities-for-socket-tests"></span><h1><a class="reference internal" href="#module-test.support.socket_helper" title="test.support.socket_helper: Support for socket tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code></a> — Utilities for socket tests<a class="headerlink" href="#module-test.support.socket_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.socket_helper" title="test.support.socket_helper: Support for socket tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code></a> module provides support for socket tests.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.9 sürümünde geldi.</span></p>
@@ -1320,7 +1534,7 @@ exceptions.</p>
 
 </section>
 <section id="module-test.support.script_helper">
-<span id="test-support-script-helper-utilities-for-the-python-execution-tests"></span><h1><a class="reference internal" href="#module-test.support.script_helper" title="test.support.script_helper: Support for Python's script execution tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code></a> — Utilities for the Python execution tests<a class="headerlink" href="#module-test.support.script_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-script-helper-utilities-for-the-python-execution-tests"></span><h1><a class="reference internal" href="#module-test.support.script_helper" title="test.support.script_helper: Support for Python's script execution tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code></a> — Utilities for the Python execution tests<a class="headerlink" href="#module-test.support.script_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.script_helper" title="test.support.script_helper: Support for Python's script execution tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code></a> module provides support for Python’s
 script execution tests.</p>
 <dl class="py function">
@@ -1428,7 +1642,7 @@ path and the archive name for the zip file.</p>
 
 </section>
 <section id="module-test.support.bytecode_helper">
-<span id="test-support-bytecode-helper-support-tools-for-testing-correct-bytecode-generation"></span><h1><a class="reference internal" href="#module-test.support.bytecode_helper" title="test.support.bytecode_helper: Support tools for testing correct bytecode generation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code></a> — Support tools for testing correct bytecode generation<a class="headerlink" href="#module-test.support.bytecode_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-bytecode-helper-support-tools-for-testing-correct-bytecode-generation"></span><h1><a class="reference internal" href="#module-test.support.bytecode_helper" title="test.support.bytecode_helper: Support tools for testing correct bytecode generation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code></a> — Support tools for testing correct bytecode generation<a class="headerlink" href="#module-test.support.bytecode_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.bytecode_helper" title="test.support.bytecode_helper: Support tools for testing correct bytecode generation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code></a> module provides support for testing
 and inspecting bytecode generation.</p>
 <div class="versionadded">
@@ -1461,7 +1675,7 @@ and inspecting bytecode generation.</p>
 
 </section>
 <section id="module-test.support.threading_helper">
-<span id="test-support-threading-helper-utilities-for-threading-tests"></span><h1><a class="reference internal" href="#module-test.support.threading_helper" title="test.support.threading_helper: Support for threading tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code></a> — Utilities for threading tests<a class="headerlink" href="#module-test.support.threading_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-threading-helper-utilities-for-threading-tests"></span><h1><a class="reference internal" href="#module-test.support.threading_helper" title="test.support.threading_helper: Support for threading tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code></a> — Utilities for threading tests<a class="headerlink" href="#module-test.support.threading_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.threading_helper" title="test.support.threading_helper: Support for threading tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code></a> module provides support for threading tests.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
@@ -1543,7 +1757,7 @@ exit.</p>
 
 </section>
 <section id="module-test.support.os_helper">
-<span id="test-support-os-helper-utilities-for-os-tests"></span><h1><a class="reference internal" href="#module-test.support.os_helper" title="test.support.os_helper: Support for os tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code></a> — Utilities for os tests<a class="headerlink" href="#module-test.support.os_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-os-helper-utilities-for-os-tests"></span><h1><a class="reference internal" href="#module-test.support.os_helper" title="test.support.os_helper: Support for os tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code></a> — Utilities for os tests<a class="headerlink" href="#module-test.support.os_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.os_helper" title="test.support.os_helper: Support for os tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code></a> module provides support for os tests.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
@@ -1752,7 +1966,7 @@ wrapped with a wait loop that checks for the existence of the file.</p>
 
 </section>
 <section id="module-test.support.import_helper">
-<span id="test-support-import-helper-utilities-for-import-tests"></span><h1><a class="reference internal" href="#module-test.support.import_helper" title="test.support.import_helper: Support for import tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code></a> — Utilities for import tests<a class="headerlink" href="#module-test.support.import_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-import-helper-utilities-for-import-tests"></span><h1><a class="reference internal" href="#module-test.support.import_helper" title="test.support.import_helper: Support for import tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code></a> — Utilities for import tests<a class="headerlink" href="#module-test.support.import_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.import_helper" title="test.support.import_helper: Support for import tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code></a> module provides support for import tests.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
@@ -1866,11 +2080,29 @@ will be reverted at the end of the block.</p>
 
 </section>
 <section id="module-test.support.warnings_helper">
-<span id="test-support-warnings-helper-utilities-for-warnings-tests"></span><h1><a class="reference internal" href="#module-test.support.warnings_helper" title="test.support.warnings_helper: Support for warnings tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code></a> — Utilities for warnings tests<a class="headerlink" href="#module-test.support.warnings_helper" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="test-support-warnings-helper-utilities-for-warnings-tests"></span><h1><a class="reference internal" href="#module-test.support.warnings_helper" title="test.support.warnings_helper: Support for warnings tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code></a> — Utilities for warnings tests<a class="headerlink" href="#module-test.support.warnings_helper" title="Permalink to this heading">¶</a></h1>
 <p>The <a class="reference internal" href="#module-test.support.warnings_helper" title="test.support.warnings_helper: Support for warnings tests."><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code></a> module provides support for warnings tests.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
 </div>
+<dl class="py function">
+<dt class="sig sig-object py" id="test.support.warnings_helper.ignore_warnings">
+<span class="sig-prename descclassname"><span class="pre">test.support.warnings_helper.</span></span><span class="sig-name descname"><span class="pre">ignore_warnings</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">category</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#test.support.warnings_helper.ignore_warnings" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>Suppress warnings that are instances of <em>category</em>,
+which must be <a class="reference internal" href="exceptions.html#Warning" title="Warning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">Warning</span></code></a> or a subclass.
+Roughly equivalent to <a class="reference internal" href="warnings.html#warnings.catch_warnings" title="warnings.catch_warnings"><code class="xref py py-func docutils literal notranslate"><span class="pre">warnings.catch_warnings()</span></code></a>
+with <a class="reference internal" href="warnings.html#warnings.simplefilter" title="warnings.simplefilter"><code class="xref py py-meth docutils literal notranslate"><span class="pre">warnings.simplefilter('ignore',</span> <span class="pre">category=category)</span></code></a>.
+For example:</p>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="nd">@warning_helper</span><span class="o">.</span><span class="n">ignore_warnings</span><span class="p">(</span><span class="n">category</span><span class="o">=</span><span class="ne">DeprecationWarning</span><span class="p">)</span>
+<span class="k">def</span> <span class="nf">test_suppress_warning</span><span class="p">():</span>
+    <span class="c1"># do something</span>
+</pre></div>
+</div>
+<div class="versionadded">
+<p><span class="versionmodified added">3.8 sürümünde geldi.</span></p>
+</div>
+</dd></dl>
+
 <dl class="py function">
 <dt class="sig sig-object py" id="test.support.warnings_helper.check_no_resource_warning">
 <span class="sig-prename descclassname"><span class="pre">test.support.warnings_helper.</span></span><span class="sig-name descname"><span class="pre">check_no_resource_warning</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">testcase</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#test.support.warnings_helper.check_no_resource_warning" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1979,14 +2211,208 @@ warnings directly.</p>
 <li><a class="reference internal" href="#running-tests-using-the-command-line-interface">Running tests using the command-line interface</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#module-test.support"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code> — Utilities for the Python test suite</a></li>
-<li><a class="reference internal" href="#module-test.support.socket_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code> — Utilities for socket tests</a></li>
-<li><a class="reference internal" href="#module-test.support.script_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code> — Utilities for the Python execution tests</a></li>
-<li><a class="reference internal" href="#module-test.support.bytecode_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code> — Support tools for testing correct bytecode generation</a></li>
-<li><a class="reference internal" href="#module-test.support.threading_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code> — Utilities for threading tests</a></li>
-<li><a class="reference internal" href="#module-test.support.os_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code> — Utilities for os tests</a></li>
-<li><a class="reference internal" href="#module-test.support.import_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code> — Utilities for import tests</a></li>
-<li><a class="reference internal" href="#module-test.support.warnings_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code> — Utilities for warnings tests</a></li>
+<li><a class="reference internal" href="#module-test.support"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support</span></code> — Utilities for the Python test suite</a><ul>
+<li><a class="reference internal" href="#test.support.TestFailed"><code class="docutils literal notranslate"><span class="pre">TestFailed</span></code></a></li>
+<li><a class="reference internal" href="#test.support.ResourceDenied"><code class="docutils literal notranslate"><span class="pre">ResourceDenied</span></code></a></li>
+<li><a class="reference internal" href="#test.support.verbose"><code class="docutils literal notranslate"><span class="pre">verbose</span></code></a></li>
+<li><a class="reference internal" href="#test.support.is_jython"><code class="docutils literal notranslate"><span class="pre">is_jython</span></code></a></li>
+<li><a class="reference internal" href="#test.support.is_android"><code class="docutils literal notranslate"><span class="pre">is_android</span></code></a></li>
+<li><a class="reference internal" href="#test.support.unix_shell"><code class="docutils literal notranslate"><span class="pre">unix_shell</span></code></a></li>
+<li><a class="reference internal" href="#test.support.LOOPBACK_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">LOOPBACK_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.INTERNET_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">INTERNET_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SHORT_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">SHORT_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.LONG_TIMEOUT"><code class="docutils literal notranslate"><span class="pre">LONG_TIMEOUT</span></code></a></li>
+<li><a class="reference internal" href="#test.support.PGO"><code class="docutils literal notranslate"><span class="pre">PGO</span></code></a></li>
+<li><a class="reference internal" href="#test.support.PIPE_MAX_SIZE"><code class="docutils literal notranslate"><span class="pre">PIPE_MAX_SIZE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SOCK_MAX_SIZE"><code class="docutils literal notranslate"><span class="pre">SOCK_MAX_SIZE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_SUPPORT_DIR"><code class="docutils literal notranslate"><span class="pre">TEST_SUPPORT_DIR</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_HOME_DIR"><code class="docutils literal notranslate"><span class="pre">TEST_HOME_DIR</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_DATA_DIR"><code class="docutils literal notranslate"><span class="pre">TEST_DATA_DIR</span></code></a></li>
+<li><a class="reference internal" href="#test.support.MAX_Py_ssize_t"><code class="docutils literal notranslate"><span class="pre">MAX_Py_ssize_t</span></code></a></li>
+<li><a class="reference internal" href="#test.support.max_memuse"><code class="docutils literal notranslate"><span class="pre">max_memuse</span></code></a></li>
+<li><a class="reference internal" href="#test.support.real_max_memuse"><code class="docutils literal notranslate"><span class="pre">real_max_memuse</span></code></a></li>
+<li><a class="reference internal" href="#test.support.MISSING_C_DOCSTRINGS"><code class="docutils literal notranslate"><span class="pre">MISSING_C_DOCSTRINGS</span></code></a></li>
+<li><a class="reference internal" href="#test.support.HAVE_DOCSTRINGS"><code class="docutils literal notranslate"><span class="pre">HAVE_DOCSTRINGS</span></code></a></li>
+<li><a class="reference internal" href="#test.support.TEST_HTTP_URL"><code class="docutils literal notranslate"><span class="pre">TEST_HTTP_URL</span></code></a></li>
+<li><a class="reference internal" href="#test.support.ALWAYS_EQ"><code class="docutils literal notranslate"><span class="pre">ALWAYS_EQ</span></code></a></li>
+<li><a class="reference internal" href="#test.support.NEVER_EQ"><code class="docutils literal notranslate"><span class="pre">NEVER_EQ</span></code></a></li>
+<li><a class="reference internal" href="#test.support.LARGEST"><code class="docutils literal notranslate"><span class="pre">LARGEST</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SMALLEST"><code class="docutils literal notranslate"><span class="pre">SMALLEST</span></code></a></li>
+<li><a class="reference internal" href="#test.support.is_resource_enabled"><code class="docutils literal notranslate"><span class="pre">is_resource_enabled()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.python_is_optimized"><code class="docutils literal notranslate"><span class="pre">python_is_optimized()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.with_pymalloc"><code class="docutils literal notranslate"><span class="pre">with_pymalloc()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires"><code class="docutils literal notranslate"><span class="pre">requires()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.sortdict"><code class="docutils literal notranslate"><span class="pre">sortdict()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.findfile"><code class="docutils literal notranslate"><span class="pre">findfile()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.match_test"><code class="docutils literal notranslate"><span class="pre">match_test()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.set_match_tests"><code class="docutils literal notranslate"><span class="pre">set_match_tests()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_unittest"><code class="docutils literal notranslate"><span class="pre">run_unittest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_doctest"><code class="docutils literal notranslate"><span class="pre">run_doctest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.setswitchinterval"><code class="docutils literal notranslate"><span class="pre">setswitchinterval()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_impl_detail"><code class="docutils literal notranslate"><span class="pre">check_impl_detail()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.set_memlimit"><code class="docutils literal notranslate"><span class="pre">set_memlimit()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.record_original_stdout"><code class="docutils literal notranslate"><span class="pre">record_original_stdout()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.get_original_stdout"><code class="docutils literal notranslate"><span class="pre">get_original_stdout()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.args_from_interpreter_flags"><code class="docutils literal notranslate"><span class="pre">args_from_interpreter_flags()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.optim_args_from_interpreter_flags"><code class="docutils literal notranslate"><span class="pre">optim_args_from_interpreter_flags()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.captured_stdin"><code class="docutils literal notranslate"><span class="pre">captured_stdin()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.captured_stdout"><code class="docutils literal notranslate"><span class="pre">captured_stdout()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.captured_stderr"><code class="docutils literal notranslate"><span class="pre">captured_stderr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.disable_faulthandler"><code class="docutils literal notranslate"><span class="pre">disable_faulthandler()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.gc_collect"><code class="docutils literal notranslate"><span class="pre">gc_collect()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.disable_gc"><code class="docutils literal notranslate"><span class="pre">disable_gc()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.swap_attr"><code class="docutils literal notranslate"><span class="pre">swap_attr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.swap_item"><code class="docutils literal notranslate"><span class="pre">swap_item()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.flush_std_streams"><code class="docutils literal notranslate"><span class="pre">flush_std_streams()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.print_warning"><code class="docutils literal notranslate"><span class="pre">print_warning()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.wait_process"><code class="docutils literal notranslate"><span class="pre">wait_process()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.calcobjsize"><code class="docutils literal notranslate"><span class="pre">calcobjsize()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.calcvobjsize"><code class="docutils literal notranslate"><span class="pre">calcvobjsize()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.checksizeof"><code class="docutils literal notranslate"><span class="pre">checksizeof()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.anticipate_failure"><code class="docutils literal notranslate"><span class="pre">anticipate_failure()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.system_must_validate_cert"><code class="docutils literal notranslate"><span class="pre">system_must_validate_cert()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_with_locale"><code class="docutils literal notranslate"><span class="pre">run_with_locale()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_with_tz"><code class="docutils literal notranslate"><span class="pre">run_with_tz()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_freebsd_version"><code class="docutils literal notranslate"><span class="pre">requires_freebsd_version()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_linux_version"><code class="docutils literal notranslate"><span class="pre">requires_linux_version()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_mac_version"><code class="docutils literal notranslate"><span class="pre">requires_mac_version()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_IEEE_754"><code class="docutils literal notranslate"><span class="pre">requires_IEEE_754()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_zlib"><code class="docutils literal notranslate"><span class="pre">requires_zlib()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_gzip"><code class="docutils literal notranslate"><span class="pre">requires_gzip()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_bz2"><code class="docutils literal notranslate"><span class="pre">requires_bz2()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_lzma"><code class="docutils literal notranslate"><span class="pre">requires_lzma()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_resource"><code class="docutils literal notranslate"><span class="pre">requires_resource()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.requires_docstrings"><code class="docutils literal notranslate"><span class="pre">requires_docstrings()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.cpython_only"><code class="docutils literal notranslate"><span class="pre">cpython_only()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.impl_detail"><code class="docutils literal notranslate"><span class="pre">impl_detail()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.no_tracing"><code class="docutils literal notranslate"><span class="pre">no_tracing()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.refcount_test"><code class="docutils literal notranslate"><span class="pre">refcount_test()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bigmemtest"><code class="docutils literal notranslate"><span class="pre">bigmemtest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bigaddrspacetest"><code class="docutils literal notranslate"><span class="pre">bigaddrspacetest()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_syntax_error"><code class="docutils literal notranslate"><span class="pre">check_syntax_error()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.open_urlresource"><code class="docutils literal notranslate"><span class="pre">open_urlresource()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.reap_children"><code class="docutils literal notranslate"><span class="pre">reap_children()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.get_attribute"><code class="docutils literal notranslate"><span class="pre">get_attribute()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.catch_unraisable_exception"><code class="docutils literal notranslate"><span class="pre">catch_unraisable_exception()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.load_package_tests"><code class="docutils literal notranslate"><span class="pre">load_package_tests()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.detect_api_mismatch"><code class="docutils literal notranslate"><span class="pre">detect_api_mismatch()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.patch"><code class="docutils literal notranslate"><span class="pre">patch()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.run_in_subinterp"><code class="docutils literal notranslate"><span class="pre">run_in_subinterp()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_free_after_iterating"><code class="docutils literal notranslate"><span class="pre">check_free_after_iterating()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.missing_compiler_executable"><code class="docutils literal notranslate"><span class="pre">missing_compiler_executable()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check__all__"><code class="docutils literal notranslate"><span class="pre">check__all__()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.skip_if_broken_multiprocessing_synchronize"><code class="docutils literal notranslate"><span class="pre">skip_if_broken_multiprocessing_synchronize()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.check_disallow_instantiation"><code class="docutils literal notranslate"><span class="pre">check_disallow_instantiation()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.adjust_int_max_str_digits"><code class="docutils literal notranslate"><span class="pre">adjust_int_max_str_digits()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SuppressCrashReport"><code class="docutils literal notranslate"><span class="pre">SuppressCrashReport</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SaveSignals"><code class="docutils literal notranslate"><span class="pre">SaveSignals</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.SaveSignals.save"><code class="docutils literal notranslate"><span class="pre">SaveSignals.save()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.SaveSignals.restore"><code class="docutils literal notranslate"><span class="pre">SaveSignals.restore()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#test.support.Matcher"><code class="docutils literal notranslate"><span class="pre">Matcher</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.Matcher.matches"><code class="docutils literal notranslate"><span class="pre">Matcher.matches()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.Matcher.match_value"><code class="docutils literal notranslate"><span class="pre">Matcher.match_value()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#test.support.BasicTestRunner"><code class="docutils literal notranslate"><span class="pre">BasicTestRunner</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.BasicTestRunner.run"><code class="docutils literal notranslate"><span class="pre">BasicTestRunner.run()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.socket_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.socket_helper</span></code> — Utilities for socket tests</a><ul>
+<li><a class="reference internal" href="#test.support.socket_helper.IPV6_ENABLED"><code class="docutils literal notranslate"><span class="pre">IPV6_ENABLED</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.find_unused_port"><code class="docutils literal notranslate"><span class="pre">find_unused_port()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.bind_port"><code class="docutils literal notranslate"><span class="pre">bind_port()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.bind_unix_socket"><code class="docutils literal notranslate"><span class="pre">bind_unix_socket()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.skip_unless_bind_unix_socket"><code class="docutils literal notranslate"><span class="pre">skip_unless_bind_unix_socket()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.socket_helper.transient_internet"><code class="docutils literal notranslate"><span class="pre">transient_internet()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.script_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.script_helper</span></code> — Utilities for the Python execution tests</a><ul>
+<li><a class="reference internal" href="#test.support.script_helper.interpreter_requires_environment"><code class="docutils literal notranslate"><span class="pre">interpreter_requires_environment()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.run_python_until_end"><code class="docutils literal notranslate"><span class="pre">run_python_until_end()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.assert_python_ok"><code class="docutils literal notranslate"><span class="pre">assert_python_ok()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.assert_python_failure"><code class="docutils literal notranslate"><span class="pre">assert_python_failure()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.spawn_python"><code class="docutils literal notranslate"><span class="pre">spawn_python()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.kill_python"><code class="docutils literal notranslate"><span class="pre">kill_python()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_script"><code class="docutils literal notranslate"><span class="pre">make_script()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_zip_script"><code class="docutils literal notranslate"><span class="pre">make_zip_script()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_pkg"><code class="docutils literal notranslate"><span class="pre">make_pkg()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.script_helper.make_zip_pkg"><code class="docutils literal notranslate"><span class="pre">make_zip_pkg()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.bytecode_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.bytecode_helper</span></code> — Support tools for testing correct bytecode generation</a><ul>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase.get_disassembly_as_string"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase.get_disassembly_as_string()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase.assertInBytecode"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase.assertInBytecode()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.bytecode_helper.BytecodeTestCase.assertNotInBytecode"><code class="docutils literal notranslate"><span class="pre">BytecodeTestCase.assertNotInBytecode()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.threading_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.threading_helper</span></code> — Utilities for threading tests</a><ul>
+<li><a class="reference internal" href="#test.support.threading_helper.join_thread"><code class="docutils literal notranslate"><span class="pre">join_thread()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.reap_threads"><code class="docutils literal notranslate"><span class="pre">reap_threads()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.start_threads"><code class="docutils literal notranslate"><span class="pre">start_threads()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.threading_cleanup"><code class="docutils literal notranslate"><span class="pre">threading_cleanup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.threading_setup"><code class="docutils literal notranslate"><span class="pre">threading_setup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.wait_threads_exit"><code class="docutils literal notranslate"><span class="pre">wait_threads_exit()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.threading_helper.catch_threading_exception"><code class="docutils literal notranslate"><span class="pre">catch_threading_exception()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.os_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.os_helper</span></code> — Utilities for os tests</a><ul>
+<li><a class="reference internal" href="#test.support.os_helper.FS_NONASCII"><code class="docutils literal notranslate"><span class="pre">FS_NONASCII</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.SAVEDCWD"><code class="docutils literal notranslate"><span class="pre">SAVEDCWD</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN"><code class="docutils literal notranslate"><span class="pre">TESTFN</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_NONASCII"><code class="docutils literal notranslate"><span class="pre">TESTFN_NONASCII</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_UNENCODABLE"><code class="docutils literal notranslate"><span class="pre">TESTFN_UNENCODABLE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_UNDECODABLE"><code class="docutils literal notranslate"><span class="pre">TESTFN_UNDECODABLE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.TESTFN_UNICODE"><code class="docutils literal notranslate"><span class="pre">TESTFN_UNICODE</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.EnvironmentVarGuard"><code class="docutils literal notranslate"><span class="pre">EnvironmentVarGuard</span></code></a><ul>
+<li><a class="reference internal" href="#test.support.os_helper.EnvironmentVarGuard.set"><code class="docutils literal notranslate"><span class="pre">EnvironmentVarGuard.set()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.EnvironmentVarGuard.unset"><code class="docutils literal notranslate"><span class="pre">EnvironmentVarGuard.unset()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#test.support.os_helper.FakePath"><code class="docutils literal notranslate"><span class="pre">FakePath</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.can_symlink"><code class="docutils literal notranslate"><span class="pre">can_symlink()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.can_xattr"><code class="docutils literal notranslate"><span class="pre">can_xattr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.change_cwd"><code class="docutils literal notranslate"><span class="pre">change_cwd()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.create_empty_file"><code class="docutils literal notranslate"><span class="pre">create_empty_file()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.fd_count"><code class="docutils literal notranslate"><span class="pre">fd_count()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.fs_is_case_insensitive"><code class="docutils literal notranslate"><span class="pre">fs_is_case_insensitive()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.make_bad_fd"><code class="docutils literal notranslate"><span class="pre">make_bad_fd()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.rmdir"><code class="docutils literal notranslate"><span class="pre">rmdir()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.rmtree"><code class="docutils literal notranslate"><span class="pre">rmtree()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.skip_unless_symlink"><code class="docutils literal notranslate"><span class="pre">skip_unless_symlink()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.skip_unless_xattr"><code class="docutils literal notranslate"><span class="pre">skip_unless_xattr()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.temp_cwd"><code class="docutils literal notranslate"><span class="pre">temp_cwd()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.temp_dir"><code class="docutils literal notranslate"><span class="pre">temp_dir()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.temp_umask"><code class="docutils literal notranslate"><span class="pre">temp_umask()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.os_helper.unlink"><code class="docutils literal notranslate"><span class="pre">unlink()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.import_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.import_helper</span></code> — Utilities for import tests</a><ul>
+<li><a class="reference internal" href="#test.support.import_helper.forget"><code class="docutils literal notranslate"><span class="pre">forget()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.import_fresh_module"><code class="docutils literal notranslate"><span class="pre">import_fresh_module()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.import_module"><code class="docutils literal notranslate"><span class="pre">import_module()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.modules_setup"><code class="docutils literal notranslate"><span class="pre">modules_setup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.modules_cleanup"><code class="docutils literal notranslate"><span class="pre">modules_cleanup()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.unload"><code class="docutils literal notranslate"><span class="pre">unload()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.make_legacy_pyc"><code class="docutils literal notranslate"><span class="pre">make_legacy_pyc()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.CleanImport"><code class="docutils literal notranslate"><span class="pre">CleanImport</span></code></a></li>
+<li><a class="reference internal" href="#test.support.import_helper.DirsOnSysPath"><code class="docutils literal notranslate"><span class="pre">DirsOnSysPath</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#module-test.support.warnings_helper"><code class="xref py py-mod docutils literal notranslate"><span class="pre">test.support.warnings_helper</span></code> — Utilities for warnings tests</a><ul>
+<li><a class="reference internal" href="#test.support.warnings_helper.ignore_warnings"><code class="docutils literal notranslate"><span class="pre">ignore_warnings()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.check_no_resource_warning"><code class="docutils literal notranslate"><span class="pre">check_no_resource_warning()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.check_syntax_warning"><code class="docutils literal notranslate"><span class="pre">check_syntax_warning()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.check_warnings"><code class="docutils literal notranslate"><span class="pre">check_warnings()</span></code></a></li>
+<li><a class="reference internal" href="#test.support.warnings_helper.WarningsRecorder"><code class="docutils literal notranslate"><span class="pre">WarningsRecorder</span></code></a></li>
+</ul>
+</li>
 </ul>
 
   </div>
@@ -2012,6 +2438,10 @@ warnings directly.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2041,7 +2471,7 @@ warnings directly.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -2052,14 +2482,21 @@ warnings directly.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2078,11 +2515,11 @@ warnings directly.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

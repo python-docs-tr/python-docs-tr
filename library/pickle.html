@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="pickle — Python object serialization" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/pickle.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/pickle.py The pickle module implements binary protocols for serializing and de-serializing a Python object structure. “Pickling” is the process whereby a Python object hierarchy is..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>pickle — Python object serialization &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pickle — Python object serialization &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -91,9 +104,45 @@
 </ul>
 </li>
 <li><a class="reference internal" href="#data-stream-format">Data stream format</a></li>
-<li><a class="reference internal" href="#module-interface">Module Interface</a></li>
+<li><a class="reference internal" href="#module-interface">Module Interface</a><ul>
+<li><a class="reference internal" href="#pickle.HIGHEST_PROTOCOL"><code class="docutils literal notranslate"><span class="pre">HIGHEST_PROTOCOL</span></code></a></li>
+<li><a class="reference internal" href="#pickle.DEFAULT_PROTOCOL"><code class="docutils literal notranslate"><span class="pre">DEFAULT_PROTOCOL</span></code></a></li>
+<li><a class="reference internal" href="#pickle.dump"><code class="docutils literal notranslate"><span class="pre">dump()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.dumps"><code class="docutils literal notranslate"><span class="pre">dumps()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.load"><code class="docutils literal notranslate"><span class="pre">load()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.loads"><code class="docutils literal notranslate"><span class="pre">loads()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.PickleError"><code class="docutils literal notranslate"><span class="pre">PickleError</span></code></a></li>
+<li><a class="reference internal" href="#pickle.PicklingError"><code class="docutils literal notranslate"><span class="pre">PicklingError</span></code></a></li>
+<li><a class="reference internal" href="#pickle.UnpicklingError"><code class="docutils literal notranslate"><span class="pre">UnpicklingError</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler"><code class="docutils literal notranslate"><span class="pre">Pickler</span></code></a><ul>
+<li><a class="reference internal" href="#pickle.Pickler.dump"><code class="docutils literal notranslate"><span class="pre">Pickler.dump()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.persistent_id"><code class="docutils literal notranslate"><span class="pre">Pickler.persistent_id()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.dispatch_table"><code class="docutils literal notranslate"><span class="pre">Pickler.dispatch_table</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.reducer_override"><code class="docutils literal notranslate"><span class="pre">Pickler.reducer_override()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.fast"><code class="docutils literal notranslate"><span class="pre">Pickler.fast</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#pickle.Unpickler"><code class="docutils literal notranslate"><span class="pre">Unpickler</span></code></a><ul>
+<li><a class="reference internal" href="#pickle.Unpickler.load"><code class="docutils literal notranslate"><span class="pre">Unpickler.load()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Unpickler.persistent_load"><code class="docutils literal notranslate"><span class="pre">Unpickler.persistent_load()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Unpickler.find_class"><code class="docutils literal notranslate"><span class="pre">Unpickler.find_class()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#pickle.PickleBuffer"><code class="docutils literal notranslate"><span class="pre">PickleBuffer</span></code></a><ul>
+<li><a class="reference internal" href="#pickle.PickleBuffer.raw"><code class="docutils literal notranslate"><span class="pre">PickleBuffer.raw()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.PickleBuffer.release"><code class="docutils literal notranslate"><span class="pre">PickleBuffer.release()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#what-can-be-pickled-and-unpickled">What can be pickled and unpickled?</a></li>
 <li><a class="reference internal" href="#pickling-class-instances">Pickling Class Instances</a><ul>
+<li><a class="reference internal" href="#object.__getnewargs_ex__"><code class="docutils literal notranslate"><span class="pre">object.__getnewargs_ex__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__getnewargs__"><code class="docutils literal notranslate"><span class="pre">object.__getnewargs__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__getstate__"><code class="docutils literal notranslate"><span class="pre">object.__getstate__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__setstate__"><code class="docutils literal notranslate"><span class="pre">object.__setstate__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__reduce__"><code class="docutils literal notranslate"><span class="pre">object.__reduce__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__reduce_ex__"><code class="docutils literal notranslate"><span class="pre">object.__reduce_ex__()</span></code></a></li>
 <li><a class="reference internal" href="#persistence-of-external-objects">Persistence of External Objects</a></li>
 <li><a class="reference internal" href="#dispatch-tables">Dispatch Tables</a></li>
 <li><a class="reference internal" href="#handling-stateful-objects">Handling Stateful Objects</a></li>
@@ -166,7 +215,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -177,14 +226,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -195,7 +251,7 @@
           <div class="body" role="main">
             
   <section id="module-pickle">
-<span id="pickle-python-object-serialization"></span><h1><a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> — Python object serialization<a class="headerlink" href="#module-pickle" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="pickle-python-object-serialization"></span><h1><a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> — Python object serialization<a class="headerlink" href="#module-pickle" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/pickle.py">Lib/pickle.py</a></p>
 <hr class="docutils" id="index-0" />
 <p>The <a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> module implements binary protocols for serializing and
@@ -204,7 +260,7 @@ whereby a Python object hierarchy is converted into a byte stream, and
 <em>“unpickling”</em> is the inverse operation, whereby a byte stream
 (from a <a class="reference internal" href="../glossary.html#term-binary-file"><span class="xref std std-term">binary file</span></a> or <a class="reference internal" href="../glossary.html#term-bytes-like-object"><span class="xref std std-term">bytes-like object</span></a>) is converted
 back into an object hierarchy.  Pickling (and unpickling) is alternatively
-known as “serialization”, “marshalling,” <a class="footnote-reference brackets" href="#id7" id="id1">1</a> or “flattening”; however, to
+known as “serialization”, “marshalling,” <a class="footnote-reference brackets" href="#id7" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> or “flattening”; however, to
 avoid confusion, the terms used here are “pickling” and “unpickling”.</p>
 <div class="admonition warning">
 <p class="admonition-title">Uyarı</p>
@@ -218,9 +274,9 @@ been tampered with.</p>
 you are processing untrusted data. See <a class="reference internal" href="#comparison-with-json"><span class="std std-ref">Comparison with json</span></a>.</p>
 </div>
 <section id="relationship-to-other-python-modules">
-<h2>Relationship to other Python modules<a class="headerlink" href="#relationship-to-other-python-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Relationship to other Python modules<a class="headerlink" href="#relationship-to-other-python-modules" title="Permalink to this heading">¶</a></h2>
 <section id="comparison-with-marshal">
-<h3>Comparison with <code class="docutils literal notranslate"><span class="pre">marshal</span></code><a class="headerlink" href="#comparison-with-marshal" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Comparison with <code class="docutils literal notranslate"><span class="pre">marshal</span></code><a class="headerlink" href="#comparison-with-marshal" title="Permalink to this heading">¶</a></h3>
 <p>Python has a more primitive serialization module called <a class="reference internal" href="marshal.html#module-marshal" title="marshal: Convert Python objects to streams of bytes and back (with different constraints)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">marshal</span></code></a>, but in
 general <a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> should always be the preferred way to serialize Python
 objects.  <a class="reference internal" href="marshal.html#module-marshal" title="marshal: Convert Python objects to streams of bytes and back (with different constraints)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">marshal</span></code></a> exists primarily to support Python’s <code class="file docutils literal notranslate"><span class="pre">.pyc</span></code>
@@ -254,7 +310,7 @@ if your data is crossing that unique breaking change language boundary.</p></li>
 </ul>
 </section>
 <section id="comparison-with-json">
-<span id="id2"></span><h3>Comparison with <code class="docutils literal notranslate"><span class="pre">json</span></code><a class="headerlink" href="#comparison-with-json" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="id2"></span><h3>Comparison with <code class="docutils literal notranslate"><span class="pre">json</span></code><a class="headerlink" href="#comparison-with-json" title="Permalink to this heading">¶</a></h3>
 <p>There are fundamental differences between the pickle protocols and
 <a class="reference external" href="https://json.org">JSON (JavaScript Object Notation)</a>:</p>
 <ul class="simple">
@@ -280,7 +336,7 @@ serialization and deserialization.</p>
 </section>
 </section>
 <section id="data-stream-format">
-<span id="pickle-protocols"></span><h2>Data stream format<a class="headerlink" href="#data-stream-format" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="pickle-protocols"></span><h2>Data stream format<a class="headerlink" href="#data-stream-format" title="Permalink to this heading">¶</a></h2>
 <p id="index-1">The data format used by <a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> is Python-specific.  This has the
 advantage that there are no restrictions imposed by external standards such as
 JSON or XDR (which can’t represent pointer sharing); however it means that
@@ -329,7 +385,7 @@ DBM-style database files.</p>
 </div>
 </section>
 <section id="module-interface">
-<h2>Module Interface<a class="headerlink" href="#module-interface" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Module Interface<a class="headerlink" href="#module-interface" title="Permalink to this heading">¶</a></h2>
 <p>To serialize an object hierarchy, you simply call the <a class="reference internal" href="#pickle.dumps" title="pickle.dumps"><code class="xref py py-func docutils literal notranslate"><span class="pre">dumps()</span></code></a> function.
 Similarly, to de-serialize a data stream, you call the <a class="reference internal" href="#pickle.loads" title="pickle.loads"><code class="xref py py-func docutils literal notranslate"><span class="pre">loads()</span></code></a> function.
 However, if you want more control over serialization and de-serialization,
@@ -643,10 +699,11 @@ the buffer is neither C- nor Fortran-contiguous.</p>
 
 </section>
 <section id="what-can-be-pickled-and-unpickled">
-<span id="pickle-picklable"></span><h2>What can be pickled and unpickled?<a class="headerlink" href="#what-can-be-pickled-and-unpickled" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="pickle-picklable"></span><h2>What can be pickled and unpickled?<a class="headerlink" href="#what-can-be-pickled-and-unpickled" title="Permalink to this heading">¶</a></h2>
 <p>The following types can be pickled:</p>
 <ul class="simple">
-<li><p><code class="docutils literal notranslate"><span class="pre">None</span></code>, <code class="docutils literal notranslate"><span class="pre">True</span></code>, and <code class="docutils literal notranslate"><span class="pre">False</span></code>;</p></li>
+<li><p>built-in constants (<code class="docutils literal notranslate"><span class="pre">None</span></code>, <code class="docutils literal notranslate"><span class="pre">True</span></code>, <code class="docutils literal notranslate"><span class="pre">False</span></code>, <code class="docutils literal notranslate"><span class="pre">Ellipsis</span></code>, and
+<code class="docutils literal notranslate"><span class="pre">NotImplemented</span></code>);</p></li>
 <li><p>integers, floating-point numbers, complex numbers;</p></li>
 <li><p>strings, bytes, bytearrays;</p></li>
 <li><p>tuples, lists, sets, and dictionaries containing only picklable objects;</p></li>
@@ -663,11 +720,11 @@ structure may exceed the maximum recursion depth, a <a class="reference internal
 raised in this case.  You can carefully raise this limit with
 <a class="reference internal" href="sys.html#sys.setrecursionlimit" title="sys.setrecursionlimit"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.setrecursionlimit()</span></code></a>.</p>
 <p>Note that functions (built-in and user-defined) are pickled by fully
-<a class="reference internal" href="../glossary.html#term-qualified-name"><span class="xref std std-term">qualified name</span></a>, not by value. <a class="footnote-reference brackets" href="#id8" id="id3">2</a>  This means that only the function name is
+<a class="reference internal" href="../glossary.html#term-qualified-name"><span class="xref std std-term">qualified name</span></a>, not by value. <a class="footnote-reference brackets" href="#id8" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>  This means that only the function name is
 pickled, along with the name of the containing module and classes.  Neither
 the function’s code, nor any of its function attributes are pickled.  Thus the
 defining module must be importable in the unpickling environment, and the module
-must contain the named object, otherwise an exception will be raised. <a class="footnote-reference brackets" href="#id9" id="id4">3</a></p>
+must contain the named object, otherwise an exception will be raised. <a class="footnote-reference brackets" href="#id9" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a></p>
 <p>Similarly, classes are pickled by fully qualified name, so the same restrictions in
 the unpickling environment apply.  Note that none of the class’s code or data is
 pickled, so in the following example the class attribute <code class="docutils literal notranslate"><span class="pre">attr</span></code> is not
@@ -689,7 +746,7 @@ be worthwhile to put a version number in the objects so that suitable
 conversions can be made by the class’s <code class="xref py py-meth docutils literal notranslate"><span class="pre">__setstate__()</span></code> method.</p>
 </section>
 <section id="pickling-class-instances">
-<span id="pickle-inst"></span><h2>Pickling Class Instances<a class="headerlink" href="#pickling-class-instances" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="pickle-inst"></span><h2>Pickling Class Instances<a class="headerlink" href="#pickling-class-instances" title="Permalink to this heading">¶</a></h2>
 <p>In this section, we describe the general mechanisms available to you to define,
 customize, and control how class instances are pickled and unpickled.</p>
 <p>In most cases, no additional code is needed to make instances picklable.  By
@@ -798,7 +855,7 @@ instance.</p>
 fact, these methods are part of the copy protocol which implements the
 <code class="xref py py-meth docutils literal notranslate"><span class="pre">__reduce__()</span></code> special method.  The copy protocol provides a unified
 interface for retrieving the data necessary for pickling and copying
-objects. <a class="footnote-reference brackets" href="#id10" id="id5">4</a></p>
+objects. <a class="footnote-reference brackets" href="#id10" id="id5" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a></p>
 <p>Although powerful, implementing <code class="xref py py-meth docutils literal notranslate"><span class="pre">__reduce__()</span></code> directly in your classes is
 error prone.  For this reason, class designers should use the high-level
 interface (i.e., <code class="xref py py-meth docutils literal notranslate"><span class="pre">__getnewargs_ex__()</span></code>, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__getstate__()</span></code> and
@@ -863,11 +920,11 @@ backwards-compatible reduce values for older Python releases.</p>
 </dd></dl>
 
 <section id="persistence-of-external-objects">
-<span id="pickle-persistent"></span><h3>Persistence of External Objects<a class="headerlink" href="#persistence-of-external-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="pickle-persistent"></span><h3>Persistence of External Objects<a class="headerlink" href="#persistence-of-external-objects" title="Permalink to this heading">¶</a></h3>
 <p id="index-6">For the benefit of object persistence, the <a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> module supports the
 notion of a reference to an object outside the pickled data stream.  Such
 objects are referenced by a persistent ID, which should be either a string of
-alphanumeric characters (for protocol 0) <a class="footnote-reference brackets" href="#id11" id="id6">5</a> or just an arbitrary object (for
+alphanumeric characters (for protocol 0) <a class="footnote-reference brackets" href="#id11" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a> or just an arbitrary object (for
 any newer protocol).</p>
 <p>The resolution of such persistent IDs is not defined by the <a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a>
 module; it will delegate this resolution to the user-defined methods on the
@@ -975,7 +1032,7 @@ pickle external objects by reference.</p>
 </div>
 </section>
 <section id="dispatch-tables">
-<span id="pickle-dispatch"></span><h3>Dispatch Tables<a class="headerlink" href="#dispatch-tables" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="pickle-dispatch"></span><h3>Dispatch Tables<a class="headerlink" href="#dispatch-tables" title="Permalink to this heading">¶</a></h3>
 <p>If one wants to customize pickling of some classes without disturbing
 any other code which depends on pickling, then one can create a
 pickler with a private dispatch table.</p>
@@ -1010,7 +1067,7 @@ share the private dispatch table.  On the other hand, the code</p>
 <p>modifies the global dispatch table shared by all users of the <a class="reference internal" href="copyreg.html#module-copyreg" title="copyreg: Register pickle support functions."><code class="xref py py-mod docutils literal notranslate"><span class="pre">copyreg</span></code></a> module.</p>
 </section>
 <section id="handling-stateful-objects">
-<span id="pickle-state"></span><h3>Handling Stateful Objects<a class="headerlink" href="#handling-stateful-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="pickle-state"></span><h3>Handling Stateful Objects<a class="headerlink" href="#handling-stateful-objects" title="Permalink to this heading">¶</a></h3>
 <p id="index-7">Here’s an example that shows how to modify pickling behavior for a class.
 The <code class="xref py py-class docutils literal notranslate"><span class="pre">TextReader</span></code> class opens a text file, and returns the line number and
 line contents each time its <code class="xref py py-meth docutils literal notranslate"><span class="pre">readline()</span></code> method is called. If a
@@ -1070,7 +1127,7 @@ reading resumes from the last location. The <code class="xref py py-meth docutil
 </section>
 </section>
 <section id="custom-reduction-for-types-functions-and-other-objects">
-<span id="reducer-override"></span><h2>Custom Reduction for Types, Functions, and Other Objects<a class="headerlink" href="#custom-reduction-for-types-functions-and-other-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="reducer-override"></span><h2>Custom Reduction for Types, Functions, and Other Objects<a class="headerlink" href="#custom-reduction-for-types-functions-and-other-objects" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.8 sürümünde geldi.</span></p>
 </div>
@@ -1126,7 +1183,7 @@ a given class:</p>
 </div>
 </section>
 <section id="out-of-band-buffers">
-<span id="pickle-oob"></span><h2>Out-of-band Buffers<a class="headerlink" href="#out-of-band-buffers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="pickle-oob"></span><h2>Out-of-band Buffers<a class="headerlink" href="#out-of-band-buffers" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.8 sürümünde geldi.</span></p>
 </div>
@@ -1141,7 +1198,7 @@ of the object types to be transferred) and the <em>consumer</em> (the implementa
 of the communications system) support the out-of-band transfer facilities
 provided by pickle protocol 5 and higher.</p>
 <section id="provider-api">
-<h3>Provider API<a class="headerlink" href="#provider-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Provider API<a class="headerlink" href="#provider-api" title="Permalink to this heading">¶</a></h3>
 <p>The large data objects to be pickled must implement a <code class="xref py py-meth docutils literal notranslate"><span class="pre">__reduce_ex__()</span></code>
 method specialized for protocol 5 and higher, which returns a
 <a class="reference internal" href="#pickle.PickleBuffer" title="pickle.PickleBuffer"><code class="xref py py-class docutils literal notranslate"><span class="pre">PickleBuffer</span></code></a> instance (instead of e.g. a <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> object)
@@ -1153,7 +1210,7 @@ opt-in to tell <a class="reference internal" href="#module-pickle" title="pickle
 themselves.</p>
 </section>
 <section id="consumer-api">
-<h3>Consumer API<a class="headerlink" href="#consumer-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Consumer API<a class="headerlink" href="#consumer-api" title="Permalink to this heading">¶</a></h3>
 <p>A communications system can enable custom handling of the <a class="reference internal" href="#pickle.PickleBuffer" title="pickle.PickleBuffer"><code class="xref py py-class docutils literal notranslate"><span class="pre">PickleBuffer</span></code></a>
 objects generated when serializing an object graph.</p>
 <p>On the sending side, it needs to pass a <em>buffer_callback</em> argument to
@@ -1175,7 +1232,7 @@ Potential optimizations include the use of shared memory or datatype-dependent
 compression.</p>
 </section>
 <section id="example">
-<h3>Example<a class="headerlink" href="#example" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Example<a class="headerlink" href="#example" title="Permalink to this heading">¶</a></h3>
 <p>Here is a trivial example where we implement a <a class="reference internal" href="stdtypes.html#bytearray" title="bytearray"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytearray</span></code></a> subclass
 able to participate in out-of-band buffer pickling:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">ZeroCopyByteArray</span><span class="p">(</span><span class="nb">bytearray</span><span class="p">):</span>
@@ -1235,7 +1292,7 @@ processes or systems.</p>
 </section>
 </section>
 <section id="restricting-globals">
-<span id="pickle-restrict"></span><h2>Restricting Globals<a class="headerlink" href="#restricting-globals" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="pickle-restrict"></span><h2>Restricting Globals<a class="headerlink" href="#restricting-globals" title="Permalink to this heading">¶</a></h2>
 <p id="index-9">By default, unpickling will import any class or function that it finds in the
 pickle data.  For many applications, this behaviour is unacceptable as it
 permits the unpickler to import and invoke arbitrary code.  Just consider what
@@ -1304,13 +1361,13 @@ alternatives such as the marshalling API in <a class="reference internal" href="
 third-party solutions.</p>
 </section>
 <section id="performance">
-<h2>Performance<a class="headerlink" href="#performance" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Performance<a class="headerlink" href="#performance" title="Permalink to this heading">¶</a></h2>
 <p>Recent versions of the pickle protocol (from protocol 2 and upwards) feature
 efficient binary encodings for several common features and built-in types.
 Also, the <a class="reference internal" href="#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> module has a transparent optimizer written in C.</p>
 </section>
 <section id="examples">
-<span id="pickle-example"></span><h2>Examples<a class="headerlink" href="#examples" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="pickle-example"></span><h2>Examples<a class="headerlink" href="#examples" title="Permalink to this heading">¶</a></h2>
 <p>For the simplest code, use the <a class="reference internal" href="#pickle.dump" title="pickle.dump"><code class="xref py py-func docutils literal notranslate"><span class="pre">dump()</span></code></a> and <a class="reference internal" href="#pickle.load" title="pickle.load"><code class="xref py py-func docutils literal notranslate"><span class="pre">load()</span></code></a> functions.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">pickle</span>
 
@@ -1351,29 +1408,34 @@ Also, the <a class="reference internal" href="#module-pickle" title="pickle: Con
 </dl>
 </div>
 <p class="rubric">Footnotes</p>
-<dl class="footnote brackets">
-<dt class="label" id="id7"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>Don’t confuse this with the <a class="reference internal" href="marshal.html#module-marshal" title="marshal: Convert Python objects to streams of bytes and back (with different constraints)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">marshal</span></code></a> module</p>
-</dd>
-<dt class="label" id="id8"><span class="brackets"><a class="fn-backref" href="#id3">2</a></span></dt>
-<dd><p>This is why <a class="reference internal" href="../reference/expressions.html#lambda"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">lambda</span></code></a> functions cannot be pickled:  all
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id7" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>Don’t confuse this with the <a class="reference internal" href="marshal.html#module-marshal" title="marshal: Convert Python objects to streams of bytes and back (with different constraints)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">marshal</span></code></a> module</p>
+</aside>
+<aside class="footnote brackets" id="id8" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
+<p>This is why <a class="reference internal" href="../reference/expressions.html#lambda"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">lambda</span></code></a> functions cannot be pickled:  all
 <code class="xref std std-keyword docutils literal notranslate"><span class="pre">lambda</span></code> functions share the same name:  <code class="docutils literal notranslate"><span class="pre">&lt;lambda&gt;</span></code>.</p>
-</dd>
-<dt class="label" id="id9"><span class="brackets"><a class="fn-backref" href="#id4">3</a></span></dt>
-<dd><p>The exception raised will likely be an <a class="reference internal" href="exceptions.html#ImportError" title="ImportError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ImportError</span></code></a> or an
+</aside>
+<aside class="footnote brackets" id="id9" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">3</a><span class="fn-bracket">]</span></span>
+<p>The exception raised will likely be an <a class="reference internal" href="exceptions.html#ImportError" title="ImportError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ImportError</span></code></a> or an
 <a class="reference internal" href="exceptions.html#AttributeError" title="AttributeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">AttributeError</span></code></a> but it could be something else.</p>
-</dd>
-<dt class="label" id="id10"><span class="brackets"><a class="fn-backref" href="#id5">4</a></span></dt>
-<dd><p>The <a class="reference internal" href="copy.html#module-copy" title="copy: Shallow and deep copy operations."><code class="xref py py-mod docutils literal notranslate"><span class="pre">copy</span></code></a> module uses this protocol for shallow and deep copying
+</aside>
+<aside class="footnote brackets" id="id10" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id5">4</a><span class="fn-bracket">]</span></span>
+<p>The <a class="reference internal" href="copy.html#module-copy" title="copy: Shallow and deep copy operations."><code class="xref py py-mod docutils literal notranslate"><span class="pre">copy</span></code></a> module uses this protocol for shallow and deep copying
 operations.</p>
-</dd>
-<dt class="label" id="id11"><span class="brackets"><a class="fn-backref" href="#id6">5</a></span></dt>
-<dd><p>The limitation on alphanumeric characters is due to the fact
+</aside>
+<aside class="footnote brackets" id="id11" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">5</a><span class="fn-bracket">]</span></span>
+<p>The limitation on alphanumeric characters is due to the fact
 that persistent IDs in protocol 0 are delimited by the newline
 character.  Therefore if any kind of newline characters occurs in
 persistent IDs, the resulting pickled data will become unreadable.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 
@@ -1394,9 +1456,45 @@ persistent IDs, the resulting pickled data will become unreadable.</p>
 </ul>
 </li>
 <li><a class="reference internal" href="#data-stream-format">Data stream format</a></li>
-<li><a class="reference internal" href="#module-interface">Module Interface</a></li>
+<li><a class="reference internal" href="#module-interface">Module Interface</a><ul>
+<li><a class="reference internal" href="#pickle.HIGHEST_PROTOCOL"><code class="docutils literal notranslate"><span class="pre">HIGHEST_PROTOCOL</span></code></a></li>
+<li><a class="reference internal" href="#pickle.DEFAULT_PROTOCOL"><code class="docutils literal notranslate"><span class="pre">DEFAULT_PROTOCOL</span></code></a></li>
+<li><a class="reference internal" href="#pickle.dump"><code class="docutils literal notranslate"><span class="pre">dump()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.dumps"><code class="docutils literal notranslate"><span class="pre">dumps()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.load"><code class="docutils literal notranslate"><span class="pre">load()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.loads"><code class="docutils literal notranslate"><span class="pre">loads()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.PickleError"><code class="docutils literal notranslate"><span class="pre">PickleError</span></code></a></li>
+<li><a class="reference internal" href="#pickle.PicklingError"><code class="docutils literal notranslate"><span class="pre">PicklingError</span></code></a></li>
+<li><a class="reference internal" href="#pickle.UnpicklingError"><code class="docutils literal notranslate"><span class="pre">UnpicklingError</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler"><code class="docutils literal notranslate"><span class="pre">Pickler</span></code></a><ul>
+<li><a class="reference internal" href="#pickle.Pickler.dump"><code class="docutils literal notranslate"><span class="pre">Pickler.dump()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.persistent_id"><code class="docutils literal notranslate"><span class="pre">Pickler.persistent_id()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.dispatch_table"><code class="docutils literal notranslate"><span class="pre">Pickler.dispatch_table</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.reducer_override"><code class="docutils literal notranslate"><span class="pre">Pickler.reducer_override()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Pickler.fast"><code class="docutils literal notranslate"><span class="pre">Pickler.fast</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#pickle.Unpickler"><code class="docutils literal notranslate"><span class="pre">Unpickler</span></code></a><ul>
+<li><a class="reference internal" href="#pickle.Unpickler.load"><code class="docutils literal notranslate"><span class="pre">Unpickler.load()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Unpickler.persistent_load"><code class="docutils literal notranslate"><span class="pre">Unpickler.persistent_load()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.Unpickler.find_class"><code class="docutils literal notranslate"><span class="pre">Unpickler.find_class()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#pickle.PickleBuffer"><code class="docutils literal notranslate"><span class="pre">PickleBuffer</span></code></a><ul>
+<li><a class="reference internal" href="#pickle.PickleBuffer.raw"><code class="docutils literal notranslate"><span class="pre">PickleBuffer.raw()</span></code></a></li>
+<li><a class="reference internal" href="#pickle.PickleBuffer.release"><code class="docutils literal notranslate"><span class="pre">PickleBuffer.release()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#what-can-be-pickled-and-unpickled">What can be pickled and unpickled?</a></li>
 <li><a class="reference internal" href="#pickling-class-instances">Pickling Class Instances</a><ul>
+<li><a class="reference internal" href="#object.__getnewargs_ex__"><code class="docutils literal notranslate"><span class="pre">object.__getnewargs_ex__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__getnewargs__"><code class="docutils literal notranslate"><span class="pre">object.__getnewargs__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__getstate__"><code class="docutils literal notranslate"><span class="pre">object.__getstate__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__setstate__"><code class="docutils literal notranslate"><span class="pre">object.__setstate__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__reduce__"><code class="docutils literal notranslate"><span class="pre">object.__reduce__()</span></code></a></li>
+<li><a class="reference internal" href="#object.__reduce_ex__"><code class="docutils literal notranslate"><span class="pre">object.__reduce_ex__()</span></code></a></li>
 <li><a class="reference internal" href="#persistence-of-external-objects">Persistence of External Objects</a></li>
 <li><a class="reference internal" href="#dispatch-tables">Dispatch Tables</a></li>
 <li><a class="reference internal" href="#handling-stateful-objects">Handling Stateful Objects</a></li>
@@ -1439,6 +1537,10 @@ persistent IDs, the resulting pickled data will become unreadable.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1468,7 +1570,7 @@ persistent IDs, the resulting pickled data will become unreadable.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1479,14 +1581,21 @@ persistent IDs, the resulting pickled data will become unreadable.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1505,11 +1614,11 @@ persistent IDs, the resulting pickled data will become unreadable.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

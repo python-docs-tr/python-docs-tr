@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="json — JSON encoder and decoder" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/json.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/json/__init__.py JSON (JavaScript Object Notation), specified by RFC 7159(which obsoletes RFC 4627) and by ECMA-404, is a lightweight data interchange format inspired by JavaScript..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>json — JSON encoder and decoder &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>json — JSON encoder and decoder &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,42 +52,84 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code> — JSON encoder and decoder</a><ul>
-<li><a class="reference internal" href="#basic-usage">Basic Usage</a></li>
-<li><a class="reference internal" href="#encoders-and-decoders">Encoders and Decoders</a></li>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
+<li><a class="reference internal" href="#basic-usage">Basic Usage</a><ul>
+<li><a class="reference internal" href="#json.dump"><code class="docutils literal notranslate"><span class="pre">dump()</span></code></a></li>
+<li><a class="reference internal" href="#json.dumps"><code class="docutils literal notranslate"><span class="pre">dumps()</span></code></a></li>
+<li><a class="reference internal" href="#json.load"><code class="docutils literal notranslate"><span class="pre">load()</span></code></a></li>
+<li><a class="reference internal" href="#json.loads"><code class="docutils literal notranslate"><span class="pre">loads()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#encoders-and-decoders">Encoders and Decoders</a><ul>
+<li><a class="reference internal" href="#json.JSONDecoder"><code class="docutils literal notranslate"><span class="pre">JSONDecoder</span></code></a><ul>
+<li><a class="reference internal" href="#json.JSONDecoder.decode"><code class="docutils literal notranslate"><span class="pre">JSONDecoder.decode()</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecoder.raw_decode"><code class="docutils literal notranslate"><span class="pre">JSONDecoder.raw_decode()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#json.JSONEncoder"><code class="docutils literal notranslate"><span class="pre">JSONEncoder</span></code></a><ul>
+<li><a class="reference internal" href="#json.JSONEncoder.default"><code class="docutils literal notranslate"><span class="pre">JSONEncoder.default()</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONEncoder.encode"><code class="docutils literal notranslate"><span class="pre">JSONEncoder.encode()</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONEncoder.iterencode"><code class="docutils literal notranslate"><span class="pre">JSONEncoder.iterencode()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#json.JSONDecodeError"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError</span></code></a><ul>
+<li><a class="reference internal" href="#json.JSONDecodeError.msg"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.msg</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.doc"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.doc</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.pos"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.pos</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.lineno"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.lineno</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.colno"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.colno</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#standard-compliance-and-interoperability">Standard Compliance and Interoperability</a><ul>
 <li><a class="reference internal" href="#character-encodings">Character Encodings</a></li>
 <li><a class="reference internal" href="#infinite-and-nan-number-values">Infinite and NaN Number Values</a></li>
@@ -157,7 +199,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -168,14 +210,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -186,7 +235,7 @@
           <div class="body" role="main">
             
   <section id="module-json">
-<span id="json-json-encoder-and-decoder"></span><h1><a class="reference internal" href="#module-json" title="json: Encode and decode the JSON format."><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code></a> — JSON encoder and decoder<a class="headerlink" href="#module-json" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="json-json-encoder-and-decoder"></span><h1><a class="reference internal" href="#module-json" title="json: Encode and decode the JSON format."><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code></a> — JSON encoder and decoder<a class="headerlink" href="#module-json" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/json/__init__.py">Lib/json/__init__.py</a></p>
 <hr class="docutils" />
 <p><a class="reference external" href="https://json.org">JSON (JavaScript Object Notation)</a>, specified by
@@ -194,7 +243,7 @@
 <a class="reference external" href="https://www.ecma-international.org/publications-and-standards/standards/ecma-404/">ECMA-404</a>,
 is a lightweight data interchange format inspired by
 <a class="reference external" href="https://en.wikipedia.org/wiki/JavaScript">JavaScript</a> object literal syntax
-(although it is not a strict subset of JavaScript <a class="footnote-reference brackets" href="#rfc-errata" id="id1">1</a> ).</p>
+(although it is not a strict subset of JavaScript <a class="footnote-reference brackets" href="#rfc-errata" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> ).</p>
 <div class="admonition warning">
 <p class="admonition-title">Uyarı</p>
 <p>Be cautious when parsing JSON data from untrusted sources. A malicious
@@ -304,7 +353,7 @@ used as a YAML serializer.</p>
 default.  Order is only lost if the underlying containers are unordered.</p>
 </div>
 <section id="basic-usage">
-<h2>Basic Usage<a class="headerlink" href="#basic-usage" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Basic Usage<a class="headerlink" href="#basic-usage" title="Permalink to this heading">¶</a></h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="json.dump">
 <span class="sig-prename descclassname"><span class="pre">json.</span></span><span class="sig-name descname"><span class="pre">dump</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">obj</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fp</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">skipkeys</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ensure_ascii</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">check_circular</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">allow_nan</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cls</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">indent</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">separators</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">default</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sort_keys</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kw</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#json.dump" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -350,7 +399,7 @@ is raised.</p>
 <p>If <em>sort_keys</em> is true (default: <code class="docutils literal notranslate"><span class="pre">False</span></code>), then the output of
 dictionaries will be sorted by key.</p>
 <p>To use a custom <a class="reference internal" href="#json.JSONEncoder" title="json.JSONEncoder"><code class="xref py py-class docutils literal notranslate"><span class="pre">JSONEncoder</span></code></a> subclass (e.g. one that overrides the
-<code class="xref py py-meth docutils literal notranslate"><span class="pre">default()</span></code> method to serialize additional types), specify it with the
+<a class="reference internal" href="#json.JSONEncoder.default" title="json.JSONEncoder.default"><code class="xref py py-meth docutils literal notranslate"><span class="pre">default()</span></code></a> method to serialize additional types), specify it with the
 <em>cls</em> kwarg; otherwise <a class="reference internal" href="#json.JSONEncoder" title="json.JSONEncoder"><code class="xref py py-class docutils literal notranslate"><span class="pre">JSONEncoder</span></code></a> is used.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.6 sürümünde değişti: </span>All optional parameters are now <a class="reference internal" href="../glossary.html#keyword-only-parameter"><span class="std std-ref">keyword-only</span></a>.</p>
@@ -454,17 +503,13 @@ input encoding should be UTF-8, UTF-16 or UTF-32.</p>
 
 </section>
 <section id="encoders-and-decoders">
-<h2>Encoders and Decoders<a class="headerlink" href="#encoders-and-decoders" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Encoders and Decoders<a class="headerlink" href="#encoders-and-decoders" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="json.JSONDecoder">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">json.</span></span><span class="sig-name descname"><span class="pre">JSONDecoder</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">object_hook</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">parse_float</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">parse_int</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">parse_constant</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">strict</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">object_pairs_hook</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#json.JSONDecoder" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Simple JSON decoder.</p>
 <p>Performs the following translations in decoding by default:</p>
 <table class="docutils align-default" id="json-to-py-table">
-<colgroup>
-<col style="width: 44%" />
-<col style="width: 56%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>JSON</p></th>
 <th class="head"><p>Python</p></th>
@@ -559,10 +604,6 @@ extraneous data at the end.</p>
 <dd><p>Extensible JSON encoder for Python data structures.</p>
 <p>Supports the following objects and types by default:</p>
 <table class="docutils align-default" id="py-to-json-table">
-<colgroup>
-<col style="width: 73%" />
-<col style="width: 27%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Python</p></th>
 <th class="head"><p>JSON</p></th>
@@ -687,7 +728,7 @@ available.  For example:</p>
 
 </section>
 <section id="exceptions">
-<h2>Exceptions<a class="headerlink" href="#exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Exceptions<a class="headerlink" href="#exceptions" title="Permalink to this heading">¶</a></h2>
 <dl class="py exception">
 <dt class="sig sig-object py" id="json.JSONDecodeError">
 <em class="property"><span class="pre">exception</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">json.</span></span><span class="sig-name descname"><span class="pre">JSONDecodeError</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">msg</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">doc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">pos</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#json.JSONDecodeError" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -729,7 +770,7 @@ available.  For example:</p>
 
 </section>
 <section id="standard-compliance-and-interoperability">
-<h2>Standard Compliance and Interoperability<a class="headerlink" href="#standard-compliance-and-interoperability" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Standard Compliance and Interoperability<a class="headerlink" href="#standard-compliance-and-interoperability" title="Permalink to this heading">¶</a></h2>
 <p>The JSON format is specified by <span class="target" id="index-2"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc7159.html"><strong>RFC 7159</strong></a> and by
 <a class="reference external" href="https://www.ecma-international.org/publications-and-standards/standards/ecma-404/">ECMA-404</a>.
 This section details this module’s level of compliance with the RFC.
@@ -746,7 +787,7 @@ name-value pair is used.</p></li>
 RFC-compliant, this module’s deserializer is technically RFC-compliant under
 default settings.</p>
 <section id="character-encodings">
-<h3>Character Encodings<a class="headerlink" href="#character-encodings" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Character Encodings<a class="headerlink" href="#character-encodings" title="Permalink to this heading">¶</a></h3>
 <p>The RFC requires that JSON be represented using either UTF-8, UTF-16, or
 UTF-32, with UTF-8 being the recommended default for maximum interoperability.</p>
 <p>As permitted, though not required, by the RFC, this module’s serializer sets
@@ -768,7 +809,7 @@ By default, this module accepts and outputs (when present in the original
 <a class="reference internal" href="stdtypes.html#str" title="str"><code class="xref py py-class docutils literal notranslate"><span class="pre">str</span></code></a>) code points for such sequences.</p>
 </section>
 <section id="infinite-and-nan-number-values">
-<h3>Infinite and NaN Number Values<a class="headerlink" href="#infinite-and-nan-number-values" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Infinite and NaN Number Values<a class="headerlink" href="#infinite-and-nan-number-values" title="Permalink to this heading">¶</a></h3>
 <p>The RFC does not permit the representation of infinite or NaN number values.
 Despite that, by default, this module accepts and outputs <code class="docutils literal notranslate"><span class="pre">Infinity</span></code>,
 <code class="docutils literal notranslate"><span class="pre">-Infinity</span></code>, and <code class="docutils literal notranslate"><span class="pre">NaN</span></code> as if they were valid JSON number literal values:</p>
@@ -789,7 +830,7 @@ behavior.  In the deserializer, the <em>parse_constant</em> parameter can be use
 alter this behavior.</p>
 </section>
 <section id="repeated-names-within-an-object">
-<h3>Repeated Names Within an Object<a class="headerlink" href="#repeated-names-within-an-object" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Repeated Names Within an Object<a class="headerlink" href="#repeated-names-within-an-object" title="Permalink to this heading">¶</a></h3>
 <p>The RFC specifies that the names within a JSON object should be unique, but
 does not mandate how repeated names in JSON objects should be handled.  By
 default, this module does not raise an exception; instead, it ignores all but
@@ -802,7 +843,7 @@ the last name-value pair for a given name:</p>
 <p>The <em>object_pairs_hook</em> parameter can be used to alter this behavior.</p>
 </section>
 <section id="top-level-non-object-non-array-values">
-<h3>Top-level Non-Object, Non-Array Values<a class="headerlink" href="#top-level-non-object-non-array-values" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Top-level Non-Object, Non-Array Values<a class="headerlink" href="#top-level-non-object-non-array-values" title="Permalink to this heading">¶</a></h3>
 <p>The old version of JSON specified by the obsolete <span class="target" id="index-3"></span><a class="rfc reference external" href="https://datatracker.ietf.org/doc/html/rfc4627.html"><strong>RFC 4627</strong></a> required that
 the top-level value of a JSON text must be either a JSON object or array
 (Python <a class="reference internal" href="stdtypes.html#dict" title="dict"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a> or <a class="reference internal" href="stdtypes.html#list" title="list"><code class="xref py py-class docutils literal notranslate"><span class="pre">list</span></code></a>), and could not be a JSON null,
@@ -813,7 +854,7 @@ serializer or its deserializer.</p>
 to the restriction yourself.</p>
 </section>
 <section id="implementation-limitations">
-<h3>Implementation Limitations<a class="headerlink" href="#implementation-limitations" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Implementation Limitations<a class="headerlink" href="#implementation-limitations" title="Permalink to this heading">¶</a></h3>
 <p>Some JSON deserializer implementations may set limits on:</p>
 <ul class="simple">
 <li><p>the size of accepted JSON texts</p></li>
@@ -833,13 +874,13 @@ when serializing instances of “exotic” numerical types such as
 </section>
 </section>
 <section id="module-json.tool">
-<span id="command-line-interface"></span><span id="json-commandline"></span><h2>Command Line Interface<a class="headerlink" href="#module-json.tool" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="command-line-interface"></span><span id="json-commandline"></span><h2>Command Line Interface<a class="headerlink" href="#module-json.tool" title="Permalink to this heading">¶</a></h2>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/json/tool.py">Lib/json/tool.py</a></p>
 <hr class="docutils" />
 <p>The <a class="reference internal" href="#module-json.tool" title="json.tool: A command line to validate and pretty-print JSON."><code class="xref py py-mod docutils literal notranslate"><span class="pre">json.tool</span></code></a> module provides a simple command line interface to validate
 and pretty-print JSON objects.</p>
 <p>If the optional <code class="docutils literal notranslate"><span class="pre">infile</span></code> and <code class="docutils literal notranslate"><span class="pre">outfile</span></code> arguments are not
-specified, <a class="reference internal" href="sys.html#sys.stdin" title="sys.stdin"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.stdin</span></code></a> and <a class="reference internal" href="sys.html#sys.stdout" title="sys.stdout"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.stdout</span></code></a> will be used respectively:</p>
+specified, <a class="reference internal" href="sys.html#sys.stdin" title="sys.stdin"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.stdin</span></code></a> and <a class="reference internal" href="sys.html#sys.stdout" title="sys.stdout"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.stdout</span></code></a> will be used respectively:</p>
 <div class="highlight-shell-session notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span><span class="nb">echo</span><span class="w"> </span><span class="s1">&#39;{&quot;json&quot;: &quot;obj&quot;}&#39;</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>python<span class="w"> </span>-m<span class="w"> </span>json.tool
 <span class="go">{</span>
 <span class="go">    &quot;json&quot;: &quot;obj&quot;</span>
@@ -854,7 +895,7 @@ specified, <a class="reference internal" href="sys.html#sys.stdin" title="sys.st
 alphabetically by key.</p>
 </div>
 <section id="command-line-options">
-<h3>Command line options<a class="headerlink" href="#command-line-options" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Command line options<a class="headerlink" href="#command-line-options" title="Permalink to this heading">¶</a></h3>
 <dl class="std cmdoption">
 <dt class="sig sig-object std" id="cmdoption-json.tool-arg-infile">
 <span id="cmdoption-json-tool-arg-infile"></span><span class="sig-name descname"><span class="pre">infile</span></span><span class="sig-prename descclassname"></span><a class="headerlink" href="#cmdoption-json.tool-arg-infile" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -872,14 +913,14 @@ alphabetically by key.</p>
 <span class="go">]</span>
 </pre></div>
 </div>
-<p>If <em>infile</em> is not specified, read from <a class="reference internal" href="sys.html#sys.stdin" title="sys.stdin"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.stdin</span></code></a>.</p>
+<p>If <em>infile</em> is not specified, read from <a class="reference internal" href="sys.html#sys.stdin" title="sys.stdin"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.stdin</span></code></a>.</p>
 </dd></dl>
 
 <dl class="std cmdoption">
 <dt class="sig sig-object std" id="cmdoption-json.tool-arg-outfile">
 <span id="cmdoption-json-tool-arg-outfile"></span><span class="sig-name descname"><span class="pre">outfile</span></span><span class="sig-prename descclassname"></span><a class="headerlink" href="#cmdoption-json.tool-arg-outfile" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Write the output of the <em>infile</em> to the given <em>outfile</em>. Otherwise, write it
-to <a class="reference internal" href="sys.html#sys.stdout" title="sys.stdout"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.stdout</span></code></a>.</p>
+to <a class="reference internal" href="sys.html#sys.stdout" title="sys.stdout"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.stdout</span></code></a>.</p>
 </dd></dl>
 
 <dl class="std cmdoption">
@@ -925,14 +966,15 @@ to <a class="reference internal" href="sys.html#sys.stdout" title="sys.stdout"><
 </dd></dl>
 
 <p class="rubric">Footnotes</p>
-<dl class="footnote brackets">
-<dt class="label" id="rfc-errata"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>As noted in <a class="reference external" href="https://www.rfc-editor.org/errata_search.php?rfc=7159">the errata for RFC 7159</a>,
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="rfc-errata" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>As noted in <a class="reference external" href="https://www.rfc-editor.org/errata_search.php?rfc=7159">the errata for RFC 7159</a>,
 JSON permits literal U+2028 (LINE SEPARATOR) and
 U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
 (as of ECMAScript Edition 5.1) does not.</p>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 </section>
@@ -948,9 +990,38 @@ U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code> — JSON encoder and decoder</a><ul>
-<li><a class="reference internal" href="#basic-usage">Basic Usage</a></li>
-<li><a class="reference internal" href="#encoders-and-decoders">Encoders and Decoders</a></li>
-<li><a class="reference internal" href="#exceptions">Exceptions</a></li>
+<li><a class="reference internal" href="#basic-usage">Basic Usage</a><ul>
+<li><a class="reference internal" href="#json.dump"><code class="docutils literal notranslate"><span class="pre">dump()</span></code></a></li>
+<li><a class="reference internal" href="#json.dumps"><code class="docutils literal notranslate"><span class="pre">dumps()</span></code></a></li>
+<li><a class="reference internal" href="#json.load"><code class="docutils literal notranslate"><span class="pre">load()</span></code></a></li>
+<li><a class="reference internal" href="#json.loads"><code class="docutils literal notranslate"><span class="pre">loads()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#encoders-and-decoders">Encoders and Decoders</a><ul>
+<li><a class="reference internal" href="#json.JSONDecoder"><code class="docutils literal notranslate"><span class="pre">JSONDecoder</span></code></a><ul>
+<li><a class="reference internal" href="#json.JSONDecoder.decode"><code class="docutils literal notranslate"><span class="pre">JSONDecoder.decode()</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecoder.raw_decode"><code class="docutils literal notranslate"><span class="pre">JSONDecoder.raw_decode()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#json.JSONEncoder"><code class="docutils literal notranslate"><span class="pre">JSONEncoder</span></code></a><ul>
+<li><a class="reference internal" href="#json.JSONEncoder.default"><code class="docutils literal notranslate"><span class="pre">JSONEncoder.default()</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONEncoder.encode"><code class="docutils literal notranslate"><span class="pre">JSONEncoder.encode()</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONEncoder.iterencode"><code class="docutils literal notranslate"><span class="pre">JSONEncoder.iterencode()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#exceptions">Exceptions</a><ul>
+<li><a class="reference internal" href="#json.JSONDecodeError"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError</span></code></a><ul>
+<li><a class="reference internal" href="#json.JSONDecodeError.msg"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.msg</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.doc"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.doc</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.pos"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.pos</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.lineno"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.lineno</span></code></a></li>
+<li><a class="reference internal" href="#json.JSONDecodeError.colno"><code class="docutils literal notranslate"><span class="pre">JSONDecodeError.colno</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#standard-compliance-and-interoperability">Standard Compliance and Interoperability</a><ul>
 <li><a class="reference internal" href="#character-encodings">Character Encodings</a></li>
 <li><a class="reference internal" href="#infinite-and-nan-number-values">Infinite and NaN Number Values</a></li>
@@ -990,6 +1061,10 @@ U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1019,7 +1094,7 @@ U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1030,14 +1105,21 @@ U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1056,11 +1138,11 @@ U+2029 (PARAGRAPH SEPARATOR) characters in strings, whereas JavaScript
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

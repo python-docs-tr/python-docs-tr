@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="ipaddress — IPv4/IPv6 manipulation library" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/ipaddress.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/ipaddress.py ipaddress provides the capabilities to create, manipulate and operate on IPv4 and IPv6 addresses and networks. The functions and classes in this module make it straigh..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>ipaddress — IPv4/IPv6 manipulation library &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ipaddress — IPv4/IPv6 manipulation library &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,42 +52,101 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code> — IPv4/IPv6 manipulation library</a><ul>
-<li><a class="reference internal" href="#convenience-factory-functions">Convenience factory functions</a></li>
+<li><a class="reference internal" href="#convenience-factory-functions">Convenience factory functions</a><ul>
+<li><a class="reference internal" href="#ipaddress.ip_address"><code class="docutils literal notranslate"><span class="pre">ip_address()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.ip_network"><code class="docutils literal notranslate"><span class="pre">ip_network()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.ip_interface"><code class="docutils literal notranslate"><span class="pre">ip_interface()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#ip-addresses">IP Addresses</a><ul>
-<li><a class="reference internal" href="#address-objects">Address objects</a></li>
+<li><a class="reference internal" href="#address-objects">Address objects</a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Address"><code class="docutils literal notranslate"><span class="pre">IPv4Address</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.version"><code class="docutils literal notranslate"><span class="pre">IPv4Address.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Address.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.compressed"><code class="docutils literal notranslate"><span class="pre">IPv4Address.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.exploded"><code class="docutils literal notranslate"><span class="pre">IPv4Address.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.packed"><code class="docutils literal notranslate"><span class="pre">IPv4Address.packed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.reverse_pointer"><code class="docutils literal notranslate"><span class="pre">IPv4Address.reverse_pointer</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_private"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_global"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_global</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.__format__"><code class="docutils literal notranslate"><span class="pre">IPv4Address.__format__()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address"><code class="docutils literal notranslate"><span class="pre">IPv6Address</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.compressed"><code class="docutils literal notranslate"><span class="pre">IPv6Address.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.exploded"><code class="docutils literal notranslate"><span class="pre">IPv6Address.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.packed"><code class="docutils literal notranslate"><span class="pre">IPv6Address.packed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.reverse_pointer"><code class="docutils literal notranslate"><span class="pre">IPv6Address.reverse_pointer</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.version"><code class="docutils literal notranslate"><span class="pre">IPv6Address.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Address.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_private"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_global"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_global</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_site_local"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_site_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.ipv4_mapped"><code class="docutils literal notranslate"><span class="pre">IPv6Address.ipv4_mapped</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.scope_id"><code class="docutils literal notranslate"><span class="pre">IPv6Address.scope_id</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.sixtofour"><code class="docutils literal notranslate"><span class="pre">IPv6Address.sixtofour</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.teredo"><code class="docutils literal notranslate"><span class="pre">IPv6Address.teredo</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.__format__"><code class="docutils literal notranslate"><span class="pre">IPv6Address.__format__()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#conversion-to-strings-and-integers">Conversion to Strings and Integers</a></li>
 <li><a class="reference internal" href="#operators">Operators</a><ul>
 <li><a class="reference internal" href="#comparison-operators">Comparison operators</a></li>
@@ -98,7 +157,70 @@
 </li>
 <li><a class="reference internal" href="#ip-network-definitions">IP Network definitions</a><ul>
 <li><a class="reference internal" href="#prefix-net-mask-and-host-mask">Prefix, net mask and host mask</a></li>
-<li><a class="reference internal" href="#network-objects">Network objects</a></li>
+<li><a class="reference internal" href="#network-objects">Network objects</a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Network"><code class="docutils literal notranslate"><span class="pre">IPv4Network</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.version"><code class="docutils literal notranslate"><span class="pre">IPv4Network.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Network.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_private"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.network_address"><code class="docutils literal notranslate"><span class="pre">IPv4Network.network_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.broadcast_address"><code class="docutils literal notranslate"><span class="pre">IPv4Network.broadcast_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.hostmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.netmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Network.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.compressed"><code class="docutils literal notranslate"><span class="pre">IPv4Network.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.exploded"><code class="docutils literal notranslate"><span class="pre">IPv4Network.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.with_hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.num_addresses"><code class="docutils literal notranslate"><span class="pre">IPv4Network.num_addresses</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Network.prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.hosts"><code class="docutils literal notranslate"><span class="pre">IPv4Network.hosts()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.overlaps"><code class="docutils literal notranslate"><span class="pre">IPv4Network.overlaps()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.address_exclude"><code class="docutils literal notranslate"><span class="pre">IPv4Network.address_exclude()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.subnets"><code class="docutils literal notranslate"><span class="pre">IPv4Network.subnets()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.supernet"><code class="docutils literal notranslate"><span class="pre">IPv4Network.supernet()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.subnet_of"><code class="docutils literal notranslate"><span class="pre">IPv4Network.subnet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.supernet_of"><code class="docutils literal notranslate"><span class="pre">IPv4Network.supernet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.compare_networks"><code class="docutils literal notranslate"><span class="pre">IPv4Network.compare_networks()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network"><code class="docutils literal notranslate"><span class="pre">IPv6Network</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.version"><code class="docutils literal notranslate"><span class="pre">IPv6Network.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Network.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_private"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.network_address"><code class="docutils literal notranslate"><span class="pre">IPv6Network.network_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.broadcast_address"><code class="docutils literal notranslate"><span class="pre">IPv6Network.broadcast_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.hostmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.netmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Network.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.compressed"><code class="docutils literal notranslate"><span class="pre">IPv6Network.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.exploded"><code class="docutils literal notranslate"><span class="pre">IPv6Network.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.with_hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.num_addresses"><code class="docutils literal notranslate"><span class="pre">IPv6Network.num_addresses</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Network.prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.hosts"><code class="docutils literal notranslate"><span class="pre">IPv6Network.hosts()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.overlaps"><code class="docutils literal notranslate"><span class="pre">IPv6Network.overlaps()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.address_exclude"><code class="docutils literal notranslate"><span class="pre">IPv6Network.address_exclude()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.subnets"><code class="docutils literal notranslate"><span class="pre">IPv6Network.subnets()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.supernet"><code class="docutils literal notranslate"><span class="pre">IPv6Network.supernet()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.subnet_of"><code class="docutils literal notranslate"><span class="pre">IPv6Network.subnet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.supernet_of"><code class="docutils literal notranslate"><span class="pre">IPv6Network.supernet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.compare_networks"><code class="docutils literal notranslate"><span class="pre">IPv6Network.compare_networks()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_site_local"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_site_local</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#id1">Operators</a><ul>
 <li><a class="reference internal" href="#logical-operators">Logical operators</a></li>
 <li><a class="reference internal" href="#iteration">Iteration</a></li>
@@ -108,14 +230,41 @@
 </ul>
 </li>
 <li><a class="reference internal" href="#interface-objects">Interface objects</a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface"><code class="docutils literal notranslate"><span class="pre">IPv4Interface</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.ip"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.ip</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.network"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.network</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.with_hostmask</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface"><code class="docutils literal notranslate"><span class="pre">IPv6Interface</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.ip"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.ip</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.network"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.network</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.with_hostmask</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#id2">Operators</a><ul>
 <li><a class="reference internal" href="#id3">Logical operators</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a class="reference internal" href="#other-module-level-functions">Other Module Level Functions</a></li>
-<li><a class="reference internal" href="#custom-exceptions">Custom Exceptions</a></li>
+<li><a class="reference internal" href="#other-module-level-functions">Other Module Level Functions</a><ul>
+<li><a class="reference internal" href="#ipaddress.v4_int_to_packed"><code class="docutils literal notranslate"><span class="pre">v4_int_to_packed()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.v6_int_to_packed"><code class="docutils literal notranslate"><span class="pre">v6_int_to_packed()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.summarize_address_range"><code class="docutils literal notranslate"><span class="pre">summarize_address_range()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.collapse_addresses"><code class="docutils literal notranslate"><span class="pre">collapse_addresses()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.get_mixed_type_key"><code class="docutils literal notranslate"><span class="pre">get_mixed_type_key()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#custom-exceptions">Custom Exceptions</a><ul>
+<li><a class="reference internal" href="#ipaddress.AddressValueError"><code class="docutils literal notranslate"><span class="pre">AddressValueError</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.NetmaskValueError"><code class="docutils literal notranslate"><span class="pre">NetmaskValueError</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -173,7 +322,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -184,14 +333,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -202,7 +358,7 @@
           <div class="body" role="main">
             
   <section id="module-ipaddress">
-<span id="ipaddress-ipv4-ipv6-manipulation-library"></span><h1><a class="reference internal" href="#module-ipaddress" title="ipaddress: IPv4/IPv6 manipulation library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code></a> — IPv4/IPv6 manipulation library<a class="headerlink" href="#module-ipaddress" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="ipaddress-ipv4-ipv6-manipulation-library"></span><h1><a class="reference internal" href="#module-ipaddress" title="ipaddress: IPv4/IPv6 manipulation library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code></a> — IPv4/IPv6 manipulation library<a class="headerlink" href="#module-ipaddress" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/ipaddress.py">Lib/ipaddress.py</a></p>
 <hr class="docutils" />
 <p><a class="reference internal" href="#module-ipaddress" title="ipaddress: IPv4/IPv6 manipulation library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code></a> provides the capabilities to create, manipulate and
@@ -218,7 +374,7 @@ network definition, and so on.</p>
 <p><span class="versionmodified added">3.3 sürümünde geldi.</span></p>
 </div>
 <section id="convenience-factory-functions">
-<h2>Convenience factory functions<a class="headerlink" href="#convenience-factory-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Convenience factory functions<a class="headerlink" href="#convenience-factory-functions" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#module-ipaddress" title="ipaddress: IPv4/IPv6 manipulation library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code></a> module provides factory functions to conveniently create
 IP addresses, networks and interfaces:</p>
 <dl class="py function">
@@ -272,9 +428,9 @@ obtained by calling the appropriate version specific class constructors
 directly.</p>
 </section>
 <section id="ip-addresses">
-<h2>IP Addresses<a class="headerlink" href="#ip-addresses" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>IP Addresses<a class="headerlink" href="#ip-addresses" title="Permalink to this heading">¶</a></h2>
 <section id="address-objects">
-<h3>Address objects<a class="headerlink" href="#address-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Address objects<a class="headerlink" href="#address-objects" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="#ipaddress.IPv4Address" title="ipaddress.IPv4Address"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv4Address</span></code></a> and <a class="reference internal" href="#ipaddress.IPv6Address" title="ipaddress.IPv6Address"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv6Address</span></code></a> objects share a lot of common
 attributes.  Some attributes that are only meaningful for IPv6 addresses are
 also implemented by <a class="reference internal" href="#ipaddress.IPv4Address" title="ipaddress.IPv4Address"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv4Address</span></code></a> objects, in order to make it easier to
@@ -624,7 +780,7 @@ address, this property will be <code class="docutils literal notranslate"><span 
 
 </section>
 <section id="conversion-to-strings-and-integers">
-<h3>Conversion to Strings and Integers<a class="headerlink" href="#conversion-to-strings-and-integers" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Conversion to Strings and Integers<a class="headerlink" href="#conversion-to-strings-and-integers" title="Permalink to this heading">¶</a></h3>
 <p>To interoperate with networking interfaces such as the socket module,
 addresses must be converted to strings or integers. This is handled using
 the <a class="reference internal" href="stdtypes.html#str" title="str"><code class="xref py py-func docutils literal notranslate"><span class="pre">str()</span></code></a> and <a class="reference internal" href="functions.html#int" title="int"><code class="xref py py-func docutils literal notranslate"><span class="pre">int()</span></code></a> builtin functions:</p>
@@ -641,12 +797,12 @@ the <a class="reference internal" href="stdtypes.html#str" title="str"><code cla
 <p>Note that IPv6 scoped addresses are converted to integers without scope zone ID.</p>
 </section>
 <section id="operators">
-<h3>Operators<a class="headerlink" href="#operators" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Operators<a class="headerlink" href="#operators" title="Permalink to this heading">¶</a></h3>
 <p>Address objects support some operators.  Unless stated otherwise, operators can
 only be applied between compatible objects (i.e. IPv4 with IPv4, IPv6 with
 IPv6).</p>
 <section id="comparison-operators">
-<h4>Comparison operators<a class="headerlink" href="#comparison-operators" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Comparison operators<a class="headerlink" href="#comparison-operators" title="Permalink to this heading">¶</a></h4>
 <p>Address objects can be compared with the usual set of comparison operators.
 Same IPv6 addresses with different scope zone IDs are not equal.
 Some examples:</p>
@@ -664,7 +820,7 @@ Some examples:</p>
 </div>
 </section>
 <section id="arithmetic-operators">
-<h4>Arithmetic operators<a class="headerlink" href="#arithmetic-operators" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Arithmetic operators<a class="headerlink" href="#arithmetic-operators" title="Permalink to this heading">¶</a></h4>
 <p>Integers can be added to or subtracted from address objects.  Some examples:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">IPv4Address</span><span class="p">(</span><span class="s1">&#39;127.0.0.2&#39;</span><span class="p">)</span> <span class="o">+</span> <span class="mi">3</span>
 <span class="go">IPv4Address(&#39;127.0.0.5&#39;)</span>
@@ -680,7 +836,7 @@ Some examples:</p>
 </section>
 </section>
 <section id="ip-network-definitions">
-<h2>IP Network definitions<a class="headerlink" href="#ip-network-definitions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>IP Network definitions<a class="headerlink" href="#ip-network-definitions" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#ipaddress.IPv4Network" title="ipaddress.IPv4Network"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv4Network</span></code></a> and <a class="reference internal" href="#ipaddress.IPv6Network" title="ipaddress.IPv6Network"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv6Network</span></code></a> objects provide a mechanism
 for defining and inspecting IP network definitions.  A network definition
 consists of a <em>mask</em> and a <em>network address</em>, and as such defines a range of
@@ -689,7 +845,7 @@ mask.  For example, a network definition with the mask <code class="docutils lit
 the network address <code class="docutils literal notranslate"><span class="pre">192.168.1.0</span></code> consists of IP addresses in the inclusive
 range <code class="docutils literal notranslate"><span class="pre">192.168.1.0</span></code> to <code class="docutils literal notranslate"><span class="pre">192.168.1.255</span></code>.</p>
 <section id="prefix-net-mask-and-host-mask">
-<h3>Prefix, net mask and host mask<a class="headerlink" href="#prefix-net-mask-and-host-mask" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Prefix, net mask and host mask<a class="headerlink" href="#prefix-net-mask-and-host-mask" title="Permalink to this heading">¶</a></h3>
 <p>There are several equivalent ways to specify IP network masks.  A <em>prefix</em>
 <code class="docutils literal notranslate"><span class="pre">/&lt;nbits&gt;</span></code> is a notation that denotes how many high-order bits are set in
 the network mask.  A <em>net mask</em> is an IP address with some number of
@@ -700,7 +856,7 @@ high-order bits set.  Thus the prefix <code class="docutils literal notranslate"
 host mask equivalent to <code class="docutils literal notranslate"><span class="pre">/24</span></code> in IPv4 is <code class="docutils literal notranslate"><span class="pre">0.0.0.255</span></code>.</p>
 </section>
 <section id="network-objects">
-<h3>Network objects<a class="headerlink" href="#network-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Network objects<a class="headerlink" href="#network-objects" title="Permalink to this heading">¶</a></h3>
 <p>All attributes implemented by address objects are implemented by network
 objects as well.  In addition, network objects implement additional attributes.
 All of these are common between <a class="reference internal" href="#ipaddress.IPv4Network" title="ipaddress.IPv4Network"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv4Network</span></code></a> and <a class="reference internal" href="#ipaddress.IPv6Network" title="ipaddress.IPv6Network"><code class="xref py py-class docutils literal notranslate"><span class="pre">IPv6Network</span></code></a>,
@@ -1191,17 +1347,17 @@ for both the network address and the broadcast address.</p>
 
 </section>
 <section id="id1">
-<h3>Operators<a class="headerlink" href="#id1" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Operators<a class="headerlink" href="#id1" title="Permalink to this heading">¶</a></h3>
 <p>Network objects support some operators.  Unless stated otherwise, operators can
 only be applied between compatible objects (i.e. IPv4 with IPv4, IPv6 with
 IPv6).</p>
 <section id="logical-operators">
-<h4>Logical operators<a class="headerlink" href="#logical-operators" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Logical operators<a class="headerlink" href="#logical-operators" title="Permalink to this heading">¶</a></h4>
 <p>Network objects can be compared with the usual set of logical operators.
 Network objects are ordered first by network address, then by net mask.</p>
 </section>
 <section id="iteration">
-<h4>Iteration<a class="headerlink" href="#iteration" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Iteration<a class="headerlink" href="#iteration" title="Permalink to this heading">¶</a></h4>
 <p>Network objects can be iterated to list all the addresses belonging to the
 network.  For iteration, <em>all</em> hosts are returned, including unusable hosts
 (for usable hosts, use the <a class="reference internal" href="#ipaddress.IPv4Network.hosts" title="ipaddress.IPv4Network.hosts"><code class="xref py py-meth docutils literal notranslate"><span class="pre">hosts()</span></code></a> method).  An
@@ -1229,7 +1385,7 @@ example:</p>
 </div>
 </section>
 <section id="networks-as-containers-of-addresses">
-<h4>Networks as containers of addresses<a class="headerlink" href="#networks-as-containers-of-addresses" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Networks as containers of addresses<a class="headerlink" href="#networks-as-containers-of-addresses" title="Permalink to this heading">¶</a></h4>
 <p>Network objects can act as containers of addresses.  Some examples:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">IPv4Network</span><span class="p">(</span><span class="s1">&#39;192.0.2.0/28&#39;</span><span class="p">)[</span><span class="mi">0</span><span class="p">]</span>
 <span class="go">IPv4Address(&#39;192.0.2.0&#39;)</span>
@@ -1245,7 +1401,7 @@ example:</p>
 </section>
 </section>
 <section id="interface-objects">
-<h2>Interface objects<a class="headerlink" href="#interface-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Interface objects<a class="headerlink" href="#interface-objects" title="Permalink to this heading">¶</a></h2>
 <p>Interface objects are <a class="reference internal" href="../glossary.html#term-hashable"><span class="xref std std-term">hashable</span></a>, so they can be used as keys in
 dictionaries.</p>
 <dl class="py class">
@@ -1353,12 +1509,12 @@ are available:</p>
 </dd></dl>
 
 <section id="id2">
-<h3>Operators<a class="headerlink" href="#id2" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Operators<a class="headerlink" href="#id2" title="Permalink to this heading">¶</a></h3>
 <p>Interface objects support some operators.  Unless stated otherwise, operators
 can only be applied between compatible objects (i.e. IPv4 with IPv4, IPv6 with
 IPv6).</p>
 <section id="id3">
-<h4>Logical operators<a class="headerlink" href="#id3" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Logical operators<a class="headerlink" href="#id3" title="Permalink to this heading">¶</a></h4>
 <p>Interface objects can be compared with the usual set of logical operators.</p>
 <p>For equality comparison (<code class="docutils literal notranslate"><span class="pre">==</span></code> and <code class="docutils literal notranslate"><span class="pre">!=</span></code>), both the IP address and network
 must be the same for the objects to be equal.  An interface will not compare
@@ -1372,7 +1528,7 @@ IP addresses.</p>
 </section>
 </section>
 <section id="other-module-level-functions">
-<h2>Other Module Level Functions<a class="headerlink" href="#other-module-level-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Other Module Level Functions<a class="headerlink" href="#other-module-level-functions" title="Permalink to this heading">¶</a></h2>
 <p>The module also provides the following module level functions:</p>
 <dl class="py function">
 <dt class="sig sig-object py" id="ipaddress.v4_int_to_packed">
@@ -1448,7 +1604,7 @@ this function as the <em>key</em> argument to <a class="reference internal" href
 
 </section>
 <section id="custom-exceptions">
-<h2>Custom Exceptions<a class="headerlink" href="#custom-exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Custom Exceptions<a class="headerlink" href="#custom-exceptions" title="Permalink to this heading">¶</a></h2>
 <p>To support more specific error reporting from class constructors, the
 module defines the following exceptions:</p>
 <dl class="py exception">
@@ -1477,9 +1633,55 @@ module defines the following exceptions:</p>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code> — IPv4/IPv6 manipulation library</a><ul>
-<li><a class="reference internal" href="#convenience-factory-functions">Convenience factory functions</a></li>
+<li><a class="reference internal" href="#convenience-factory-functions">Convenience factory functions</a><ul>
+<li><a class="reference internal" href="#ipaddress.ip_address"><code class="docutils literal notranslate"><span class="pre">ip_address()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.ip_network"><code class="docutils literal notranslate"><span class="pre">ip_network()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.ip_interface"><code class="docutils literal notranslate"><span class="pre">ip_interface()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#ip-addresses">IP Addresses</a><ul>
-<li><a class="reference internal" href="#address-objects">Address objects</a></li>
+<li><a class="reference internal" href="#address-objects">Address objects</a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Address"><code class="docutils literal notranslate"><span class="pre">IPv4Address</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.version"><code class="docutils literal notranslate"><span class="pre">IPv4Address.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Address.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.compressed"><code class="docutils literal notranslate"><span class="pre">IPv4Address.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.exploded"><code class="docutils literal notranslate"><span class="pre">IPv4Address.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.packed"><code class="docutils literal notranslate"><span class="pre">IPv4Address.packed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.reverse_pointer"><code class="docutils literal notranslate"><span class="pre">IPv4Address.reverse_pointer</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_private"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_global"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_global</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv4Address.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Address.__format__"><code class="docutils literal notranslate"><span class="pre">IPv4Address.__format__()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address"><code class="docutils literal notranslate"><span class="pre">IPv6Address</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.compressed"><code class="docutils literal notranslate"><span class="pre">IPv6Address.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.exploded"><code class="docutils literal notranslate"><span class="pre">IPv6Address.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.packed"><code class="docutils literal notranslate"><span class="pre">IPv6Address.packed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.reverse_pointer"><code class="docutils literal notranslate"><span class="pre">IPv6Address.reverse_pointer</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.version"><code class="docutils literal notranslate"><span class="pre">IPv6Address.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Address.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_private"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_global"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_global</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.is_site_local"><code class="docutils literal notranslate"><span class="pre">IPv6Address.is_site_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.ipv4_mapped"><code class="docutils literal notranslate"><span class="pre">IPv6Address.ipv4_mapped</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.scope_id"><code class="docutils literal notranslate"><span class="pre">IPv6Address.scope_id</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.sixtofour"><code class="docutils literal notranslate"><span class="pre">IPv6Address.sixtofour</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.teredo"><code class="docutils literal notranslate"><span class="pre">IPv6Address.teredo</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Address.__format__"><code class="docutils literal notranslate"><span class="pre">IPv6Address.__format__()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#conversion-to-strings-and-integers">Conversion to Strings and Integers</a></li>
 <li><a class="reference internal" href="#operators">Operators</a><ul>
 <li><a class="reference internal" href="#comparison-operators">Comparison operators</a></li>
@@ -1490,7 +1692,70 @@ module defines the following exceptions:</p>
 </li>
 <li><a class="reference internal" href="#ip-network-definitions">IP Network definitions</a><ul>
 <li><a class="reference internal" href="#prefix-net-mask-and-host-mask">Prefix, net mask and host mask</a></li>
-<li><a class="reference internal" href="#network-objects">Network objects</a></li>
+<li><a class="reference internal" href="#network-objects">Network objects</a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Network"><code class="docutils literal notranslate"><span class="pre">IPv4Network</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.version"><code class="docutils literal notranslate"><span class="pre">IPv4Network.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Network.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_private"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv4Network.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.network_address"><code class="docutils literal notranslate"><span class="pre">IPv4Network.network_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.broadcast_address"><code class="docutils literal notranslate"><span class="pre">IPv4Network.broadcast_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.hostmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.netmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Network.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.compressed"><code class="docutils literal notranslate"><span class="pre">IPv4Network.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.exploded"><code class="docutils literal notranslate"><span class="pre">IPv4Network.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv4Network.with_hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.num_addresses"><code class="docutils literal notranslate"><span class="pre">IPv4Network.num_addresses</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Network.prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.hosts"><code class="docutils literal notranslate"><span class="pre">IPv4Network.hosts()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.overlaps"><code class="docutils literal notranslate"><span class="pre">IPv4Network.overlaps()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.address_exclude"><code class="docutils literal notranslate"><span class="pre">IPv4Network.address_exclude()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.subnets"><code class="docutils literal notranslate"><span class="pre">IPv4Network.subnets()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.supernet"><code class="docutils literal notranslate"><span class="pre">IPv4Network.supernet()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.subnet_of"><code class="docutils literal notranslate"><span class="pre">IPv4Network.subnet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.supernet_of"><code class="docutils literal notranslate"><span class="pre">IPv4Network.supernet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Network.compare_networks"><code class="docutils literal notranslate"><span class="pre">IPv4Network.compare_networks()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network"><code class="docutils literal notranslate"><span class="pre">IPv6Network</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.version"><code class="docutils literal notranslate"><span class="pre">IPv6Network.version</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.max_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Network.max_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_multicast"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_multicast</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_private"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_private</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_unspecified"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_unspecified</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_reserved"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_reserved</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_loopback"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_loopback</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_link_local"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_link_local</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.network_address"><code class="docutils literal notranslate"><span class="pre">IPv6Network.network_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.broadcast_address"><code class="docutils literal notranslate"><span class="pre">IPv6Network.broadcast_address</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.hostmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.netmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Network.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.compressed"><code class="docutils literal notranslate"><span class="pre">IPv6Network.compressed</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.exploded"><code class="docutils literal notranslate"><span class="pre">IPv6Network.exploded</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv6Network.with_hostmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.num_addresses"><code class="docutils literal notranslate"><span class="pre">IPv6Network.num_addresses</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Network.prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.hosts"><code class="docutils literal notranslate"><span class="pre">IPv6Network.hosts()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.overlaps"><code class="docutils literal notranslate"><span class="pre">IPv6Network.overlaps()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.address_exclude"><code class="docutils literal notranslate"><span class="pre">IPv6Network.address_exclude()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.subnets"><code class="docutils literal notranslate"><span class="pre">IPv6Network.subnets()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.supernet"><code class="docutils literal notranslate"><span class="pre">IPv6Network.supernet()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.subnet_of"><code class="docutils literal notranslate"><span class="pre">IPv6Network.subnet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.supernet_of"><code class="docutils literal notranslate"><span class="pre">IPv6Network.supernet_of()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.compare_networks"><code class="docutils literal notranslate"><span class="pre">IPv6Network.compare_networks()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Network.is_site_local"><code class="docutils literal notranslate"><span class="pre">IPv6Network.is_site_local</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#id1">Operators</a><ul>
 <li><a class="reference internal" href="#logical-operators">Logical operators</a></li>
 <li><a class="reference internal" href="#iteration">Iteration</a></li>
@@ -1500,14 +1765,41 @@ module defines the following exceptions:</p>
 </ul>
 </li>
 <li><a class="reference internal" href="#interface-objects">Interface objects</a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface"><code class="docutils literal notranslate"><span class="pre">IPv4Interface</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.ip"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.ip</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.network"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.network</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv4Interface.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv4Interface.with_hostmask</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface"><code class="docutils literal notranslate"><span class="pre">IPv6Interface</span></code></a><ul>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.ip"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.ip</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.network"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.network</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.with_prefixlen"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.with_prefixlen</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.with_netmask"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.with_netmask</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.IPv6Interface.with_hostmask"><code class="docutils literal notranslate"><span class="pre">IPv6Interface.with_hostmask</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#id2">Operators</a><ul>
 <li><a class="reference internal" href="#id3">Logical operators</a></li>
 </ul>
 </li>
 </ul>
 </li>
-<li><a class="reference internal" href="#other-module-level-functions">Other Module Level Functions</a></li>
-<li><a class="reference internal" href="#custom-exceptions">Custom Exceptions</a></li>
+<li><a class="reference internal" href="#other-module-level-functions">Other Module Level Functions</a><ul>
+<li><a class="reference internal" href="#ipaddress.v4_int_to_packed"><code class="docutils literal notranslate"><span class="pre">v4_int_to_packed()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.v6_int_to_packed"><code class="docutils literal notranslate"><span class="pre">v6_int_to_packed()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.summarize_address_range"><code class="docutils literal notranslate"><span class="pre">summarize_address_range()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.collapse_addresses"><code class="docutils literal notranslate"><span class="pre">collapse_addresses()</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.get_mixed_type_key"><code class="docutils literal notranslate"><span class="pre">get_mixed_type_key()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#custom-exceptions">Custom Exceptions</a><ul>
+<li><a class="reference internal" href="#ipaddress.AddressValueError"><code class="docutils literal notranslate"><span class="pre">AddressValueError</span></code></a></li>
+<li><a class="reference internal" href="#ipaddress.NetmaskValueError"><code class="docutils literal notranslate"><span class="pre">NetmaskValueError</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -1535,6 +1827,10 @@ module defines the following exceptions:</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1564,7 +1860,7 @@ module defines the following exceptions:</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1575,14 +1871,21 @@ module defines the following exceptions:</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1601,11 +1904,11 @@ module defines the following exceptions:</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

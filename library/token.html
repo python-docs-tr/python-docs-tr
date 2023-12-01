@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="token — Constants used with Python parse trees" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/token.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/token.py This module provides constants which represent the numeric values of leaf nodes of the parse tree (terminal tokens). Refer to the file Grammar/Tokens in the Python distrib..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>token — Constants used with Python parse trees &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>token — Constants used with Python parse trees &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,127 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
+  <div>
+    <h3><a href="../contents.html">İçindekiler</a></h3>
+    <ul>
+<li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">token</span></code> — Constants used with Python parse trees</a><ul>
+<li><a class="reference internal" href="#token.tok_name"><code class="docutils literal notranslate"><span class="pre">tok_name</span></code></a></li>
+<li><a class="reference internal" href="#token.ISTERMINAL"><code class="docutils literal notranslate"><span class="pre">ISTERMINAL()</span></code></a></li>
+<li><a class="reference internal" href="#token.ISNONTERMINAL"><code class="docutils literal notranslate"><span class="pre">ISNONTERMINAL()</span></code></a></li>
+<li><a class="reference internal" href="#token.ISEOF"><code class="docutils literal notranslate"><span class="pre">ISEOF()</span></code></a></li>
+<li><a class="reference internal" href="#token.ENDMARKER"><code class="docutils literal notranslate"><span class="pre">ENDMARKER</span></code></a></li>
+<li><a class="reference internal" href="#token.NAME"><code class="docutils literal notranslate"><span class="pre">NAME</span></code></a></li>
+<li><a class="reference internal" href="#token.NUMBER"><code class="docutils literal notranslate"><span class="pre">NUMBER</span></code></a></li>
+<li><a class="reference internal" href="#token.STRING"><code class="docutils literal notranslate"><span class="pre">STRING</span></code></a></li>
+<li><a class="reference internal" href="#token.NEWLINE"><code class="docutils literal notranslate"><span class="pre">NEWLINE</span></code></a></li>
+<li><a class="reference internal" href="#token.INDENT"><code class="docutils literal notranslate"><span class="pre">INDENT</span></code></a></li>
+<li><a class="reference internal" href="#token.DEDENT"><code class="docutils literal notranslate"><span class="pre">DEDENT</span></code></a></li>
+<li><a class="reference internal" href="#token.LPAR"><code class="docutils literal notranslate"><span class="pre">LPAR</span></code></a></li>
+<li><a class="reference internal" href="#token.RPAR"><code class="docutils literal notranslate"><span class="pre">RPAR</span></code></a></li>
+<li><a class="reference internal" href="#token.LSQB"><code class="docutils literal notranslate"><span class="pre">LSQB</span></code></a></li>
+<li><a class="reference internal" href="#token.RSQB"><code class="docutils literal notranslate"><span class="pre">RSQB</span></code></a></li>
+<li><a class="reference internal" href="#token.COLON"><code class="docutils literal notranslate"><span class="pre">COLON</span></code></a></li>
+<li><a class="reference internal" href="#token.COMMA"><code class="docutils literal notranslate"><span class="pre">COMMA</span></code></a></li>
+<li><a class="reference internal" href="#token.SEMI"><code class="docutils literal notranslate"><span class="pre">SEMI</span></code></a></li>
+<li><a class="reference internal" href="#token.PLUS"><code class="docutils literal notranslate"><span class="pre">PLUS</span></code></a></li>
+<li><a class="reference internal" href="#token.MINUS"><code class="docutils literal notranslate"><span class="pre">MINUS</span></code></a></li>
+<li><a class="reference internal" href="#token.STAR"><code class="docutils literal notranslate"><span class="pre">STAR</span></code></a></li>
+<li><a class="reference internal" href="#token.SLASH"><code class="docutils literal notranslate"><span class="pre">SLASH</span></code></a></li>
+<li><a class="reference internal" href="#token.VBAR"><code class="docutils literal notranslate"><span class="pre">VBAR</span></code></a></li>
+<li><a class="reference internal" href="#token.AMPER"><code class="docutils literal notranslate"><span class="pre">AMPER</span></code></a></li>
+<li><a class="reference internal" href="#token.LESS"><code class="docutils literal notranslate"><span class="pre">LESS</span></code></a></li>
+<li><a class="reference internal" href="#token.GREATER"><code class="docutils literal notranslate"><span class="pre">GREATER</span></code></a></li>
+<li><a class="reference internal" href="#token.EQUAL"><code class="docutils literal notranslate"><span class="pre">EQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.DOT"><code class="docutils literal notranslate"><span class="pre">DOT</span></code></a></li>
+<li><a class="reference internal" href="#token.PERCENT"><code class="docutils literal notranslate"><span class="pre">PERCENT</span></code></a></li>
+<li><a class="reference internal" href="#token.LBRACE"><code class="docutils literal notranslate"><span class="pre">LBRACE</span></code></a></li>
+<li><a class="reference internal" href="#token.RBRACE"><code class="docutils literal notranslate"><span class="pre">RBRACE</span></code></a></li>
+<li><a class="reference internal" href="#token.EQEQUAL"><code class="docutils literal notranslate"><span class="pre">EQEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.NOTEQUAL"><code class="docutils literal notranslate"><span class="pre">NOTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.LESSEQUAL"><code class="docutils literal notranslate"><span class="pre">LESSEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.GREATEREQUAL"><code class="docutils literal notranslate"><span class="pre">GREATEREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.TILDE"><code class="docutils literal notranslate"><span class="pre">TILDE</span></code></a></li>
+<li><a class="reference internal" href="#token.CIRCUMFLEX"><code class="docutils literal notranslate"><span class="pre">CIRCUMFLEX</span></code></a></li>
+<li><a class="reference internal" href="#token.LEFTSHIFT"><code class="docutils literal notranslate"><span class="pre">LEFTSHIFT</span></code></a></li>
+<li><a class="reference internal" href="#token.RIGHTSHIFT"><code class="docutils literal notranslate"><span class="pre">RIGHTSHIFT</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESTAR"><code class="docutils literal notranslate"><span class="pre">DOUBLESTAR</span></code></a></li>
+<li><a class="reference internal" href="#token.PLUSEQUAL"><code class="docutils literal notranslate"><span class="pre">PLUSEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.MINEQUAL"><code class="docutils literal notranslate"><span class="pre">MINEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.STAREQUAL"><code class="docutils literal notranslate"><span class="pre">STAREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.SLASHEQUAL"><code class="docutils literal notranslate"><span class="pre">SLASHEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.PERCENTEQUAL"><code class="docutils literal notranslate"><span class="pre">PERCENTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.AMPEREQUAL"><code class="docutils literal notranslate"><span class="pre">AMPEREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.VBAREQUAL"><code class="docutils literal notranslate"><span class="pre">VBAREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.CIRCUMFLEXEQUAL"><code class="docutils literal notranslate"><span class="pre">CIRCUMFLEXEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.LEFTSHIFTEQUAL"><code class="docutils literal notranslate"><span class="pre">LEFTSHIFTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.RIGHTSHIFTEQUAL"><code class="docutils literal notranslate"><span class="pre">RIGHTSHIFTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESTAREQUAL"><code class="docutils literal notranslate"><span class="pre">DOUBLESTAREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESLASH"><code class="docutils literal notranslate"><span class="pre">DOUBLESLASH</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESLASHEQUAL"><code class="docutils literal notranslate"><span class="pre">DOUBLESLASHEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.AT"><code class="docutils literal notranslate"><span class="pre">AT</span></code></a></li>
+<li><a class="reference internal" href="#token.ATEQUAL"><code class="docutils literal notranslate"><span class="pre">ATEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.RARROW"><code class="docutils literal notranslate"><span class="pre">RARROW</span></code></a></li>
+<li><a class="reference internal" href="#token.ELLIPSIS"><code class="docutils literal notranslate"><span class="pre">ELLIPSIS</span></code></a></li>
+<li><a class="reference internal" href="#token.COLONEQUAL"><code class="docutils literal notranslate"><span class="pre">COLONEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.OP"><code class="docutils literal notranslate"><span class="pre">OP</span></code></a></li>
+<li><a class="reference internal" href="#token.AWAIT"><code class="docutils literal notranslate"><span class="pre">AWAIT</span></code></a></li>
+<li><a class="reference internal" href="#token.ASYNC"><code class="docutils literal notranslate"><span class="pre">ASYNC</span></code></a></li>
+<li><a class="reference internal" href="#token.TYPE_IGNORE"><code class="docutils literal notranslate"><span class="pre">TYPE_IGNORE</span></code></a></li>
+<li><a class="reference internal" href="#token.TYPE_COMMENT"><code class="docutils literal notranslate"><span class="pre">TYPE_COMMENT</span></code></a></li>
+<li><a class="reference internal" href="#token.SOFT_KEYWORD"><code class="docutils literal notranslate"><span class="pre">SOFT_KEYWORD</span></code></a></li>
+<li><a class="reference internal" href="#token.ERRORTOKEN"><code class="docutils literal notranslate"><span class="pre">ERRORTOKEN</span></code></a></li>
+<li><a class="reference internal" href="#token.N_TOKENS"><code class="docutils literal notranslate"><span class="pre">N_TOKENS</span></code></a></li>
+<li><a class="reference internal" href="#token.NT_OFFSET"><code class="docutils literal notranslate"><span class="pre">NT_OFFSET</span></code></a></li>
+<li><a class="reference internal" href="#token.COMMENT"><code class="docutils literal notranslate"><span class="pre">COMMENT</span></code></a></li>
+<li><a class="reference internal" href="#token.NL"><code class="docutils literal notranslate"><span class="pre">NL</span></code></a></li>
+<li><a class="reference internal" href="#token.ENCODING"><code class="docutils literal notranslate"><span class="pre">ENCODING</span></code></a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
   <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="symtable.html"
@@ -133,7 +225,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -144,14 +236,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -162,7 +261,7 @@
           <div class="body" role="main">
             
   <section id="module-token">
-<span id="token-constants-used-with-python-parse-trees"></span><h1><a class="reference internal" href="#module-token" title="token: Constants representing terminal nodes of the parse tree."><code class="xref py py-mod docutils literal notranslate"><span class="pre">token</span></code></a> — Constants used with Python parse trees<a class="headerlink" href="#module-token" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="token-constants-used-with-python-parse-trees"></span><h1><a class="reference internal" href="#module-token" title="token: Constants representing terminal nodes of the parse tree."><code class="xref py py-mod docutils literal notranslate"><span class="pre">token</span></code></a> — Constants used with Python parse trees<a class="headerlink" href="#module-token" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/token.py">Lib/token.py</a></p>
 <hr class="docutils" />
 <p>This module provides constants which represent the numeric values of leaf nodes
@@ -620,6 +719,85 @@ to support parsing older Python versions for <a class="reference internal" href=
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
   <div>
+    <h3><a href="../contents.html">İçindekiler</a></h3>
+    <ul>
+<li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">token</span></code> — Constants used with Python parse trees</a><ul>
+<li><a class="reference internal" href="#token.tok_name"><code class="docutils literal notranslate"><span class="pre">tok_name</span></code></a></li>
+<li><a class="reference internal" href="#token.ISTERMINAL"><code class="docutils literal notranslate"><span class="pre">ISTERMINAL()</span></code></a></li>
+<li><a class="reference internal" href="#token.ISNONTERMINAL"><code class="docutils literal notranslate"><span class="pre">ISNONTERMINAL()</span></code></a></li>
+<li><a class="reference internal" href="#token.ISEOF"><code class="docutils literal notranslate"><span class="pre">ISEOF()</span></code></a></li>
+<li><a class="reference internal" href="#token.ENDMARKER"><code class="docutils literal notranslate"><span class="pre">ENDMARKER</span></code></a></li>
+<li><a class="reference internal" href="#token.NAME"><code class="docutils literal notranslate"><span class="pre">NAME</span></code></a></li>
+<li><a class="reference internal" href="#token.NUMBER"><code class="docutils literal notranslate"><span class="pre">NUMBER</span></code></a></li>
+<li><a class="reference internal" href="#token.STRING"><code class="docutils literal notranslate"><span class="pre">STRING</span></code></a></li>
+<li><a class="reference internal" href="#token.NEWLINE"><code class="docutils literal notranslate"><span class="pre">NEWLINE</span></code></a></li>
+<li><a class="reference internal" href="#token.INDENT"><code class="docutils literal notranslate"><span class="pre">INDENT</span></code></a></li>
+<li><a class="reference internal" href="#token.DEDENT"><code class="docutils literal notranslate"><span class="pre">DEDENT</span></code></a></li>
+<li><a class="reference internal" href="#token.LPAR"><code class="docutils literal notranslate"><span class="pre">LPAR</span></code></a></li>
+<li><a class="reference internal" href="#token.RPAR"><code class="docutils literal notranslate"><span class="pre">RPAR</span></code></a></li>
+<li><a class="reference internal" href="#token.LSQB"><code class="docutils literal notranslate"><span class="pre">LSQB</span></code></a></li>
+<li><a class="reference internal" href="#token.RSQB"><code class="docutils literal notranslate"><span class="pre">RSQB</span></code></a></li>
+<li><a class="reference internal" href="#token.COLON"><code class="docutils literal notranslate"><span class="pre">COLON</span></code></a></li>
+<li><a class="reference internal" href="#token.COMMA"><code class="docutils literal notranslate"><span class="pre">COMMA</span></code></a></li>
+<li><a class="reference internal" href="#token.SEMI"><code class="docutils literal notranslate"><span class="pre">SEMI</span></code></a></li>
+<li><a class="reference internal" href="#token.PLUS"><code class="docutils literal notranslate"><span class="pre">PLUS</span></code></a></li>
+<li><a class="reference internal" href="#token.MINUS"><code class="docutils literal notranslate"><span class="pre">MINUS</span></code></a></li>
+<li><a class="reference internal" href="#token.STAR"><code class="docutils literal notranslate"><span class="pre">STAR</span></code></a></li>
+<li><a class="reference internal" href="#token.SLASH"><code class="docutils literal notranslate"><span class="pre">SLASH</span></code></a></li>
+<li><a class="reference internal" href="#token.VBAR"><code class="docutils literal notranslate"><span class="pre">VBAR</span></code></a></li>
+<li><a class="reference internal" href="#token.AMPER"><code class="docutils literal notranslate"><span class="pre">AMPER</span></code></a></li>
+<li><a class="reference internal" href="#token.LESS"><code class="docutils literal notranslate"><span class="pre">LESS</span></code></a></li>
+<li><a class="reference internal" href="#token.GREATER"><code class="docutils literal notranslate"><span class="pre">GREATER</span></code></a></li>
+<li><a class="reference internal" href="#token.EQUAL"><code class="docutils literal notranslate"><span class="pre">EQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.DOT"><code class="docutils literal notranslate"><span class="pre">DOT</span></code></a></li>
+<li><a class="reference internal" href="#token.PERCENT"><code class="docutils literal notranslate"><span class="pre">PERCENT</span></code></a></li>
+<li><a class="reference internal" href="#token.LBRACE"><code class="docutils literal notranslate"><span class="pre">LBRACE</span></code></a></li>
+<li><a class="reference internal" href="#token.RBRACE"><code class="docutils literal notranslate"><span class="pre">RBRACE</span></code></a></li>
+<li><a class="reference internal" href="#token.EQEQUAL"><code class="docutils literal notranslate"><span class="pre">EQEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.NOTEQUAL"><code class="docutils literal notranslate"><span class="pre">NOTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.LESSEQUAL"><code class="docutils literal notranslate"><span class="pre">LESSEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.GREATEREQUAL"><code class="docutils literal notranslate"><span class="pre">GREATEREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.TILDE"><code class="docutils literal notranslate"><span class="pre">TILDE</span></code></a></li>
+<li><a class="reference internal" href="#token.CIRCUMFLEX"><code class="docutils literal notranslate"><span class="pre">CIRCUMFLEX</span></code></a></li>
+<li><a class="reference internal" href="#token.LEFTSHIFT"><code class="docutils literal notranslate"><span class="pre">LEFTSHIFT</span></code></a></li>
+<li><a class="reference internal" href="#token.RIGHTSHIFT"><code class="docutils literal notranslate"><span class="pre">RIGHTSHIFT</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESTAR"><code class="docutils literal notranslate"><span class="pre">DOUBLESTAR</span></code></a></li>
+<li><a class="reference internal" href="#token.PLUSEQUAL"><code class="docutils literal notranslate"><span class="pre">PLUSEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.MINEQUAL"><code class="docutils literal notranslate"><span class="pre">MINEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.STAREQUAL"><code class="docutils literal notranslate"><span class="pre">STAREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.SLASHEQUAL"><code class="docutils literal notranslate"><span class="pre">SLASHEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.PERCENTEQUAL"><code class="docutils literal notranslate"><span class="pre">PERCENTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.AMPEREQUAL"><code class="docutils literal notranslate"><span class="pre">AMPEREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.VBAREQUAL"><code class="docutils literal notranslate"><span class="pre">VBAREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.CIRCUMFLEXEQUAL"><code class="docutils literal notranslate"><span class="pre">CIRCUMFLEXEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.LEFTSHIFTEQUAL"><code class="docutils literal notranslate"><span class="pre">LEFTSHIFTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.RIGHTSHIFTEQUAL"><code class="docutils literal notranslate"><span class="pre">RIGHTSHIFTEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESTAREQUAL"><code class="docutils literal notranslate"><span class="pre">DOUBLESTAREQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESLASH"><code class="docutils literal notranslate"><span class="pre">DOUBLESLASH</span></code></a></li>
+<li><a class="reference internal" href="#token.DOUBLESLASHEQUAL"><code class="docutils literal notranslate"><span class="pre">DOUBLESLASHEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.AT"><code class="docutils literal notranslate"><span class="pre">AT</span></code></a></li>
+<li><a class="reference internal" href="#token.ATEQUAL"><code class="docutils literal notranslate"><span class="pre">ATEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.RARROW"><code class="docutils literal notranslate"><span class="pre">RARROW</span></code></a></li>
+<li><a class="reference internal" href="#token.ELLIPSIS"><code class="docutils literal notranslate"><span class="pre">ELLIPSIS</span></code></a></li>
+<li><a class="reference internal" href="#token.COLONEQUAL"><code class="docutils literal notranslate"><span class="pre">COLONEQUAL</span></code></a></li>
+<li><a class="reference internal" href="#token.OP"><code class="docutils literal notranslate"><span class="pre">OP</span></code></a></li>
+<li><a class="reference internal" href="#token.AWAIT"><code class="docutils literal notranslate"><span class="pre">AWAIT</span></code></a></li>
+<li><a class="reference internal" href="#token.ASYNC"><code class="docutils literal notranslate"><span class="pre">ASYNC</span></code></a></li>
+<li><a class="reference internal" href="#token.TYPE_IGNORE"><code class="docutils literal notranslate"><span class="pre">TYPE_IGNORE</span></code></a></li>
+<li><a class="reference internal" href="#token.TYPE_COMMENT"><code class="docutils literal notranslate"><span class="pre">TYPE_COMMENT</span></code></a></li>
+<li><a class="reference internal" href="#token.SOFT_KEYWORD"><code class="docutils literal notranslate"><span class="pre">SOFT_KEYWORD</span></code></a></li>
+<li><a class="reference internal" href="#token.ERRORTOKEN"><code class="docutils literal notranslate"><span class="pre">ERRORTOKEN</span></code></a></li>
+<li><a class="reference internal" href="#token.N_TOKENS"><code class="docutils literal notranslate"><span class="pre">N_TOKENS</span></code></a></li>
+<li><a class="reference internal" href="#token.NT_OFFSET"><code class="docutils literal notranslate"><span class="pre">NT_OFFSET</span></code></a></li>
+<li><a class="reference internal" href="#token.COMMENT"><code class="docutils literal notranslate"><span class="pre">COMMENT</span></code></a></li>
+<li><a class="reference internal" href="#token.NL"><code class="docutils literal notranslate"><span class="pre">NL</span></code></a></li>
+<li><a class="reference internal" href="#token.ENCODING"><code class="docutils literal notranslate"><span class="pre">ENCODING</span></code></a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
+  <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="symtable.html"
                           title="önceki bölüm"><code class="xref py py-mod docutils literal notranslate"><span class="pre">symtable</span></code> — Access to the compiler’s symbol tables</a></p>
@@ -641,6 +819,10 @@ to support parsing older Python versions for <a class="reference internal" href=
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -670,7 +852,7 @@ to support parsing older Python versions for <a class="reference internal" href=
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -681,14 +863,21 @@ to support parsing older Python versions for <a class="reference internal" href=
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -707,11 +896,11 @@ to support parsing older Python versions for <a class="reference internal" href=
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

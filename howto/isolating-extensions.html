@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="Isolating Extension Modules" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/howto/isolating-extensions.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Abstract: Traditionally, state belonging to Python extension modules was kept in C static variables, which have process-wide scope. This document describes problems of such per-process state and sh..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>Isolating Extension Modules &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Isolating Extension Modules &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -171,7 +184,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">Python NASIL’ları</a> &#187;</li>
@@ -181,14 +194,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -199,8 +219,8 @@
           <div class="body" role="main">
             
   <section id="isolating-extension-modules">
-<h1>Isolating Extension Modules<a class="headerlink" href="#isolating-extension-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
-<div class="topic">
+<h1>Isolating Extension Modules<a class="headerlink" href="#isolating-extension-modules" title="Permalink to this heading">¶</a></h1>
+<aside class="topic">
 <p class="topic-title">Abstract</p>
 <p>Traditionally, state belonging to Python extension modules was kept in C
 <code class="docutils literal notranslate"><span class="pre">static</span></code> variables, which have process-wide scope. This document
@@ -210,15 +230,15 @@ per-module state.</p>
 possible. This transition involves allocating space for that state, potentially
 switching from static types to heap types, and—perhaps most
 importantly—accessing per-module state from code.</p>
-</div>
+</aside>
 <section id="who-should-read-this">
-<h2>Who should read this<a class="headerlink" href="#who-should-read-this" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Who should read this<a class="headerlink" href="#who-should-read-this" title="Permalink to this heading">¶</a></h2>
 <p>This guide is written for maintainers of <a class="reference internal" href="../c-api/index.html#c-api-index"><span class="std std-ref">C-API</span></a> extensions
 who would like to make that extension safer to use in applications where
 Python itself is used as a library.</p>
 </section>
 <section id="background">
-<h2>Background<a class="headerlink" href="#background" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Background<a class="headerlink" href="#background" title="Permalink to this heading">¶</a></h2>
 <p>An <em>interpreter</em> is the context in which Python code runs. It contains
 configuration (e.g. the import path) and runtime state (e.g. the set of
 imported modules).</p>
@@ -245,7 +265,7 @@ more than one interpreter in the same process.</p>
 authors tend to not keep multiple interpreters in mind when developing,
 and it is currently cumbersome to test the behavior.</p>
 <section id="enter-per-module-state">
-<h3>Enter Per-Module State<a class="headerlink" href="#enter-per-module-state" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Enter Per-Module State<a class="headerlink" href="#enter-per-module-state" title="Permalink to this heading">¶</a></h3>
 <p>Instead of focusing on per-interpreter state, Python’s C API is evolving
 to better support the more granular <em>per-module</em> state.
 This means that C-level data is be attached to a <em>module object</em>.
@@ -265,7 +285,7 @@ if you need them, you should give them additional care and testing.
 (Note that this guide does not cover them.)</p>
 </section>
 <section id="isolated-module-objects">
-<h3>Isolated Module Objects<a class="headerlink" href="#isolated-module-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Isolated Module Objects<a class="headerlink" href="#isolated-module-objects" title="Permalink to this heading">¶</a></h3>
 <p>The key point to keep in mind when developing an extension module is
 that several module objects can be created from a single shared library.
 For example:</p>
@@ -290,7 +310,7 @@ modules make it easier to set clear expectations and guidelines that
 work across a variety of use cases.</p>
 </section>
 <section id="surprising-edge-cases">
-<h3>Surprising Edge Cases<a class="headerlink" href="#surprising-edge-cases" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Surprising Edge Cases<a class="headerlink" href="#surprising-edge-cases" title="Permalink to this heading">¶</a></h3>
 <p>Note that isolated modules do create some surprising edge cases. Most
 notably, each module object will typically not share its classes and
 exceptions with other similar modules. Continuing from the
@@ -317,9 +337,9 @@ as a hack.</p>
 </section>
 </section>
 <section id="making-modules-safe-with-multiple-interpreters">
-<h2>Making Modules Safe with Multiple Interpreters<a class="headerlink" href="#making-modules-safe-with-multiple-interpreters" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Making Modules Safe with Multiple Interpreters<a class="headerlink" href="#making-modules-safe-with-multiple-interpreters" title="Permalink to this heading">¶</a></h2>
 <section id="managing-global-state">
-<h3>Managing Global State<a class="headerlink" href="#managing-global-state" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Managing Global State<a class="headerlink" href="#managing-global-state" title="Permalink to this heading">¶</a></h3>
 <p>Sometimes, the state associated with a Python module is not specific to that module, but
 to the entire process (or something else “more global” than a module).
 For example:</p>
@@ -339,7 +359,7 @@ module from being loaded more than once per process—see
 <a class="reference internal" href="#opt-out-limiting-to-one-module-object-per-process">Opt-Out: Limiting to One Module Object per Process</a>.</p>
 </section>
 <section id="managing-per-module-state">
-<h3>Managing Per-Module State<a class="headerlink" href="#managing-per-module-state" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Managing Per-Module State<a class="headerlink" href="#managing-per-module-state" title="Permalink to this heading">¶</a></h3>
 <p>To use per-module state, use
 <a class="reference internal" href="../c-api/module.html#multi-phase-initialization"><span class="std std-ref">multi-phase extension module initialization</span></a>.
 This signals that your module supports multiple interpreters correctly.</p>
@@ -370,7 +390,7 @@ modules which can be unloaded cleanly.</p>
 example module initialization shown at the bottom of the file.</p>
 </section>
 <section id="opt-out-limiting-to-one-module-object-per-process">
-<h3>Opt-Out: Limiting to One Module Object per Process<a class="headerlink" href="#opt-out-limiting-to-one-module-object-per-process" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Opt-Out: Limiting to One Module Object per Process<a class="headerlink" href="#opt-out-limiting-to-one-module-object-per-process" title="Permalink to this heading">¶</a></h3>
 <p>A non-negative <code class="docutils literal notranslate"><span class="pre">PyModuleDef.m_size</span></code> signals that a module supports
 multiple interpreters correctly. If this is not yet the case for your
 module, you can explicitly make your module loadable only once per
@@ -392,7 +412,7 @@ process. For example:</p>
 </div>
 </section>
 <section id="module-state-access-from-functions">
-<h3>Module State Access from Functions<a class="headerlink" href="#module-state-access-from-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Module State Access from Functions<a class="headerlink" href="#module-state-access-from-functions" title="Permalink to this heading">¶</a></h3>
 <p>Accessing the state from module-level functions is straightforward.
 Functions get the module object as their first argument; for extracting
 the state, you can use <code class="docutils literal notranslate"><span class="pre">PyModule_GetState</span></code>:</p>
@@ -417,7 +437,7 @@ easy to prevent.</p>
 </section>
 </section>
 <section id="heap-types">
-<h2>Heap Types<a class="headerlink" href="#heap-types" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Heap Types<a class="headerlink" href="#heap-types" title="Permalink to this heading">¶</a></h2>
 <p>Traditionally, types defined in C code are <em>static</em>; that is,
 <code class="docutils literal notranslate"><span class="pre">static</span> <span class="pre">PyTypeObject</span></code> structures defined directly in code and
 initialized using <code class="docutils literal notranslate"><span class="pre">PyType_Ready()</span></code>.</p>
@@ -441,7 +461,7 @@ for short. These correspond more closely to classes created by Python’s
 <code class="docutils literal notranslate"><span class="pre">class</span></code> statement.</p>
 <p>For new modules, using heap types by default is a good rule of thumb.</p>
 <section id="changing-static-types-to-heap-types">
-<h3>Changing Static Types to Heap Types<a class="headerlink" href="#changing-static-types-to-heap-types" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Changing Static Types to Heap Types<a class="headerlink" href="#changing-static-types-to-heap-types" title="Permalink to this heading">¶</a></h3>
 <p>Static types can be converted to heap types, but note that
 the heap type API was not designed for “lossless” conversion
 from static types—that is, creating a type that works exactly like a given
@@ -454,14 +474,14 @@ Always test the details that are important to you.</p>
 a comprehensive list):</p>
 <ul class="simple">
 <li><p>Unlike static types, heap type objects are mutable by default.
-Use the <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code> flag to prevent mutability.</p></li>
+Use the <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_IMMUTABLETYPE" title="Py_TPFLAGS_IMMUTABLETYPE"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_IMMUTABLETYPE</span></code></a> flag to prevent mutability.</p></li>
 <li><p>Heap types inherit <a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_new" title="PyTypeObject.tp_new"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_new</span></code></a> by default,
 so it may become possible to instantiate them from Python code.
-You can prevent this with the <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_DISALLOW_INSTANTIATION</span></code> flag.</p></li>
+You can prevent this with the <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_DISALLOW_INSTANTIATION" title="Py_TPFLAGS_DISALLOW_INSTANTIATION"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_DISALLOW_INSTANTIATION</span></code></a> flag.</p></li>
 </ul>
 </section>
 <section id="defining-heap-types">
-<h3>Defining Heap Types<a class="headerlink" href="#defining-heap-types" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Defining Heap Types<a class="headerlink" href="#defining-heap-types" title="Permalink to this heading">¶</a></h3>
 <p>Heap types can be created by filling a <a class="reference internal" href="../c-api/type.html#c.PyType_Spec" title="PyType_Spec"><code class="xref c c-struct docutils literal notranslate"><span class="pre">PyType_Spec</span></code></a> structure, a
 description or “blueprint” of a class, and calling
 <a class="reference internal" href="../c-api/type.html#c.PyType_FromModuleAndSpec" title="PyType_FromModuleAndSpec"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_FromModuleAndSpec()</span></code></a> to construct a new class object.</p>
@@ -476,7 +496,7 @@ safe access from C) and the module’s <code class="docutils literal notranslate
 Python code).</p>
 </section>
 <section id="garbage-collection-protocol">
-<h3>Garbage-Collection Protocol<a class="headerlink" href="#garbage-collection-protocol" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Garbage-Collection Protocol<a class="headerlink" href="#garbage-collection-protocol" title="Permalink to this heading">¶</a></h3>
 <p>Instances of heap types hold a reference to their type.
 This ensures that the type isn’t destroyed before all its instances are,
 but may result in reference cycles that need to be broken by the
@@ -485,12 +505,12 @@ garbage collector.</p>
 garbage collection protocol.
 That is, heap types should:</p>
 <ul class="simple">
-<li><p>Have the <code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_HAVE_GC</span></code> flag.</p></li>
+<li><p>Have the <a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_HAVE_GC" title="Py_TPFLAGS_HAVE_GC"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_HAVE_GC</span></code></a> flag.</p></li>
 <li><p>Define a traverse function using <code class="docutils literal notranslate"><span class="pre">Py_tp_traverse</span></code>, which
 visits the type (e.g. using <span class="c-expr sig sig-inline c"><a class="reference internal" href="../c-api/gcsupport.html#c.Py_VISIT" title="Py_VISIT"><span class="n">Py_VISIT</span></a><span class="p">(</span><a class="reference internal" href="../c-api/structures.html#c.Py_TYPE" title="Py_TYPE"><span class="n">Py_TYPE</span></a><span class="p">(</span><span class="n">self</span><span class="p">)</span><span class="p">)</span></span>).</p></li>
 </ul>
 <p>Please refer to the <a class="reference internal" href="../c-api/typeobj.html#type-structs"><span class="std std-ref">the documentation</span></a> of
-<code class="xref c c-data docutils literal notranslate"><span class="pre">Py_TPFLAGS_HAVE_GC</span></code> and <a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_traverse" title="PyTypeObject.tp_traverse"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_traverse</span></code></a>
+<a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_HAVE_GC" title="Py_TPFLAGS_HAVE_GC"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_HAVE_GC</span></code></a> and <a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_traverse" title="PyTypeObject.tp_traverse"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_traverse</span></code></a>
 for additional considerations.</p>
 <p>If your traverse function delegates to the <code class="docutils literal notranslate"><span class="pre">tp_traverse</span></code> of its base class
 (or another type), ensure that <code class="docutils literal notranslate"><span class="pre">Py_TYPE(self)</span></code> is visited only once.
@@ -511,7 +531,7 @@ Note that only heap type are expected to visit the type in <code class="docutils
 and <code class="docutils literal notranslate"><span class="pre">tp_clear</span></code>.</p>
 </section>
 <section id="module-state-access-from-classes">
-<h3>Module State Access from Classes<a class="headerlink" href="#module-state-access-from-classes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Module State Access from Classes<a class="headerlink" href="#module-state-access-from-classes" title="Permalink to this heading">¶</a></h3>
 <p>If you have a type object defined with <a class="reference internal" href="../c-api/type.html#c.PyType_FromModuleAndSpec" title="PyType_FromModuleAndSpec"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_FromModuleAndSpec()</span></code></a>,
 you can call <a class="reference internal" href="../c-api/type.html#c.PyType_GetModule" title="PyType_GetModule"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_GetModule()</span></code></a> to get the associated module, and then
 <a class="reference internal" href="../c-api/module.html#c.PyModule_GetState" title="PyModule_GetState"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyModule_GetState()</span></code></a> to get the module’s state.</p>
@@ -525,7 +545,7 @@ these two steps with <a class="reference internal" href="../c-api/type.html#c.Py
 </div>
 </section>
 <section id="module-state-access-from-regular-methods">
-<h3>Module State Access from Regular Methods<a class="headerlink" href="#module-state-access-from-regular-methods" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Module State Access from Regular Methods<a class="headerlink" href="#module-state-access-from-regular-methods" title="Permalink to this heading">¶</a></h3>
 <p>Accessing the module-level state from methods of a class is somewhat more
 complicated, but is possible thanks to API introduced in Python 3.9.
 To get the state, you need to first get the <em>defining class</em>, and then
@@ -554,7 +574,7 @@ if <code class="docutils literal notranslate"><span class="pre">type(self)</span
 </div>
 </div>
 <p>For a method to get its “defining class”, it must use the
-<code class="xref py py-data docutils literal notranslate"><span class="pre">METH_METHOD</span> <span class="pre">|</span> <span class="pre">METH_FASTCALL</span> <span class="pre">|</span> <span class="pre">METH_KEYWORDS</span></code>
+<a class="reference internal" href="../c-api/structures.html#meth-method-meth-fastcall-meth-keywords"><span class="std std-ref">METH_METHOD | METH_FASTCALL | METH_KEYWORDS</span></a>
 <a class="reference internal" href="../c-api/structures.html#c.PyMethodDef" title="PyMethodDef"><code class="xref c c-type docutils literal notranslate"><span class="pre">calling</span> <span class="pre">convention</span></code></a>
 and the corresponding <a class="reference internal" href="../c-api/structures.html#c.PyCMethod" title="PyCMethod"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyCMethod</span></code></a> signature:</p>
 <div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="n">PyObject</span><span class="w"> </span><span class="o">*</span><span class="n">PyCMethod</span><span class="p">(</span>
@@ -595,14 +615,14 @@ the state of its associated module.</p>
 </div>
 </section>
 <section id="module-state-access-from-slot-methods-getters-and-setters">
-<h3>Module State Access from Slot Methods, Getters and Setters<a class="headerlink" href="#module-state-access-from-slot-methods-getters-and-setters" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Module State Access from Slot Methods, Getters and Setters<a class="headerlink" href="#module-state-access-from-slot-methods-getters-and-setters" title="Permalink to this heading">¶</a></h3>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>This is new in Python 3.11.</p>
 </div>
 <p>Slot methods—the fast C equivalents for special methods, such as
 <a class="reference internal" href="../c-api/typeobj.html#c.PyNumberMethods.nb_add" title="PyNumberMethods.nb_add"><code class="xref c c-member docutils literal notranslate"><span class="pre">nb_add</span></code></a> for <a class="reference internal" href="../reference/datamodel.html#object.__add__" title="object.__add__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">__add__</span></code></a> or
-<code class="xref c c-member docutils literal notranslate"><span class="pre">tp_new</span></code> for initialization—have a very simple API that
+<a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_new" title="PyTypeObject.tp_new"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_new</span></code></a> for initialization—have a very simple API that
 doesn’t allow passing in the defining class, unlike with <a class="reference internal" href="../c-api/structures.html#c.PyCMethod" title="PyCMethod"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyCMethod</span></code></a>.
 The same goes for getters and setters defined with
 <a class="reference internal" href="../c-api/structures.html#c.PyGetSetDef" title="PyGetSetDef"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyGetSetDef</span></code></a>.</p>
@@ -617,20 +637,20 @@ to get the state:</p>
 <span class="p">}</span>
 </pre></div>
 </div>
-<p><code class="docutils literal notranslate"><span class="pre">PyType_GetModuleByDef</span></code> works by searching the
+<p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_GetModuleByDef()</span></code> works by searching the
 <a class="reference internal" href="../glossary.html#term-method-resolution-order"><span class="xref std std-term">method resolution order</span></a> (i.e. all superclasses) for the first
 superclass that has a corresponding module.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>In very exotic cases (inheritance chains spanning multiple modules
-created from the same definition), <code class="docutils literal notranslate"><span class="pre">PyType_GetModuleByDef</span></code> might not
+created from the same definition), <code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_GetModuleByDef()</span></code> might not
 return the module of the true defining class. However, it will always
 return a module with the same definition, ensuring a compatible
 C memory layout.</p>
 </div>
 </section>
 <section id="lifetime-of-the-module-state">
-<h3>Lifetime of the Module State<a class="headerlink" href="#lifetime-of-the-module-state" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Lifetime of the Module State<a class="headerlink" href="#lifetime-of-the-module-state" title="Permalink to this heading">¶</a></h3>
 <p>When a module object is garbage-collected, its module state is freed.
 For each pointer to (a part of) the module state, you must hold a reference
 to the module object.</p>
@@ -643,19 +663,19 @@ libraries.</p>
 </section>
 </section>
 <section id="open-issues">
-<h2>Open Issues<a class="headerlink" href="#open-issues" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Open Issues<a class="headerlink" href="#open-issues" title="Permalink to this heading">¶</a></h2>
 <p>Several issues around per-module state and heap types are still open.</p>
 <p>Discussions about improving the situation are best held on the <a class="reference external" href="https://mail.python.org/mailman3/lists/capi-sig.python.org/">capi-sig
 mailing list</a>.</p>
 <section id="per-class-scope">
-<h3>Per-Class Scope<a class="headerlink" href="#per-class-scope" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Per-Class Scope<a class="headerlink" href="#per-class-scope" title="Permalink to this heading">¶</a></h3>
 <p>It is currently (as of Python 3.11) not possible to attach state to individual
 <em>types</em> without relying on CPython implementation details (which may change
 in the future—perhaps, ironically, to allow a proper solution for
 per-class scope).</p>
 </section>
 <section id="lossless-conversion-to-heap-types">
-<h3>Lossless Conversion to Heap Types<a class="headerlink" href="#lossless-conversion-to-heap-types" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Lossless Conversion to Heap Types<a class="headerlink" href="#lossless-conversion-to-heap-types" title="Permalink to this heading">¶</a></h3>
 <p>The heap type API was not designed for “lossless” conversion from static types;
 that is, creating a type that works exactly like a given static type.</p>
 </section>
@@ -729,6 +749,10 @@ that is, creating a type that works exactly like a given static type.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -758,7 +782,7 @@ that is, creating a type that works exactly like a given static type.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >Python NASIL’ları</a> &#187;</li>
@@ -768,14 +792,21 @@ that is, creating a type that works exactly like a given static type.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -794,11 +825,11 @@ that is, creating a type that works exactly like a given static type.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

@@ -6,21 +6,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dizin &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizin &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css" />
     
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
     <script src="_static/translations.js"></script>
     
     <script src="_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="about.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
@@ -39,35 +39,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+<link rel="stylesheet" href="_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="_static/py.svg" />
             <script type="text/javascript" src="_static/copybutton.js"></script>
-            <script type="text/javascript" src="_static/menu.js"></script> 
+            <script type="text/javascript" src="_static/menu.js"></script>
+            <script type="text/javascript" src="_static/search-focus.js"></script>
+            <script type="text/javascript" src="_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
         </nav>
     </div>
 </div>
@@ -93,7 +106,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -102,14 +115,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -199,15 +219,113 @@
       <li><a href="reference/datamodel.html#index-0">object</a>
 
       <ul>
-        <li><a href="c-api/code.html#index-0">code</a>, <a href="library/marshal.html#index-1">[1]</a>, <a href="library/stdtypes.html#index-61">[2]</a>, <a href="reference/datamodel.html#index-55">[3]</a>
+        <li><a href="reference/expressions.html#index-35">asynchronous-generator</a>
+</li>
+        <li><a href="library/stdtypes.html#index-11">Boolean</a>, <a href="reference/datamodel.html#index-12">[1]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-41">built-in function</a>, <a href="reference/expressions.html#index-53">[1]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-42">built-in method</a>, <a href="reference/expressions.html#index-53">[1]</a>
+</li>
+        <li><a href="c-api/bytearray.html#index-0">bytearray</a>, <a href="library/stdtypes.html#index-22">[1]</a>, <a href="library/stdtypes.html#index-39">[2]</a>, <a href="library/stdtypes.html#index-41">[3]</a>
+</li>
+        <li><a href="c-api/bytes.html#index-0">bytes</a>, <a href="library/stdtypes.html#index-39">[1]</a>, <a href="library/stdtypes.html#index-40">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-33">callable</a>, <a href="reference/expressions.html#index-47">[1]</a>
+</li>
+        <li><a href="c-api/capsule.html#index-0">Capsule</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-40">class</a>, <a href="reference/datamodel.html#index-46">[1]</a>, <a href="reference/expressions.html#index-54">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-46">class instance</a>, <a href="reference/datamodel.html#index-50">[1]</a>, <a href="reference/expressions.html#index-55">[2]</a>
+</li>
+        <li><a href="c-api/code.html#index-0">code</a>, <a href="library/marshal.html#index-1">[1]</a>, <a href="library/stdtypes.html#index-61">[2]</a>, <a href="reference/datamodel.html#index-56">[3]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-14">complex</a>
+</li>
+        <li><a href="c-api/complex.html#index-0">complex number</a>, <a href="library/stdtypes.html#index-11">[1]</a>
 </li>
         <li><a href="extending/newtypes.html#index-0">deallocation</a>
 </li>
+        <li><a href="c-api/dict.html#index-0">dictionary</a>, <a href="library/stdtypes.html#index-51">[1]</a>, <a href="reference/datamodel.html#index-31">[2]</a>, <a href="reference/datamodel.html#index-46">[3]</a>, <a href="reference/datamodel.html#index-78">[4]</a>, <a href="reference/expressions.html#index-17">[5]</a>, <a href="reference/expressions.html#index-42">[6]</a>, <a href="reference/simple_stmts.html#index-11">[7]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-8">Ellipsis</a>
+</li>
+        <li><a href="c-api/file.html#index-0">file</a>, <a href="tutorial/inputoutput.html#index-0">[1]</a>
+</li>
         <li><a href="extending/newtypes.html#index-0">finalization</a>
 </li>
-        <li><a href="reference/expressions.html#index-20">immutable</a>, <a href="reference/expressions.html#index-7">[1]</a>
+        <li><a href="c-api/float.html#index-0">floating point</a>, <a href="library/stdtypes.html#index-11">[1]</a>, <a href="reference/datamodel.html#index-13">[2]</a>
 </li>
-        <li><a href="library/stdtypes.html#index-8">numeric</a>
+        <li><a href="reference/datamodel.html#index-61">frame</a>
+</li>
+        <li><a href="c-api/set.html#index-0">frozenset</a>, <a href="reference/datamodel.html#index-29">[1]</a>
+</li>
+        <li><a href="c-api/function.html#index-0">function</a>, <a href="reference/compound_stmts.html#index-28">[1]</a>, <a href="reference/datamodel.html#index-34">[2]</a>, <a href="reference/datamodel.html#index-41">[3]</a>, <a href="reference/expressions.html#index-52">[4]</a>, <a href="reference/expressions.html#index-53">[5]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-58">generator</a>, <a href="reference/expressions.html#index-22">[1]</a>, <a href="reference/expressions.html#index-31">[2]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-55">GenericAlias</a>
+</li>
+        <li><a href="reference/datamodel.html#index-17">immutable</a>, <a href="reference/expressions.html#index-20">[1]</a>, <a href="reference/expressions.html#index-7">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-17">immutable sequence</a>
+</li>
+        <li><a href="reference/datamodel.html#index-46">instance</a>, <a href="reference/datamodel.html#index-50">[1]</a>, <a href="reference/expressions.html#index-55">[2]</a>
+</li>
+        <li><a href="c-api/method.html#index-0">instancemethod</a>
+</li>
+        <li><a href="c-api/long.html#index-0">integer</a>, <a href="library/stdtypes.html#index-11">[1]</a>, <a href="reference/datamodel.html#index-10">[2]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-28">io.StringIO</a>
+</li>
+        <li><a href="c-api/list.html#index-0">list</a>, <a href="library/stdtypes.html#index-22">[1]</a>, <a href="library/stdtypes.html#index-24">[2]</a>, <a href="reference/datamodel.html#index-25">[3]</a>, <a href="reference/expressions.html#index-15">[4]</a>, <a href="reference/expressions.html#index-40">[5]</a>, <a href="reference/expressions.html#index-42">[6]</a>, <a href="reference/expressions.html#index-45">[7]</a>, <a href="reference/simple_stmts.html#index-10">[8]</a>
+</li>
+        <li><a href="c-api/long.html#index-0">long integer</a>
+</li>
+        <li><a href="c-api/concrete.html#index-2">mapping</a>, <a href="library/stdtypes.html#index-51">[1]</a>, <a href="reference/datamodel.html#index-30">[2]</a>, <a href="reference/datamodel.html#index-52">[3]</a>, <a href="reference/expressions.html#index-42">[4]</a>, <a href="reference/simple_stmts.html#index-11">[5]</a>
+</li>
+        <li><a href="c-api/memoryview.html#index-0">memoryview</a>, <a href="library/stdtypes.html#index-39">[1]</a>
+</li>
+        <li><a href="c-api/method.html#index-1">method</a>, <a href="library/stdtypes.html#index-60">[1]</a>, <a href="reference/datamodel.html#index-36">[2]</a>, <a href="reference/datamodel.html#index-42">[3]</a>, <a href="reference/expressions.html#index-53">[4]</a>, <a href="tutorial/classes.html#index-0">[5]</a>
+</li>
+        <li><a href="c-api/module.html#index-0">module</a>, <a href="reference/datamodel.html#index-43">[1]</a>, <a href="reference/expressions.html#index-40">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-22">mutable</a>, <a href="reference/simple_stmts.html#index-4">[1]</a>, <a href="reference/simple_stmts.html#index-9">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-22">mutable sequence</a>
+</li>
+        <li><a href="c-api/none.html#index-0">None</a>, <a href="reference/datamodel.html#index-6">[1]</a>, <a href="reference/simple_stmts.html#index-3">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-7">NotImplemented</a>
+</li>
+        <li><a href="c-api/concrete.html#index-0">numeric</a>, <a href="library/stdtypes.html#index-11">[1]</a>, <a href="library/stdtypes.html#index-8">[2]</a>, <a href="reference/datamodel.html#index-52">[3]</a>, <a href="reference/datamodel.html#index-9">[4]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-26">range</a>
+</li>
+        <li><a href="c-api/concrete.html#index-1">sequence</a>, <a href="library/stdtypes.html#index-18">[1]</a>, <a href="reference/compound_stmts.html#index-6">[2]</a>, <a href="reference/datamodel.html#index-15">[3]</a>, <a href="reference/datamodel.html#index-52">[4]</a>, <a href="reference/expressions.html#index-42">[5]</a>, <a href="reference/expressions.html#index-45">[6]</a>, <a href="reference/expressions.html#index-80">[7]</a>, <a href="reference/simple_stmts.html#index-10">[8]</a>
+</li>
+        <li><a href="c-api/set.html#index-0">set</a>, <a href="library/stdtypes.html#index-50">[1]</a>, <a href="reference/datamodel.html#index-28">[2]</a>, <a href="reference/expressions.html#index-16">[3]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-27">set type</a>
+</li>
+        <li><a href="reference/datamodel.html#index-97">slice</a>
+</li>
+        <li><a href="library/socket.html#index-0">socket</a>
+</li>
+        <li><a href="library/stdtypes.html#index-27">string</a>, <a href="reference/expressions.html#index-42">[1]</a>, <a href="reference/expressions.html#index-45">[2]</a>
+</li>
+        <li><a href="library/sys.html#index-8">traceback</a>, <a href="library/traceback.html#index-0">[1]</a>, <a href="reference/compound_stmts.html#index-11">[2]</a>, <a href="reference/datamodel.html#index-64">[3]</a>, <a href="reference/simple_stmts.html#index-28">[4]</a>
+</li>
+        <li><a href="c-api/tuple.html#index-0">tuple</a>, <a href="library/stdtypes.html#index-21">[1]</a>, <a href="library/stdtypes.html#index-25">[2]</a>, <a href="reference/datamodel.html#index-20">[3]</a>, <a href="reference/expressions.html#index-42">[4]</a>, <a href="reference/expressions.html#index-45">[5]</a>, <a href="reference/expressions.html#index-92">[6]</a>
+</li>
+        <li><a href="c-api/intro.html#index-3">type</a>, <a href="c-api/type.html#index-0">[1]</a>, <a href="library/functions.html#index-12">[2]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-58">Union</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-28">user-defined function</a>, <a href="reference/datamodel.html#index-34">[1]</a>, <a href="reference/expressions.html#index-52">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-36">user-defined method</a>
 </li>
       </ul></li>
       <li><a href="library/exceptions.html#UnicodeError.object">object (UnicodeError özniteliği)</a>
@@ -345,7 +463,7 @@
     open
 
       <ul>
-        <li><a href="reference/datamodel.html#index-53">yerleşik işlev</a>, <a href="tutorial/inputoutput.html#index-0">[1]</a>
+        <li><a href="reference/datamodel.html#index-54">built-in function</a>, <a href="tutorial/inputoutput.html#index-0">[1]</a>
 </li>
       </ul></li>
       <li><a href="library/dialog.html#tkinter.filedialog.Open">Open (tkinter.filedialog içindeki sınıf)</a>
@@ -421,12 +539,12 @@
       </ul></li>
       <li><a href="library/importlib.resources.html#importlib.resources.open_binary">open_binary() (importlib.resources modülü içinde)</a>
 </li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="library/io.html#io.open_code">open_code() (io modülü içinde)</a>
 </li>
       <li><a href="library/asyncio-stream.html#asyncio.open_connection">open_connection() (asyncio modülü içinde)</a>
 </li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li><a href="library/webbrowser.html#webbrowser.open_new">open_new() (webbrowser modülü içinde)</a>
 
       <ul>
@@ -551,15 +669,65 @@
     operator
 
       <ul>
+        <li><a href="library/stdtypes.html#index-7">!=</a>, <a href="reference/expressions.html#index-77">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-13">% (percent)</a>, <a href="reference/expressions.html#index-68">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">&amp; (ampersand)</a>, <a href="reference/expressions.html#index-74">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-13">* (asterisk)</a>, <a href="reference/expressions.html#index-65">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-13">**</a>, <a href="reference/expressions.html#index-58">[1]</a>
+</li>
         <li><a href="library/stdtypes.html#index-13">+ (plus)</a>, <a href="reference/expressions.html#index-61">[1]</a>, <a href="reference/expressions.html#index-69">[2]</a>
 </li>
         <li><a href="library/stdtypes.html#index-13">- (minus)</a>, <a href="reference/expressions.html#index-60">[1]</a>, <a href="reference/expressions.html#index-70">[2]</a>
 </li>
+        <li><a href="library/stdtypes.html#index-13">/ (slash)</a>, <a href="reference/expressions.html#index-67">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-13">//</a>, <a href="reference/expressions.html#index-67">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">&lt; (less)</a>, <a href="reference/expressions.html#index-77">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">&lt;&lt;</a>, <a href="reference/expressions.html#index-71">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">&lt;=</a>, <a href="reference/expressions.html#index-77">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">==</a>, <a href="reference/expressions.html#index-77">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">&gt; (greater)</a>, <a href="reference/expressions.html#index-77">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">&gt;=</a>, <a href="reference/expressions.html#index-77">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">&gt;&gt;</a>, <a href="reference/expressions.html#index-71">[1]</a>
+</li>
+        <li><a href="reference/expressions.html#index-66">@ (at)</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">^ (caret)</a>, <a href="reference/expressions.html#index-75">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">| (vertical bar)</a>, <a href="reference/expressions.html#index-76">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">~ (tilde)</a>, <a href="reference/expressions.html#index-62">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-4">and</a>, <a href="library/stdtypes.html#index-6">[1]</a>, <a href="reference/expressions.html#index-84">[2]</a>
+</li>
         <li><a href="library/stdtypes.html#index-7">comparison</a>
+</li>
+        <li><a href="library/stdtypes.html#index-10">in</a>, <a href="library/stdtypes.html#index-19">[1]</a>, <a href="reference/expressions.html#index-80">[2]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">is</a>, <a href="reference/expressions.html#index-81">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-7">is not</a>, <a href="reference/expressions.html#index-81">[1]</a>
 </li>
         <li><a href="library/operator.html#module-operator">modülü</a>
 </li>
-        <li><a href="reference/datamodel.html#index-68">overloading</a>
+        <li><a href="library/stdtypes.html#index-6">not</a>, <a href="reference/expressions.html#index-83">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-10">not in</a>, <a href="library/stdtypes.html#index-19">[1]</a>, <a href="reference/expressions.html#index-80">[2]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-4">or</a>, <a href="library/stdtypes.html#index-6">[1]</a>, <a href="reference/expressions.html#index-85">[2]</a>
+</li>
+        <li><a href="reference/datamodel.html#index-69">overloading</a>
 </li>
         <li><a href="reference/expressions.html#index-97">precedence</a>
 </li>
@@ -578,11 +746,19 @@
 </li>
       <li><a href="library/test.html#test.support.optim_args_from_interpreter_flags">optim_args_from_interpreter_flags() (test.support modülü içinde)</a>
 </li>
+      <li><a href="library/sys.html#sys.flags.optimize">optimize (sys.flags özniteliği)</a>
+</li>
       <li><a href="library/pickletools.html#pickletools.optimize">optimize() (pickletools modülü içinde)</a>
 </li>
       <li><a href="library/importlib.html#importlib.machinery.OPTIMIZED_BYTECODE_SUFFIXES">OPTIMIZED_BYTECODE_SUFFIXES (importlib.machinery modülü içinde)</a>
 </li>
+      <li><a href="library/optparse.html#optparse.Option">Option (optparse içindeki sınıf)</a>
+</li>
       <li><a href="library/typing.html#typing.Optional">Optional (typing modülü içinde)</a>
+</li>
+      <li><a href="library/optparse.html#optparse.OptionConflictError">OptionConflictError</a>
+</li>
+      <li><a href="library/optparse.html#optparse.OptionError">OptionError</a>
 </li>
       <li><a href="library/optparse.html#optparse.OptionGroup">OptionGroup (optparse içindeki sınıf)</a>
 </li>
@@ -597,6 +773,8 @@
       <li><a href="library/ssl.html#ssl.SSLContext.options">options (ssl.SSLContext özniteliği)</a>
 </li>
       <li><a href="library/configparser.html#configparser.ConfigParser.options">options() (configparser.ConfigParser yöntemi)</a>
+</li>
+      <li><a href="library/optparse.html#optparse.OptionValueError">OptionValueError</a>
 </li>
       <li><a href="library/configparser.html#configparser.ConfigParser.optionxform">optionxform() (configparser.ConfigParser yöntemi)</a>
 </li>
@@ -617,7 +795,7 @@
 </li>
         <li><a href="reference/expressions.html#index-76">inclusive</a>
 </li>
-        <li><a href="library/stdtypes.html#index-4">işleç</a>, <a href="library/stdtypes.html#index-6">[1]</a>, <a href="reference/expressions.html#index-85">[2]</a>
+        <li><a href="library/stdtypes.html#index-4">operator</a>, <a href="library/stdtypes.html#index-6">[1]</a>, <a href="reference/expressions.html#index-85">[2]</a>
 </li>
       </ul></li>
       <li><a href="library/ast.html#ast.Or">Or (ast içindeki sınıf)</a>
@@ -628,7 +806,7 @@
     ord
 
       <ul>
-        <li><a href="reference/datamodel.html#index-19">yerleşik işlev</a>
+        <li><a href="reference/datamodel.html#index-19">built-in function</a>
 </li>
       </ul></li>
       <li>
@@ -685,7 +863,7 @@
 </li>
         <li><a href="using/configure.html#envvar-CCSHARED">CCSHARED</a>
 </li>
-        <li><a href="install/index.html#index-31">CFLAGS</a>, <a href="install/index.html#index-32">[1]</a>, <a href="using/configure.html#envvar-CFLAGS">[2]</a>, <a href="using/configure.html#index-11">[3]</a>, <a href="using/configure.html#index-12">[4]</a>, <a href="using/configure.html#index-13">[5]</a>, <a href="using/configure.html#index-14">[6]</a>, <a href="using/configure.html#index-17">[7]</a>, <a href="whatsnew/2.3.html#index-25">[8]</a>
+        <li><a href="install/index.html#index-29">CFLAGS</a>, <a href="install/index.html#index-30">[1]</a>, <a href="using/configure.html#envvar-CFLAGS">[2]</a>, <a href="using/configure.html#index-11">[3]</a>, <a href="using/configure.html#index-12">[4]</a>, <a href="using/configure.html#index-13">[5]</a>, <a href="using/configure.html#index-14">[6]</a>, <a href="using/configure.html#index-17">[7]</a>, <a href="whatsnew/2.3.html#index-25">[8]</a>
 </li>
         <li><a href="using/configure.html#envvar-CFLAGS_ALIASING">CFLAGS_ALIASING</a>
 </li>
@@ -693,9 +871,7 @@
 </li>
         <li><a href="using/configure.html#envvar-CFLAGSFORSHARED">CFLAGSFORSHARED</a>
 </li>
-        <li><a href="library/curses.html#index-4">COLS</a>, <a href="whatsnew/3.5.html#index-32">[1]</a>
-</li>
-        <li><a href="library/curses.html#index-6">COLUMNS</a>, <a href="library/curses.html#index-8">[1]</a>
+        <li><a href="library/curses.html#index-4">COLUMNS</a>, <a href="library/curses.html#index-6">[1]</a>
 </li>
         <li><a href="library/os.html#index-43">COMSPEC</a>, <a href="library/subprocess.html#index-3">[1]</a>
 </li>
@@ -719,21 +895,19 @@
 </li>
         <li><a href="distutils/setupscript.html#index-0">DISTUTILS_DEBUG</a>
 </li>
-        <li><a href="whatsnew/changelog.html#index-50">EnableControlFlowGuard</a>
-</li>
-        <li><a href="c-api/intro.html#index-2">exec_prefix</a>, <a href="c-api/intro.html#index-5">[1]</a>, <a href="using/unix.html#index-1">[2]</a>
+        <li><a href="whatsnew/changelog.html#index-51">EnableControlFlowGuard</a>
 </li>
         <li><a href="using/configure.html#envvar-EXTRA_CFLAGS">EXTRA_CFLAGS</a>
 </li>
-        <li><a href="distutils/apiref.html#index-1">HOME</a>, <a href="install/index.html#index-26">[1]</a>, <a href="install/index.html#index-27">[2]</a>, <a href="library/os.path.html#index-3">[3]</a>, <a href="library/os.path.html#index-8">[4]</a>, <a href="library/tkinter.html#index-1">[5]</a>, <a href="whatsnew/3.8.html#index-64">[6]</a>, <a href="whatsnew/3.8.html#index-71">[7]</a>, <a href="whatsnew/changelog.html#index-157">[8]</a>, <a href="whatsnew/changelog.html#index-158">[9]</a>
+        <li><a href="distutils/apiref.html#index-1">HOME</a>, <a href="install/index.html#index-25">[1]</a>, <a href="install/index.html#index-4">[2]</a>, <a href="library/os.path.html#index-3">[3]</a>, <a href="library/os.path.html#index-8">[4]</a>, <a href="library/tkinter.html#index-1">[5]</a>, <a href="whatsnew/3.8.html#index-64">[6]</a>, <a href="whatsnew/3.8.html#index-71">[7]</a>, <a href="whatsnew/changelog.html#index-158">[8]</a>, <a href="whatsnew/changelog.html#index-159">[9]</a>
 </li>
-        <li><a href="install/index.html#index-29">HOMEDRIVE</a>, <a href="library/os.path.html#index-6">[1]</a>
+        <li><a href="install/index.html#index-27">HOMEDRIVE</a>, <a href="library/os.path.html#index-6">[1]</a>
 </li>
-        <li><a href="install/index.html#index-30">HOMEPATH</a>, <a href="library/os.path.html#index-5">[1]</a>
+        <li><a href="install/index.html#index-28">HOMEPATH</a>, <a href="library/os.path.html#index-5">[1]</a>
 </li>
         <li><a href="howto/urllib2.html#index-3">http_proxy</a>, <a href="library/urllib.request.html#index-0">[1]</a>, <a href="library/urllib.request.html#index-9">[2]</a>
 </li>
-        <li><a href="library/idle.html#index-5">IDLESTARTUP</a>, <a href="whatsnew/changelog.html#index-181">[1]</a>, <a href="whatsnew/changelog.html#index-186">[2]</a>, <a href="whatsnew/changelog.html#index-211">[3]</a>
+        <li><a href="library/idle.html#index-5">IDLESTARTUP</a>, <a href="whatsnew/changelog.html#index-182">[1]</a>, <a href="whatsnew/changelog.html#index-187">[2]</a>, <a href="whatsnew/changelog.html#index-212">[3]</a>
 </li>
         <li><a href="library/webbrowser.html#index-2">KDEDIR</a>
 </li>
@@ -755,7 +929,7 @@
 </li>
         <li><a href="using/configure.html#envvar-LIBS">LIBS</a>
 </li>
-        <li><a href="library/curses.html#index-0">LINES</a>, <a href="library/curses.html#index-3">[1]</a>, <a href="library/curses.html#index-5">[2]</a>, <a href="library/curses.html#index-7">[3]</a>, <a href="whatsnew/3.5.html#index-31">[4]</a>
+        <li><a href="library/curses.html#index-0">LINES</a>, <a href="library/curses.html#index-3">[1]</a>, <a href="library/curses.html#index-5">[2]</a>
 </li>
         <li><a href="using/configure.html#envvar-LINKCC">LINKCC</a>
 </li>
@@ -773,17 +947,15 @@
 </li>
         <li><a href="library/pydoc.html#index-1">PAGER</a>
 </li>
-        <li><a href="c-api/intro.html#index-24">PATH</a>, <a href="c-api/intro.html#index-25">[1]</a>, <a href="faq/library.html#index-0">[2]</a>, <a href="faq/library.html#index-1">[3]</a>, <a href="library/cgi.html#index-3">[4]</a>, <a href="library/cgi.html#index-6">[5]</a>, <a href="library/os.html#index-33">[6]</a>, <a href="library/os.html#index-34">[7]</a>, <a href="library/os.html#index-35">[8]</a>, <a href="library/os.html#index-36">[9]</a>, <a href="library/os.html#index-39">[10]</a>, <a href="library/os.html#index-40">[11]</a>, <a href="library/os.html#index-41">[12]</a>, <a href="library/os.html#index-42">[13]</a>, <a href="library/os.html#index-52">[14]</a>, <a href="library/site.html#index-3">[15]</a>, <a href="library/subprocess.html#index-2">[16]</a>, <a href="library/webbrowser.html#index-3">[17]</a>, <a href="tutorial/appendix.html#index-4">[18]</a>, <a href="tutorial/modules.html#index-15">[19]</a>, <a href="using/cmdline.html#index-30">[20]</a>, <a href="using/unix.html#index-2">[21]</a>, <a href="using/windows.html#index-1">[22]</a>, <a href="using/windows.html#index-10">[23]</a>, <a href="using/windows.html#index-12">[24]</a>, <a href="using/windows.html#index-13">[25]</a>, <a href="using/windows.html#index-14">[26]</a>, <a href="using/windows.html#index-18">[27]</a>, <a href="using/windows.html#index-2">[28]</a>, <a href="using/windows.html#index-20">[29]</a>, <a href="using/windows.html#index-22">[30]</a>, <a href="using/windows.html#index-23">[31]</a>, <a href="using/windows.html#index-25">[32]</a>, <a href="using/windows.html#index-3">[33]</a>, <a href="using/windows.html#index-5">[34]</a>, <a href="using/windows.html#index-9">[35]</a>, <a href="whatsnew/3.4.html#index-55">[36]</a>, <a href="whatsnew/3.4.html#index-58">[37]</a>, <a href="whatsnew/3.4.html#index-59">[38]</a>, <a href="whatsnew/3.8.html#index-72">[39]</a>, <a href="whatsnew/changelog.html#index-168">[40]</a>, <a href="whatsnew/changelog.html#index-169">[41]</a>, <a href="whatsnew/changelog.html#index-34">[42]</a>, <a href="whatsnew/changelog.html#index-4">[43]</a>
+        <li><a href="c-api/intro.html#index-19">PATH</a>, <a href="c-api/intro.html#index-20">[1]</a>, <a href="faq/library.html#index-0">[2]</a>, <a href="faq/library.html#index-1">[3]</a>, <a href="library/cgi.html#index-3">[4]</a>, <a href="library/cgi.html#index-6">[5]</a>, <a href="library/os.html#index-33">[6]</a>, <a href="library/os.html#index-34">[7]</a>, <a href="library/os.html#index-35">[8]</a>, <a href="library/os.html#index-36">[9]</a>, <a href="library/os.html#index-39">[10]</a>, <a href="library/os.html#index-40">[11]</a>, <a href="library/os.html#index-41">[12]</a>, <a href="library/os.html#index-42">[13]</a>, <a href="library/os.html#index-52">[14]</a>, <a href="library/site.html#index-3">[15]</a>, <a href="library/subprocess.html#index-2">[16]</a>, <a href="library/venv.html#index-2">[17]</a>, <a href="library/venv.html#index-3">[18]</a>, <a href="library/venv.html#index-4">[19]</a>, <a href="library/webbrowser.html#index-3">[20]</a>, <a href="tutorial/appendix.html#index-8">[21]</a>, <a href="tutorial/modules.html#index-15">[22]</a>, <a href="using/cmdline.html#index-33">[23]</a>, <a href="using/unix.html#index-0">[24]</a>, <a href="using/windows.html#index-1">[25]</a>, <a href="using/windows.html#index-10">[26]</a>, <a href="using/windows.html#index-12">[27]</a>, <a href="using/windows.html#index-13">[28]</a>, <a href="using/windows.html#index-14">[29]</a>, <a href="using/windows.html#index-18">[30]</a>, <a href="using/windows.html#index-2">[31]</a>, <a href="using/windows.html#index-20">[32]</a>, <a href="using/windows.html#index-22">[33]</a>, <a href="using/windows.html#index-23">[34]</a>, <a href="using/windows.html#index-25">[35]</a>, <a href="using/windows.html#index-3">[36]</a>, <a href="using/windows.html#index-5">[37]</a>, <a href="using/windows.html#index-9">[38]</a>, <a href="whatsnew/3.4.html#index-55">[39]</a>, <a href="whatsnew/3.4.html#index-58">[40]</a>, <a href="whatsnew/3.4.html#index-59">[41]</a>, <a href="whatsnew/3.8.html#index-72">[42]</a>, <a href="whatsnew/changelog.html#index-169">[43]</a>, <a href="whatsnew/changelog.html#index-170">[44]</a>, <a href="whatsnew/changelog.html#index-35">[45]</a>, <a href="whatsnew/changelog.html#index-5">[46]</a>
 </li>
-        <li><a href="using/windows.html#index-4">PATHEXT</a>, <a href="using/windows.html#index-6">[1]</a>, <a href="whatsnew/3.4.html#index-51">[2]</a>, <a href="whatsnew/changelog.html#index-93">[3]</a>
+        <li><a href="using/windows.html#index-4">PATHEXT</a>, <a href="using/windows.html#index-6">[1]</a>, <a href="whatsnew/3.4.html#index-51">[2]</a>, <a href="whatsnew/changelog.html#index-94">[3]</a>
 </li>
-        <li><a href="whatsnew/changelog.html#index-164">PIP_USER</a>
+        <li><a href="whatsnew/changelog.html#index-165">PIP_USER</a>
 </li>
         <li><a href="distutils/apiref.html#index-2">PLAT</a>
 </li>
         <li><a href="library/getopt.html#index-0">POSIXLY_CORRECT</a>
-</li>
-        <li><a href="c-api/intro.html#index-1">prefix</a>, <a href="c-api/intro.html#index-3">[1]</a>, <a href="c-api/intro.html#index-4">[2]</a>, <a href="using/unix.html#index-0">[3]</a>
 </li>
         <li><a href="using/configure.html#envvar-PROFILE_TASK">PROFILE_TASK</a>, <a href="using/configure.html#index-2">[1]</a>
 </li>
@@ -809,7 +981,7 @@
 </li>
         <li><a href="using/configure.html#envvar-PY_STDMODULE_CFLAGS">PY_STDMODULE_CFLAGS</a>
 </li>
-        <li><a href="using/windows.html#index-29">PYLAUNCHER_ALLOW_INSTALL</a>, <a href="whatsnew/changelog.html#index-31">[1]</a>
+        <li><a href="using/windows.html#index-29">PYLAUNCHER_ALLOW_INSTALL</a>, <a href="whatsnew/changelog.html#index-32">[1]</a>
 </li>
         <li><a href="using/windows.html#index-30">PYLAUNCHER_ALWAYS_INSTALL</a>
 </li>
@@ -819,15 +991,15 @@
 </li>
         <li><a href="using/windows.html#index-24">PYLAUNCHER_NO_SEARCH_PATH</a>
 </li>
-        <li><a href="c-api/init.html#index-4">PYTHON*</a>, <a href="using/cmdline.html#index-0">[1]</a>, <a href="using/cmdline.html#index-10">[2]</a>, <a href="using/cmdline.html#index-2">[3]</a>, <a href="using/cmdline.html#index-5">[4]</a>, <a href="whatsnew/3.4.html#index-50">[5]</a>, <a href="whatsnew/changelog.html#index-0">[6]</a>
+        <li><a href="using/cmdline.html#index-0">PYTHON*</a>, <a href="using/cmdline.html#index-10">[1]</a>, <a href="using/cmdline.html#index-2">[2]</a>, <a href="using/cmdline.html#index-5">[3]</a>, <a href="whatsnew/3.4.html#index-50">[4]</a>, <a href="whatsnew/changelog.html#index-1">[5]</a>
 </li>
         <li><a href="library/xml.dom.html#index-0">PYTHON_DOM</a>
 </li>
         <li><a href="library/asyncio-dev.html#index-0">PYTHONASYNCIODEBUG</a>, <a href="library/asyncio-eventloop.html#index-5">[1]</a>, <a href="library/devmode.html#index-5">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONASYNCIODEBUG">[3]</a>
 </li>
-        <li><a href="library/sys.html#index-3">PYTHONBREAKPOINT</a>, <a href="library/sys.html#index-4">[1]</a>, <a href="library/sys.html#index-5">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONBREAKPOINT">[3]</a>, <a href="whatsnew/3.7.html#index-12">[4]</a>
+        <li><a href="library/functions.html#index-1">PYTHONBREAKPOINT</a>, <a href="library/sys.html#index-3">[1]</a>, <a href="library/sys.html#index-4">[2]</a>, <a href="library/sys.html#index-5">[3]</a>, <a href="using/cmdline.html#envvar-PYTHONBREAKPOINT">[4]</a>, <a href="whatsnew/3.7.html#index-12">[5]</a>
 </li>
-        <li><a href="library/functions.html#index-23">PYTHONCASEOK</a>, <a href="using/cmdline.html#envvar-PYTHONCASEOK">[1]</a>, <a href="whatsnew/2.1.html#index-11">[2]</a>, <a href="whatsnew/3.9.html#index-77">[3]</a>, <a href="whatsnew/changelog.html#index-148">[4]</a>
+        <li><a href="library/functions.html#index-24">PYTHONCASEOK</a>, <a href="using/cmdline.html#envvar-PYTHONCASEOK">[1]</a>, <a href="whatsnew/2.1.html#index-11">[2]</a>, <a href="whatsnew/3.9.html#index-75">[3]</a>, <a href="whatsnew/changelog.html#index-149">[4]</a>
 </li>
         <li><a href="c-api/init_config.html#index-34">PYTHONCOERCECLOCALE</a>, <a href="library/os.html#index-4">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONCOERCECLOCALE">[2]</a>, <a href="using/configure.html#index-0">[3]</a>, <a href="whatsnew/3.7.html#index-4">[4]</a>
 </li>
@@ -839,91 +1011,87 @@
 </li>
         <li><a href="c-api/init.html#index-1">PYTHONDONTWRITEBYTECODE</a>, <a href="c-api/init_config.html#index-30">[1]</a>, <a href="faq/programming.html#index-4">[2]</a>, <a href="library/sys.html#index-6">[3]</a>, <a href="using/cmdline.html#envvar-PYTHONDONTWRITEBYTECODE">[4]</a>, <a href="using/cmdline.html#index-3">[5]</a>, <a href="whatsnew/2.6.html#index-20">[6]</a>, <a href="whatsnew/2.6.html#index-24">[7]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-9">PYTHONDUMPREFS</a>, <a href="c-api/typeobj.html#index-0">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONDUMPREFS">[2]</a>, <a href="using/configure.html#index-5">[3]</a>, <a href="whatsnew/3.8.html#index-53">[4]</a>, <a href="whatsnew/changelog.html#index-171">[5]</a>
+        <li><a href="c-api/init_config.html#index-9">PYTHONDUMPREFS</a>, <a href="c-api/typeobj.html#index-0">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONDUMPREFS">[2]</a>, <a href="using/configure.html#index-5">[3]</a>, <a href="whatsnew/3.8.html#index-53">[4]</a>, <a href="whatsnew/changelog.html#index-172">[5]</a>
 </li>
-        <li><a href="whatsnew/changelog.html#index-42">PYTHONDUMPREFSFILE</a>
+        <li><a href="whatsnew/changelog.html#index-43">PYTHONDUMPREFSFILE</a>
 </li>
         <li><a href="using/cmdline.html#envvar-PYTHONDUMPREFSFILE-FILENAME">PYTHONDUMPREFSFILE=FILENAME</a>
 </li>
         <li><a href="c-api/init_config.html#index-22">PYTHONEXECUTABLE</a>, <a href="using/cmdline.html#envvar-PYTHONEXECUTABLE">[1]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-10">PYTHONFAULTHANDLER</a>, <a href="library/devmode.html#index-4">[1]</a>, <a href="library/faulthandler.html#index-0">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONFAULTHANDLER">[3]</a>, <a href="whatsnew/3.3.html#index-24">[4]</a>
+        <li><a href="c-api/init_config.html#index-10">PYTHONFAULTHANDLER</a>, <a href="library/devmode.html#index-4">[1]</a>, <a href="library/faulthandler.html#index-0">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONFAULTHANDLER">[3]</a>, <a href="using/cmdline.html#index-23">[4]</a>, <a href="whatsnew/3.3.html#index-24">[5]</a>
 </li>
-        <li><a href="c-api/init.html#index-2">PYTHONHASHSEED</a>, <a href="c-api/init.html#index-3">[1]</a>, <a href="c-api/init_config.html#index-11">[2]</a>, <a href="reference/datamodel.html#index-78">[3]</a>, <a href="using/cmdline.html#envvar-PYTHONHASHSEED">[4]</a>, <a href="using/cmdline.html#index-17">[5]</a>, <a href="using/cmdline.html#index-18">[6]</a>, <a href="using/cmdline.html#index-35">[7]</a>, <a href="whatsnew/3.3.html#index-23">[8]</a>, <a href="whatsnew/3.3.html#index-35">[9]</a>, <a href="whatsnew/changelog.html#index-192">[10]</a>
+        <li><a href="c-api/init.html#index-2">PYTHONHASHSEED</a>, <a href="c-api/init.html#index-3">[1]</a>, <a href="c-api/init_config.html#index-11">[2]</a>, <a href="reference/datamodel.html#index-79">[3]</a>, <a href="using/cmdline.html#envvar-PYTHONHASHSEED">[4]</a>, <a href="using/cmdline.html#index-17">[5]</a>, <a href="using/cmdline.html#index-18">[6]</a>, <a href="using/cmdline.html#index-38">[7]</a>, <a href="whatsnew/3.3.html#index-23">[8]</a>, <a href="whatsnew/3.3.html#index-35">[9]</a>, <a href="whatsnew/changelog.html#index-193">[10]</a>
 </li>
-        <li><a href="c-api/init.html#index-31">PYTHONHOME</a>, <a href="c-api/init.html#index-32">[1]</a>, <a href="c-api/init.html#index-6">[2]</a>, <a href="c-api/init_config.html#index-12">[3]</a>, <a href="c-api/intro.html#index-26">[4]</a>, <a href="c-api/intro.html#index-29">[5]</a>, <a href="install/index.html#index-22">[6]</a>, <a href="install/index.html#index-23">[7]</a>, <a href="library/sys_path_init.html#index-2">[8]</a>, <a href="library/sys_path_init.html#index-4">[9]</a>, <a href="library/test.html#index-0">[10]</a>, <a href="using/cmdline.html#envvar-PYTHONHOME">[11]</a>, <a href="using/cmdline.html#index-28">[12]</a>, <a href="using/cmdline.html#index-29">[13]</a>, <a href="using/cmdline.html#index-32">[14]</a>, <a href="using/cmdline.html#index-7">[15]</a>, <a href="using/windows.html#index-33">[16]</a>, <a href="using/windows.html#index-35">[17]</a>, <a href="using/windows.html#index-37">[18]</a>, <a href="whatsnew/3.6.html#index-2">[19]</a>
+        <li><a href="c-api/init.html#index-30">PYTHONHOME</a>, <a href="c-api/init.html#index-31">[1]</a>, <a href="c-api/init.html#index-5">[2]</a>, <a href="c-api/init_config.html#index-12">[3]</a>, <a href="c-api/intro.html#index-21">[4]</a>, <a href="c-api/intro.html#index-24">[5]</a>, <a href="install/index.html#index-21">[6]</a>, <a href="install/index.html#index-22">[7]</a>, <a href="library/sys_path_init.html#index-2">[8]</a>, <a href="library/sys_path_init.html#index-4">[9]</a>, <a href="library/test.html#index-0">[10]</a>, <a href="using/cmdline.html#envvar-PYTHONHOME">[11]</a>, <a href="using/cmdline.html#index-31">[12]</a>, <a href="using/cmdline.html#index-32">[13]</a>, <a href="using/cmdline.html#index-35">[14]</a>, <a href="using/cmdline.html#index-7">[15]</a>, <a href="using/windows.html#index-33">[16]</a>, <a href="using/windows.html#index-35">[17]</a>, <a href="using/windows.html#index-37">[18]</a>, <a href="whatsnew/3.6.html#index-2">[19]</a>
 </li>
-        <li><a href="c-api/init.html#index-7">PYTHONINSPECT</a>, <a href="c-api/init_config.html#index-14">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONINSPECT">[2]</a>, <a href="using/cmdline.html#index-9">[3]</a>, <a href="whatsnew/2.3.html#index-29">[4]</a>
+        <li><a href="c-api/init.html#index-6">PYTHONINSPECT</a>, <a href="c-api/init_config.html#index-14">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONINSPECT">[2]</a>, <a href="using/cmdline.html#index-9">[3]</a>, <a href="whatsnew/2.3.html#index-29">[4]</a>
 </li>
-        <li><a href="library/stdtypes.html#index-67">PYTHONINTMAXSTRDIGITS</a>, <a href="library/stdtypes.html#index-68">[1]</a>, <a href="library/sys.html#index-17">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONINTMAXSTRDIGITS">[3]</a>, <a href="using/cmdline.html#index-23">[4]</a>, <a href="whatsnew/changelog.html#index-1">[5]</a>
+        <li><a href="library/stdtypes.html#index-67">PYTHONINTMAXSTRDIGITS</a>, <a href="library/stdtypes.html#index-68">[1]</a>, <a href="library/sys.html#index-17">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONINTMAXSTRDIGITS">[3]</a>, <a href="using/cmdline.html#index-25">[4]</a>, <a href="whatsnew/changelog.html#index-2">[5]</a>
 </li>
-        <li><a href="c-api/init.html#index-18">PYTHONIOENCODING</a>, <a href="c-api/init.html#index-19">[1]</a>, <a href="c-api/init_config.html#index-25">[2]</a>, <a href="library/os.html#index-1">[3]</a>, <a href="library/sys.html#index-35">[4]</a>, <a href="using/cmdline.html#envvar-PYTHONIOENCODING">[5]</a>, <a href="using/cmdline.html#index-41">[6]</a>, <a href="whatsnew/2.6.html#index-21">[7]</a>, <a href="whatsnew/3.4.html#index-54">[8]</a>
+        <li><a href="c-api/init.html#index-17">PYTHONIOENCODING</a>, <a href="c-api/init.html#index-18">[1]</a>, <a href="c-api/init_config.html#index-25">[2]</a>, <a href="library/os.html#index-1">[3]</a>, <a href="library/sys.html#index-35">[4]</a>, <a href="using/cmdline.html#envvar-PYTHONIOENCODING">[5]</a>, <a href="using/cmdline.html#index-44">[6]</a>, <a href="whatsnew/2.6.html#index-21">[7]</a>, <a href="whatsnew/3.4.html#index-54">[8]</a>
 </li>
-        <li><a href="c-api/init.html#index-8">PYTHONLEGACYWINDOWSFSENCODING</a>, <a href="c-api/init_config.html#index-1">[1]</a>, <a href="library/sys.html#index-33">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONLEGACYWINDOWSFSENCODING">[3]</a>, <a href="whatsnew/3.6.html#index-19">[4]</a>
+        <li><a href="c-api/init.html#index-7">PYTHONLEGACYWINDOWSFSENCODING</a>, <a href="c-api/init_config.html#index-1">[1]</a>, <a href="library/sys.html#index-33">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONLEGACYWINDOWSFSENCODING">[3]</a>, <a href="whatsnew/3.6.html#index-19">[4]</a>
 </li>
-        <li><a href="c-api/init.html#index-10">PYTHONLEGACYWINDOWSSTDIO</a>, <a href="c-api/init_config.html#index-15">[1]</a>, <a href="library/sys.html#index-37">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONLEGACYWINDOWSSTDIO">[3]</a>, <a href="using/cmdline.html#index-36">[4]</a>, <a href="whatsnew/3.6.html#index-21">[5]</a>
+        <li><a href="c-api/init.html#index-9">PYTHONLEGACYWINDOWSSTDIO</a>, <a href="c-api/init_config.html#index-15">[1]</a>, <a href="library/sys.html#index-37">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONLEGACYWINDOWSSTDIO">[3]</a>, <a href="using/cmdline.html#index-39">[4]</a>, <a href="whatsnew/3.6.html#index-21">[5]</a>
 </li>
-        <li><a href="c-api/memory.html#index-1">PYTHONMALLOC</a>, <a href="c-api/memory.html#index-3">[1]</a>, <a href="c-api/memory.html#index-4">[2]</a>, <a href="c-api/memory.html#index-5">[3]</a>, <a href="library/devmode.html#index-2">[4]</a>, <a href="library/devmode.html#index-3">[5]</a>, <a href="using/cmdline.html#envvar-PYTHONMALLOC">[6]</a>, <a href="using/cmdline.html#index-39">[7]</a>, <a href="using/configure.html#index-3">[8]</a>, <a href="whatsnew/3.6.html#index-27">[9]</a>, <a href="whatsnew/3.6.html#index-38">[10]</a>, <a href="whatsnew/changelog.html#index-241">[11]</a>
+        <li><a href="c-api/memory.html#index-1">PYTHONMALLOC</a>, <a href="c-api/memory.html#index-3">[1]</a>, <a href="c-api/memory.html#index-4">[2]</a>, <a href="c-api/memory.html#index-5">[3]</a>, <a href="library/devmode.html#index-2">[4]</a>, <a href="library/devmode.html#index-3">[5]</a>, <a href="using/cmdline.html#envvar-PYTHONMALLOC">[6]</a>, <a href="using/cmdline.html#index-42">[7]</a>, <a href="using/configure.html#index-3">[8]</a>, <a href="whatsnew/3.6.html#index-27">[9]</a>, <a href="whatsnew/3.6.html#index-38">[10]</a>, <a href="whatsnew/changelog.html#index-242">[11]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-17">PYTHONMALLOCSTATS</a>, <a href="c-api/memory.html#index-2">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONMALLOCSTATS">[2]</a>, <a href="whatsnew/changelog.html#index-242">[3]</a>
+        <li><a href="c-api/init_config.html#index-17">PYTHONMALLOCSTATS</a>, <a href="c-api/memory.html#index-2">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONMALLOCSTATS">[2]</a>, <a href="whatsnew/changelog.html#index-243">[3]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-6">PYTHONNODEBUGRANGES</a>, <a href="reference/datamodel.html#index-59">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONNODEBUGRANGES">[2]</a>, <a href="using/cmdline.html#index-27">[3]</a>, <a href="whatsnew/3.11.html#index-6">[4]</a>
+        <li><a href="c-api/init_config.html#index-6">PYTHONNODEBUGRANGES</a>, <a href="reference/datamodel.html#index-60">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONNODEBUGRANGES">[2]</a>, <a href="using/cmdline.html#index-30">[3]</a>, <a href="whatsnew/3.11.html#index-6">[4]</a>
 </li>
-        <li><a href="c-api/init.html#index-12">PYTHONNOUSERSITE</a>, <a href="c-api/init_config.html#index-27">[1]</a>, <a href="library/site.html#index-8">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONNOUSERSITE">[3]</a>, <a href="whatsnew/2.6.html#index-6">[4]</a>
+        <li><a href="c-api/init.html#index-11">PYTHONNOUSERSITE</a>, <a href="c-api/init_config.html#index-27">[1]</a>, <a href="library/site.html#index-8">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONNOUSERSITE">[3]</a>, <a href="whatsnew/2.6.html#index-6">[4]</a>
 </li>
-        <li><a href="c-api/init.html#index-13">PYTHONOPTIMIZE</a>, <a href="c-api/init_config.html#index-20">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONOPTIMIZE">[2]</a>, <a href="using/cmdline.html#index-12">[3]</a>
+        <li><a href="c-api/init.html#index-12">PYTHONOPTIMIZE</a>, <a href="c-api/init_config.html#index-20">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONOPTIMIZE">[2]</a>, <a href="using/cmdline.html#index-12">[3]</a>
 </li>
-        <li><a href="c-api/init.html#index-5">PYTHONPATH</a>, <a href="c-api/init_config.html#index-19">[1]</a>, <a href="c-api/intro.html#index-27">[2]</a>, <a href="c-api/intro.html#index-30">[3]</a>, <a href="extending/building.html#index-0">[4]</a>, <a href="install/index.html#index-24">[5]</a>, <a href="install/index.html#index-25">[6]</a>, <a href="library/cgi.html#index-4">[7]</a>, <a href="library/sys.html#index-22">[8]</a>, <a href="library/sys.html#index-23">[9]</a>, <a href="library/sys_path_init.html#index-0">[10]</a>, <a href="library/sys_path_init.html#index-1">[11]</a>, <a href="library/test.html#index-1">[12]</a>, <a href="tutorial/modules.html#index-14">[13]</a>, <a href="tutorial/modules.html#index-17">[14]</a>, <a href="tutorial/modules.html#index-18">[15]</a>, <a href="using/cmdline.html#envvar-PYTHONPATH">[16]</a>, <a href="using/cmdline.html#index-31">[17]</a>, <a href="using/cmdline.html#index-33">[18]</a>, <a href="using/cmdline.html#index-34">[19]</a>, <a href="using/cmdline.html#index-6">[20]</a>, <a href="using/mac.html#index-0">[21]</a>, <a href="using/windows.html#index-11">[22]</a>, <a href="using/windows.html#index-32">[23]</a>, <a href="using/windows.html#index-34">[24]</a>, <a href="using/windows.html#index-36">[25]</a>, <a href="whatsnew/3.4.html#index-56">[26]</a>, <a href="whatsnew/3.4.html#index-57">[27]</a>
+        <li><a href="c-api/init.html#index-4">PYTHONPATH</a>, <a href="c-api/init_config.html#index-19">[1]</a>, <a href="c-api/intro.html#index-22">[2]</a>, <a href="c-api/intro.html#index-25">[3]</a>, <a href="extending/building.html#index-0">[4]</a>, <a href="install/index.html#index-23">[5]</a>, <a href="install/index.html#index-24">[6]</a>, <a href="library/cgi.html#index-4">[7]</a>, <a href="library/sys.html#index-22">[8]</a>, <a href="library/sys.html#index-23">[9]</a>, <a href="library/sys_path_init.html#index-0">[10]</a>, <a href="library/sys_path_init.html#index-1">[11]</a>, <a href="library/test.html#index-1">[12]</a>, <a href="tutorial/modules.html#index-14">[13]</a>, <a href="tutorial/modules.html#index-17">[14]</a>, <a href="tutorial/modules.html#index-18">[15]</a>, <a href="using/cmdline.html#envvar-PYTHONPATH">[16]</a>, <a href="using/cmdline.html#index-34">[17]</a>, <a href="using/cmdline.html#index-36">[18]</a>, <a href="using/cmdline.html#index-37">[19]</a>, <a href="using/cmdline.html#index-6">[20]</a>, <a href="using/mac.html#index-0">[21]</a>, <a href="using/windows.html#index-11">[22]</a>, <a href="using/windows.html#index-32">[23]</a>, <a href="using/windows.html#index-34">[24]</a>, <a href="using/windows.html#index-36">[25]</a>, <a href="whatsnew/3.4.html#index-56">[26]</a>, <a href="whatsnew/3.4.html#index-57">[27]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-18">PYTHONPLATLIBDIR</a>, <a href="library/sys_path_init.html#index-3">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONPLATLIBDIR">[2]</a>, <a href="whatsnew/changelog.html#index-109">[3]</a>
+        <li><a href="c-api/init_config.html#index-18">PYTHONPLATLIBDIR</a>, <a href="library/sys_path_init.html#index-3">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONPLATLIBDIR">[2]</a>, <a href="whatsnew/changelog.html#index-110">[3]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-13">PYTHONPROFILEIMPORTTIME</a>, <a href="using/cmdline.html#envvar-PYTHONPROFILEIMPORTTIME">[1]</a>, <a href="using/cmdline.html#index-24">[2]</a>, <a href="whatsnew/3.7.html#index-27">[3]</a>, <a href="whatsnew/changelog.html#index-200">[4]</a>
+        <li><a href="c-api/init_config.html#index-13">PYTHONPROFILEIMPORTTIME</a>, <a href="using/cmdline.html#envvar-PYTHONPROFILEIMPORTTIME">[1]</a>, <a href="using/cmdline.html#index-26">[2]</a>, <a href="whatsnew/3.7.html#index-27">[3]</a>, <a href="whatsnew/changelog.html#index-201">[4]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-24">PYTHONPYCACHEPREFIX</a>, <a href="library/sys.html#index-7">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONPYCACHEPREFIX">[2]</a>, <a href="using/cmdline.html#index-25">[3]</a>, <a href="whatsnew/3.8.html#index-52">[4]</a>, <a href="whatsnew/changelog.html#index-173">[5]</a>
+        <li><a href="c-api/init_config.html#index-24">PYTHONPYCACHEPREFIX</a>, <a href="library/sys.html#index-7">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONPYCACHEPREFIX">[2]</a>, <a href="using/cmdline.html#index-28">[3]</a>, <a href="whatsnew/3.8.html#index-52">[4]</a>, <a href="whatsnew/changelog.html#index-174">[5]</a>
 </li>
-        <li><a href="whatsnew/changelog.html#index-19">PYTHONREGRTEST_UNICODE_GUARD</a>
+        <li><a href="whatsnew/changelog.html#index-20">PYTHONREGRTEST_UNICODE_GUARD</a>
 </li>
-        <li><a href="c-api/init_config.html#index-3">PYTHONSAFEPATH</a>, <a href="library/security_warnings.html#index-2">[1]</a>, <a href="library/sys.html#index-24">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONSAFEPATH">[3]</a>, <a href="using/cmdline.html#index-16">[4]</a>, <a href="whatsnew/3.11.html#index-1">[5]</a>, <a href="whatsnew/3.11.html#index-21">[6]</a>, <a href="whatsnew/changelog.html#index-10">[7]</a>
+        <li><a href="c-api/init_config.html#index-3">PYTHONSAFEPATH</a>, <a href="library/security_warnings.html#index-2">[1]</a>, <a href="library/sys.html#index-24">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONSAFEPATH">[3]</a>, <a href="using/cmdline.html#index-16">[4]</a>, <a href="whatsnew/3.11.html#index-1">[5]</a>, <a href="whatsnew/3.11.html#index-21">[6]</a>, <a href="whatsnew/changelog.html#index-11">[7]</a>
 </li>
         <li><a href="whatsnew/2.7.html#index-15">PYTHONSHOWALLOCCOUNT</a>
 </li>
         <li><a href="whatsnew/2.7.html#index-14">PYTHONSHOWREFCOUNT</a>
 </li>
-        <li><a href="library/idle.html#index-6">PYTHONSTARTUP</a>, <a href="library/readline.html#index-0">[1]</a>, <a href="library/site.html#index-7">[2]</a>, <a href="library/sys.html#index-18">[3]</a>, <a href="tutorial/appendix.html#index-5">[4]</a>, <a href="using/cmdline.html#envvar-PYTHONSTARTUP">[5]</a>, <a href="using/cmdline.html#index-8">[6]</a>, <a href="whatsnew/3.4.html#index-40">[7]</a>, <a href="whatsnew/3.4.html#index-41">[8]</a>, <a href="whatsnew/changelog.html#index-182">[9]</a>, <a href="whatsnew/changelog.html#index-187">[10]</a>, <a href="whatsnew/changelog.html#index-212">[11]</a>
+        <li><a href="library/idle.html#index-6">PYTHONSTARTUP</a>, <a href="library/readline.html#index-0">[1]</a>, <a href="library/site.html#index-7">[2]</a>, <a href="library/sys.html#index-18">[3]</a>, <a href="tutorial/appendix.html#index-9">[4]</a>, <a href="using/cmdline.html#envvar-PYTHONSTARTUP">[5]</a>, <a href="using/cmdline.html#index-8">[6]</a>, <a href="whatsnew/3.4.html#index-40">[7]</a>, <a href="whatsnew/3.4.html#index-41">[8]</a>, <a href="whatsnew/changelog.html#index-183">[9]</a>, <a href="whatsnew/changelog.html#index-188">[10]</a>, <a href="whatsnew/changelog.html#index-213">[11]</a>
 </li>
-        <li><a href="using/cmdline.html#envvar-PYTHONTHREADDEBUG">PYTHONTHREADDEBUG</a>, <a href="using/configure.html#index-4">[1]</a>, <a href="whatsnew/3.10.html#index-34">[2]</a>, <a href="whatsnew/3.11.html#index-33">[3]</a>, <a href="whatsnew/changelog.html#index-43">[4]</a>
+        <li><a href="using/cmdline.html#envvar-PYTHONTHREADDEBUG">PYTHONTHREADDEBUG</a>, <a href="using/configure.html#index-4">[1]</a>, <a href="whatsnew/3.10.html#index-34">[2]</a>, <a href="whatsnew/3.11.html#index-33">[3]</a>, <a href="whatsnew/changelog.html#index-44">[4]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-26">PYTHONTRACEMALLOC</a>, <a href="library/tracemalloc.html#index-0">[1]</a>, <a href="library/tracemalloc.html#index-1">[2]</a>, <a href="library/tracemalloc.html#index-2">[3]</a>, <a href="using/cmdline.html#envvar-PYTHONTRACEMALLOC">[4]</a>
+        <li><a href="c-api/init_config.html#index-26">PYTHONTRACEMALLOC</a>, <a href="library/tracemalloc.html#index-0">[1]</a>, <a href="library/tracemalloc.html#index-1">[2]</a>, <a href="library/tracemalloc.html#index-2">[3]</a>, <a href="using/cmdline.html#envvar-PYTHONTRACEMALLOC">[4]</a>, <a href="using/cmdline.html#index-24">[5]</a>
 </li>
         <li><a href="library/zoneinfo.html#envvar-PYTHONTZPATH">PYTHONTZPATH</a>, <a href="library/zoneinfo.html#index-2">[1]</a>
 </li>
-        <li><a href="c-api/init.html#index-14">PYTHONUNBUFFERED</a>, <a href="c-api/init_config.html#index-5">[1]</a>, <a href="library/sys.html#index-38">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONUNBUFFERED">[3]</a>, <a href="using/cmdline.html#index-20">[4]</a>, <a href="whatsnew/changelog.html#index-160">[5]</a>
+        <li><a href="c-api/init.html#index-13">PYTHONUNBUFFERED</a>, <a href="c-api/init_config.html#index-5">[1]</a>, <a href="library/sys.html#index-38">[2]</a>, <a href="using/cmdline.html#envvar-PYTHONUNBUFFERED">[3]</a>, <a href="using/cmdline.html#index-20">[4]</a>, <a href="whatsnew/changelog.html#index-161">[5]</a>
 </li>
         <li><a href="library/site.html#index-10">PYTHONUSERBASE</a>, <a href="library/site.html#index-9">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONUSERBASE">[2]</a>, <a href="whatsnew/2.6.html#index-4">[3]</a>
 </li>
         <li><a href="library/test.html#index-2">PYTHONUSERSITE</a>
 </li>
-        <li><a href="c-api/init_config.html#index-2">PYTHONUTF8</a>, <a href="c-api/init_config.html#index-33">[1]</a>, <a href="library/os.html#index-2">[2]</a>, <a href="library/os.html#index-3">[3]</a>, <a href="library/sys.html#index-36">[4]</a>, <a href="using/cmdline.html#envvar-PYTHONUTF8">[5]</a>, <a href="using/cmdline.html#index-42">[6]</a>, <a href="using/windows.html#index-15">[7]</a>, <a href="whatsnew/3.7.html#index-8">[8]</a>
+        <li><a href="c-api/init_config.html#index-2">PYTHONUTF8</a>, <a href="c-api/init_config.html#index-33">[1]</a>, <a href="library/os.html#index-2">[2]</a>, <a href="library/os.html#index-3">[3]</a>, <a href="library/sys.html#index-36">[4]</a>, <a href="using/cmdline.html#envvar-PYTHONUTF8">[5]</a>, <a href="using/cmdline.html#index-27">[6]</a>, <a href="using/cmdline.html#index-45">[7]</a>, <a href="using/windows.html#index-15">[8]</a>, <a href="whatsnew/3.7.html#index-8">[9]</a>
 </li>
-        <li><a href="c-api/init.html#index-15">PYTHONVERBOSE</a>, <a href="c-api/init_config.html#index-28">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONVERBOSE">[2]</a>, <a href="using/cmdline.html#index-21">[3]</a>
+        <li><a href="c-api/init.html#index-14">PYTHONVERBOSE</a>, <a href="c-api/init_config.html#index-28">[1]</a>, <a href="using/cmdline.html#envvar-PYTHONVERBOSE">[2]</a>, <a href="using/cmdline.html#index-21">[3]</a>
 </li>
-        <li><a href="library/io.html#index-3">PYTHONWARNDEFAULTENCODING</a>, <a href="using/cmdline.html#envvar-PYTHONWARNDEFAULTENCODING">[1]</a>, <a href="using/cmdline.html#index-26">[2]</a>, <a href="whatsnew/3.10.html#index-18">[3]</a>, <a href="whatsnew/changelog.html#index-63">[4]</a>
+        <li><a href="library/io.html#index-3">PYTHONWARNDEFAULTENCODING</a>, <a href="using/cmdline.html#envvar-PYTHONWARNDEFAULTENCODING">[1]</a>, <a href="using/cmdline.html#index-29">[2]</a>, <a href="whatsnew/3.10.html#index-18">[3]</a>, <a href="whatsnew/changelog.html#index-64">[4]</a>
 </li>
-        <li><a href="c-api/init_config.html#index-29">PYTHONWARNINGS</a>, <a href="library/devmode.html#index-1">[1]</a>, <a href="library/warnings.html#index-1">[2]</a>, <a href="library/warnings.html#index-2">[3]</a>, <a href="library/warnings.html#index-3">[4]</a>, <a href="library/warnings.html#index-4">[5]</a>, <a href="library/warnings.html#index-5">[6]</a>, <a href="using/cmdline.html#envvar-PYTHONWARNINGS">[7]</a>, <a href="using/cmdline.html#index-22">[8]</a>, <a href="whatsnew/2.7.html#index-1">[9]</a>, <a href="whatsnew/2.7.html#index-8">[10]</a>, <a href="whatsnew/3.2.html#index-10">[11]</a>, <a href="whatsnew/3.7.html#index-36">[12]</a>, <a href="whatsnew/changelog.html#index-9">[13]</a>
+        <li><a href="c-api/init_config.html#index-29">PYTHONWARNINGS</a>, <a href="library/devmode.html#index-1">[1]</a>, <a href="library/warnings.html#index-1">[2]</a>, <a href="library/warnings.html#index-2">[3]</a>, <a href="library/warnings.html#index-3">[4]</a>, <a href="library/warnings.html#index-4">[5]</a>, <a href="library/warnings.html#index-5">[6]</a>, <a href="using/cmdline.html#envvar-PYTHONWARNINGS">[7]</a>, <a href="using/cmdline.html#index-22">[8]</a>, <a href="whatsnew/2.7.html#index-1">[9]</a>, <a href="whatsnew/2.7.html#index-8">[10]</a>, <a href="whatsnew/3.2.html#index-10">[11]</a>, <a href="whatsnew/3.7.html#index-36">[12]</a>, <a href="whatsnew/changelog.html#index-10">[13]</a>
 </li>
-        <li><a href="library/compileall.html#index-1">SOURCE_DATE_EPOCH</a>, <a href="library/py_compile.html#index-3">[1]</a>, <a href="library/py_compile.html#index-6">[2]</a>, <a href="library/py_compile.html#index-7">[3]</a>, <a href="whatsnew/3.7.html#index-31">[4]</a>, <a href="whatsnew/changelog.html#index-175">[5]</a>, <a href="whatsnew/changelog.html#index-191">[6]</a>
+        <li><a href="library/compileall.html#index-1">SOURCE_DATE_EPOCH</a>, <a href="library/py_compile.html#index-3">[1]</a>, <a href="library/py_compile.html#index-6">[2]</a>, <a href="library/py_compile.html#index-7">[3]</a>, <a href="whatsnew/3.7.html#index-31">[4]</a>, <a href="whatsnew/changelog.html#index-176">[5]</a>, <a href="whatsnew/changelog.html#index-192">[6]</a>
 </li>
         <li><a href="library/ssl.html#index-3">SSLKEYLOGFILE</a>, <a href="library/ssl.html#index-4">[1]</a>
 </li>
         <li><a href="library/subprocess.html#index-4">SystemRoot</a>
 </li>
-        <li><a href="faq/gui.html#index-4">TCL_LIBRARY</a>
-</li>
         <li><a href="library/tempfile.html#index-2">TEMP</a>, <a href="using/windows.html#index-7">[1]</a>
 </li>
         <li><a href="library/curses.html#index-1">TERM</a>, <a href="library/curses.html#index-2">[1]</a>
-</li>
-        <li><a href="faq/gui.html#index-5">TK_LIBRARY</a>
 </li>
         <li><a href="library/tempfile.html#index-3">TMP</a>
 </li>
@@ -937,14 +1105,16 @@
 </li>
         <li><a href="library/getpass.html#index-3">USERNAME</a>, <a href="library/os.html#index-11">[1]</a>, <a href="library/os.path.html#index-7">[2]</a>
 </li>
-        <li><a href="install/index.html#index-28">USERPROFILE</a>, <a href="library/os.path.html#index-4">[1]</a>, <a href="whatsnew/3.8.html#index-63">[2]</a>, <a href="whatsnew/3.8.html#index-70">[3]</a>, <a href="whatsnew/changelog.html#index-156">[4]</a>
+        <li><a href="install/index.html#index-26">USERPROFILE</a>, <a href="library/os.path.html#index-4">[1]</a>, <a href="whatsnew/3.8.html#index-63">[2]</a>, <a href="whatsnew/3.8.html#index-70">[3]</a>, <a href="whatsnew/changelog.html#index-157">[4]</a>
 </li>
       </ul></li>
       <li>
     os
 
       <ul>
-        <li><a href="library/os.html#module-os">modülü</a>, <a href="library/posix.html#index-0">[1]</a>
+        <li><a href="library/posix.html#index-0">module</a>
+</li>
+        <li><a href="library/os.html#module-os">modülü</a>
 </li>
       </ul></li>
       <li>
@@ -974,7 +1144,7 @@
         <li><a href="library/json.html#cmdoption-json.tool-arg-outfile">json.tool komut satırı seçeneği</a>
 </li>
       </ul></li>
-      <li><a href="reference/simple_stmts.html#index-3">output</a>
+      <li><a href="howto/clinic.html#term-output"><strong>output</strong></a>, <a href="reference/simple_stmts.html#index-3">[1]</a>
 
       <ul>
         <li><a href="reference/simple_stmts.html#index-3">standard</a>
@@ -1004,6 +1174,8 @@
 </li>
       <li><a href="library/http.cookies.html#http.cookies.Morsel.OutputString">OutputString() (http.cookies.Morsel yöntemi)</a>
 </li>
+      <li><a href="library/tarfile.html#tarfile.OutsideDestinationError">OutsideDestinationError</a>
+</li>
       <li><a href="library/nntplib.html#nntplib.NNTP.over">over() (nntplib.NNTP yöntemi)</a>
 </li>
       <li><a href="library/decimal.html#decimal.Overflow">Overflow (decimal içindeki sınıf)</a>
@@ -1030,7 +1202,7 @@
     overloading
 
       <ul>
-        <li><a href="reference/datamodel.html#index-68">operator</a>
+        <li><a href="reference/datamodel.html#index-69">operator</a>
 </li>
       </ul></li>
       <li><a href="library/curses.html#curses.window.overwrite">overwrite() (curses.window yöntemi)</a>
@@ -1041,31 +1213,6 @@
 </li>
       <li><a href="glossary.html#term-duck-typing"><strong>ördek yazma</strong></a>
 </li>
-      <li>
-    özel durum
-
-      <ul>
-        <li><a href="reference/simple_stmts.html#index-19">AssertionError</a>
-</li>
-        <li><a href="reference/expressions.html#index-40">AttributeError</a>
-</li>
-        <li><a href="reference/expressions.html#index-33">GeneratorExit</a>, <a href="reference/expressions.html#index-37">[1]</a>
-</li>
-        <li><a href="reference/simple_stmts.html#index-34">ImportError</a>
-</li>
-        <li><a href="reference/expressions.html#index-4">NameError</a>
-</li>
-        <li><a href="reference/expressions.html#index-36">StopAsyncIteration</a>
-</li>
-        <li><a href="reference/expressions.html#index-32">StopIteration</a>, <a href="reference/simple_stmts.html#index-26">[1]</a>
-</li>
-        <li><a href="reference/expressions.html#index-63">TypeError</a>
-</li>
-        <li><a href="reference/expressions.html#index-72">ValueError</a>
-</li>
-        <li><a href="reference/expressions.html#index-67">ZeroDivisionError</a>
-</li>
-      </ul></li>
       <li><a href="glossary.html#term-special-method"><strong>özel metod</strong></a>
 </li>
   </ul></td>
@@ -1079,6 +1226,10 @@
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1102,7 +1253,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -1111,14 +1262,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1137,11 +1295,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="7. Girdi ve Çıktı" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/tutorial/inputoutput.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Bir programın çıktısını sunmanın birkaç yolu vardır; veriler okunabilir bir biçimde yazdırılabilir veya ileride kullanılmak üzere bir dosyaya yazılabilir. Bu bölümde bazı olasılıklar tartışılacaktı..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>7. Girdi ve Çıktı &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7. Girdi ve Çıktı &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -154,7 +167,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">Python Öğreticisi</a> &#187;</li>
@@ -164,14 +177,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -182,11 +202,14 @@
           <div class="body" role="main">
             
   <section id="input-and-output">
-<span id="tut-io"></span><h1><span class="section-number">7. </span>Girdi ve Çıktı<a class="headerlink" href="#input-and-output" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="tut-io"></span><h1><span class="section-number">7. </span>Girdi ve Çıktı<a class="headerlink" href="#input-and-output" title="Permalink to this heading">¶</a></h1>
 <p>Bir programın çıktısını sunmanın birkaç yolu vardır; veriler okunabilir bir biçimde yazdırılabilir veya ileride kullanılmak üzere bir dosyaya yazılabilir. Bu bölümde bazı olasılıklar tartışılacaktır.</p>
 <section id="fancier-output-formatting">
-<span id="tut-formatting"></span><h2><span class="section-number">7.1. </span>Güzel Çıktı Biçimlendirmesi<a class="headerlink" href="#fancier-output-formatting" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
-<p>Şimdiye kadar iki değer yazma yolu ile karşılaştık: <em>expression statements</em> ve <a class="reference internal" href="../library/functions.html#print" title="print"><code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code></a> fonksiyonu.  (Üçüncü bir yol, dosya nesnelerinin <code class="xref py py-meth docutils literal notranslate"><span class="pre">write()</span></code> yöntemini kullanmaktır; standart çıktı dosyasına <code class="docutils literal notranslate"><span class="pre">sys.stdout</span></code> olarak başvurulabilir. Bu konuda daha fazla bilgi için Kütüphane Referansı’na bakın.)</p>
+<span id="tut-formatting"></span><h2><span class="section-number">7.1. </span>Güzel Çıktı Biçimlendirmesi<a class="headerlink" href="#fancier-output-formatting" title="Permalink to this heading">¶</a></h2>
+<p>So far we’ve encountered two ways of writing values: <em>expression statements</em> and
+the <a class="reference internal" href="../library/functions.html#print" title="print"><code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code></a> function.  (A third way is using the <a class="reference internal" href="../library/io.html#io.TextIOBase.write" title="io.TextIOBase.write"><code class="xref py py-meth docutils literal notranslate"><span class="pre">write()</span></code></a> method
+of file objects; the standard output file can be referenced as <code class="docutils literal notranslate"><span class="pre">sys.stdout</span></code>.
+See the Library Reference for more information on this.)</p>
 <p>Genellikle, yalnızca boşlukla ayrılmış değerleri yazdırmaktansa, çıktınızın biçimlendirmesi üzerinde daha fazla denetim istersiniz. Çıktıyı biçimlendirmenin birkaç yolu vardır.</p>
 <ul>
 <li><p><a class="reference internal" href="#tut-f-strings"><span class="std std-ref">formatted string literals</span></a> kullanmak için, açılış tırnak işaretinden veya üç tırnak işaretinden önce <code class="docutils literal notranslate"><span class="pre">f</span></code> veya <code class="docutils literal notranslate"><span class="pre">F</span></code> ile bir dize başlatın. Bu dizenin içinde, değişkenlere veya hazır bilgi değerlerine başvurabilen <code class="docutils literal notranslate"><span class="pre">{</span></code> ve <code class="docutils literal notranslate"><span class="pre">}</span></code> karakterleri arasında bir Python ifadesi yazabilirsiniz.</p>
@@ -235,7 +258,7 @@
 </div>
 <p><a class="reference internal" href="../library/string.html#module-string" title="string: Common string operations."><code class="xref py py-mod docutils literal notranslate"><span class="pre">string</span></code></a> modülü bir <a class="reference internal" href="../library/string.html#string.Template" title="string.Template"><code class="xref py py-class docutils literal notranslate"><span class="pre">Template</span></code></a> sınıfını içerir; bu sınıf, <code class="docutils literal notranslate"><span class="pre">$x</span></code> gibi yer tutucuları kullanarak ve bunları bir sözlükten değerlerle değiştirerek, değerleri dizelerle değiştirmenin başka bir yolunu sunar, ancak biçimlendirme üzerinde çok daha az kontrol sağlar.</p>
 <section id="formatted-string-literals">
-<span id="tut-f-strings"></span><h3><span class="section-number">7.1.1. </span>Biçimlendirilmiş Dize Değişmezleri<a class="headerlink" href="#formatted-string-literals" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-f-strings"></span><h3><span class="section-number">7.1.1. </span>Biçimlendirilmiş Dize Değişmezleri<a class="headerlink" href="#formatted-string-literals" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../reference/lexical_analysis.html#f-strings"><span class="std std-ref">Formatted string literals</span></a> (kısaltmak için f-string olarak da adlandırılır), dizenin önüne <code class="docutils literal notranslate"><span class="pre">f</span></code> veya <code class="docutils literal notranslate"><span class="pre">F</span></code> yazarak ve ifadeleri <code class="docutils literal notranslate"><span class="pre">{expression}</span></code> olarak yazarak Python ifadelerinin değerini bir dizenin içine eklemenize olanak tanır.</p>
 <p>Opsiyonel biçim belirleyicisi ifadeyi izleyebilir. Bu, değerin nasıl biçimlendirileceğini daha fazla denetlemenizi sağlar. Aşağıdaki örnek pi sayısını ondalık sayıdan sonra üç basamağa yuvarlar:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">math</span>
@@ -272,7 +295,7 @@
 <p><code class="docutils literal notranslate"><span class="pre">=</span></code> belirtici hakkında daha fazla bilgi için <a class="reference internal" href="../whatsnew/3.8.html#bpo-36817-whatsnew"><span class="std std-ref">kendi kendini belgeleyen ifadeler</span></a> konusuna bakın. Bu biçim belirtimleriyle ilgili bir referans için, <a class="reference internal" href="../library/string.html#formatspec"><span class="std std-ref">Format Specification Mini-Language</span></a> için başvuru kılavuzuna bakın.</p>
 </section>
 <section id="the-string-format-method">
-<span id="tut-string-format"></span><h3><span class="section-number">7.1.2. </span>String format() Metodu<a class="headerlink" href="#the-string-format-method" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-string-format"></span><h3><span class="section-number">7.1.2. </span>String format() Metodu<a class="headerlink" href="#the-string-format-method" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/stdtypes.html#str.format" title="str.format"><code class="xref py py-meth docutils literal notranslate"><span class="pre">str.format()</span></code></a> metodunun temel kullanımı şöyle görünür:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;We are the </span><span class="si">{}</span><span class="s1"> who say &quot;</span><span class="si">{}</span><span class="s1">!&quot;&#39;</span><span class="o">.</span><span class="n">format</span><span class="p">(</span><span class="s1">&#39;knights&#39;</span><span class="p">,</span> <span class="s1">&#39;Ni&#39;</span><span class="p">))</span>
 <span class="go">We are the knights who say &quot;Ni!&quot;</span>
@@ -330,7 +353,7 @@
 <p><a class="reference internal" href="../library/stdtypes.html#str.format" title="str.format"><code class="xref py py-meth docutils literal notranslate"><span class="pre">str.format()</span></code></a> ile dize biçimlendirmeye tam bir genel bakış için bkz. <a class="reference internal" href="../library/string.html#formatstrings"><span class="std std-ref">Format String Syntax</span></a>.</p>
 </section>
 <section id="manual-string-formatting">
-<h3><span class="section-number">7.1.3. </span>Manuel Dize Biçimlendirmesi<a class="headerlink" href="#manual-string-formatting" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">7.1.3. </span>Manuel Dize Biçimlendirmesi<a class="headerlink" href="#manual-string-formatting" title="Permalink to this heading">¶</a></h3>
 <p>Manuel olarak biçimlendirilmiş aynı kare ve küp tablosu aşağıdadır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">for</span> <span class="n">x</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">11</span><span class="p">):</span>
 <span class="gp">... </span>    <span class="nb">print</span><span class="p">(</span><span class="nb">repr</span><span class="p">(</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="n">rjust</span><span class="p">(</span><span class="mi">2</span><span class="p">),</span> <span class="nb">repr</span><span class="p">(</span><span class="n">x</span><span class="o">*</span><span class="n">x</span><span class="p">)</span><span class="o">.</span><span class="n">rjust</span><span class="p">(</span><span class="mi">3</span><span class="p">),</span> <span class="n">end</span><span class="o">=</span><span class="s1">&#39; &#39;</span><span class="p">)</span>
@@ -362,7 +385,7 @@
 </div>
 </section>
 <section id="old-string-formatting">
-<h3><span class="section-number">7.1.4. </span>Eski dize biçimlendirmesi<a class="headerlink" href="#old-string-formatting" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3><span class="section-number">7.1.4. </span>Eski dize biçimlendirmesi<a class="headerlink" href="#old-string-formatting" title="Permalink to this heading">¶</a></h3>
 <p>% operatör (modulo) dize biçimlendirmesi için de kullanılabilir. <code class="docutils literal notranslate"><span class="pre">'string'</span> <span class="pre">%</span> <span class="pre">values</span></code> göz önüne alındığında, <code class="docutils literal notranslate"><span class="pre">string</span></code> öğesindeki <code class="docutils literal notranslate"><span class="pre">%</span></code> örnekleri sıfır veya daha fazla <code class="docutils literal notranslate"><span class="pre">values</span></code> öğesiyle değiştirilir. Bu işlem genellikle dize enterpolasyonu olarak bilinir. Mesela:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">math</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">print</span><span class="p">(</span><span class="s1">&#39;The value of pi is approximately </span><span class="si">%5.3f</span><span class="s1">.&#39;</span> <span class="o">%</span> <span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
@@ -373,7 +396,7 @@
 </section>
 </section>
 <section id="reading-and-writing-files">
-<span id="tut-files"></span><h2><span class="section-number">7.2. </span>Dosyaları Okuma ve Yazma<a class="headerlink" href="#reading-and-writing-files" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-files"></span><h2><span class="section-number">7.2. </span>Dosyaları Okuma ve Yazma<a class="headerlink" href="#reading-and-writing-files" title="Permalink to this heading">¶</a></h2>
 <p id="index-0"><a class="reference internal" href="../library/functions.html#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> bir <a class="reference internal" href="../glossary.html#term-file-object"><span class="xref std std-term">file object</span></a> döndürür ve en yaygın olarak iki konum argümanı ve bir anahtar sözcük argümanı ile kullanılır: <code class="docutils literal notranslate"><span class="pre">open(filename,</span> <span class="pre">mode,</span> <span class="pre">encoding=None)</span></code></p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">f</span> <span class="o">=</span> <span class="nb">open</span><span class="p">(</span><span class="s1">&#39;workfile&#39;</span><span class="p">,</span> <span class="s1">&#39;w&#39;</span><span class="p">,</span> <span class="n">encoding</span><span class="o">=</span><span class="s2">&quot;utf-8&quot;</span><span class="p">)</span>
 </pre></div>
@@ -404,7 +427,7 @@
 </pre></div>
 </div>
 <section id="methods-of-file-objects">
-<span id="tut-filemethods"></span><h3><span class="section-number">7.2.1. </span>Dosya Nesnelerinin Metotları<a class="headerlink" href="#methods-of-file-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-filemethods"></span><h3><span class="section-number">7.2.1. </span>Dosya Nesnelerinin Metotları<a class="headerlink" href="#methods-of-file-objects" title="Permalink to this heading">¶</a></h3>
 <p>Bu bölümdeki örneklerin geri kalanı, <code class="docutils literal notranslate"><span class="pre">f</span></code> adlı bir dosya nesnesinin zaten oluşturulduğunu varsayar.</p>
 <p>Bir dosyanın içeriğini okumak için, bir miktar veriyi okuyan ve dize (metin modunda) veya bayt nesnesi (ikili modda) olarak döndüren <code class="docutils literal notranslate"><span class="pre">f.read(size)</span></code> öğesini çağırın. <em>size</em> isteğe bağlı bir sayısal parametredir.  <em>size</em> boş bırakıldığında veya negatif olduğunda, dosyanın tüm içeriği okunur ve döndürülür; dosya makinenizin belleğinden iki kat daha büyükse bu sizin sorununuzdur. Aksi takdirde, en fazla <em>size</em> karakterleri (metin modunda) veya <em>size</em> bayt (ikili modda) okunur ve döndürülür. Dosyanın sonuna ulaşıldıysa, <code class="docutils literal notranslate"><span class="pre">f.read()</span></code> boş bir dize (<code class="docutils literal notranslate"><span class="pre">''</span></code>) döndürür.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">f</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
@@ -459,11 +482,18 @@
 </pre></div>
 </div>
 <p>Metin dosyalarında (mod dizesinde <code class="docutils literal notranslate"><span class="pre">b</span></code> olmadan açılanlar), yalnızca dosyanın başına göre aramalara izin verilir (dosyanın sonuna <code class="docutils literal notranslate"><span class="pre">seek(0,</span> <span class="pre">2)</span></code> ile arayan özel durum) ve tek geçerli <em>offset</em> değerleri <code class="docutils literal notranslate"><span class="pre">f.tell()</span></code> veya sıfırdan döndürülen değerlerdir. Başka herhangi bir <em>offset</em> değeri tanımsız davranış üretir.</p>
-<p>Dosya nesnelerinin daha az kullanılan <code class="xref py py-meth docutils literal notranslate"><span class="pre">isatty()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">truncate()</span></code> gibi bazı ek metotları vardır; dosya nesneleri için eksiksiz bir kılavuz için Kütüphane Referansı’na bakın.</p>
+<p>File objects have some additional methods, such as <a class="reference internal" href="../library/io.html#io.IOBase.isatty" title="io.IOBase.isatty"><code class="xref py py-meth docutils literal notranslate"><span class="pre">isatty()</span></code></a> and
+<a class="reference internal" href="../library/io.html#io.IOBase.truncate" title="io.IOBase.truncate"><code class="xref py py-meth docutils literal notranslate"><span class="pre">truncate()</span></code></a> which are less frequently used; consult the Library
+Reference for a complete guide to file objects.</p>
 </section>
 <section id="saving-structured-data-with-json">
-<span id="tut-json"></span><h3><span class="section-number">7.2.2. </span>Yapılandırılmış verileri <a class="reference internal" href="../library/json.html#module-json" title="json: Encode and decode the JSON format."><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code></a> ile kaydetme<a class="headerlink" href="#saving-structured-data-with-json" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p id="index-1">Dizeler bir dosyaya kolayca yazılabilir ve dosyadan okunabilir.  Sayılar biraz daha fazla çaba gerektirir, çünkü <code class="xref py py-meth docutils literal notranslate"><span class="pre">read()</span></code> yöntemi yalnızca <code class="docutils literal notranslate"><span class="pre">'123'</span></code> gibi bir dize alan ve sayısal değeri 123’ü döndüren <a class="reference internal" href="../library/functions.html#int" title="int"><code class="xref py py-func docutils literal notranslate"><span class="pre">int()</span></code></a> gibi bir işleve geçirilmesi gereken dizeleri döndürür.  İç içe geçmiş listeler ve sözlükler gibi daha karmaşık veri türlerini kaydetmek istediğinizde, elle ayrıştırma ve seri hale getirmek karmaşık hale gelir.</p>
+<span id="tut-json"></span><h3><span class="section-number">7.2.2. </span>Yapılandırılmış verileri <a class="reference internal" href="../library/json.html#module-json" title="json: Encode and decode the JSON format."><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code></a> ile kaydetme<a class="headerlink" href="#saving-structured-data-with-json" title="Permalink to this heading">¶</a></h3>
+<p id="index-1">Strings can easily be written to and read from a file.  Numbers take a bit more
+effort, since the <a class="reference internal" href="../library/io.html#io.TextIOBase.read" title="io.TextIOBase.read"><code class="xref py py-meth docutils literal notranslate"><span class="pre">read()</span></code></a> method only returns strings, which will have to
+be passed to a function like <a class="reference internal" href="../library/functions.html#int" title="int"><code class="xref py py-func docutils literal notranslate"><span class="pre">int()</span></code></a>, which takes a string like <code class="docutils literal notranslate"><span class="pre">'123'</span></code>
+and returns its numeric value 123.  When you want to save more complex data
+types like nested lists and dictionaries, parsing and serializing by hand
+becomes complicated.</p>
 <p>Python, kullanıcıların karmaşık veri türlerini dosyalara kaydetmek için sürekli olarak kod yazmasını ve hata ayıklamasını sağlamak yerine, <a class="reference external" href="https://json.org">JSON (JavaScript Object Notation)</a> adlı popüler veri değişim biçimini kullanmanıza olanak tanır.  <a class="reference internal" href="../library/json.html#module-json" title="json: Encode and decode the JSON format."><code class="xref py py-mod docutils literal notranslate"><span class="pre">json</span></code></a> adlı standart modül, Python veri hiyerarşilerini alabilir ve bunları dize temsillerine dönüştürebilir; bu işleme <em class="dfn">serializing</em> adı verilir.  Dize gösteriminden verilerin yeniden yapılandırılmasına <em class="dfn">deserializing</em> denir.  Serileştirme ve seri durumdan çıkarma arasında, nesneyi temsil eden dizi bir dosyada veya veride saklanmış olabilir veya bir ağ bağlantısı üzerinden uzaktaki bir makineye gönderilmiş olabilir.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
@@ -548,6 +578,10 @@
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -577,7 +611,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >Python Öğreticisi</a> &#187;</li>
@@ -587,14 +621,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -613,11 +654,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

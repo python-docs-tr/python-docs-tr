@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="The Python Standard Library" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/index.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="While The Python Language Reference describes the exact syntax and semantics of the Python language, this library reference manual describes the standard library that is distributed with Python. It..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>The Python Standard Library &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Python Standard Library &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="../reference/grammar.html"
@@ -133,7 +146,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">The Python Standard Library</a></li>
@@ -142,14 +155,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -160,7 +180,7 @@
           <div class="body" role="main">
             
   <section id="the-python-standard-library">
-<span id="library-index"></span><h1>The Python Standard Library<a class="headerlink" href="#the-python-standard-library" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="library-index"></span><h1>The Python Standard Library<a class="headerlink" href="#the-python-standard-library" title="Permalink to this heading">¶</a></h1>
 <p>While <a class="reference internal" href="../reference/index.html#reference-index"><span class="std std-ref">The Python Language Reference</span></a> describes the exact syntax and
 semantics of the Python language, this library reference manual
 describes the standard library that is distributed with Python. It also
@@ -191,8 +211,77 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
 <li class="toctree-l2"><a class="reference internal" href="intro.html#notes-on-availability">Notes on availability</a></li>
 </ul>
 </li>
-<li class="toctree-l1"><a class="reference internal" href="functions.html">Gömülü Fonksiyonlar</a></li>
+<li class="toctree-l1"><a class="reference internal" href="functions.html">Gömülü Fonksiyonlar</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#abs"><code class="docutils literal notranslate"><span class="pre">abs()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#aiter"><code class="docutils literal notranslate"><span class="pre">aiter()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#all"><code class="docutils literal notranslate"><span class="pre">all()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#anext"><code class="docutils literal notranslate"><span class="pre">anext()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#any"><code class="docutils literal notranslate"><span class="pre">any()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#ascii"><code class="docutils literal notranslate"><span class="pre">ascii()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#bin"><code class="docutils literal notranslate"><span class="pre">bin()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#bool"><code class="docutils literal notranslate"><span class="pre">bool</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#breakpoint"><code class="docutils literal notranslate"><span class="pre">breakpoint()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#callable"><code class="docutils literal notranslate"><span class="pre">callable()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#chr"><code class="docutils literal notranslate"><span class="pre">chr()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#classmethod"><code class="docutils literal notranslate"><span class="pre">classmethod()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#compile"><code class="docutils literal notranslate"><span class="pre">compile()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#complex"><code class="docutils literal notranslate"><span class="pre">complex</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#delattr"><code class="docutils literal notranslate"><span class="pre">delattr()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#dir"><code class="docutils literal notranslate"><span class="pre">dir()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#divmod"><code class="docutils literal notranslate"><span class="pre">divmod()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#enumerate"><code class="docutils literal notranslate"><span class="pre">enumerate()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#eval"><code class="docutils literal notranslate"><span class="pre">eval()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#exec"><code class="docutils literal notranslate"><span class="pre">exec()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#filter"><code class="docutils literal notranslate"><span class="pre">filter()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#float"><code class="docutils literal notranslate"><span class="pre">float</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#format"><code class="docutils literal notranslate"><span class="pre">format()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#getattr"><code class="docutils literal notranslate"><span class="pre">getattr()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#globals"><code class="docutils literal notranslate"><span class="pre">globals()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#hasattr"><code class="docutils literal notranslate"><span class="pre">hasattr()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#hash"><code class="docutils literal notranslate"><span class="pre">hash()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#help"><code class="docutils literal notranslate"><span class="pre">help()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#hex"><code class="docutils literal notranslate"><span class="pre">hex()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#id"><code class="docutils literal notranslate"><span class="pre">id()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#input"><code class="docutils literal notranslate"><span class="pre">input()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#int"><code class="docutils literal notranslate"><span class="pre">int</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#isinstance"><code class="docutils literal notranslate"><span class="pre">isinstance()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#issubclass"><code class="docutils literal notranslate"><span class="pre">issubclass()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#iter"><code class="docutils literal notranslate"><span class="pre">iter()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#len"><code class="docutils literal notranslate"><span class="pre">len()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#locals"><code class="docutils literal notranslate"><span class="pre">locals()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#map"><code class="docutils literal notranslate"><span class="pre">map()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#max"><code class="docutils literal notranslate"><span class="pre">max()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#min"><code class="docutils literal notranslate"><span class="pre">min()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#next"><code class="docutils literal notranslate"><span class="pre">next()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#object"><code class="docutils literal notranslate"><span class="pre">object</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#oct"><code class="docutils literal notranslate"><span class="pre">oct()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#open"><code class="docutils literal notranslate"><span class="pre">open()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#ord"><code class="docutils literal notranslate"><span class="pre">ord()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#pow"><code class="docutils literal notranslate"><span class="pre">pow()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#print"><code class="docutils literal notranslate"><span class="pre">print()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#property"><code class="docutils literal notranslate"><span class="pre">property</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#repr"><code class="docutils literal notranslate"><span class="pre">repr()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#reversed"><code class="docutils literal notranslate"><span class="pre">reversed()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#round"><code class="docutils literal notranslate"><span class="pre">round()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#setattr"><code class="docutils literal notranslate"><span class="pre">setattr()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#slice"><code class="docutils literal notranslate"><span class="pre">slice</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#sorted"><code class="docutils literal notranslate"><span class="pre">sorted()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#staticmethod"><code class="docutils literal notranslate"><span class="pre">staticmethod()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#sum"><code class="docutils literal notranslate"><span class="pre">sum()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#super"><code class="docutils literal notranslate"><span class="pre">super</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#type"><code class="docutils literal notranslate"><span class="pre">type</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#vars"><code class="docutils literal notranslate"><span class="pre">vars()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#zip"><code class="docutils literal notranslate"><span class="pre">zip()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="functions.html#import__"><code class="docutils literal notranslate"><span class="pre">__import__()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l1"><a class="reference internal" href="constants.html">Built-in Constants</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="constants.html#False"><code class="docutils literal notranslate"><span class="pre">False</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="constants.html#True"><code class="docutils literal notranslate"><span class="pre">True</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="constants.html#None"><code class="docutils literal notranslate"><span class="pre">None</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="constants.html#NotImplemented"><code class="docutils literal notranslate"><span class="pre">NotImplemented</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="constants.html#Ellipsis"><code class="docutils literal notranslate"><span class="pre">Ellipsis</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="constants.html#debug__"><code class="docutils literal notranslate"><span class="pre">__debug__</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="constants.html#constants-added-by-the-site-module">Constants added by the <code class="xref py py-mod docutils literal notranslate"><span class="pre">site</span></code> module</a></li>
 </ul>
 </li>
@@ -446,9 +535,6 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
 <li class="toctree-l2"><a class="reference internal" href="typing.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">typing</span></code> — Support for type hints</a></li>
 <li class="toctree-l2"><a class="reference internal" href="pydoc.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">pydoc</span></code> — Documentation generator and online help system</a></li>
 <li class="toctree-l2"><a class="reference internal" href="devmode.html">Python Development Mode</a></li>
-<li class="toctree-l2"><a class="reference internal" href="devmode.html#effects-of-the-python-development-mode">Effects of the Python Development Mode</a></li>
-<li class="toctree-l2"><a class="reference internal" href="devmode.html#resourcewarning-example">ResourceWarning Example</a></li>
-<li class="toctree-l2"><a class="reference internal" href="devmode.html#bad-file-descriptor-error-example">Bad file descriptor error example</a></li>
 <li class="toctree-l2"><a class="reference internal" href="doctest.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">doctest</span></code> — Test interactive Python examples</a></li>
 <li class="toctree-l2"><a class="reference internal" href="unittest.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest</span></code> — Unit testing framework</a></li>
 <li class="toctree-l2"><a class="reference internal" href="unittest.mock.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">unittest.mock</span></code> — mock object library</a></li>
@@ -511,10 +597,9 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
 <li class="toctree-l2"><a class="reference internal" href="modulefinder.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">modulefinder</span></code> — Find modules used by a script</a></li>
 <li class="toctree-l2"><a class="reference internal" href="runpy.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">runpy</span></code> — Locating and executing Python modules</a></li>
 <li class="toctree-l2"><a class="reference internal" href="importlib.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib</span></code> — The implementation of <code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a></li>
-<li class="toctree-l2"><a class="reference internal" href="importlib.resources.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.resources</span></code> – Resources</a></li>
-<li class="toctree-l2"><a class="reference internal" href="importlib.resources.html#deprecated-functions">Deprecated functions</a></li>
+<li class="toctree-l2"><a class="reference internal" href="importlib.resources.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.resources</span></code> – Package resource reading, opening and access</a></li>
 <li class="toctree-l2"><a class="reference internal" href="importlib.resources.abc.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.resources.abc</span></code> – Abstract base classes for resources</a></li>
-<li class="toctree-l2"><a class="reference internal" href="importlib.metadata.html">Using <code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.metadata</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="importlib.metadata.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.metadata</span></code> – Accessing package metadata</a></li>
 <li class="toctree-l2"><a class="reference internal" href="sys_path_init.html">The initialization of the <code class="xref py py-data docutils literal notranslate"><span class="pre">sys.path</span></code> module search path</a></li>
 </ul>
 </li>
@@ -611,6 +696,10 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -640,7 +729,7 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">The Python Standard Library</a></li>
@@ -649,14 +738,21 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -675,11 +771,11 @@ the <a class="reference external" href="https://pypi.org">Python Package Index</
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

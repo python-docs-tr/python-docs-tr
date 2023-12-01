@@ -6,21 +6,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dizin &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizin &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css" />
     
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
     <script src="_static/translations.js"></script>
     
     <script src="_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="about.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
@@ -39,35 +39,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+<link rel="stylesheet" href="_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="_static/py.svg" />
             <script type="text/javascript" src="_static/copybutton.js"></script>
-            <script type="text/javascript" src="_static/menu.js"></script> 
+            <script type="text/javascript" src="_static/menu.js"></script>
+            <script type="text/javascript" src="_static/search-focus.js"></script>
+            <script type="text/javascript" src="_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
         </nav>
     </div>
 </div>
@@ -93,7 +106,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -102,14 +115,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -179,30 +199,32 @@
         <li><a href="reference/datamodel.html#object.__anext__">(object yöntemi)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-48">__annotations__ (class attribute)</a>
+      <li><a href="reference/datamodel.html#index-49">__annotations__ (class attribute)</a>
 
       <ul>
-        <li><a href="reference/datamodel.html#index-34">(function attribute)</a>
+        <li><a href="reference/datamodel.html#index-35">(function attribute)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-43">(module attribute)</a>
+        <li><a href="reference/datamodel.html#index-44">(module attribute)</a>
 </li>
       </ul></li>
       <li><a href="library/stdtypes.html#genericalias.__args__">__args__ (genericalias özniteliği)</a>
 </li>
       <li><a href="reference/datamodel.html#object.__await__">__await__() (object yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-48">__bases__ (class attribute)</a>
+      <li><a href="reference/datamodel.html#index-49">__bases__ (class attribute)</a>
 
       <ul>
         <li><a href="library/stdtypes.html#class.__bases__">(class özniteliği)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-95">__bool__() (object method)</a>
+      <li><a href="reference/datamodel.html#index-96">__bool__() (object method)</a>
 
       <ul>
         <li><a href="reference/datamodel.html#object.__bool__">(object yöntemi)</a>
 </li>
       </ul></li>
+      <li><a href="library/typing.html#typing.TypeVar.__bound__">__bound__ (typing.TypeVar özniteliği)</a>
+</li>
       <li><a href="library/sys.html#sys.__breakpointhook__">__breakpointhook__ (sys modülü içinde)</a>
 </li>
       <li><a href="library/email.message.html#email.message.EmailMessage.__bytes__">__bytes__() (email.message.EmailMessage yöntemi)</a>
@@ -218,7 +240,7 @@
       <li><a href="library/email.headerregistry.html#email.headerregistry.HeaderRegistry.__call__">__call__() (email.headerregistry.HeaderRegistry yöntemi)</a>
 
       <ul>
-        <li><a href="library/enum.html#enum.Enum.__call__">(enum.Enum yöntemi)</a>
+        <li><a href="library/enum.html#enum.EnumType.__call__">(enum.EnumType yöntemi)</a>
 </li>
         <li><a href="reference/expressions.html#index-56">(object method)</a>
 </li>
@@ -243,25 +265,25 @@
         <li><a href="reference/datamodel.html#object.__ceil__">(object yöntemi)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-52">__class__ (instance attribute)</a>
+      <li><a href="reference/datamodel.html#index-53">__class__ (instance attribute)</a>
 
       <ul>
         <li><a href="library/stdtypes.html#instance.__class__">(instance özniteliği)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-89">(method cell)</a>
+        <li><a href="reference/datamodel.html#index-90">(method cell)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-80">(module attribute)</a>
+        <li><a href="reference/datamodel.html#index-81">(module attribute)</a>
 </li>
         <li><a href="library/unittest.mock.html#unittest.mock.Mock.__class__">(unittest.mock.Mock özniteliği)</a>
 </li>
       </ul></li>
       <li><a href="reference/datamodel.html#object.__class_getitem__">__class_getitem__() (object sınıf yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-89">__classcell__ (class namespace entry)</a>
+      <li><a href="reference/datamodel.html#index-90">__classcell__ (class namespace entry)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-34">__closure__ (function attribute)</a>
+      <li><a href="reference/datamodel.html#index-35">__closure__ (function attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-34">__code__ (function attribute)</a>
+      <li><a href="reference/datamodel.html#index-35">__code__ (function attribute)</a>
 
       <ul>
         <li><a href="library/stdtypes.html#index-62">(function object attribute)</a>
@@ -270,6 +292,8 @@
       <li><a href="reference/datamodel.html#object.__complex__">__complex__() (object yöntemi)</a>
 </li>
       <li><a href="library/operator.html#operator.__concat__">__concat__() (operator modülü içinde)</a>
+</li>
+      <li><a href="library/typing.html#typing.TypeVar.__constraints__">__constraints__ (typing.TypeVar özniteliği)</a>
 </li>
       <li><a href="library/email.message.html#email.message.EmailMessage.__contains__">__contains__() (email.message.EmailMessage yöntemi)</a>
 
@@ -293,7 +317,11 @@
         <li><a href="library/traceback.html#traceback.TracebackException.__context__">(traceback.TracebackException özniteliği)</a>
 </li>
       </ul></li>
+      <li><a href="library/typing.html#typing.TypeVar.__contravariant__">__contravariant__ (typing.TypeVar özniteliği)</a>
+</li>
       <li><a href="library/copy.html#index-1">__copy__() (copy protocol)</a>
+</li>
+      <li><a href="library/typing.html#typing.TypeVar.__covariant__">__covariant__ (typing.TypeVar özniteliği)</a>
 </li>
       <li><a href="reference/simple_stmts.html#index-19">__debug__</a>
 
@@ -303,7 +331,7 @@
       </ul></li>
       <li><a href="library/copy.html#index-1">__deepcopy__() (copy protocol)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-34">__defaults__ (function attribute)</a>
+      <li><a href="reference/datamodel.html#index-35">__defaults__ (function attribute)</a>
 </li>
       <li><a href="library/io.html#io.IOBase.__del__">__del__() (io.IOBase yöntemi)</a>
 
@@ -329,19 +357,19 @@
         <li><a href="library/operator.html#operator.__delitem__">(operator modülü içinde)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-48">__dict__ (class attribute)</a>
+      <li><a href="reference/datamodel.html#index-49">__dict__ (class attribute)</a>
 
       <ul>
-        <li><a href="reference/datamodel.html#index-34">(function attribute)</a>
+        <li><a href="reference/datamodel.html#index-35">(function attribute)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-52">(instance attribute)</a>
+        <li><a href="reference/datamodel.html#index-53">(instance attribute)</a>
 </li>
-        <li><a href="c-api/module.html#index-3">(module attribute)</a>, <a href="reference/datamodel.html#index-44">[1]</a>
+        <li><a href="c-api/module.html#index-3">(module attribute)</a>, <a href="reference/datamodel.html#index-45">[1]</a>
 </li>
         <li><a href="library/stdtypes.html#object.__dict__">(object özniteliği)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-80">__dir__ (module attribute)</a>
+      <li><a href="reference/datamodel.html#index-81">__dir__ (module attribute)</a>
 </li>
       <li><a href="library/enum.html#enum.Enum.__dir__">__dir__() (enum.Enum yöntemi)</a>
 
@@ -357,14 +385,14 @@
 </li>
       <li><a href="reference/datamodel.html#object.__divmod__">__divmod__() (object yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-48">__doc__ (class attribute)</a>
+      <li><a href="reference/datamodel.html#index-49">__doc__ (class attribute)</a>
 
       <ul>
-        <li><a href="reference/datamodel.html#index-34">(function attribute)</a>
+        <li><a href="reference/datamodel.html#index-35">(function attribute)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-36">(method attribute)</a>
+        <li><a href="reference/datamodel.html#index-37">(method attribute)</a>
 </li>
-        <li><a href="c-api/module.html#index-2">(module attribute)</a>, <a href="reference/datamodel.html#index-43">[1]</a>
+        <li><a href="c-api/module.html#index-2">(module attribute)</a>, <a href="reference/datamodel.html#index-44">[1]</a>
 </li>
         <li><a href="library/types.html#types.ModuleType.__doc__">(types.ModuleType özniteliği)</a>
 </li>
@@ -408,7 +436,7 @@
       <li><a href="reference/import.html#file__">__file__</a>
 
       <ul>
-        <li><a href="c-api/module.html#index-2">(module attribute)</a>, <a href="c-api/module.html#index-5">[1]</a>, <a href="reference/datamodel.html#index-43">[2]</a>
+        <li><a href="c-api/module.html#index-2">(module attribute)</a>, <a href="c-api/module.html#index-5">[1]</a>, <a href="reference/datamodel.html#index-44">[2]</a>
 </li>
       </ul></li>
       <li><a href="reference/datamodel.html#object.__float__">__float__() (object yöntemi)</a>
@@ -425,7 +453,7 @@
         <li><a href="library/operator.html#operator.__floordiv__">(operator modülü içinde)</a>
 </li>
       </ul></li>
-      <li><a href="library/functions.html#index-3">__format__</a>
+      <li><a href="library/functions.html#index-4">__format__</a>
 </li>
       <li><a href="library/datetime.html#datetime.date.__format__">__format__() (datetime.date yöntemi)</a>
 
@@ -445,7 +473,7 @@
       </ul></li>
       <li><a href="library/os.html#os.PathLike.__fspath__">__fspath__() (os.PathLike yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-36">__func__ (method attribute)</a>
+      <li><a href="reference/datamodel.html#index-37">__func__ (method attribute)</a>
 </li>
       <li><a href="glossary.html#term-__future__"><strong>__future__</strong></a>
 
@@ -465,7 +493,7 @@
       </ul></li>
       <li><a href="reference/datamodel.html#object.__get__">__get__() (object yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-80">__getattr__ (module attribute)</a>
+      <li><a href="reference/datamodel.html#index-81">__getattr__ (module attribute)</a>
 </li>
       <li><a href="library/enum.html#enum.EnumType.__getattr__">__getattr__() (enum.EnumType yöntemi)</a>
 
@@ -486,7 +514,7 @@
 </li>
         <li><a href="library/mailbox.html#mailbox.Mailbox.__getitem__">(mailbox.Mailbox yöntemi)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-68">(mapping object method)</a>
+        <li><a href="reference/datamodel.html#index-69">(mapping object method)</a>
 </li>
         <li><a href="reference/datamodel.html#object.__getitem__">(object yöntemi)</a>
 </li>
@@ -505,7 +533,7 @@
         <li><a href="library/pickle.html#object.__getstate__">(object yöntemi)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-34">__globals__ (function attribute)</a>
+      <li><a href="reference/datamodel.html#index-35">__globals__ (function attribute)</a>
 </li>
       <li><a href="library/stdtypes.html#index-9">__gt__() (instance method)</a>
 
@@ -559,7 +587,7 @@
     __import__
 
       <ul>
-        <li><a href="c-api/import.html#index-1">yerleşik işlev</a>
+        <li><a href="c-api/import.html#index-1">built-in function</a>
 </li>
       </ul></li>
       <li>
@@ -667,7 +695,7 @@
         <li><a href="library/operator.html#operator.__ixor__">(operator modülü içinde)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-34">__kwdefaults__ (function attribute)</a>
+      <li><a href="reference/datamodel.html#index-35">__kwdefaults__ (function attribute)</a>
 </li>
       <li><a href="library/stdtypes.html#index-9">__le__() (instance method)</a>
 
@@ -686,7 +714,7 @@
 </li>
         <li><a href="library/mailbox.html#mailbox.Mailbox.__len__">(mailbox.Mailbox yöntemi)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-79">(mapping object method)</a>
+        <li><a href="reference/datamodel.html#index-80">(mapping object method)</a>
 </li>
         <li><a href="reference/datamodel.html#object.__len__">(object yöntemi)</a>
 </li>
@@ -719,7 +747,9 @@
     __main__
 
       <ul>
-        <li><a href="c-api/init.html#index-16">modülü</a>, <a href="c-api/init.html#index-42">[1]</a>, <a href="c-api/intro.html#index-23">[2]</a>, <a href="library/__main__.html#module-__main__">[3]</a>, <a href="library/runpy.html#index-0">[4]</a>, <a href="library/runpy.html#index-4">[5]</a>, <a href="reference/executionmodel.html#index-10">[6]</a>, <a href="reference/toplevel_components.html#index-2">[7]</a>, <a href="reference/toplevel_components.html#index-3">[8]</a>
+        <li><a href="c-api/init.html#index-15">module</a>, <a href="c-api/init.html#index-41">[1]</a>, <a href="c-api/intro.html#index-18">[2]</a>, <a href="library/runpy.html#index-0">[3]</a>, <a href="library/runpy.html#index-4">[4]</a>, <a href="reference/executionmodel.html#index-10">[5]</a>, <a href="reference/toplevel_components.html#index-2">[6]</a>, <a href="reference/toplevel_components.html#index-3">[7]</a>
+</li>
+        <li><a href="library/__main__.html#module-__main__">modülü</a>
 </li>
       </ul></li>
       <li><a href="reference/datamodel.html#object.__matmul__">__matmul__() (object yöntemi)</a>
@@ -742,15 +772,19 @@
         <li><a href="library/operator.html#operator.__mod__">(operator modülü içinde)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-48">__module__ (class attribute)</a>
+      <li><a href="reference/datamodel.html#index-49">__module__ (class attribute)</a>
 
       <ul>
-        <li><a href="reference/datamodel.html#index-34">(function attribute)</a>
+        <li><a href="reference/datamodel.html#index-35">(function attribute)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-36">(method attribute)</a>
+        <li><a href="reference/datamodel.html#index-37">(method attribute)</a>
+</li>
+        <li><a href="library/typing.html#typing.NewType.__module__">(typing.NewType özniteliği)</a>
 </li>
       </ul></li>
       <li><a href="library/stdtypes.html#class.__mro__">__mro__ (class özniteliği)</a>
+</li>
+      <li><a href="reference/datamodel.html#object.__mro_entries__">__mro_entries__() (object yöntemi)</a>
 </li>
       <li><a href="reference/datamodel.html#object.__mul__">__mul__() (object yöntemi)</a>
 
@@ -761,17 +795,25 @@
       <li><a href="reference/import.html#name__">__name__</a>
 
       <ul>
-        <li><a href="reference/datamodel.html#index-48">(class attribute)</a>
+        <li><a href="reference/datamodel.html#index-49">(class attribute)</a>
 </li>
         <li><a href="library/stdtypes.html#definition.__name__">(definition özniteliği)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-34">(function attribute)</a>
+        <li><a href="reference/datamodel.html#index-35">(function attribute)</a>
 </li>
-        <li><a href="reference/datamodel.html#index-36">(method attribute)</a>
+        <li><a href="reference/datamodel.html#index-37">(method attribute)</a>
 </li>
-        <li><a href="c-api/module.html#index-2">(module attribute)</a>, <a href="c-api/module.html#index-4">[1]</a>, <a href="reference/datamodel.html#index-43">[2]</a>
+        <li><a href="c-api/module.html#index-2">(module attribute)</a>, <a href="c-api/module.html#index-4">[1]</a>, <a href="reference/datamodel.html#index-44">[2]</a>
 </li>
         <li><a href="library/types.html#types.ModuleType.__name__">(types.ModuleType özniteliği)</a>
+</li>
+        <li><a href="library/typing.html#typing.NewType.__name__">(typing.NewType özniteliği)</a>
+</li>
+        <li><a href="library/typing.html#typing.ParamSpec.__name__">(typing.ParamSpec özniteliği)</a>
+</li>
+        <li><a href="library/typing.html#typing.TypeVar.__name__">(typing.TypeVar özniteliği)</a>
+</li>
+        <li><a href="library/typing.html#typing.TypeVarTuple.__name__">(typing.TypeVarTuple özniteliği)</a>
 </li>
       </ul></li>
       <li><a href="library/email.charset.html#email.charset.Charset.__ne__">__ne__() (email.charset.Charset yöntemi)</a>
@@ -848,7 +890,7 @@
         <li><a href="library/operator.html#operator.__pow__">(operator modülü içinde)</a>
 </li>
       </ul></li>
-      <li><a href="reference/datamodel.html#index-86">__prepare__ (metaclass method)</a>
+      <li><a href="reference/datamodel.html#index-87">__prepare__ (metaclass method)</a>
 </li>
       <li><a href="c-api/init_config.html#index-23">__PYVENV_LAUNCHER__</a>, <a href="c-api/init_config.html#index-4">[1]</a>
 </li>
@@ -916,7 +958,7 @@
 </li>
       <li><a href="reference/datamodel.html#object.__rxor__">__rxor__() (object yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-36">__self__ (method attribute)</a>
+      <li><a href="reference/datamodel.html#index-37">__self__ (method attribute)</a>
 </li>
       <li><a href="reference/datamodel.html#object.__set__">__set__() (object yöntemi)</a>
 </li>
@@ -996,6 +1038,8 @@
 </li>
       <li><a href="library/abc.html#abc.ABCMeta.__subclasshook__">__subclasshook__() (abc.ABCMeta yöntemi)</a>
 </li>
+      <li><a href="library/typing.html#typing.NewType.__supertype__">__supertype__ (typing.NewType özniteliği)</a>
+</li>
       <li><a href="library/traceback.html#traceback.TracebackException.__suppress_context__">__suppress_context__ (traceback.TracebackException özniteliği)</a>
 </li>
       <li><a href="library/typing.html#typing.TypedDict.__total__">__total__ (typing.TypedDict özniteliği)</a>
@@ -1015,6 +1059,8 @@
       <li><a href="library/stdtypes.html#genericalias.__unpacked__">__unpacked__ (genericalias özniteliği)</a>
 </li>
       <li><a href="library/sys.html#sys.__unraisablehook__">__unraisablehook__ (sys modülü içinde)</a>
+</li>
+      <li><a href="library/curses.html#curses.__version__">__version__ (curses modülü içinde)</a>
 </li>
       <li><a href="library/enum.html#enum.Flag.__xor__">__xor__() (enum.Flag yöntemi)</a>
 
@@ -1084,6 +1130,8 @@
 </li>
       <li><a href="c-api/import.html#c._inittab">_inittab (C struct)</a>
 </li>
+      <li><a href="c-api/import.html#c._inittab.name">_inittab.name (C member)</a>
+</li>
       <li><a href="library/asyncio-extending.html#asyncio._leave_task">_leave_task() (asyncio modülü içinde)</a>
 </li>
       <li><a href="library/ctypes.html#ctypes.Array._length_">_length_ (ctypes.Array özniteliği)</a>
@@ -1092,9 +1140,11 @@
     _locale
 
       <ul>
-        <li><a href="library/locale.html#index-0">modülü</a>
+        <li><a href="library/locale.html#index-0">module</a>
 </li>
       </ul></li>
+      <li><a href="library/logging.html#logging.LoggerAdapter._log">_log (logging.LoggerAdapter özniteliği)</a>
+</li>
       <li><a href="library/collections.html#collections.somenamedtuple._make">_make() (collections.somenamedtuple sınıf yöntemi)</a>
 </li>
       <li><a href="library/unittest.html#unittest.TextTestRunner._makeResult">_makeResult() (unittest.TextTestRunner yöntemi)</a>
@@ -1163,7 +1213,9 @@
     _thread
 
       <ul>
-        <li><a href="c-api/init.html#index-39">modülü</a>, <a href="library/_thread.html#module-_thread">[1]</a>
+        <li><a href="c-api/init.html#index-38">module</a>
+</li>
+        <li><a href="library/_thread.html#module-_thread">modülü</a>
 </li>
       </ul></li>
       <li><a href="library/ctypes.html#ctypes._Pointer._type_">_type_ (ctypes._Pointer özniteliği)</a>
@@ -1189,6 +1241,10 @@
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1212,7 +1268,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -1221,14 +1277,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1247,11 +1310,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

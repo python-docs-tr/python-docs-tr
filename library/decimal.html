@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="decimal — Decimal fixed point and floating point arithmetic" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/decimal.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/decimal.py The decimal module provides support for fast correctly rounded decimal floating point arithmetic. It offers several advantages over the float datatype: Decimal “is based..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>decimal — Decimal fixed point and floating point arithmetic &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>decimal — Decimal fixed point and floating point arithmetic &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,48 +52,224 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code> — Decimal fixed point and floating point arithmetic</a><ul>
 <li><a class="reference internal" href="#quick-start-tutorial">Quick-start Tutorial</a></li>
 <li><a class="reference internal" href="#decimal-objects">Decimal objects</a><ul>
+<li><a class="reference internal" href="#decimal.Decimal"><code class="docutils literal notranslate"><span class="pre">Decimal</span></code></a><ul>
+<li><a class="reference internal" href="#decimal.Decimal.adjusted"><code class="docutils literal notranslate"><span class="pre">Decimal.adjusted()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.as_integer_ratio"><code class="docutils literal notranslate"><span class="pre">Decimal.as_integer_ratio()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.as_tuple"><code class="docutils literal notranslate"><span class="pre">Decimal.as_tuple()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.canonical"><code class="docutils literal notranslate"><span class="pre">Decimal.canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare"><code class="docutils literal notranslate"><span class="pre">Decimal.compare()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare_signal"><code class="docutils literal notranslate"><span class="pre">Decimal.compare_signal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare_total"><code class="docutils literal notranslate"><span class="pre">Decimal.compare_total()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare_total_mag"><code class="docutils literal notranslate"><span class="pre">Decimal.compare_total_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.conjugate"><code class="docutils literal notranslate"><span class="pre">Decimal.conjugate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.copy_abs"><code class="docutils literal notranslate"><span class="pre">Decimal.copy_abs()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.copy_negate"><code class="docutils literal notranslate"><span class="pre">Decimal.copy_negate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.copy_sign"><code class="docutils literal notranslate"><span class="pre">Decimal.copy_sign()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.exp"><code class="docutils literal notranslate"><span class="pre">Decimal.exp()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.from_float"><code class="docutils literal notranslate"><span class="pre">Decimal.from_float()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.fma"><code class="docutils literal notranslate"><span class="pre">Decimal.fma()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_canonical"><code class="docutils literal notranslate"><span class="pre">Decimal.is_canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_finite"><code class="docutils literal notranslate"><span class="pre">Decimal.is_finite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_infinite"><code class="docutils literal notranslate"><span class="pre">Decimal.is_infinite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_nan"><code class="docutils literal notranslate"><span class="pre">Decimal.is_nan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_normal"><code class="docutils literal notranslate"><span class="pre">Decimal.is_normal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_qnan"><code class="docutils literal notranslate"><span class="pre">Decimal.is_qnan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_signed"><code class="docutils literal notranslate"><span class="pre">Decimal.is_signed()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_snan"><code class="docutils literal notranslate"><span class="pre">Decimal.is_snan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_subnormal"><code class="docutils literal notranslate"><span class="pre">Decimal.is_subnormal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_zero"><code class="docutils literal notranslate"><span class="pre">Decimal.is_zero()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.ln"><code class="docutils literal notranslate"><span class="pre">Decimal.ln()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.log10"><code class="docutils literal notranslate"><span class="pre">Decimal.log10()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logb"><code class="docutils literal notranslate"><span class="pre">Decimal.logb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_and"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_and()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_invert"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_invert()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_or"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_or()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_xor"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_xor()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.max"><code class="docutils literal notranslate"><span class="pre">Decimal.max()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.max_mag"><code class="docutils literal notranslate"><span class="pre">Decimal.max_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.min"><code class="docutils literal notranslate"><span class="pre">Decimal.min()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.min_mag"><code class="docutils literal notranslate"><span class="pre">Decimal.min_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.next_minus"><code class="docutils literal notranslate"><span class="pre">Decimal.next_minus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.next_plus"><code class="docutils literal notranslate"><span class="pre">Decimal.next_plus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.next_toward"><code class="docutils literal notranslate"><span class="pre">Decimal.next_toward()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.normalize"><code class="docutils literal notranslate"><span class="pre">Decimal.normalize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.number_class"><code class="docutils literal notranslate"><span class="pre">Decimal.number_class()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.quantize"><code class="docutils literal notranslate"><span class="pre">Decimal.quantize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.radix"><code class="docutils literal notranslate"><span class="pre">Decimal.radix()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.remainder_near"><code class="docutils literal notranslate"><span class="pre">Decimal.remainder_near()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.rotate"><code class="docutils literal notranslate"><span class="pre">Decimal.rotate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.same_quantum"><code class="docutils literal notranslate"><span class="pre">Decimal.same_quantum()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.scaleb"><code class="docutils literal notranslate"><span class="pre">Decimal.scaleb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.shift"><code class="docutils literal notranslate"><span class="pre">Decimal.shift()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.sqrt"><code class="docutils literal notranslate"><span class="pre">Decimal.sqrt()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_eng_string"><code class="docutils literal notranslate"><span class="pre">Decimal.to_eng_string()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_integral"><code class="docutils literal notranslate"><span class="pre">Decimal.to_integral()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_integral_exact"><code class="docutils literal notranslate"><span class="pre">Decimal.to_integral_exact()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_integral_value"><code class="docutils literal notranslate"><span class="pre">Decimal.to_integral_value()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#logical-operands">Logical operands</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#context-objects">Context objects</a></li>
-<li><a class="reference internal" href="#constants">Constants</a></li>
-<li><a class="reference internal" href="#rounding-modes">Rounding modes</a></li>
-<li><a class="reference internal" href="#signals">Signals</a></li>
+<li><a class="reference internal" href="#context-objects">Context objects</a><ul>
+<li><a class="reference internal" href="#decimal.getcontext"><code class="docutils literal notranslate"><span class="pre">getcontext()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.setcontext"><code class="docutils literal notranslate"><span class="pre">setcontext()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.localcontext"><code class="docutils literal notranslate"><span class="pre">localcontext()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.BasicContext"><code class="docutils literal notranslate"><span class="pre">BasicContext</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ExtendedContext"><code class="docutils literal notranslate"><span class="pre">ExtendedContext</span></code></a></li>
+<li><a class="reference internal" href="#decimal.DefaultContext"><code class="docutils literal notranslate"><span class="pre">DefaultContext</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context"><code class="docutils literal notranslate"><span class="pre">Context</span></code></a><ul>
+<li><a class="reference internal" href="#decimal.Context.clear_flags"><code class="docutils literal notranslate"><span class="pre">Context.clear_flags()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.clear_traps"><code class="docutils literal notranslate"><span class="pre">Context.clear_traps()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy"><code class="docutils literal notranslate"><span class="pre">Context.copy()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_decimal"><code class="docutils literal notranslate"><span class="pre">Context.copy_decimal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.create_decimal"><code class="docutils literal notranslate"><span class="pre">Context.create_decimal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.create_decimal_from_float"><code class="docutils literal notranslate"><span class="pre">Context.create_decimal_from_float()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.Etiny"><code class="docutils literal notranslate"><span class="pre">Context.Etiny()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.Etop"><code class="docutils literal notranslate"><span class="pre">Context.Etop()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.abs"><code class="docutils literal notranslate"><span class="pre">Context.abs()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.add"><code class="docutils literal notranslate"><span class="pre">Context.add()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.canonical"><code class="docutils literal notranslate"><span class="pre">Context.canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare"><code class="docutils literal notranslate"><span class="pre">Context.compare()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare_signal"><code class="docutils literal notranslate"><span class="pre">Context.compare_signal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare_total"><code class="docutils literal notranslate"><span class="pre">Context.compare_total()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare_total_mag"><code class="docutils literal notranslate"><span class="pre">Context.compare_total_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_abs"><code class="docutils literal notranslate"><span class="pre">Context.copy_abs()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_negate"><code class="docutils literal notranslate"><span class="pre">Context.copy_negate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_sign"><code class="docutils literal notranslate"><span class="pre">Context.copy_sign()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.divide"><code class="docutils literal notranslate"><span class="pre">Context.divide()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.divide_int"><code class="docutils literal notranslate"><span class="pre">Context.divide_int()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.divmod"><code class="docutils literal notranslate"><span class="pre">Context.divmod()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.exp"><code class="docutils literal notranslate"><span class="pre">Context.exp()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.fma"><code class="docutils literal notranslate"><span class="pre">Context.fma()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_canonical"><code class="docutils literal notranslate"><span class="pre">Context.is_canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_finite"><code class="docutils literal notranslate"><span class="pre">Context.is_finite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_infinite"><code class="docutils literal notranslate"><span class="pre">Context.is_infinite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_nan"><code class="docutils literal notranslate"><span class="pre">Context.is_nan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_normal"><code class="docutils literal notranslate"><span class="pre">Context.is_normal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_qnan"><code class="docutils literal notranslate"><span class="pre">Context.is_qnan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_signed"><code class="docutils literal notranslate"><span class="pre">Context.is_signed()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_snan"><code class="docutils literal notranslate"><span class="pre">Context.is_snan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_subnormal"><code class="docutils literal notranslate"><span class="pre">Context.is_subnormal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_zero"><code class="docutils literal notranslate"><span class="pre">Context.is_zero()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.ln"><code class="docutils literal notranslate"><span class="pre">Context.ln()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.log10"><code class="docutils literal notranslate"><span class="pre">Context.log10()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logb"><code class="docutils literal notranslate"><span class="pre">Context.logb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_and"><code class="docutils literal notranslate"><span class="pre">Context.logical_and()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_invert"><code class="docutils literal notranslate"><span class="pre">Context.logical_invert()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_or"><code class="docutils literal notranslate"><span class="pre">Context.logical_or()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_xor"><code class="docutils literal notranslate"><span class="pre">Context.logical_xor()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.max"><code class="docutils literal notranslate"><span class="pre">Context.max()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.max_mag"><code class="docutils literal notranslate"><span class="pre">Context.max_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.min"><code class="docutils literal notranslate"><span class="pre">Context.min()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.min_mag"><code class="docutils literal notranslate"><span class="pre">Context.min_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.minus"><code class="docutils literal notranslate"><span class="pre">Context.minus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.multiply"><code class="docutils literal notranslate"><span class="pre">Context.multiply()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.next_minus"><code class="docutils literal notranslate"><span class="pre">Context.next_minus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.next_plus"><code class="docutils literal notranslate"><span class="pre">Context.next_plus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.next_toward"><code class="docutils literal notranslate"><span class="pre">Context.next_toward()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.normalize"><code class="docutils literal notranslate"><span class="pre">Context.normalize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.number_class"><code class="docutils literal notranslate"><span class="pre">Context.number_class()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.plus"><code class="docutils literal notranslate"><span class="pre">Context.plus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.power"><code class="docutils literal notranslate"><span class="pre">Context.power()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.quantize"><code class="docutils literal notranslate"><span class="pre">Context.quantize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.radix"><code class="docutils literal notranslate"><span class="pre">Context.radix()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.remainder"><code class="docutils literal notranslate"><span class="pre">Context.remainder()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.remainder_near"><code class="docutils literal notranslate"><span class="pre">Context.remainder_near()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.rotate"><code class="docutils literal notranslate"><span class="pre">Context.rotate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.same_quantum"><code class="docutils literal notranslate"><span class="pre">Context.same_quantum()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.scaleb"><code class="docutils literal notranslate"><span class="pre">Context.scaleb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.shift"><code class="docutils literal notranslate"><span class="pre">Context.shift()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.sqrt"><code class="docutils literal notranslate"><span class="pre">Context.sqrt()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.subtract"><code class="docutils literal notranslate"><span class="pre">Context.subtract()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.to_eng_string"><code class="docutils literal notranslate"><span class="pre">Context.to_eng_string()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.to_integral_exact"><code class="docutils literal notranslate"><span class="pre">Context.to_integral_exact()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.to_sci_string"><code class="docutils literal notranslate"><span class="pre">Context.to_sci_string()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#constants">Constants</a><ul>
+<li><a class="reference internal" href="#decimal.MAX_PREC"><code class="docutils literal notranslate"><span class="pre">MAX_PREC</span></code></a></li>
+<li><a class="reference internal" href="#decimal.MAX_EMAX"><code class="docutils literal notranslate"><span class="pre">MAX_EMAX</span></code></a></li>
+<li><a class="reference internal" href="#decimal.MIN_EMIN"><code class="docutils literal notranslate"><span class="pre">MIN_EMIN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.MIN_ETINY"><code class="docutils literal notranslate"><span class="pre">MIN_ETINY</span></code></a></li>
+<li><a class="reference internal" href="#decimal.HAVE_THREADS"><code class="docutils literal notranslate"><span class="pre">HAVE_THREADS</span></code></a></li>
+<li><a class="reference internal" href="#decimal.HAVE_CONTEXTVAR"><code class="docutils literal notranslate"><span class="pre">HAVE_CONTEXTVAR</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rounding-modes">Rounding modes</a><ul>
+<li><a class="reference internal" href="#decimal.ROUND_CEILING"><code class="docutils literal notranslate"><span class="pre">ROUND_CEILING</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_DOWN"><code class="docutils literal notranslate"><span class="pre">ROUND_DOWN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_FLOOR"><code class="docutils literal notranslate"><span class="pre">ROUND_FLOOR</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_HALF_DOWN"><code class="docutils literal notranslate"><span class="pre">ROUND_HALF_DOWN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_HALF_EVEN"><code class="docutils literal notranslate"><span class="pre">ROUND_HALF_EVEN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_HALF_UP"><code class="docutils literal notranslate"><span class="pre">ROUND_HALF_UP</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_UP"><code class="docutils literal notranslate"><span class="pre">ROUND_UP</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_05UP"><code class="docutils literal notranslate"><span class="pre">ROUND_05UP</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#signals">Signals</a><ul>
+<li><a class="reference internal" href="#decimal.Clamped"><code class="docutils literal notranslate"><span class="pre">Clamped</span></code></a></li>
+<li><a class="reference internal" href="#decimal.DecimalException"><code class="docutils literal notranslate"><span class="pre">DecimalException</span></code></a></li>
+<li><a class="reference internal" href="#decimal.DivisionByZero"><code class="docutils literal notranslate"><span class="pre">DivisionByZero</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Inexact"><code class="docutils literal notranslate"><span class="pre">Inexact</span></code></a></li>
+<li><a class="reference internal" href="#decimal.InvalidOperation"><code class="docutils literal notranslate"><span class="pre">InvalidOperation</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Overflow"><code class="docutils literal notranslate"><span class="pre">Overflow</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Rounded"><code class="docutils literal notranslate"><span class="pre">Rounded</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Subnormal"><code class="docutils literal notranslate"><span class="pre">Subnormal</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Underflow"><code class="docutils literal notranslate"><span class="pre">Underflow</span></code></a></li>
+<li><a class="reference internal" href="#decimal.FloatOperation"><code class="docutils literal notranslate"><span class="pre">FloatOperation</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#floating-point-notes">Floating Point Notes</a><ul>
 <li><a class="reference internal" href="#mitigating-round-off-error-with-increased-precision">Mitigating round-off error with increased precision</a></li>
 <li><a class="reference internal" href="#special-values">Special values</a></li>
@@ -159,7 +335,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -170,14 +346,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -188,7 +371,7 @@
           <div class="body" role="main">
             
   <section id="module-decimal">
-<span id="decimal-decimal-fixed-point-and-floating-point-arithmetic"></span><h1><a class="reference internal" href="#module-decimal" title="decimal: Implementation of the General Decimal Arithmetic  Specification."><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code></a> — Decimal fixed point and floating point arithmetic<a class="headerlink" href="#module-decimal" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="decimal-decimal-fixed-point-and-floating-point-arithmetic"></span><h1><a class="reference internal" href="#module-decimal" title="decimal: Implementation of the General Decimal Arithmetic  Specification."><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code></a> — Decimal fixed point and floating point arithmetic<a class="headerlink" href="#module-decimal" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/decimal.py">Lib/decimal.py</a></p>
 <hr class="docutils" />
 <p>The <a class="reference internal" href="#module-decimal" title="decimal: Implementation of the General Decimal Arithmetic  Specification."><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code></a> module provides support for fast correctly rounded
@@ -270,7 +453,7 @@ Specification</a>.</p></li>
 </ul>
 </div>
 <section id="quick-start-tutorial">
-<span id="decimal-tutorial"></span><h2>Quick-start Tutorial<a class="headerlink" href="#quick-start-tutorial" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-tutorial"></span><h2>Quick-start Tutorial<a class="headerlink" href="#quick-start-tutorial" title="Permalink to this heading">¶</a></h2>
 <p>The usual start to using decimals is importing the module, viewing the current
 context with <a class="reference internal" href="#decimal.getcontext" title="decimal.getcontext"><code class="xref py py-func docutils literal notranslate"><span class="pre">getcontext()</span></code></a> and, if necessary, setting new values for
 precision, rounding, or enabled traps:</p>
@@ -330,7 +513,7 @@ an exception:</p>
 <p>The significance of a new Decimal is determined solely by the number of digits
 input.  Context precision and rounding only come into play during arithmetic
 operations.</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">6</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">6</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.0&#39;</span><span class="p">)</span>
 <span class="go">Decimal(&#39;3.0&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.1415926535&#39;</span><span class="p">)</span>
@@ -355,7 +538,7 @@ a decimal raises <a class="reference internal" href="#decimal.InvalidOperation" 
 </div>
 <p>Decimals interact well with much of the rest of Python.  Here is a small decimal
 floating point flying circus:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">data</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="n">Decimal</span><span class="p">,</span> <span class="s1">&#39;1.34 1.87 3.45 2.35 1.00 0.03 9.25&#39;</span><span class="o">.</span><span class="n">split</span><span class="p">()))</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">data</span> <span class="o">=</span> <span class="nb">list</span><span class="p">(</span><span class="nb">map</span><span class="p">(</span><span class="n">Decimal</span><span class="p">,</span> <span class="s1">&#39;1.34 1.87 3.45 2.35 1.00 0.03 9.25&#39;</span><span class="o">.</span><span class="n">split</span><span class="p">()))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">max</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
 <span class="go">Decimal(&#39;9.25&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">min</span><span class="p">(</span><span class="n">data</span><span class="p">)</span>
@@ -413,7 +596,7 @@ function.</p>
 use standard contexts, <a class="reference internal" href="#decimal.BasicContext" title="decimal.BasicContext"><code class="xref py py-const docutils literal notranslate"><span class="pre">BasicContext</span></code></a> and <a class="reference internal" href="#decimal.ExtendedContext" title="decimal.ExtendedContext"><code class="xref py py-const docutils literal notranslate"><span class="pre">ExtendedContext</span></code></a>. The
 former is especially useful for debugging because many of the traps are
 enabled:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">myothercontext</span> <span class="o">=</span> <span class="n">Context</span><span class="p">(</span><span class="n">prec</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">rounding</span><span class="o">=</span><span class="n">ROUND_HALF_DOWN</span><span class="p">)</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">myothercontext</span> <span class="o">=</span> <span class="n">Context</span><span class="p">(</span><span class="n">prec</span><span class="o">=</span><span class="mi">60</span><span class="p">,</span> <span class="n">rounding</span><span class="o">=</span><span class="n">ROUND_HALF_DOWN</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">setcontext</span><span class="p">(</span><span class="n">myothercontext</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">Decimal</span><span class="p">(</span><span class="mi">7</span><span class="p">)</span>
 <span class="go">Decimal(&#39;0.142857142857142857142857142857142857142857142857142857142857&#39;)</span>
@@ -453,7 +636,7 @@ rounded (digits beyond the context precision were thrown away) and that the
 result is inexact (some of the discarded digits were non-zero).</p>
 <p>Individual traps are set using the dictionary in the <code class="xref py py-attr docutils literal notranslate"><span class="pre">traps</span></code>
 attribute of a context:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">setcontext</span><span class="p">(</span><span class="n">ExtendedContext</span><span class="p">)</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">setcontext</span><span class="p">(</span><span class="n">ExtendedContext</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">Decimal</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span>
 <span class="go">Decimal(&#39;Infinity&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">traps</span><span class="p">[</span><span class="n">DivisionByZero</span><span class="p">]</span> <span class="o">=</span> <span class="mi">1</span>
@@ -471,7 +654,7 @@ the program manipulates the data no differently than with other Python numeric
 types.</p>
 </section>
 <section id="decimal-objects">
-<span id="decimal-decimal"></span><h2>Decimal objects<a class="headerlink" href="#decimal-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-decimal"></span><h2>Decimal objects<a class="headerlink" href="#decimal-objects" title="Permalink to this heading">¶</a></h2>
 <dl class="py class">
 <dt class="sig sig-object py" id="decimal.Decimal">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">decimal.</span></span><span class="sig-name descname"><span class="pre">Decimal</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'0'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#decimal.Decimal" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -730,7 +913,7 @@ value is stored as the nearest representable value which is
 <p>From Python 3.2 onwards, a <a class="reference internal" href="#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">Decimal</span></code></a> instance
 can also be constructed directly from a <a class="reference internal" href="functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>.</p>
 </div>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="o">.</span><span class="n">from_float</span><span class="p">(</span><span class="mf">0.1</span><span class="p">)</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="o">.</span><span class="n">from_float</span><span class="p">(</span><span class="mf">0.1</span><span class="p">)</span>
 <span class="go">Decimal(&#39;0.1000000000000000055511151231257827021181583404541015625&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="o">.</span><span class="n">from_float</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="s1">&#39;nan&#39;</span><span class="p">))</span>
 <span class="go">Decimal(&#39;NaN&#39;)</span>
@@ -942,12 +1125,19 @@ be the same as the sign of the second operand.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="decimal.Decimal.normalize">
 <span class="sig-name descname"><span class="pre">normalize</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">context</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#decimal.Decimal.normalize" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Normalize the number by stripping the rightmost trailing zeros and
-converting any result equal to <code class="docutils literal notranslate"><span class="pre">Decimal('0')</span></code> to
-<code class="docutils literal notranslate"><span class="pre">Decimal('0e0')</span></code>. Used for producing canonical values for attributes
-of an equivalence class. For example, <code class="docutils literal notranslate"><span class="pre">Decimal('32.100')</span></code> and
-<code class="docutils literal notranslate"><span class="pre">Decimal('0.321000e+2')</span></code> both normalize to the equivalent value
-<code class="docutils literal notranslate"><span class="pre">Decimal('32.1')</span></code>.</p>
+<dd><p>Used for producing canonical values of an equivalence
+class within either the current context or the specified context.</p>
+<p>This has the same semantics as the unary plus operation, except that if
+the final result is finite it is reduced to its simplest form, with all
+trailing zeros removed and its sign preserved. That is, while the
+coefficient is non-zero and a multiple of ten the coefficient is divided
+by ten and the exponent is incremented by 1. Otherwise (the coefficient is
+zero) the exponent is set to 0. In all cases the sign is unchanged.</p>
+<p>For example, <code class="docutils literal notranslate"><span class="pre">Decimal('32.100')</span></code> and <code class="docutils literal notranslate"><span class="pre">Decimal('0.321000e+2')</span></code> both
+normalize to the equivalent value <code class="docutils literal notranslate"><span class="pre">Decimal('32.1')</span></code>.</p>
+<p>Note that rounding is applied <em>before</em> reducing to simplest form.</p>
+<p>In the latest versions of the specification, this operation is also known
+as <code class="docutils literal notranslate"><span class="pre">reduce</span></code>.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -1109,7 +1299,7 @@ rounding method in either the supplied <em>context</em> or the current context.<
 </dd></dl>
 
 <section id="logical-operands">
-<span id="logical-operands-label"></span><h3>Logical operands<a class="headerlink" href="#logical-operands" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="logical-operands-label"></span><h3>Logical operands<a class="headerlink" href="#logical-operands" title="Permalink to this heading">¶</a></h3>
 <p>The <a class="reference internal" href="#decimal.Decimal.logical_and" title="decimal.Decimal.logical_and"><code class="xref py py-meth docutils literal notranslate"><span class="pre">logical_and()</span></code></a>, <a class="reference internal" href="#decimal.Decimal.logical_invert" title="decimal.Decimal.logical_invert"><code class="xref py py-meth docutils literal notranslate"><span class="pre">logical_invert()</span></code></a>, <a class="reference internal" href="#decimal.Decimal.logical_or" title="decimal.Decimal.logical_or"><code class="xref py py-meth docutils literal notranslate"><span class="pre">logical_or()</span></code></a>,
 and <a class="reference internal" href="#decimal.Decimal.logical_xor" title="decimal.Decimal.logical_xor"><code class="xref py py-meth docutils literal notranslate"><span class="pre">logical_xor()</span></code></a> methods expect their arguments to be <em>logical
 operands</em>.  A <em>logical operand</em> is a <a class="reference internal" href="#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">Decimal</span></code></a> instance whose
@@ -1118,7 +1308,7 @@ exponent and sign are both zero, and whose digits are all either
 </section>
 </section>
 <section id="context-objects">
-<span id="decimal-context"></span><h2>Context objects<a class="headerlink" href="#context-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-context"></span><h2>Context objects<a class="headerlink" href="#context-objects" title="Permalink to this heading">¶</a></h2>
 <p>Contexts are environments for arithmetic operations.  They govern precision, set
 rules for rounding, determine which signals are treated as exceptions, and limit
 the range for exponents.</p>
@@ -1300,7 +1490,7 @@ than is needed by the application.  Another benefit is that rounding
 immediately eliminates unintended effects from digits beyond the current
 precision. In the following example, using unrounded inputs means that
 adding zero to a sum can change the result:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">3</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">3</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.4445&#39;</span><span class="p">)</span> <span class="o">+</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;1.0023&#39;</span><span class="p">)</span>
 <span class="go">Decimal(&#39;4.45&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.4445&#39;</span><span class="p">)</span> <span class="o">+</span> <span class="n">Decimal</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span> <span class="o">+</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;1.0023&#39;</span><span class="p">)</span>
@@ -1319,7 +1509,7 @@ underscores are permitted.</p>
 as the context.  Unlike the <a class="reference internal" href="#decimal.Decimal.from_float" title="decimal.Decimal.from_float"><code class="xref py py-meth docutils literal notranslate"><span class="pre">Decimal.from_float()</span></code></a> class method,
 the context precision, rounding method, flags, and traps are applied to
 the conversion.</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">context</span> <span class="o">=</span> <span class="n">Context</span><span class="p">(</span><span class="n">prec</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">rounding</span><span class="o">=</span><span class="n">ROUND_DOWN</span><span class="p">)</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">context</span> <span class="o">=</span> <span class="n">Context</span><span class="p">(</span><span class="n">prec</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">rounding</span><span class="o">=</span><span class="n">ROUND_DOWN</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">context</span><span class="o">.</span><span class="n">create_decimal_from_float</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
 <span class="go">Decimal(&#39;3.1415&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">context</span> <span class="o">=</span> <span class="n">Context</span><span class="p">(</span><span class="n">prec</span><span class="o">=</span><span class="mi">5</span><span class="p">,</span> <span class="n">traps</span><span class="o">=</span><span class="p">[</span><span class="n">Inexact</span><span class="p">])</span>
@@ -1742,15 +1932,10 @@ require the addition of either one or two trailing zeros.</p>
 
 </section>
 <section id="constants">
-<span id="decimal-rounding-modes"></span><h2>Constants<a class="headerlink" href="#constants" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-rounding-modes"></span><h2>Constants<a class="headerlink" href="#constants" title="Permalink to this heading">¶</a></h2>
 <p>The constants in this section are only relevant for the C module. They
 are also included in the pure Python version for compatibility.</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 29%" />
-<col style="width: 29%" />
-<col style="width: 42%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"></th>
 <th class="head"><p>32-bit</p></th>
@@ -1819,7 +2004,7 @@ is <code class="docutils literal notranslate"><span class="pre">False</span></co
 </div>
 </section>
 <section id="rounding-modes">
-<h2>Rounding modes<a class="headerlink" href="#rounding-modes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Rounding modes<a class="headerlink" href="#rounding-modes" title="Permalink to this heading">¶</a></h2>
 <dl class="py data">
 <dt class="sig sig-object py" id="decimal.ROUND_CEILING">
 <span class="sig-prename descclassname"><span class="pre">decimal.</span></span><span class="sig-name descname"><span class="pre">ROUND_CEILING</span></span><a class="headerlink" href="#decimal.ROUND_CEILING" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1871,7 +2056,7 @@ been 0 or 5; otherwise round towards zero.</p>
 
 </section>
 <section id="signals">
-<span id="decimal-signals"></span><h2>Signals<a class="headerlink" href="#signals" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-signals"></span><h2>Signals<a class="headerlink" href="#signals" title="Permalink to this heading">¶</a></h2>
 <p>Signals represent conditions that arise during computation. Each corresponds to
 one context flag and one context trap enabler.</p>
 <p>The context flag is set whenever the condition is encountered. After the
@@ -2002,9 +2187,9 @@ conversions are silent. All other mixed operations raise <a class="reference int
 </div>
 </section>
 <section id="floating-point-notes">
-<span id="decimal-notes"></span><h2>Floating Point Notes<a class="headerlink" href="#floating-point-notes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-notes"></span><h2>Floating Point Notes<a class="headerlink" href="#floating-point-notes" title="Permalink to this heading">¶</a></h2>
 <section id="mitigating-round-off-error-with-increased-precision">
-<h3>Mitigating round-off error with increased precision<a class="headerlink" href="#mitigating-round-off-error-with-increased-precision" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Mitigating round-off error with increased precision<a class="headerlink" href="#mitigating-round-off-error-with-increased-precision" title="Permalink to this heading">¶</a></h3>
 <p>The use of decimal floating point eliminates decimal representation error
 (making it possible to represent <code class="docutils literal notranslate"><span class="pre">0.1</span></code> exactly); however, some operations
 can still incur round-off error when non-zero digits exceed the fixed precision.</p>
@@ -2013,7 +2198,7 @@ of nearly offsetting quantities resulting in loss of significance.  Knuth
 provides two instructive examples where rounded floating point arithmetic with
 insufficient precision causes the breakdown of the associative and distributive
 properties of addition:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="go"># Examples from Seminumerical Algorithms, Section 4.2.2.</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="go"># Examples from Seminumerical Algorithms, Section 4.2.2.</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">decimal</span> <span class="kn">import</span> <span class="n">Decimal</span><span class="p">,</span> <span class="n">getcontext</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">8</span>
 
@@ -2032,7 +2217,7 @@ properties of addition:</p>
 </div>
 <p>The <a class="reference internal" href="#module-decimal" title="decimal: Implementation of the General Decimal Arithmetic  Specification."><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code></a> module makes it possible to restore the identities by
 expanding the precision sufficiently to avoid loss of significance:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">20</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">20</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">u</span><span class="p">,</span> <span class="n">v</span><span class="p">,</span> <span class="n">w</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="mi">11111113</span><span class="p">),</span> <span class="n">Decimal</span><span class="p">(</span><span class="o">-</span><span class="mi">11111111</span><span class="p">),</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;7.51111111&#39;</span><span class="p">)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="p">(</span><span class="n">u</span> <span class="o">+</span> <span class="n">v</span><span class="p">)</span> <span class="o">+</span> <span class="n">w</span>
 <span class="go">Decimal(&#39;9.51111111&#39;)</span>
@@ -2048,7 +2233,7 @@ expanding the precision sufficiently to avoid loss of significance:</p>
 </div>
 </section>
 <section id="special-values">
-<h3>Special values<a class="headerlink" href="#special-values" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Special values<a class="headerlink" href="#special-values" title="Permalink to this heading">¶</a></h3>
 <p>The number system for the <a class="reference internal" href="#module-decimal" title="decimal: Implementation of the General Decimal Arithmetic  Specification."><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code></a> module provides special values
 including <code class="docutils literal notranslate"><span class="pre">NaN</span></code>, <code class="docutils literal notranslate"><span class="pre">sNaN</span></code>, <code class="docutils literal notranslate"><span class="pre">-Infinity</span></code>, <code class="docutils literal notranslate"><span class="pre">Infinity</span></code>,
 and two zeros, <code class="docutils literal notranslate"><span class="pre">+0</span></code> and <code class="docutils literal notranslate"><span class="pre">-0</span></code>.</p>
@@ -2097,7 +2282,7 @@ the following calculation returns a value equal to zero:</p>
 </section>
 </section>
 <section id="working-with-threads">
-<span id="decimal-threads"></span><h2>Working with threads<a class="headerlink" href="#working-with-threads" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-threads"></span><h2>Working with threads<a class="headerlink" href="#working-with-threads" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#decimal.getcontext" title="decimal.getcontext"><code class="xref py py-func docutils literal notranslate"><span class="pre">getcontext()</span></code></a> function accesses a different <a class="reference internal" href="#decimal.Context" title="decimal.Context"><code class="xref py py-class docutils literal notranslate"><span class="pre">Context</span></code></a> object for
 each thread.  Having separate thread contexts means that threads may make
 changes (such as <code class="docutils literal notranslate"><span class="pre">getcontext().prec=10</span></code>) without interfering with other threads.</p>
@@ -2127,7 +2312,7 @@ threads calling <a class="reference internal" href="#decimal.getcontext" title="
 </div>
 </section>
 <section id="recipes">
-<span id="decimal-recipes"></span><h2>Recipes<a class="headerlink" href="#recipes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="decimal-recipes"></span><h2>Recipes<a class="headerlink" href="#recipes" title="Permalink to this heading">¶</a></h2>
 <p>Here are a few recipes that serve as utility functions and that demonstrate ways
 to work with the <a class="reference internal" href="#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">Decimal</span></code></a> class:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">moneyfmt</span><span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">places</span><span class="o">=</span><span class="mi">2</span><span class="p">,</span> <span class="n">curr</span><span class="o">=</span><span class="s1">&#39;&#39;</span><span class="p">,</span> <span class="n">sep</span><span class="o">=</span><span class="s1">&#39;,&#39;</span><span class="p">,</span> <span class="n">dp</span><span class="o">=</span><span class="s1">&#39;.&#39;</span><span class="p">,</span>
@@ -2278,7 +2463,7 @@ to work with the <a class="reference internal" href="#decimal.Decimal" title="de
 </div>
 </section>
 <section id="decimal-faq">
-<span id="id1"></span><h2>Decimal FAQ<a class="headerlink" href="#decimal-faq" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="id1"></span><h2>Decimal FAQ<a class="headerlink" href="#decimal-faq" title="Permalink to this heading">¶</a></h2>
 <p>Q. It is cumbersome to type <code class="docutils literal notranslate"><span class="pre">decimal.Decimal('1234.5')</span></code>.  Is there a way to
 minimize typing when using the interactive interpreter?</p>
 <p>A. Some users abbreviate the constructor to just a single letter:</p>
@@ -2356,6 +2541,25 @@ representative:</p>
 <span class="go">[Decimal(&#39;2E+2&#39;), Decimal(&#39;2E+2&#39;), Decimal(&#39;2E+2&#39;), Decimal(&#39;2E+2&#39;)]</span>
 </pre></div>
 </div>
+<p>Q. When does rounding occur in a computation?</p>
+<p>A. It occurs <em>after</em> the computation.  The philosophy of the decimal
+specification is that numbers are considered exact and are created
+independent of the current context.  They can even have greater
+precision than current context.  Computations process with those
+exact inputs and then rounding (or other context operations) is
+applied to the <em>result</em> of the computation:</p>
+<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">5</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pi</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.1415926535&#39;</span><span class="p">)</span>   <span class="c1"># More than 5 digits</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pi</span>                             <span class="c1"># All digits are retained</span>
+<span class="go">Decimal(&#39;3.1415926535&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pi</span> <span class="o">+</span> <span class="mi">0</span>                         <span class="c1"># Rounded after an addition</span>
+<span class="go">Decimal(&#39;3.1416&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pi</span> <span class="o">-</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;0.00005&#39;</span><span class="p">)</span>        <span class="c1"># Subtract unrounded numbers, then round</span>
+<span class="go">Decimal(&#39;3.1415&#39;)</span>
+<span class="gp">&gt;&gt;&gt; </span><span class="n">pi</span> <span class="o">+</span> <span class="mi">0</span> <span class="o">-</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;0.00005&#39;</span><span class="p">)</span><span class="o">.</span>   <span class="c1"># Intermediate values are rounded</span>
+<span class="go">Decimal(&#39;3.1416&#39;)</span>
+</pre></div>
+</div>
 <p>Q. Some decimal values always print with exponential notation.  Is there a way
 to get a non-exponential representation?</p>
 <p>A. For some values, exponential notation is the only way to express the number
@@ -2377,7 +2581,7 @@ value unchanged:</p>
 <p>A. Yes, any binary floating point number can be exactly expressed as a
 Decimal though an exact conversion may take more precision than intuition would
 suggest:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="n">math</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span>
 <span class="go">Decimal(&#39;3.141592653589793115997963468544185161590576171875&#39;)</span>
 </pre></div>
 </div>
@@ -2394,7 +2598,7 @@ different precisions?</p>
 the arithmetic on those values.  Only the results are rounded.  The advantage
 for inputs is that “what you type is what you get”.  A disadvantage is that the
 results can look odd if you forget that the inputs haven’t been rounded:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">3</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">3</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.104&#39;</span><span class="p">)</span> <span class="o">+</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;2.104&#39;</span><span class="p">)</span>
 <span class="go">Decimal(&#39;5.21&#39;)</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;3.104&#39;</span><span class="p">)</span> <span class="o">+</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;0.000&#39;</span><span class="p">)</span> <span class="o">+</span> <span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;2.104&#39;</span><span class="p">)</span>
@@ -2403,7 +2607,7 @@ results can look odd if you forget that the inputs haven’t been rounded:</p>
 </div>
 <p>The solution is either to increase precision or to force rounding of inputs
 using the unary plus operation:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">3</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">getcontext</span><span class="p">()</span><span class="o">.</span><span class="n">prec</span> <span class="o">=</span> <span class="mi">3</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="o">+</span><span class="n">Decimal</span><span class="p">(</span><span class="s1">&#39;1.23456789&#39;</span><span class="p">)</span>      <span class="c1"># unary plus triggers rounding</span>
 <span class="go">Decimal(&#39;1.23&#39;)</span>
 </pre></div>
@@ -2417,7 +2621,7 @@ using the unary plus operation:</p>
 <p>Q. Is the CPython implementation fast for large numbers?</p>
 <p>A. Yes.  In the CPython and PyPy3 implementations, the C/CFFI versions of
 the decimal module integrate the high speed <a class="reference external" href="https://www.bytereef.org/mpdecimal/doc/libmpdec/index.html">libmpdec</a> library for
-arbitrary precision correctly rounded decimal floating point arithmetic <a class="footnote-reference brackets" href="#id4" id="id2">1</a>.
+arbitrary precision correctly rounded decimal floating point arithmetic <a class="footnote-reference brackets" href="#id4" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a>.
 <code class="docutils literal notranslate"><span class="pre">libmpdec</span></code> uses <a class="reference external" href="https://en.wikipedia.org/wiki/Karatsuba_algorithm">Karatsuba multiplication</a>
 for medium-sized numbers and the <a class="reference external" href="https://en.wikipedia.org/wiki/Discrete_Fourier_transform_(general)#Number-theoretic_transform">Number Theoretic Transform</a>
 for very large numbers.</p>
@@ -2425,7 +2629,7 @@ for very large numbers.</p>
 and <code class="xref py py-attr docutils literal notranslate"><span class="pre">Emax</span></code> should always be set to the maximum values, <code class="xref py py-attr docutils literal notranslate"><span class="pre">clamp</span></code>
 should always be 0 (the default).  Setting <code class="xref py py-attr docutils literal notranslate"><span class="pre">prec</span></code> requires some care.</p>
 <p>The easiest approach for trying out bignum arithmetic is to use the maximum
-value for <code class="xref py py-attr docutils literal notranslate"><span class="pre">prec</span></code> as well <a class="footnote-reference brackets" href="#id5" id="id3">2</a>:</p>
+value for <code class="xref py py-attr docutils literal notranslate"><span class="pre">prec</span></code> as well <a class="footnote-reference brackets" href="#id5" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">setcontext</span><span class="p">(</span><span class="n">Context</span><span class="p">(</span><span class="n">prec</span><span class="o">=</span><span class="n">MAX_PREC</span><span class="p">,</span> <span class="n">Emax</span><span class="o">=</span><span class="n">MAX_EMAX</span><span class="p">,</span> <span class="n">Emin</span><span class="o">=</span><span class="n">MIN_EMIN</span><span class="p">))</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">x</span> <span class="o">=</span> <span class="n">Decimal</span><span class="p">(</span><span class="mi">2</span><span class="p">)</span> <span class="o">**</span> <span class="mi">256</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">x</span> <span class="o">/</span> <span class="mi">128</span>
@@ -2467,18 +2671,20 @@ RAM and expect 10 simultaneous operands using a maximum of 500MB each:</p>
 <p>In general (and especially on systems without overallocation), it is recommended
 to estimate even tighter bounds and set the <a class="reference internal" href="#decimal.Inexact" title="decimal.Inexact"><code class="xref py py-attr docutils literal notranslate"><span class="pre">Inexact</span></code></a> trap if all calculations
 are expected to be exact.</p>
-<dl class="footnote brackets">
-<dt class="label" id="id4"><span class="brackets"><a class="fn-backref" href="#id2">1</a></span></dt>
-<dd><div class="versionadded">
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id4" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">1</a><span class="fn-bracket">]</span></span>
+<div class="versionadded">
 <p><span class="versionmodified added">3.3 sürümünde geldi.</span></p>
 </div>
-</dd>
-<dt class="label" id="id5"><span class="brackets"><a class="fn-backref" href="#id3">2</a></span></dt>
-<dd><div class="versionchanged">
+</aside>
+<aside class="footnote brackets" id="id5" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">2</a><span class="fn-bracket">]</span></span>
+<div class="versionchanged">
 <p><span class="versionmodified changed">3.9 sürümünde değişti: </span>This approach now works for all exact results except for non-integer powers.</p>
 </div>
-</dd>
-</dl>
+</aside>
+</aside>
 </section>
 </section>
 
@@ -2495,13 +2701,176 @@ are expected to be exact.</p>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">decimal</span></code> — Decimal fixed point and floating point arithmetic</a><ul>
 <li><a class="reference internal" href="#quick-start-tutorial">Quick-start Tutorial</a></li>
 <li><a class="reference internal" href="#decimal-objects">Decimal objects</a><ul>
+<li><a class="reference internal" href="#decimal.Decimal"><code class="docutils literal notranslate"><span class="pre">Decimal</span></code></a><ul>
+<li><a class="reference internal" href="#decimal.Decimal.adjusted"><code class="docutils literal notranslate"><span class="pre">Decimal.adjusted()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.as_integer_ratio"><code class="docutils literal notranslate"><span class="pre">Decimal.as_integer_ratio()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.as_tuple"><code class="docutils literal notranslate"><span class="pre">Decimal.as_tuple()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.canonical"><code class="docutils literal notranslate"><span class="pre">Decimal.canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare"><code class="docutils literal notranslate"><span class="pre">Decimal.compare()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare_signal"><code class="docutils literal notranslate"><span class="pre">Decimal.compare_signal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare_total"><code class="docutils literal notranslate"><span class="pre">Decimal.compare_total()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.compare_total_mag"><code class="docutils literal notranslate"><span class="pre">Decimal.compare_total_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.conjugate"><code class="docutils literal notranslate"><span class="pre">Decimal.conjugate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.copy_abs"><code class="docutils literal notranslate"><span class="pre">Decimal.copy_abs()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.copy_negate"><code class="docutils literal notranslate"><span class="pre">Decimal.copy_negate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.copy_sign"><code class="docutils literal notranslate"><span class="pre">Decimal.copy_sign()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.exp"><code class="docutils literal notranslate"><span class="pre">Decimal.exp()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.from_float"><code class="docutils literal notranslate"><span class="pre">Decimal.from_float()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.fma"><code class="docutils literal notranslate"><span class="pre">Decimal.fma()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_canonical"><code class="docutils literal notranslate"><span class="pre">Decimal.is_canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_finite"><code class="docutils literal notranslate"><span class="pre">Decimal.is_finite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_infinite"><code class="docutils literal notranslate"><span class="pre">Decimal.is_infinite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_nan"><code class="docutils literal notranslate"><span class="pre">Decimal.is_nan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_normal"><code class="docutils literal notranslate"><span class="pre">Decimal.is_normal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_qnan"><code class="docutils literal notranslate"><span class="pre">Decimal.is_qnan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_signed"><code class="docutils literal notranslate"><span class="pre">Decimal.is_signed()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_snan"><code class="docutils literal notranslate"><span class="pre">Decimal.is_snan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_subnormal"><code class="docutils literal notranslate"><span class="pre">Decimal.is_subnormal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.is_zero"><code class="docutils literal notranslate"><span class="pre">Decimal.is_zero()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.ln"><code class="docutils literal notranslate"><span class="pre">Decimal.ln()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.log10"><code class="docutils literal notranslate"><span class="pre">Decimal.log10()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logb"><code class="docutils literal notranslate"><span class="pre">Decimal.logb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_and"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_and()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_invert"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_invert()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_or"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_or()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.logical_xor"><code class="docutils literal notranslate"><span class="pre">Decimal.logical_xor()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.max"><code class="docutils literal notranslate"><span class="pre">Decimal.max()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.max_mag"><code class="docutils literal notranslate"><span class="pre">Decimal.max_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.min"><code class="docutils literal notranslate"><span class="pre">Decimal.min()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.min_mag"><code class="docutils literal notranslate"><span class="pre">Decimal.min_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.next_minus"><code class="docutils literal notranslate"><span class="pre">Decimal.next_minus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.next_plus"><code class="docutils literal notranslate"><span class="pre">Decimal.next_plus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.next_toward"><code class="docutils literal notranslate"><span class="pre">Decimal.next_toward()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.normalize"><code class="docutils literal notranslate"><span class="pre">Decimal.normalize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.number_class"><code class="docutils literal notranslate"><span class="pre">Decimal.number_class()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.quantize"><code class="docutils literal notranslate"><span class="pre">Decimal.quantize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.radix"><code class="docutils literal notranslate"><span class="pre">Decimal.radix()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.remainder_near"><code class="docutils literal notranslate"><span class="pre">Decimal.remainder_near()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.rotate"><code class="docutils literal notranslate"><span class="pre">Decimal.rotate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.same_quantum"><code class="docutils literal notranslate"><span class="pre">Decimal.same_quantum()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.scaleb"><code class="docutils literal notranslate"><span class="pre">Decimal.scaleb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.shift"><code class="docutils literal notranslate"><span class="pre">Decimal.shift()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.sqrt"><code class="docutils literal notranslate"><span class="pre">Decimal.sqrt()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_eng_string"><code class="docutils literal notranslate"><span class="pre">Decimal.to_eng_string()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_integral"><code class="docutils literal notranslate"><span class="pre">Decimal.to_integral()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_integral_exact"><code class="docutils literal notranslate"><span class="pre">Decimal.to_integral_exact()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Decimal.to_integral_value"><code class="docutils literal notranslate"><span class="pre">Decimal.to_integral_value()</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#logical-operands">Logical operands</a></li>
 </ul>
 </li>
-<li><a class="reference internal" href="#context-objects">Context objects</a></li>
-<li><a class="reference internal" href="#constants">Constants</a></li>
-<li><a class="reference internal" href="#rounding-modes">Rounding modes</a></li>
-<li><a class="reference internal" href="#signals">Signals</a></li>
+<li><a class="reference internal" href="#context-objects">Context objects</a><ul>
+<li><a class="reference internal" href="#decimal.getcontext"><code class="docutils literal notranslate"><span class="pre">getcontext()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.setcontext"><code class="docutils literal notranslate"><span class="pre">setcontext()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.localcontext"><code class="docutils literal notranslate"><span class="pre">localcontext()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.BasicContext"><code class="docutils literal notranslate"><span class="pre">BasicContext</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ExtendedContext"><code class="docutils literal notranslate"><span class="pre">ExtendedContext</span></code></a></li>
+<li><a class="reference internal" href="#decimal.DefaultContext"><code class="docutils literal notranslate"><span class="pre">DefaultContext</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context"><code class="docutils literal notranslate"><span class="pre">Context</span></code></a><ul>
+<li><a class="reference internal" href="#decimal.Context.clear_flags"><code class="docutils literal notranslate"><span class="pre">Context.clear_flags()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.clear_traps"><code class="docutils literal notranslate"><span class="pre">Context.clear_traps()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy"><code class="docutils literal notranslate"><span class="pre">Context.copy()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_decimal"><code class="docutils literal notranslate"><span class="pre">Context.copy_decimal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.create_decimal"><code class="docutils literal notranslate"><span class="pre">Context.create_decimal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.create_decimal_from_float"><code class="docutils literal notranslate"><span class="pre">Context.create_decimal_from_float()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.Etiny"><code class="docutils literal notranslate"><span class="pre">Context.Etiny()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.Etop"><code class="docutils literal notranslate"><span class="pre">Context.Etop()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.abs"><code class="docutils literal notranslate"><span class="pre">Context.abs()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.add"><code class="docutils literal notranslate"><span class="pre">Context.add()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.canonical"><code class="docutils literal notranslate"><span class="pre">Context.canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare"><code class="docutils literal notranslate"><span class="pre">Context.compare()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare_signal"><code class="docutils literal notranslate"><span class="pre">Context.compare_signal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare_total"><code class="docutils literal notranslate"><span class="pre">Context.compare_total()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.compare_total_mag"><code class="docutils literal notranslate"><span class="pre">Context.compare_total_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_abs"><code class="docutils literal notranslate"><span class="pre">Context.copy_abs()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_negate"><code class="docutils literal notranslate"><span class="pre">Context.copy_negate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.copy_sign"><code class="docutils literal notranslate"><span class="pre">Context.copy_sign()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.divide"><code class="docutils literal notranslate"><span class="pre">Context.divide()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.divide_int"><code class="docutils literal notranslate"><span class="pre">Context.divide_int()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.divmod"><code class="docutils literal notranslate"><span class="pre">Context.divmod()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.exp"><code class="docutils literal notranslate"><span class="pre">Context.exp()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.fma"><code class="docutils literal notranslate"><span class="pre">Context.fma()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_canonical"><code class="docutils literal notranslate"><span class="pre">Context.is_canonical()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_finite"><code class="docutils literal notranslate"><span class="pre">Context.is_finite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_infinite"><code class="docutils literal notranslate"><span class="pre">Context.is_infinite()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_nan"><code class="docutils literal notranslate"><span class="pre">Context.is_nan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_normal"><code class="docutils literal notranslate"><span class="pre">Context.is_normal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_qnan"><code class="docutils literal notranslate"><span class="pre">Context.is_qnan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_signed"><code class="docutils literal notranslate"><span class="pre">Context.is_signed()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_snan"><code class="docutils literal notranslate"><span class="pre">Context.is_snan()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_subnormal"><code class="docutils literal notranslate"><span class="pre">Context.is_subnormal()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.is_zero"><code class="docutils literal notranslate"><span class="pre">Context.is_zero()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.ln"><code class="docutils literal notranslate"><span class="pre">Context.ln()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.log10"><code class="docutils literal notranslate"><span class="pre">Context.log10()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logb"><code class="docutils literal notranslate"><span class="pre">Context.logb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_and"><code class="docutils literal notranslate"><span class="pre">Context.logical_and()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_invert"><code class="docutils literal notranslate"><span class="pre">Context.logical_invert()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_or"><code class="docutils literal notranslate"><span class="pre">Context.logical_or()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.logical_xor"><code class="docutils literal notranslate"><span class="pre">Context.logical_xor()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.max"><code class="docutils literal notranslate"><span class="pre">Context.max()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.max_mag"><code class="docutils literal notranslate"><span class="pre">Context.max_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.min"><code class="docutils literal notranslate"><span class="pre">Context.min()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.min_mag"><code class="docutils literal notranslate"><span class="pre">Context.min_mag()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.minus"><code class="docutils literal notranslate"><span class="pre">Context.minus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.multiply"><code class="docutils literal notranslate"><span class="pre">Context.multiply()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.next_minus"><code class="docutils literal notranslate"><span class="pre">Context.next_minus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.next_plus"><code class="docutils literal notranslate"><span class="pre">Context.next_plus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.next_toward"><code class="docutils literal notranslate"><span class="pre">Context.next_toward()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.normalize"><code class="docutils literal notranslate"><span class="pre">Context.normalize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.number_class"><code class="docutils literal notranslate"><span class="pre">Context.number_class()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.plus"><code class="docutils literal notranslate"><span class="pre">Context.plus()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.power"><code class="docutils literal notranslate"><span class="pre">Context.power()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.quantize"><code class="docutils literal notranslate"><span class="pre">Context.quantize()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.radix"><code class="docutils literal notranslate"><span class="pre">Context.radix()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.remainder"><code class="docutils literal notranslate"><span class="pre">Context.remainder()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.remainder_near"><code class="docutils literal notranslate"><span class="pre">Context.remainder_near()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.rotate"><code class="docutils literal notranslate"><span class="pre">Context.rotate()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.same_quantum"><code class="docutils literal notranslate"><span class="pre">Context.same_quantum()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.scaleb"><code class="docutils literal notranslate"><span class="pre">Context.scaleb()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.shift"><code class="docutils literal notranslate"><span class="pre">Context.shift()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.sqrt"><code class="docutils literal notranslate"><span class="pre">Context.sqrt()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.subtract"><code class="docutils literal notranslate"><span class="pre">Context.subtract()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.to_eng_string"><code class="docutils literal notranslate"><span class="pre">Context.to_eng_string()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.to_integral_exact"><code class="docutils literal notranslate"><span class="pre">Context.to_integral_exact()</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Context.to_sci_string"><code class="docutils literal notranslate"><span class="pre">Context.to_sci_string()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#constants">Constants</a><ul>
+<li><a class="reference internal" href="#decimal.MAX_PREC"><code class="docutils literal notranslate"><span class="pre">MAX_PREC</span></code></a></li>
+<li><a class="reference internal" href="#decimal.MAX_EMAX"><code class="docutils literal notranslate"><span class="pre">MAX_EMAX</span></code></a></li>
+<li><a class="reference internal" href="#decimal.MIN_EMIN"><code class="docutils literal notranslate"><span class="pre">MIN_EMIN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.MIN_ETINY"><code class="docutils literal notranslate"><span class="pre">MIN_ETINY</span></code></a></li>
+<li><a class="reference internal" href="#decimal.HAVE_THREADS"><code class="docutils literal notranslate"><span class="pre">HAVE_THREADS</span></code></a></li>
+<li><a class="reference internal" href="#decimal.HAVE_CONTEXTVAR"><code class="docutils literal notranslate"><span class="pre">HAVE_CONTEXTVAR</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#rounding-modes">Rounding modes</a><ul>
+<li><a class="reference internal" href="#decimal.ROUND_CEILING"><code class="docutils literal notranslate"><span class="pre">ROUND_CEILING</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_DOWN"><code class="docutils literal notranslate"><span class="pre">ROUND_DOWN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_FLOOR"><code class="docutils literal notranslate"><span class="pre">ROUND_FLOOR</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_HALF_DOWN"><code class="docutils literal notranslate"><span class="pre">ROUND_HALF_DOWN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_HALF_EVEN"><code class="docutils literal notranslate"><span class="pre">ROUND_HALF_EVEN</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_HALF_UP"><code class="docutils literal notranslate"><span class="pre">ROUND_HALF_UP</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_UP"><code class="docutils literal notranslate"><span class="pre">ROUND_UP</span></code></a></li>
+<li><a class="reference internal" href="#decimal.ROUND_05UP"><code class="docutils literal notranslate"><span class="pre">ROUND_05UP</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#signals">Signals</a><ul>
+<li><a class="reference internal" href="#decimal.Clamped"><code class="docutils literal notranslate"><span class="pre">Clamped</span></code></a></li>
+<li><a class="reference internal" href="#decimal.DecimalException"><code class="docutils literal notranslate"><span class="pre">DecimalException</span></code></a></li>
+<li><a class="reference internal" href="#decimal.DivisionByZero"><code class="docutils literal notranslate"><span class="pre">DivisionByZero</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Inexact"><code class="docutils literal notranslate"><span class="pre">Inexact</span></code></a></li>
+<li><a class="reference internal" href="#decimal.InvalidOperation"><code class="docutils literal notranslate"><span class="pre">InvalidOperation</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Overflow"><code class="docutils literal notranslate"><span class="pre">Overflow</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Rounded"><code class="docutils literal notranslate"><span class="pre">Rounded</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Subnormal"><code class="docutils literal notranslate"><span class="pre">Subnormal</span></code></a></li>
+<li><a class="reference internal" href="#decimal.Underflow"><code class="docutils literal notranslate"><span class="pre">Underflow</span></code></a></li>
+<li><a class="reference internal" href="#decimal.FloatOperation"><code class="docutils literal notranslate"><span class="pre">FloatOperation</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#floating-point-notes">Floating Point Notes</a><ul>
 <li><a class="reference internal" href="#mitigating-round-off-error-with-increased-precision">Mitigating round-off error with increased precision</a></li>
 <li><a class="reference internal" href="#special-values">Special values</a></li>
@@ -2537,6 +2906,10 @@ are expected to be exact.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2566,7 +2939,7 @@ are expected to be exact.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -2577,14 +2950,21 @@ are expected to be exact.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2603,11 +2983,11 @@ are expected to be exact.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

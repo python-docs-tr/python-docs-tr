@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="2. Python Yorumlayıcısını Kullanma" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/tutorial/interpreter.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Yorumlayıcıyı Çağırma: Python yorumlayıcısı genellikle mevcut olduğu makinelerde/usr/local/bin/python3.10 ‘a yüklenir; Unix kabuğunuzun arama yoluna (path)/usr/local/bin yazmak, komutu yazarak başl..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>2. Python Yorumlayıcısını Kullanma &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2. Python Yorumlayıcısını Kullanma &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -151,7 +164,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">Python Öğreticisi</a> &#187;</li>
@@ -161,14 +174,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -179,14 +199,14 @@
           <div class="body" role="main">
             
   <section id="using-the-python-interpreter">
-<span id="tut-using"></span><h1><span class="section-number">2. </span>Python Yorumlayıcısını Kullanma<a class="headerlink" href="#using-the-python-interpreter" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="tut-using"></span><h1><span class="section-number">2. </span>Python Yorumlayıcısını Kullanma<a class="headerlink" href="#using-the-python-interpreter" title="Permalink to this heading">¶</a></h1>
 <section id="invoking-the-interpreter">
-<span id="tut-invoking"></span><h2><span class="section-number">2.1. </span>Yorumlayıcıyı Çağırma<a class="headerlink" href="#invoking-the-interpreter" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-invoking"></span><h2><span class="section-number">2.1. </span>Yorumlayıcıyı Çağırma<a class="headerlink" href="#invoking-the-interpreter" title="Permalink to this heading">¶</a></h2>
 <p>Python yorumlayıcısı genellikle mevcut olduğu makinelerde <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin/python3.10</span></code> ‘a yüklenir; Unix kabuğunuzun arama yoluna (path) <code class="file docutils literal notranslate"><span class="pre">/usr/local/bin</span></code> yazmak, komutu yazarak başlatmayı mümkün kılar:</p>
 <div class="highlight-text notranslate"><div class="highlight"><pre><span></span>python3.11
 </pre></div>
 </div>
-<p>kabuğa. <a class="footnote-reference brackets" href="#id2" id="id1">1</a> Yorumlayıcının bulunduğu dizinin seçimi bir yükleme seçeneği olduğundan, Python dizini başka bir yerde de olabilir; yerel Python gurunuza veya sistem yöneticinize danışın.  (Örneğin, <code class="file docutils literal notranslate"><span class="pre">/usr/local/python</span></code> popüler bir alternatif konumdur.)</p>
+<p>kabuğa. <a class="footnote-reference brackets" href="#id2" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> Yorumlayıcının bulunduğu dizinin seçimi bir yükleme seçeneği olduğundan, Python dizini başka bir yerde de olabilir; yerel Python gurunuza veya sistem yöneticinize danışın.  (Örneğin, <code class="file docutils literal notranslate"><span class="pre">/usr/local/python</span></code> popüler bir alternatif konumdur.)</p>
 <p>Python’ı <a class="reference internal" href="../using/windows.html#windows-store"><span class="std std-ref">Microsoft Store</span></a> yüklediğiniz Windows makinelerinde <code class="file docutils literal notranslate"><span class="pre">python3.10</span></code> komutu kullanılabilir. <a class="reference internal" href="../using/windows.html#launcher"><span class="std std-ref">py.exe launcher</span></a> başlatıcısı yüklüyse, <code class="file docutils literal notranslate"><span class="pre">py</span></code> komutunu kullanabilirsiniz. Python’u başlatmanın diğer yolları için <a class="reference internal" href="../using/windows.html#setting-envvars"><span class="std std-ref">Excursus: Setting environment variables</span></a> ‘a bakın.</p>
 <p>Dosya sonu karakteri (Unix’te <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Control</kbd>-<kbd class="kbd docutils literal notranslate">D</kbd></kbd>, Windows’ta <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Control</kbd>-<kbd class="kbd docutils literal notranslate">Z</kbd></kbd>) yazılması, yorumlayıcının sıfır durumuyla (zero exit status) sonlanmasına neden olur.  Bu işe yaramazsa, aşağıdaki komutu yazarak yorumlayıcıdan çıkabilirsiniz: <code class="docutils literal notranslate"><span class="pre">quit()</span></code>.</p>
 <p>Yorumlayıcının satır düzenleme özellikleri arasında etkileşimli düzenleme, geçmiş değiştirme ve <a class="reference external" href="https://tiswww.case.edu/php/chet/readline/rltop.html">GNU Readline</a> kütüphanesini destekleyen sistemlerde kod tamamlama bulunur. Komut satırı düzenlemenin desteklenip desteklenmediğini görmek için belki de en hızlı denetim, elde ettiğiniz ilk Python istemine <kbd class="kbd compound docutils literal notranslate"><kbd class="kbd docutils literal notranslate">Control</kbd>-<kbd class="kbd docutils literal notranslate">P</kbd></kbd> yazmaktır.  Bip sesi çıkarsa komut satırı düzenlemeniz vardır; Tuşların tanıtımı için <a class="reference internal" href="interactive.html#tut-interacting"><span class="std std-ref">Etkileşimli Girdi Düzenleme ve Geçmiş İkame</span></a> ‘e göz atabilirsiniz. Hiçbir şey görünmüyorsa veya <code class="docutils literal notranslate"><span class="pre">^P</span></code> yankılanıyorsa, komut satırı düzenlemesi kullanılamaz; yalnızca geçerli satırdaki karakterleri kaldırmak için geri alabiliyorsunuz.</p>
@@ -196,11 +216,11 @@
 <p>Bir komut dosyası kullanıldığında, bazen komut dosyasını çalıştırabilmek ve daha sonra etkileşimli moda girebilmek yararlıdır.  Bu komut dosyasından önce <a class="reference internal" href="../using/cmdline.html#cmdoption-i"><code class="xref std std-option docutils literal notranslate"><span class="pre">-i</span></code></a> geçirilerek yapılabilir.</p>
 <p>Tüm komut satırı seçenekleri <a class="reference internal" href="../using/cmdline.html#using-on-general"><span class="std std-ref">Command line and environment</span></a> bölümünde açıklanmıştır.</p>
 <section id="argument-passing">
-<span id="tut-argpassing"></span><h3><span class="section-number">2.1.1. </span>Değişken Geçirme<a class="headerlink" href="#argument-passing" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-argpassing"></span><h3><span class="section-number">2.1.1. </span>Değişken Geçirme<a class="headerlink" href="#argument-passing" title="Permalink to this heading">¶</a></h3>
 <p>Yorumlayıcı tarafından bilindiğinde, komut dosyası adı ve bundan sonraki ek argüman dizelerin listesine dönüştürülür ve <code class="docutils literal notranslate"><span class="pre">sys</span></code> modülündeki <code class="docutils literal notranslate"><span class="pre">argv</span></code> değişkenine atanır.  Bu listeye <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">sys</span></code> öğesini yürüterek erişebilirsiniz.  Listenin uzunluğu en az birdir; komut dosyası ve argüman verilmediğinde <code class="docutils literal notranslate"><span class="pre">sys.argv[0]</span></code> boş bir dizedir.  Komut dosyası adı <code class="docutils literal notranslate"><span class="pre">'-'</span></code> (standart giriş anlamına gelir) olarak verildiğinde, <code class="docutils literal notranslate"><span class="pre">sys.argv[0]</span></code> <code class="docutils literal notranslate"><span class="pre">'-'</span></code> olarak ayarlanır.  <a class="reference internal" href="../using/cmdline.html#cmdoption-c"><code class="xref std std-option docutils literal notranslate"><span class="pre">-c</span></code></a> <em>komut</em> kullanıldığında, <code class="docutils literal notranslate"><span class="pre">sys.argv[0]</span></code>, <code class="docutils literal notranslate"><span class="pre">-c</span></code> olarak ayarlanır.  <a class="reference internal" href="../using/cmdline.html#cmdoption-m"><code class="xref std std-option docutils literal notranslate"><span class="pre">-m</span></code></a> <em>modül</em> kullanıldığında, <code class="docutils literal notranslate"><span class="pre">sys.argv[0]</span></code> bulunan modülün tam adına ayarlanır. <a class="reference internal" href="../using/cmdline.html#cmdoption-c"><code class="xref std std-option docutils literal notranslate"><span class="pre">-c</span></code></a> <em>komut</em> veya <a class="reference internal" href="../using/cmdline.html#cmdoption-m"><code class="xref std std-option docutils literal notranslate"><span class="pre">-m</span></code></a> <em>modül</em> ‘den sonra bulunan seçenekler, Python yorumlayıcısının seçenek işlemesi tarafından tüketilmez, ancak komut veya modülün işlemesi için <code class="docutils literal notranslate"><span class="pre">sys.argv</span></code> içinde bırakılır.</p>
 </section>
 <section id="interactive-mode">
-<span id="tut-interactive"></span><h3><span class="section-number">2.1.2. </span>Etkileşimli Mod<a class="headerlink" href="#interactive-mode" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-interactive"></span><h3><span class="section-number">2.1.2. </span>Etkileşimli Mod<a class="headerlink" href="#interactive-mode" title="Permalink to this heading">¶</a></h3>
 <p>Komutlar bir tty’den okunduğunda, yorumlayıcının <em>etkileşimli modda</em> olduğu söylenir.  Bu modda, genellikle üç büyük işaret olan <em>öncelikli bilgi istemi</em> ile bir sonraki komutu ister (<code class="docutils literal notranslate"><span class="pre">&gt;&gt;&gt;</span></code>); devam satırları için <em>ikincil istem</em> ile sorar, varsayılan olarak üç nokta (<code class="docutils literal notranslate"><span class="pre">...</span></code>). Yorumlayıcı, ilk istemi yazdırmadan önce sürüm numarasını ve telif hakkı bildirimini belirten bir karşılama iletisi yazdırır:</p>
 <div class="highlight-shell-session notranslate"><div class="highlight"><pre><span></span><span class="gp">$ </span>python3.11
 <span class="go">Python 3.11 (default, April 4 2021, 09:25:04)</span>
@@ -221,9 +241,9 @@
 </section>
 </section>
 <section id="the-interpreter-and-its-environment">
-<span id="tut-interp"></span><h2><span class="section-number">2.2. </span>Yorumlayıcı ve Çevresi<a class="headerlink" href="#the-interpreter-and-its-environment" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="tut-interp"></span><h2><span class="section-number">2.2. </span>Yorumlayıcı ve Çevresi<a class="headerlink" href="#the-interpreter-and-its-environment" title="Permalink to this heading">¶</a></h2>
 <section id="source-code-encoding">
-<span id="tut-source-encoding"></span><h3><span class="section-number">2.2.1. </span>Kaynak Kodu Şeması<a class="headerlink" href="#source-code-encoding" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="tut-source-encoding"></span><h3><span class="section-number">2.2.1. </span>Kaynak Kodu Şeması<a class="headerlink" href="#source-code-encoding" title="Permalink to this heading">¶</a></h3>
 <p>Varsayılan olarak, Python kaynak dosyaları UTF-8’de kodlanmış olarak kabul edilir.  Bu kodlamada, dünyadaki çoğu dilin karakterleri dize değişmezlerinde, tanımlayıcılarda ve yorumlarda aynı anda kullanılabilir — standart kütüphane tanımlayıcılar için yalnızca ASCII karakterleri kullansa da, herhangi bir taşınabilir kodun izlemesi gereken bir kuraldır.  Tüm bu karakterleri düzgün görüntülemek için, düzenleyicinizin dosyanın UTF-8 olduğunu tanıması ve dosyadaki tüm karakterleri destekleyen bir yazı tipi kullanması gerekir.</p>
 <p>Varsayılan dil şeması dışında bir şema bildirmek için, dosyanın <em>ilk</em> satırı olarak özel bir yorum satırı eklenmelidir.  Sözdizimi aşağıdaki gibidir:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="c1"># -*- coding: encoding -*-</span>
@@ -240,11 +260,12 @@
 </pre></div>
 </div>
 <p class="rubric">Dipnotlar</p>
-<dl class="footnote brackets">
-<dt class="label" id="id2"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>Unix’te, Python 3.x yorumlayıcısı varsayılan olarak <code class="docutils literal notranslate"><span class="pre">python</span></code> adlı yürütülebilir dosyayla yüklenmez, böylece aynı anda yüklenen bir Python 2.x yürütülebilir dosyasıyla çakışmaz.</p>
-</dd>
-</dl>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id2" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>Unix’te, Python 3.x yorumlayıcısı varsayılan olarak <code class="docutils literal notranslate"><span class="pre">python</span></code> adlı yürütülebilir dosyayla yüklenmez, böylece aynı anda yüklenen bir Python 2.x yürütülebilir dosyasıyla çakışmaz.</p>
+</aside>
+</aside>
 </section>
 </section>
 </section>
@@ -296,6 +317,10 @@
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -325,7 +350,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >Python Öğreticisi</a> &#187;</li>
@@ -335,14 +360,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -361,11 +393,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

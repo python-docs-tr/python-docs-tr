@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="Gömülü Fonksiyonlar" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/functions.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Python yorumlayıcısı, içinde gömülü olarak gelen ve her zaman kullanılabilen bir dizi fonksiyon ve tür barındırır. Burada alfabetik sıraya göre listelenmiştir.,,,, Gömülü Fonksiyonlar,,, A, abs(), ..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>Gömülü Fonksiyonlar &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gömülü Fonksiyonlar &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,118 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
+  <div>
+    <h3><a href="../contents.html">İçindekiler</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Gömülü Fonksiyonlar</a><ul>
+<li><a class="reference internal" href="#abs"><code class="docutils literal notranslate"><span class="pre">abs()</span></code></a></li>
+<li><a class="reference internal" href="#aiter"><code class="docutils literal notranslate"><span class="pre">aiter()</span></code></a></li>
+<li><a class="reference internal" href="#all"><code class="docutils literal notranslate"><span class="pre">all()</span></code></a></li>
+<li><a class="reference internal" href="#anext"><code class="docutils literal notranslate"><span class="pre">anext()</span></code></a></li>
+<li><a class="reference internal" href="#any"><code class="docutils literal notranslate"><span class="pre">any()</span></code></a></li>
+<li><a class="reference internal" href="#ascii"><code class="docutils literal notranslate"><span class="pre">ascii()</span></code></a></li>
+<li><a class="reference internal" href="#bin"><code class="docutils literal notranslate"><span class="pre">bin()</span></code></a></li>
+<li><a class="reference internal" href="#bool"><code class="docutils literal notranslate"><span class="pre">bool</span></code></a></li>
+<li><a class="reference internal" href="#breakpoint"><code class="docutils literal notranslate"><span class="pre">breakpoint()</span></code></a></li>
+<li><a class="reference internal" href="#callable"><code class="docutils literal notranslate"><span class="pre">callable()</span></code></a></li>
+<li><a class="reference internal" href="#chr"><code class="docutils literal notranslate"><span class="pre">chr()</span></code></a></li>
+<li><a class="reference internal" href="#classmethod"><code class="docutils literal notranslate"><span class="pre">classmethod()</span></code></a></li>
+<li><a class="reference internal" href="#compile"><code class="docutils literal notranslate"><span class="pre">compile()</span></code></a></li>
+<li><a class="reference internal" href="#complex"><code class="docutils literal notranslate"><span class="pre">complex</span></code></a></li>
+<li><a class="reference internal" href="#delattr"><code class="docutils literal notranslate"><span class="pre">delattr()</span></code></a></li>
+<li><a class="reference internal" href="#dir"><code class="docutils literal notranslate"><span class="pre">dir()</span></code></a></li>
+<li><a class="reference internal" href="#divmod"><code class="docutils literal notranslate"><span class="pre">divmod()</span></code></a></li>
+<li><a class="reference internal" href="#enumerate"><code class="docutils literal notranslate"><span class="pre">enumerate()</span></code></a></li>
+<li><a class="reference internal" href="#eval"><code class="docutils literal notranslate"><span class="pre">eval()</span></code></a></li>
+<li><a class="reference internal" href="#exec"><code class="docutils literal notranslate"><span class="pre">exec()</span></code></a></li>
+<li><a class="reference internal" href="#filter"><code class="docutils literal notranslate"><span class="pre">filter()</span></code></a></li>
+<li><a class="reference internal" href="#float"><code class="docutils literal notranslate"><span class="pre">float</span></code></a></li>
+<li><a class="reference internal" href="#format"><code class="docutils literal notranslate"><span class="pre">format()</span></code></a></li>
+<li><a class="reference internal" href="#getattr"><code class="docutils literal notranslate"><span class="pre">getattr()</span></code></a></li>
+<li><a class="reference internal" href="#globals"><code class="docutils literal notranslate"><span class="pre">globals()</span></code></a></li>
+<li><a class="reference internal" href="#hasattr"><code class="docutils literal notranslate"><span class="pre">hasattr()</span></code></a></li>
+<li><a class="reference internal" href="#hash"><code class="docutils literal notranslate"><span class="pre">hash()</span></code></a></li>
+<li><a class="reference internal" href="#help"><code class="docutils literal notranslate"><span class="pre">help()</span></code></a></li>
+<li><a class="reference internal" href="#hex"><code class="docutils literal notranslate"><span class="pre">hex()</span></code></a></li>
+<li><a class="reference internal" href="#id"><code class="docutils literal notranslate"><span class="pre">id()</span></code></a></li>
+<li><a class="reference internal" href="#input"><code class="docutils literal notranslate"><span class="pre">input()</span></code></a></li>
+<li><a class="reference internal" href="#int"><code class="docutils literal notranslate"><span class="pre">int</span></code></a></li>
+<li><a class="reference internal" href="#isinstance"><code class="docutils literal notranslate"><span class="pre">isinstance()</span></code></a></li>
+<li><a class="reference internal" href="#issubclass"><code class="docutils literal notranslate"><span class="pre">issubclass()</span></code></a></li>
+<li><a class="reference internal" href="#iter"><code class="docutils literal notranslate"><span class="pre">iter()</span></code></a></li>
+<li><a class="reference internal" href="#len"><code class="docutils literal notranslate"><span class="pre">len()</span></code></a></li>
+<li><a class="reference internal" href="#locals"><code class="docutils literal notranslate"><span class="pre">locals()</span></code></a></li>
+<li><a class="reference internal" href="#map"><code class="docutils literal notranslate"><span class="pre">map()</span></code></a></li>
+<li><a class="reference internal" href="#max"><code class="docutils literal notranslate"><span class="pre">max()</span></code></a></li>
+<li><a class="reference internal" href="#min"><code class="docutils literal notranslate"><span class="pre">min()</span></code></a></li>
+<li><a class="reference internal" href="#next"><code class="docutils literal notranslate"><span class="pre">next()</span></code></a></li>
+<li><a class="reference internal" href="#object"><code class="docutils literal notranslate"><span class="pre">object</span></code></a></li>
+<li><a class="reference internal" href="#oct"><code class="docutils literal notranslate"><span class="pre">oct()</span></code></a></li>
+<li><a class="reference internal" href="#open"><code class="docutils literal notranslate"><span class="pre">open()</span></code></a></li>
+<li><a class="reference internal" href="#ord"><code class="docutils literal notranslate"><span class="pre">ord()</span></code></a></li>
+<li><a class="reference internal" href="#pow"><code class="docutils literal notranslate"><span class="pre">pow()</span></code></a></li>
+<li><a class="reference internal" href="#print"><code class="docutils literal notranslate"><span class="pre">print()</span></code></a></li>
+<li><a class="reference internal" href="#property"><code class="docutils literal notranslate"><span class="pre">property</span></code></a></li>
+<li><a class="reference internal" href="#repr"><code class="docutils literal notranslate"><span class="pre">repr()</span></code></a></li>
+<li><a class="reference internal" href="#reversed"><code class="docutils literal notranslate"><span class="pre">reversed()</span></code></a></li>
+<li><a class="reference internal" href="#round"><code class="docutils literal notranslate"><span class="pre">round()</span></code></a></li>
+<li><a class="reference internal" href="#setattr"><code class="docutils literal notranslate"><span class="pre">setattr()</span></code></a></li>
+<li><a class="reference internal" href="#slice"><code class="docutils literal notranslate"><span class="pre">slice</span></code></a></li>
+<li><a class="reference internal" href="#sorted"><code class="docutils literal notranslate"><span class="pre">sorted()</span></code></a></li>
+<li><a class="reference internal" href="#staticmethod"><code class="docutils literal notranslate"><span class="pre">staticmethod()</span></code></a></li>
+<li><a class="reference internal" href="#sum"><code class="docutils literal notranslate"><span class="pre">sum()</span></code></a></li>
+<li><a class="reference internal" href="#super"><code class="docutils literal notranslate"><span class="pre">super</span></code></a></li>
+<li><a class="reference internal" href="#type"><code class="docutils literal notranslate"><span class="pre">type</span></code></a></li>
+<li><a class="reference internal" href="#vars"><code class="docutils literal notranslate"><span class="pre">vars()</span></code></a></li>
+<li><a class="reference internal" href="#zip"><code class="docutils literal notranslate"><span class="pre">zip()</span></code></a></li>
+<li><a class="reference internal" href="#import__"><code class="docutils literal notranslate"><span class="pre">__import__()</span></code></a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
   <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="intro.html"
@@ -133,7 +216,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">The Python Standard Library</a> &#187;</li>
@@ -143,14 +226,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -161,15 +251,9 @@
           <div class="body" role="main">
             
   <section id="built-in-functions">
-<span id="built-in-funcs"></span><h1>Gömülü Fonksiyonlar<a class="headerlink" href="#built-in-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="built-in-funcs"></span><h1>Gömülü Fonksiyonlar<a class="headerlink" href="#built-in-functions" title="Permalink to this heading">¶</a></h1>
 <p>Python yorumlayıcısı, içinde gömülü olarak gelen ve her zaman kullanılabilen bir dizi fonksiyon ve tür barındırır. Burada alfabetik sıraya göre listelenmiştir.</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 26%" />
-<col style="width: 24%" />
-<col style="width: 24%" />
-<col style="width: 26%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head" colspan="4"><p>Gömülü Fonksiyonlar</p></th>
 </tr>
@@ -180,8 +264,8 @@
 <div class="line"><a class="reference internal" href="#abs" title="abs"><code class="xref py py-func docutils literal notranslate"><span class="pre">abs()</span></code></a></div>
 <div class="line"><a class="reference internal" href="#aiter" title="aiter"><code class="xref py py-func docutils literal notranslate"><span class="pre">aiter()</span></code></a></div>
 <div class="line"><a class="reference internal" href="#all" title="all"><code class="xref py py-func docutils literal notranslate"><span class="pre">all()</span></code></a></div>
-<div class="line"><a class="reference internal" href="#any" title="any"><code class="xref py py-func docutils literal notranslate"><span class="pre">any()</span></code></a></div>
 <div class="line"><a class="reference internal" href="#anext" title="anext"><code class="xref py py-func docutils literal notranslate"><span class="pre">anext()</span></code></a></div>
+<div class="line"><a class="reference internal" href="#any" title="any"><code class="xref py py-func docutils literal notranslate"><span class="pre">any()</span></code></a></div>
 <div class="line"><a class="reference internal" href="#ascii" title="ascii"><code class="xref py py-func docutils literal notranslate"><span class="pre">ascii()</span></code></a></div>
 <div class="line"><br /></div>
 <div class="line"><strong>B</strong></div>
@@ -366,7 +450,10 @@
 <dl class="py function">
 <dt class="sig sig-object py" id="bin">
 <span class="sig-name descname"><span class="pre">bin</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#bin" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Bir tam sayıyı, ön eki “0b” olan ikili bir dizeye dönüştürür. Sonuç geçerli bir Python ifadesidir. Eğer <em>x</em> bir Python <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> nesnesi değilse, tam sayı döndüren bir <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> metodu tanımlaması gerekir. Bazı örnekler:</p>
+<dd><p>Convert an integer number to a binary string prefixed with “0b”. The result
+is a valid Python expression. If <em>x</em> is not a Python <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> object, it
+has to define an <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> method that returns an integer. Some
+examples:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">bin</span><span class="p">(</span><span class="mi">3</span><span class="p">)</span>
 <span class="go">&#39;0b11&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">bin</span><span class="p">(</span><span class="o">-</span><span class="mi">10</span><span class="p">)</span>
@@ -396,6 +483,11 @@
 <dt class="sig sig-object py" id="breakpoint">
 <span class="sig-name descname"><span class="pre">breakpoint</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="o"><span class="pre">*</span></span><span class="n"><span class="pre">args</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kws</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#breakpoint" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Bu fonksiyon sizi çağrılma bölgesindeki hata ayıklayıcıya bırakır.  Spesifik olarak, <a class="reference internal" href="sys.html#sys.breakpointhook" title="sys.breakpointhook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.breakpointhook()</span></code></a> ‘u çağırır, <code class="docutils literal notranslate"><span class="pre">args</span></code> ve <code class="docutils literal notranslate"><span class="pre">kws</span></code> ‘yi doğrudan geçer. Varsayılan olarak, <code class="docutils literal notranslate"><span class="pre">sys.breakpointhook()</span></code> hiçbir parametre beklemeden <a class="reference internal" href="pdb.html#pdb.set_trace" title="pdb.set_trace"><code class="xref py py-func docutils literal notranslate"><span class="pre">pdb.set_trace()</span></code></a> fonksiyonunu çağırır. Bu durumda, bu tamamen size kolaylık sağlamak içindir, bu nedenle hata ayıklayıcıya girmek için <a class="reference internal" href="pdb.html#module-pdb" title="pdb: The Python debugger for interactive interpreters."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pdb</span></code></a> ‘yi içe aktarmanız veya fazla kod yazmanız gerekmez. Buna rağmen, <a class="reference internal" href="sys.html#sys.breakpointhook" title="sys.breakpointhook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.breakpointhook()</span></code></a> başka bir fonksiyona ayarlanabilir ve <a class="reference internal" href="#breakpoint" title="breakpoint"><code class="xref py py-func docutils literal notranslate"><span class="pre">breakpoint()</span></code></a> otomatik olarak bunu çağırır ve tercih ettiğiniz hata ayıklayıcıya girmenize izin verir. Eğer <a class="reference internal" href="sys.html#sys.breakpointhook" title="sys.breakpointhook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.breakpointhook()</span></code></a> ulaşılabilir değilse, bu fonksiyon <a class="reference internal" href="exceptions.html#RuntimeError" title="RuntimeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">RuntimeError</span></code></a> hatasını verecektir.</p>
+<p>By default, the behavior of <a class="reference internal" href="#breakpoint" title="breakpoint"><code class="xref py py-func docutils literal notranslate"><span class="pre">breakpoint()</span></code></a> can be changed with
+the <span class="target" id="index-1"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONBREAKPOINT"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONBREAKPOINT</span></code></a> environment variable.
+See <a class="reference internal" href="sys.html#sys.breakpointhook" title="sys.breakpointhook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.breakpointhook()</span></code></a> for usage details.</p>
+<p>Note that this is not guaranteed if <a class="reference internal" href="sys.html#sys.breakpointhook" title="sys.breakpointhook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.breakpointhook()</span></code></a>
+has been replaced.</p>
 <p class="audit-hook"><code class="docutils literal notranslate"><span class="pre">breakpointhook</span></code> parametresi ile <a class="reference internal" href="sys.html#auditing"><span class="std std-ref">denetleme olayı</span></a> <code class="docutils literal notranslate"><span class="pre">builtins.breakpoint</span></code> ortaya çıkartır.</p>
 <div class="versionadded">
 <p><span class="versionmodified added">3.7 sürümünde geldi.</span></p>
@@ -476,7 +568,7 @@
 
 <dl class="py function">
 <dt class="sig sig-object py" id="compile">
-<span class="sig-name descname"><span class="pre">compile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dont_inherit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">optimize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#compile" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">compile</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">source</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">flags</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dont_inherit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">optimize</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#compile" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p><em>source</em> ‘ı bir koda veya AST nesnesine derler. Kod nesneleri <a class="reference internal" href="#exec" title="exec"><code class="xref py py-func docutils literal notranslate"><span class="pre">exec()</span></code></a> veya <a class="reference internal" href="#eval" title="eval"><code class="xref py py-func docutils literal notranslate"><span class="pre">eval()</span></code></a> fonksiyonları kullanılarak çalıştırılabilir. <em>source</em> normal bir dize, bayt dizesi veya bir AST nesnesi olabilir. AST nesneleriyle nasıl çalışılacağını öğrenmek için <a class="reference internal" href="ast.html#module-ast" title="ast: Abstract Syntax Tree classes and manipulation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ast</span></code></a> modülüne bkz.</p>
 <p><em>filename</em> argümanı kodun okunduğu dosyayı vermelidir; eğer bir dosyadan okunmuyorsa ayırtedilebilir bir değer verebilirsin (genellikle <code class="docutils literal notranslate"><span class="pre">'&lt;string&gt;'</span></code> kullanılır).</p>
 <p><em>mode</em> argümanı hangi türden kodun derleneceğini belirtir; eğer <em>source</em> bir dizi ifadeden oluşuyorsa <code class="docutils literal notranslate"><span class="pre">'exec'</span></code> , eğer tek bir ifadeden oluşuyorsa <code class="docutils literal notranslate"><span class="pre">'eval'</span></code> , veya tek bir etkileşimli ifadeden oluşuyorsa <code class="docutils literal notranslate"><span class="pre">'single'</span></code> olabilir (ikinci durumda, “None” dışında bir değere sahip ifadeler yazdırılacaktır).</p>
@@ -511,7 +603,10 @@
 <dt class="sig sig-object py">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">complex</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">string</span></span></em><span class="sig-paren">)</span></dt>
 <dd><p><em>real</em> + <em>imag</em>*1j değeriyle bir karmaşık sayı döndürür veya dize veya sayıyı karmaşık sayıya dönüştürür. Eğer ilk parametre dize ise, karmaşık sayı olarak yorumlanır ve fonksiyon ikinci bir parametre olmadan çağrılmalıdır. İkinci parametre asla dize olamaz. Her argüman bir sayısal çeşit olabilir (karmaşık sayılar dahil). Eğer <em>imag</em> atlandıysa, varsayılan olarak sıfır alınır ve yapıcı metot <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> ve <a class="reference internal" href="#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a> gibi sayı dönüştürme işlevi görür. Eğer iki argüman da atlandıysa, <code class="docutils literal notranslate"><span class="pre">0j</span></code> döndürür.</p>
-<p>Genel bir python nesnesi <code class="docutils literal notranslate"><span class="pre">x</span></code> için, <code class="docutils literal notranslate"><span class="pre">complex(x)</span></code> , <code class="docutils literal notranslate"><span class="pre">x.__complex__()</span></code> ‘i temsil eder. Eğer <code class="docutils literal notranslate"><span class="pre">__complex__()</span></code> tanımlanmadıysa, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code> ‘a geri döner. <code class="docutils literal notranslate"><span class="pre">__float__()</span></code> tanımlanmadıysa, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> ‘e geri döner.</p>
+<p>For a general Python object <code class="docutils literal notranslate"><span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">complex(x)</span></code> delegates to
+<code class="docutils literal notranslate"><span class="pre">x.__complex__()</span></code>.  If <a class="reference internal" href="../reference/datamodel.html#object.__complex__" title="object.__complex__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__complex__()</span></code></a> is not defined then it falls back
+to <a class="reference internal" href="../reference/datamodel.html#object.__float__" title="object.__float__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code></a>.  If <code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code> is not defined then it falls back
+to <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
 <p>Bir dize dönüştürürken, dizenin, merkezi <code class="docutils literal notranslate"><span class="pre">+</span></code> veya <code class="docutils literal notranslate"><span class="pre">-</span></code> operatörünün etrafında boşluk içermemelidir. Örnek olarak, <code class="docutils literal notranslate"><span class="pre">complex('1+2j')</span></code> uygun, ama <code class="docutils literal notranslate"><span class="pre">complex('1</span> <span class="pre">+</span> <span class="pre">2j')</span></code> <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> hatası ortaya çıkarır.</p>
@@ -521,7 +616,8 @@
 <p><span class="versionmodified changed">3.6 sürümünde değişti: </span>Rakamların, kod sabitlerinde olduğu gibi alt çizgi ile gruplandırılmasına izin verilir.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.8 sürümünde değişti: </span>Eğer <code class="xref py py-meth docutils literal notranslate"><span class="pre">__complex__()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code> tanımlanmadıysa, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> ‘e geri döner.</p>
+<p><span class="versionmodified changed">3.8 sürümünde değişti: </span>Falls back to <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> if <a class="reference internal" href="../reference/datamodel.html#object.__complex__" title="object.__complex__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__complex__()</span></code></a> and
+<a class="reference internal" href="../reference/datamodel.html#object.__float__" title="object.__float__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code></a> are not defined.</p>
 </div>
 </dd></dl>
 
@@ -624,10 +720,10 @@
 <p class="audit-hook"><code class="docutils literal notranslate"><span class="pre">code_object</span></code> argümanıyla bir <a class="reference internal" href="sys.html#auditing"><span class="std std-ref">denetleme olayı</span></a> <code class="docutils literal notranslate"><span class="pre">exec</span></code> hatası ortaya çıkarır.</p>
 </dd></dl>
 
-<span class="target" id="index-1"></span><dl class="py function">
+<span class="target" id="index-2"></span><dl class="py function">
 <dt class="sig sig-object py" id="exec">
 <span class="sig-name descname"><span class="pre">exec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">/</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closure</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#exec" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Bu fonksiyon Python kodunun dinamik çalıştırılmasını destekler. <em>object</em> bir kod objesi veya dize olmalıdır. Dize ise, dize daha sonra yürütülen bir Python ifadeleri paketi olarak ayrıştırılır (bir sözdizimi hatası olmadıkça). <a class="footnote-reference brackets" href="#id2" id="id1">1</a> eğer bir kod objesiyse, sadece çalıştırılır. Her durumda, çalıştırılacak kodun dosya girişi olarak geçerli olması beklenir (Referans Kılavuzundaki <a class="reference internal" href="../reference/toplevel_components.html#file-input"><span class="std std-ref">File input</span></a> kısmına bakınız). <a class="reference internal" href="../reference/simple_stmts.html#nonlocal"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">nonlocal</span></code></a>, <a class="reference internal" href="../reference/simple_stmts.html#yield"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">yield</span></code></a>, ve <a class="reference internal" href="../reference/simple_stmts.html#return"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">return</span></code></a> ifadelerinin <a class="reference internal" href="#exec" title="exec"><code class="xref py py-func docutils literal notranslate"><span class="pre">exec()</span></code></a> fonksiyonuna geçirilen kod kaynağında bile fonksiyonlar dışında kullanılamayacağını unutmayınız. Döndürülen değer <code class="docutils literal notranslate"><span class="pre">None</span></code> ‘dır.</p>
+<dd><p>Bu fonksiyon Python kodunun dinamik çalıştırılmasını destekler. <em>object</em> bir kod objesi veya dize olmalıdır. Dize ise, dize daha sonra yürütülen bir Python ifadeleri paketi olarak ayrıştırılır (bir sözdizimi hatası olmadıkça). <a class="footnote-reference brackets" href="#id2" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> eğer bir kod objesiyse, sadece çalıştırılır. Her durumda, çalıştırılacak kodun dosya girişi olarak geçerli olması beklenir (Referans Kılavuzundaki <a class="reference internal" href="../reference/toplevel_components.html#file-input"><span class="std std-ref">File input</span></a> kısmına bakınız). <a class="reference internal" href="../reference/simple_stmts.html#nonlocal"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">nonlocal</span></code></a>, <a class="reference internal" href="../reference/simple_stmts.html#yield"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">yield</span></code></a>, ve <a class="reference internal" href="../reference/simple_stmts.html#return"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">return</span></code></a> ifadelerinin <a class="reference internal" href="#exec" title="exec"><code class="xref py py-func docutils literal notranslate"><span class="pre">exec()</span></code></a> fonksiyonuna geçirilen kod kaynağında bile fonksiyonlar dışında kullanılamayacağını unutmayınız. Döndürülen değer <code class="docutils literal notranslate"><span class="pre">None</span></code> ‘dır.</p>
 <p>Her durumda eğer opsiyonal kısımlar atlandıysa, kod mevcut kapsamda çalıştırılır. Eğer sadece <em>globals</em> sağlandıysa, global ve yerel değişkenler için kullanılacak bir sözlük olmalıdır (bir sözlüğün alt sınıfı değil).  Eğer <em>globals</em> ve <em>locals</em> sağlandıysa, global ve yerel değişkenler için sırasıyla kullanılırlar. Eğer sağlandıysa, <em>locals</em> herhangi bir haritalama objesi olabilir. Modül seviyesinde global ve yerel değişkenlerin aynı sözlükte bulunduğunu unutmayın. Eğer exec <em>globals</em> ve <em>locals</em> olarak iki ayrı nesne alırsa, kod bir sınıf tanımına gömülmüş gibi çalıştırılacaktır.</p>
 <p>Eğer <em>globals</em> sözlüğü <code class="docutils literal notranslate"><span class="pre">__builtins__</span></code> anahtarı için bir değer içermiyorsa, bu anahtarın altına bir referans yerleşik modül <a class="reference internal" href="builtins.html#module-builtins" title="builtins: The module that provides the built-in namespace."><code class="xref py py-mod docutils literal notranslate"><span class="pre">builtins</span></code></a> ‘in sözlüğüne eklenir. Bu şekilde, kendi <code class="docutils literal notranslate"><span class="pre">__builtins__</span></code> sözlüğünüzü <a class="reference internal" href="#exec" title="exec"><code class="xref py py-func docutils literal notranslate"><span class="pre">exec()</span></code></a> ‘e geçirmeden önce <em>globals</em> içine ekleyerek yürütülen kod için hangi yerleşiklerin mevcut olduğunu kontrol edebilirsiniz.</p>
 <p><em>closure</em> argümanı, bir hücre değişkenleri demeti olan bir kapatmayı belirtir. Yalnızca <em>nesne</em> serbest değişkenler içeren bir kod nesnesi olduğunda geçerlidir. Demetin uzunluğu, kod nesnesi tarafından başvurulan serbest değişkenlerin sayısıyla tam olarak eşleşmelidir.</p>
@@ -656,21 +752,23 @@
 <dl class="py class">
 <dt class="sig sig-object py" id="float">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">float</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0.0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#float" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p id="index-2">Bir numara veya string <em>x</em> ‘ten oluşturulan bir reel sayı döndürür.</p>
+<dd><p id="index-3">Bir numara veya string <em>x</em> ‘ten oluşturulan bir reel sayı döndürür.</p>
 <p>Eğer argüman dize ise, bir ondalık sayı içermelidir, isteğe bağlı olarak önünde bir işaret bulunabilir veya boşluk içine gömülebilir. Opsiyonel işaret <code class="docutils literal notranslate"><span class="pre">'+'</span></code> veya <code class="docutils literal notranslate"><span class="pre">'-'</span></code> olabilir; <code class="docutils literal notranslate"><span class="pre">'+'</span></code> işareti üretilen değerde bir etkisi yoktur. Argüman ayrıca NaN (not-a-number), pozitif sonsuz veya negatif sonsuzu  temsil eden bir dize olabilir. Daha açık olmak gerekirse, baştaki ve sondaki boşluk karakterleri kaldırıldıktan sonra veri girişi aşağıdaki dilbilgisindeki <code class="docutils literal notranslate"><span class="pre">floatvalue</span></code> üretim kuralına uygun olmalıdır:</p>
 <pre>
-<strong id="grammar-token-float-sign"><span id="grammar-token-sign"></span>sign       </strong> ::=  &quot;+&quot; | &quot;-&quot;
-<strong id="grammar-token-float-infinity"><span id="grammar-token-infinity"></span>infinity   </strong> ::=  &quot;Infinity&quot; | &quot;inf&quot;
-<strong id="grammar-token-float-nan"><span id="grammar-token-nan"></span>nan        </strong> ::=  &quot;nan&quot;
-<strong id="grammar-token-float-digitpart"><span id="grammar-token-digitpart"></span>digitpart  </strong> ::=  <code class="xref docutils literal notranslate"><span class="pre">digit</span></code> ([&quot;_&quot;] <code class="xref docutils literal notranslate"><span class="pre">digit</span></code>)*
-<strong id="grammar-token-float-number"><span id="grammar-token-number"></span>number     </strong> ::=  [<a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a>] &quot;.&quot; <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a> | <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a> [&quot;.&quot;]
-<strong id="grammar-token-float-exponent"><span id="grammar-token-exponent"></span>exponent   </strong> ::=  (&quot;e&quot; | &quot;E&quot;) [&quot;+&quot; | &quot;-&quot;] <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a>
-<strong id="grammar-token-float-floatnumber"><span id="grammar-token-floatnumber"></span>floatnumber</strong> ::=  number [<a class="reference internal" href="#grammar-token-float-exponent"><code class="xref docutils literal notranslate"><span class="pre">exponent</span></code></a>]
-<strong id="grammar-token-float-floatvalue"><span id="grammar-token-floatvalue"></span>floatvalue </strong> ::=  [<a class="reference internal" href="#grammar-token-float-sign"><code class="xref docutils literal notranslate"><span class="pre">sign</span></code></a>] (<a class="reference internal" href="#grammar-token-float-floatnumber"><code class="xref docutils literal notranslate"><span class="pre">floatnumber</span></code></a> | <a class="reference internal" href="#grammar-token-float-infinity"><code class="xref docutils literal notranslate"><span class="pre">infinity</span></code></a> | <a class="reference internal" href="#grammar-token-float-nan"><code class="xref docutils literal notranslate"><span class="pre">nan</span></code></a>)
+<strong id="grammar-token-float-sign">sign       </strong> ::=  &quot;+&quot; | &quot;-&quot;
+<strong id="grammar-token-float-infinity">infinity   </strong> ::=  &quot;Infinity&quot; | &quot;inf&quot;
+<strong id="grammar-token-float-nan">nan        </strong> ::=  &quot;nan&quot;
+<strong id="grammar-token-float-digitpart">digitpart  </strong> ::=  <code class="xref docutils literal notranslate"><span class="pre">digit</span></code> ([&quot;_&quot;] <code class="xref docutils literal notranslate"><span class="pre">digit</span></code>)*
+<strong id="grammar-token-float-number">number     </strong> ::=  [<a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a>] &quot;.&quot; <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a> | <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a> [&quot;.&quot;]
+<strong id="grammar-token-float-exponent">exponent   </strong> ::=  (&quot;e&quot; | &quot;E&quot;) [&quot;+&quot; | &quot;-&quot;] <a class="reference internal" href="#grammar-token-float-digitpart"><code class="xref docutils literal notranslate"><span class="pre">digitpart</span></code></a>
+<strong id="grammar-token-float-floatnumber">floatnumber</strong> ::=  number [<a class="reference internal" href="#grammar-token-float-exponent"><code class="xref docutils literal notranslate"><span class="pre">exponent</span></code></a>]
+<strong id="grammar-token-float-floatvalue">floatvalue </strong> ::=  [<a class="reference internal" href="#grammar-token-float-sign"><code class="xref docutils literal notranslate"><span class="pre">sign</span></code></a>] (<a class="reference internal" href="#grammar-token-float-floatnumber"><code class="xref docutils literal notranslate"><span class="pre">floatnumber</span></code></a> | <a class="reference internal" href="#grammar-token-float-infinity"><code class="xref docutils literal notranslate"><span class="pre">infinity</span></code></a> | <a class="reference internal" href="#grammar-token-float-nan"><code class="xref docutils literal notranslate"><span class="pre">nan</span></code></a>)
 </pre>
 <p>Burada <code class="docutils literal notranslate"><span class="pre">digit</span></code> bir Unicode ondalık basamağıdır (Unicode genel kategorisi <code class="docutils literal notranslate"><span class="pre">Nd</span></code> ‘deki karakter). Büyük/küçük harf önemli değildir, bu nedenle, örneğin, “inf”, “Inf”, “INFINITY” ve “iNfINity” pozitif sonsuzluk için kabul edilebilir yazımlardır.</p>
 <p>Aksi takdirde, argüman bir tam sayı veya reel sayıysa, aynı değerde reel sayı döndürülür. Eğer argüman Python reel sayı aralığının dışındaysa, <a class="reference internal" href="exceptions.html#OverflowError" title="OverflowError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OverflowError</span></code></a> hatası ortaya çıkar.</p>
-<p>Genel bir Python nesnesi <code class="docutils literal notranslate"><span class="pre">x</span></code> için, <code class="docutils literal notranslate"><span class="pre">float(x)</span></code>, <code class="docutils literal notranslate"><span class="pre">x.__float__()</span></code> fonksiyonuna delege eder. Eğer <code class="docutils literal notranslate"><span class="pre">__float__()</span></code> tanımlanmamışsa, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> ‘e geri döner.</p>
+<p>For a general Python object <code class="docutils literal notranslate"><span class="pre">x</span></code>, <code class="docutils literal notranslate"><span class="pre">float(x)</span></code> delegates to
+<code class="docutils literal notranslate"><span class="pre">x.__float__()</span></code>.  If <a class="reference internal" href="../reference/datamodel.html#object.__float__" title="object.__float__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code></a> is not defined then it falls back
+to <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a>.</p>
 <p>Argüman verilmediyse, <code class="docutils literal notranslate"><span class="pre">0.0</span></code> döndürülür.</p>
 <p>Örnekler:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">float</span><span class="p">(</span><span class="s1">&#39;+1.23&#39;</span><span class="p">)</span>
@@ -693,11 +791,11 @@
 <p><span class="versionmodified changed">3.7 sürümünde değişti: </span><em>x</em> artık yalnızca konumsal bir parametredir.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.8 sürümünde değişti: </span><code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code> tanımlanmadıysa, <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> konumuna geri döner.</p>
+<p><span class="versionmodified changed">3.8 sürümünde değişti: </span>Falls back to <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> if <a class="reference internal" href="../reference/datamodel.html#object.__float__" title="object.__float__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__float__()</span></code></a> is not defined.</p>
 </div>
 </dd></dl>
 
-<span class="target" id="index-3"></span><dl class="py function">
+<span class="target" id="index-4"></span><dl class="py function">
 <dt class="sig sig-object py" id="format">
 <span class="sig-name descname"><span class="pre">format</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">format_spec</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#format" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Bir <em>value</em> ‘ı, <em>format_spec</em> tarafından kontrol edildiği gibi “biçimlendirilmiş” bir gösterime dönüştürür. <em>format_spec</em> ‘in yorumlanması <em>value</em> argümanının tipine göre değişkendir; ama, çoğu yerleşik tiplerde kullanılan <a class="reference internal" href="string.html#formatspec"><span class="std std-ref">Format Specification Mini-Language</span></a> adında bir standart biçimlendirme sözdizimi var.</p>
@@ -745,7 +843,9 @@
 <dd><p>Nesnenin karma değerini döndürür (eğer varsa). Karma değerler tam sayılardır. Sözlükleri incelerken hızlı bir şekilde anahtarları karşılaştırmak için kullanılırlar. Karşılaştırıldığında aynı olan nümerik değerler aynı karma değere sahiptir (1 ve 1.0 durumunda olduğu gibi farklı veri tiplerinde olsalar bile).</p>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
-<p><code class="xref py py-meth docutils literal notranslate"><span class="pre">__hash__()</span></code> metodu olan nesneler için, <a class="reference internal" href="#hash" title="hash"><code class="xref py py-func docutils literal notranslate"><span class="pre">hash()</span></code></a> öğesinin ana makinenin bit genişliğine göre döndürdüğü değeri kestiğini unutmayın. Detaylar için <code class="xref py py-meth docutils literal notranslate"><span class="pre">__hash__()</span></code> ‘e bakınız.</p>
+<p>For objects with custom <code class="xref py py-meth docutils literal notranslate"><span class="pre">__hash__()</span></code> methods, note that <a class="reference internal" href="#hash" title="hash"><code class="xref py py-func docutils literal notranslate"><span class="pre">hash()</span></code></a>
+truncates the return value based on the bit width of the host machine.
+See <a class="reference internal" href="../reference/datamodel.html#object.__hash__" title="object.__hash__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__hash__</span></code></a> for details.</p>
 </div>
 </dd></dl>
 
@@ -765,7 +865,9 @@
 <dl class="py function">
 <dt class="sig sig-object py" id="hex">
 <span class="sig-name descname"><span class="pre">hex</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#hex" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Bir tam sayıyı küçük harflerden oluşan ve “0x” ile başlayan onaltılık bir dizeye dönüştürür. Eğer <em>x</em> Python <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> nesnesi değilse, tam sayı döndüren bir <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> metoduna sahip olmalidir. Bazı örnekler:</p>
+<dd><p>Convert an integer number to a lowercase hexadecimal string prefixed with
+“0x”. If <em>x</em> is not a Python <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> object, it has to define an
+<a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> method that returns an integer. Some examples:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="mi">255</span><span class="p">)</span>
 <span class="go">&#39;0xff&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">hex</span><span class="p">(</span><span class="o">-</span><span class="mi">42</span><span class="p">)</span>
@@ -821,7 +923,12 @@
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">int</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#int" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dt class="sig sig-object py">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">int</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span></dt>
-<dd><p>Bir numara veya <em>x</em> dizesinden bir tam sayı oluşturur. Eğer argüman verilmediyse 0 döndürür. <em>x</em> <code class="xref py py-meth docutils literal notranslate"><span class="pre">__int__()</span></code> ‘i içeriyorsa, <code class="docutils literal notranslate"><span class="pre">int(x)</span></code> <code class="docutils literal notranslate"><span class="pre">x.__int__()</span></code> ‘i döndürür. <em>x</em> <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> ‘i içeriyorsa, <code class="docutils literal notranslate"><span class="pre">x.__index__()</span></code> ‘i döndürür. <em>x</em> <code class="xref py py-meth docutils literal notranslate"><span class="pre">__trunc__()</span></code> ‘ı içeriyorsa, <code class="docutils literal notranslate"><span class="pre">x.__trunc__()</span></code> ‘ı döndürür. Gerçel sayılar için, sayı tam sayıya çevrilir.</p>
+<dd><p>Return an integer object constructed from a number or string <em>x</em>, or return
+<code class="docutils literal notranslate"><span class="pre">0</span></code> if no arguments are given.  If <em>x</em> defines <a class="reference internal" href="../reference/datamodel.html#object.__int__" title="object.__int__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__int__()</span></code></a>,
+<code class="docutils literal notranslate"><span class="pre">int(x)</span></code> returns <code class="docutils literal notranslate"><span class="pre">x.__int__()</span></code>.  If <em>x</em> defines <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a>,
+it returns <code class="docutils literal notranslate"><span class="pre">x.__index__()</span></code>.  If <em>x</em> defines <a class="reference internal" href="../reference/datamodel.html#object.__trunc__" title="object.__trunc__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__trunc__()</span></code></a>,
+it returns <code class="docutils literal notranslate"><span class="pre">x.__trunc__()</span></code>.
+For floating point numbers, this truncates towards zero.</p>
 <p>Eğer <em>x</em> bir sayı değilse veya <em>base</em> verilmişse, <em>x</em> <em>base</em> radiksinde bir tamsayıyı temsil eden bir string, <a class="reference internal" href="stdtypes.html#bytes" title="bytes"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytes</span></code></a> veya <a class="reference internal" href="stdtypes.html#bytearray" title="bytearray"><code class="xref py py-class docutils literal notranslate"><span class="pre">bytearray</span></code></a> örneği olmalıdır.  İsteğe bağlı olarak, dizeden önce <code class="docutils literal notranslate"><span class="pre">+</span></code> veya <code class="docutils literal notranslate"><span class="pre">-</span></code> (arada boşluk olmadan) gelebilir, önünde sıfırlar olabilir, boşluklarla çevrelenebilir ve rakamlar arasına serpiştirilmiş tek alt çizgilere sahip olabilir.</p>
 <p>Bir taban-n tamsayı dizesi, her biri 0 ile n-1 arasında bir değeri temsil eden rakamlar içerir. 0–9 değerleri herhangi bir Unicode ondalık basamağı ile temsil edilebilir. 10-35 değerleri <code class="docutils literal notranslate"><span class="pre">a</span></code> ila <code class="docutils literal notranslate"><span class="pre">z</span></code> (veya <code class="docutils literal notranslate"><span class="pre">A</span></code> ila <code class="docutils literal notranslate"><span class="pre">Z</span></code>) ile temsil edilebilir. Varsayılan <em>taban</em> 10’dur. İzin verilen tabanlar 0 ve 2–36’dır. Taban-2, -8 ve -16 dizelerinin önüne isteğe bağlı olarak <code class="docutils literal notranslate"><span class="pre">0b</span></code>/<code class="docutils literal notranslate"><span class="pre">0B</span></code>, <code class="docutils literal notranslate"><span class="pre">0o</span></code>/<code class="docutils literal notranslate"><span class="pre">0O</span></code> veya <code class="docutils literal notranslate"><span class="pre">0x</span></code>/<code class="docutils literal notranslate"><span class="pre">0X</span></code> eklenebilir, tıpkı koddaki tamsayı değişmezlerinde olduğu gibi.  Taban 0 için, dize <a class="reference internal" href="../reference/lexical_analysis.html#integers"><span class="std std-ref">koddaki tamsayı değişmezi</span></a> ‘ne benzer bir şekilde yorumlanır, gerçek taban önek tarafından belirlenen 2, 8, 10 veya 16’dır. Taban 0 ayrıca baştaki sıfırlara da izin vermez: <code class="docutils literal notranslate"><span class="pre">int('010',</span> <span class="pre">0)</span></code> yasal değilken, <code class="docutils literal notranslate"><span class="pre">int('010')</span></code> ve <code class="docutils literal notranslate"><span class="pre">int('010',</span> <span class="pre">8)</span></code> yasaldır.</p>
 <p>Tam sayı tipi <a class="reference internal" href="stdtypes.html#typesnumeric"><span class="std std-ref">Sayısal Türler — int, float, complex</span></a> kısmında açıklandı.</p>
@@ -835,10 +942,10 @@
 <p><span class="versionmodified changed">3.7 sürümünde değişti: </span><em>x</em> artık yalnızca konumsal bir parametredir.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.8 sürümünde değişti: </span><code class="xref py py-meth docutils literal notranslate"><span class="pre">__int__()</span></code> tanımlı değilse <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> konumuna geri döner.</p>
+<p><span class="versionmodified changed">3.8 sürümünde değişti: </span>Falls back to <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> if <a class="reference internal" href="../reference/datamodel.html#object.__int__" title="object.__int__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__int__()</span></code></a> is not defined.</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.11 sürümünde değişti: </span><code class="xref py py-meth docutils literal notranslate"><span class="pre">__trunc__()</span></code> yetkisi kullanımdan kaldırıldı.</p>
+<p><span class="versionmodified changed">3.11 sürümünde değişti: </span>The delegation to <a class="reference internal" href="../reference/datamodel.html#object.__trunc__" title="object.__trunc__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__trunc__()</span></code></a> is deprecated.</p>
 </div>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.11 sürümünde değişti: </span><a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> dizi girişleri ve dizi gösterimleri, hizmet reddi saldırılarından (DOS) kaçınmaya yardımcı olmak için sınırlandırılabilir. <a class="reference internal" href="exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a>, bir <em>x</em> dizgesini <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> ‘e dönüştürürken sınır aşıldığında veya <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> ‘i bir dizgeye dönüştürürken sınırı aştığında ortaya çıkar. <a class="reference internal" href="stdtypes.html#int-max-str-digits"><span class="std std-ref">tam sayı dönüştürme uzunluk sınırlaması</span></a> dokümanına bakın.</p>
@@ -977,7 +1084,10 @@
 <dl class="py function">
 <dt class="sig sig-object py" id="oct">
 <span class="sig-name descname"><span class="pre">oct</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#oct" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Bir tamsayıyı “0o” ön ekiyle oktal bir dizeye çevirir. Sonuç geçerli bir Python ifadesidir. Eğer <em>x</em> bir Python <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> nesnesi değilse, tamsayı döndüren bir <code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code> metoduna sahip olmalıdır. Örnek olarak:</p>
+<dd><p>Convert an integer number to an octal string prefixed with “0o”.  The result
+is a valid Python expression. If <em>x</em> is not a Python <a class="reference internal" href="#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> object, it
+has to define an <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> method that returns an integer. For
+example:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="nb">oct</span><span class="p">(</span><span class="mi">8</span><span class="p">)</span>
 <span class="go">&#39;0o10&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">oct</span><span class="p">(</span><span class="o">-</span><span class="mi">56</span><span class="p">)</span>
@@ -995,20 +1105,16 @@
 </div>
 <p>Ayrıca daha fazla bilgi için <a class="reference internal" href="#format" title="format"><code class="xref py py-func docutils literal notranslate"><span class="pre">format()</span></code></a> ‘a bakabilirsiniz.</p>
 <blockquote>
-<div><span class="target" id="index-4"></span></div></blockquote>
+<div><span class="target" id="index-5"></span></div></blockquote>
 </dd></dl>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="open">
-<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">file</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'r'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">buffering</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">newline</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closefd</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opener</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#open" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">open</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">file</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">mode</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">'r'</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">buffering</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">encoding</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">errors</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">newline</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">closefd</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">opener</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#open" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p><em>file</em> ‘ı açar ve buna karşılık gelen <a class="reference internal" href="../glossary.html#term-file-object"><span class="xref std std-term">file object</span></a> ‘i döndürür. Eğer dosya açılamazsa, <a class="reference internal" href="exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> hatası ortaya çıkar. Bu fonksiyonun nasıl kullanıldığına dair daha fazla örnek için <a class="reference internal" href="../tutorial/inputoutput.html#tut-files"><span class="std std-ref">Dosyaları Okuma ve Yazma</span></a> bkz.</p>
 <p><em>file</em>, açılan dosyanın açılması veya dosyanın bir tam sayı dosya tanımlayıcısının paketlenmesi için bir yol adını (mutlak veya geçerli çalışma dizinine göre) veren <a class="reference internal" href="../glossary.html#term-path-like-object"><span class="xref std std-term">path-like object</span></a> ‘dir. (Eğer bir dosya açıklayıcısı veirldiyse, <em>closefd</em>, <code class="docutils literal notranslate"><span class="pre">False</span></code> ‘a ayarlanmadığı sürece I/O nesnesi kapatıldığında kapatılır.</p>
 <p><em>mode</em> dosyanın açılacağı modu belirten opsiyonel bir dizedir. Varsayılan olarak metin modunda okuma anlamına gelen <code class="docutils literal notranslate"><span class="pre">'r'</span></code> değerini alır. Diğer sıradan değerler yazmak için (dosya zaten varsa kesilir) <code class="docutils literal notranslate"><span class="pre">'w'</span></code>, ayrıcalıklı oluşturma için <code class="docutils literal notranslate"><span class="pre">'x'</span></code> ve dosyaya ekleme yapmak için (<em>bazı</em> Unix sistemlerinde, <em>hepsi</em> o anki imleç pozisyonundan bağımsız dosyanın sonuna ekleme anlamına gelir). Metin modunda, <em>encoding</em> belirtilmemiş ise kullanılan kodlayıcı platforma bağlıdır: <code class="xref py py-func docutils literal notranslate"><span class="pre">locale.getpreferredencoding(False)()</span></code> geçerli kodlayıcıyı getirmek için çağırılır. (İşlenmemiş baytlar okumak veya yazmak için ikili modu kullanın ve <em>encoding</em> ‘i boş bırakın. Geçerli modlar:</p>
-<span class="target" id="filemodes"></span><table class="docutils align-default" id="index-5">
-<colgroup>
-<col style="width: 13%" />
-<col style="width: 88%" />
-</colgroup>
+<span class="target" id="filemodes"></span><table class="docutils align-default" id="index-6">
 <thead>
 <tr class="row-odd"><th class="head"><p>Karakter</p></th>
 <th class="head"><p>Anlam</p></th>
@@ -1046,7 +1152,10 @@
 </div>
 <p><em>buffering</em>, arabelleğe alma ilkesini ayarlamak için kullanılan isteğe bağlı bir tamsayıdır. Arabelleğe almayı kapatmak için 0 (yalnızca ikili modda izin verilir), satır arabelleğini seçmek için 1 (yalnızca metin modunda kullanılabilir) ve sabit boyutlu yığın arabelleğinin bayt cinsinden boyutunu belirtmek için birden büyük bir tam sayı iletin. Bir arabellek boyutunu bu şekilde belirtmenin ikili arabelleğe alınmış G/Ç için geçerli olduğunu unutmayın, ancak <code class="docutils literal notranslate"><span class="pre">TextIOWrapper</span></code> (yani, <code class="docutils literal notranslate"><span class="pre">mode='r+'</span></code> ile açılan dosyalar) başka bir arabelleğe alır. <code class="docutils literal notranslate"><span class="pre">TextIOWrapper</span></code> arabelleğe almayı devre dışı bırakmak için, <a class="reference internal" href="io.html#io.TextIOWrapper.reconfigure" title="io.TextIOWrapper.reconfigure"><code class="xref py py-func docutils literal notranslate"><span class="pre">io.TextIOWrapper.reconfigure()</span></code></a> için <code class="docutils literal notranslate"><span class="pre">write_through</span></code> bayrağını kullanmayı düşünün. <em>arabelleğe alma</em> bağımsız değişkeni verilmediğinde, varsayılan arabelleğe alma ilkesi şu şekilde çalışır:</p>
 <ul class="simple">
-<li><p>İkili dosyalar sabit boyutlu yığınlarda arabelleğe alınır; arabelleğin boyutu temel cihazın “blok boyutu“‘nu belirlemek için buluşsal bir deney kullanılarak seçilir ve <a class="reference internal" href="io.html#io.DEFAULT_BUFFER_SIZE" title="io.DEFAULT_BUFFER_SIZE"><code class="xref py py-attr docutils literal notranslate"><span class="pre">io.DEFAULT_BUFFER_SIZE</span></code></a> değerine düşer. Çoğu sistemde, arabellek 4096 veya 8192 bayt uzunluğunda olacaktır.</p></li>
+<li><p>Binary files are buffered in fixed-size chunks; the size of the buffer is
+chosen using a heuristic trying to determine the underlying device’s “block
+size” and falling back on <a class="reference internal" href="io.html#io.DEFAULT_BUFFER_SIZE" title="io.DEFAULT_BUFFER_SIZE"><code class="xref py py-const docutils literal notranslate"><span class="pre">io.DEFAULT_BUFFER_SIZE</span></code></a>.  On many systems,
+the buffer will typically be 4096 or 8192 bytes long.</p></li>
 <li><p>“İnteraktif” metin dosyaları (<a class="reference internal" href="io.html#io.IOBase.isatty" title="io.IOBase.isatty"><code class="xref py py-meth docutils literal notranslate"><span class="pre">isatty()</span></code></a> ‘nın <code class="docutils literal notranslate"><span class="pre">True</span></code> döndürdüğü dosyalar) satır arabelleğe almayı kullanır. Diğer metin dosyaları yukarıda ikili dosyalar için açıklanan poliçeyi kullanırlar.</p></li>
 </ul>
 <p><em>encoding</em> dosyayı kodlamak veya deşifre etmek için kullanılan kodlayıcının ismidir. Bu sadece metin modunda kullanılmalıdır. Varsayılan kodlayıcı platforma bağımlıdır (<a class="reference internal" href="locale.html#locale.getpreferredencoding" title="locale.getpreferredencoding"><code class="xref py py-func docutils literal notranslate"><span class="pre">locale.getpreferredencoding()</span></code></a> ne döndürüyorsa), ama Python tarafından desteklenen herhangi bir <a class="reference internal" href="../glossary.html#term-text-encoding"><span class="xref std std-term">text encoding</span></a> kullanılabilir. Desteklenen kodlayıcıların listesi için <a class="reference internal" href="codecs.html#module-codecs" title="codecs: Encode and decode data and streams."><code class="xref py py-mod docutils literal notranslate"><span class="pre">codecs</span></code></a> modülüne bkz.</p>
@@ -1060,7 +1169,7 @@
 <li><p><code class="docutils literal notranslate"><span class="pre">'backslashreplace'</span></code> Python’un ters slash kaçış karakterleri yüzünden oluşan hatalı veriyi değiştirir.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">'namereplace'</span></code> (sadece yazarken desteklenir) desteklenmeyen karakterleri <code class="docutils literal notranslate"><span class="pre">\N{...}</span></code> kaçış karakterleriyle değiştirir.</p></li>
 </ul>
-<p id="open-newline-parameter"><span id="index-6"></span><em>newline</em> akıştan yeni satır karakterlerinin nasıl ayrıştırılacağını belirler. <code class="docutils literal notranslate"><span class="pre">None</span></code>, <code class="docutils literal notranslate"><span class="pre">''</span></code>, <code class="docutils literal notranslate"><span class="pre">'\n'</span></code>, <code class="docutils literal notranslate"><span class="pre">'\r'</span></code> ve <code class="docutils literal notranslate"><span class="pre">'\r\n'</span></code> olabilir. Aşağıdaki gibi çalışır:</p>
+<p id="open-newline-parameter"><span id="index-7"></span><em>newline</em> akıştan yeni satır karakterlerinin nasıl ayrıştırılacağını belirler. <code class="docutils literal notranslate"><span class="pre">None</span></code>, <code class="docutils literal notranslate"><span class="pre">''</span></code>, <code class="docutils literal notranslate"><span class="pre">'\n'</span></code>, <code class="docutils literal notranslate"><span class="pre">'\r'</span></code> ve <code class="docutils literal notranslate"><span class="pre">'\r\n'</span></code> olabilir. Aşağıdaki gibi çalışır:</p>
 <ul class="simple">
 <li><p>Akıştan veri okurken eğer <em>newline</em> <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, evrensel <em>newlines</em> aktif hale getirilir. Girdideki satırlar <code class="docutils literal notranslate"><span class="pre">'\n'</span></code>, <code class="docutils literal notranslate"><span class="pre">'\r'</span></code>, veya <code class="docutils literal notranslate"><span class="pre">'\r\n'</span></code> ile bitebilirler ve bunlar çağrıcıya döndürülmeden önce <code class="docutils literal notranslate"><span class="pre">'\n'</span></code> ‘e çevrilirler. Eğer <code class="docutils literal notranslate"><span class="pre">''</span></code> ise, evrensel <em>newlines</em> aktif hale getirilir ama satır sonları çağrıcıya çevrilmeden döndürülürler. Eğer başka bir geçerli değer verildiyse, girdi satırları sadece verilen dize ile sonlanır ve satır sonu çağrıcıya çevrilmeden döndürülür.</p></li>
 <li><p>Çıktıyı akışa yazarkeni eğer <em>newline</em> <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, tüm <code class="docutils literal notranslate"><span class="pre">'\n'</span></code> karakterleri sistemin varsayılan satır ayırıcısına, <a class="reference internal" href="os.html#os.linesep" title="os.linesep"><code class="xref py py-data docutils literal notranslate"><span class="pre">os.linesep</span></code></a> ‘e dönüştürülür. Eğer <em>newline</em> <code class="docutils literal notranslate"><span class="pre">''</span></code> veya <code class="docutils literal notranslate"><span class="pre">'\n'</span></code> ise, bir dönüştürme yapılmaz. Eğer <em>newline</em> diğer uygun değerlerden biri ise, tüm <code class="docutils literal notranslate"><span class="pre">'\n'</span></code> karakterleri verilen dizeye dönüştürülür.</p></li>
@@ -1081,7 +1190,7 @@
 </pre></div>
 </div>
 <p><a class="reference internal" href="#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> metodu tarafından döndürülen <a class="reference internal" href="../glossary.html#term-file-object"><span class="xref std std-term">file object</span></a> ‘in tipi moda bağlıdır. <a class="reference internal" href="#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> bir dosyayı metin modunda (<code class="docutils literal notranslate"><span class="pre">'w'</span></code>, <code class="docutils literal notranslate"><span class="pre">'r'</span></code>, <code class="docutils literal notranslate"><span class="pre">'wt'</span></code>, <code class="docutils literal notranslate"><span class="pre">'rt'</span></code> vb.) açmak için kullanıldığında, <a class="reference internal" href="io.html#io.TextIOBase" title="io.TextIOBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.TextIOBase</span></code></a> ‘in bir alt sınıfını döndürür (özellikle <a class="reference internal" href="io.html#io.TextIOWrapper" title="io.TextIOWrapper"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.TextIOWrapper</span></code></a>). Bir dosyayı ikili modda arabellek ile açmak için kullanıldığında, döndürülen sınıf <a class="reference internal" href="io.html#io.BufferedIOBase" title="io.BufferedIOBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.BufferedIOBase</span></code></a> ‘ın alt sınıfıdır. Kesin sınıf değişkendir: ikili okuma modunda, bir <a class="reference internal" href="io.html#io.BufferedReader" title="io.BufferedReader"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.BufferedReader</span></code></a> döndürür; ikili yazma ve ikili ekleme modunda, <a class="reference internal" href="io.html#io.BufferedWriter" title="io.BufferedWriter"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.BufferedWriter</span></code></a> döndürür, ve okuma/yazma modunda <a class="reference internal" href="io.html#io.BufferedRandom" title="io.BufferedRandom"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.BufferedRandom</span></code></a> döndürür. Arabelleğe alma devre dışı olduğunda, ham akış, <a class="reference internal" href="io.html#io.RawIOBase" title="io.RawIOBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.RawIOBase</span></code></a> ‘in alt sınıfı, <a class="reference internal" href="io.html#io.FileIO" title="io.FileIO"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.FileIO</span></code></a> döndürülür.</p>
-<p id="index-7">Ayrıca <a class="reference internal" href="fileinput.html#module-fileinput" title="fileinput: Loop over standard input or a list of files."><code class="xref py py-mod docutils literal notranslate"><span class="pre">fileinput</span></code></a>, <a class="reference internal" href="io.html#module-io" title="io: Core tools for working with streams."><code class="xref py py-mod docutils literal notranslate"><span class="pre">io</span></code></a> (<a class="reference internal" href="#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> ‘ın tanımlandığı yer), <a class="reference internal" href="os.html#module-os" title="os: Miscellaneous operating system interfaces."><code class="xref py py-mod docutils literal notranslate"><span class="pre">os</span></code></a>, <a class="reference internal" href="os.path.html#module-os.path" title="os.path: Operations on pathnames."><code class="xref py py-mod docutils literal notranslate"><span class="pre">os.path</span></code></a>, <a class="reference internal" href="tempfile.html#module-tempfile" title="tempfile: Generate temporary files and directories."><code class="xref py py-mod docutils literal notranslate"><span class="pre">tempfile</span></code></a>, ve <a class="reference internal" href="shutil.html#module-shutil" title="shutil: High-level file operations, including copying."><code class="xref py py-mod docutils literal notranslate"><span class="pre">shutil</span></code></a> gibi dosya işleme modüllerine de bkz.</p>
+<p id="index-8">Ayrıca <a class="reference internal" href="fileinput.html#module-fileinput" title="fileinput: Loop over standard input or a list of files."><code class="xref py py-mod docutils literal notranslate"><span class="pre">fileinput</span></code></a>, <a class="reference internal" href="io.html#module-io" title="io: Core tools for working with streams."><code class="xref py py-mod docutils literal notranslate"><span class="pre">io</span></code></a> (<a class="reference internal" href="#open" title="open"><code class="xref py py-func docutils literal notranslate"><span class="pre">open()</span></code></a> ‘ın tanımlandığı yer), <a class="reference internal" href="os.html#module-os" title="os: Miscellaneous operating system interfaces."><code class="xref py py-mod docutils literal notranslate"><span class="pre">os</span></code></a>, <a class="reference internal" href="os.path.html#module-os.path" title="os.path: Operations on pathnames."><code class="xref py py-mod docutils literal notranslate"><span class="pre">os.path</span></code></a>, <a class="reference internal" href="tempfile.html#module-tempfile" title="tempfile: Generate temporary files and directories."><code class="xref py py-mod docutils literal notranslate"><span class="pre">tempfile</span></code></a>, ve <a class="reference internal" href="shutil.html#module-shutil" title="shutil: High-level file operations, including copying."><code class="xref py py-mod docutils literal notranslate"><span class="pre">shutil</span></code></a> gibi dosya işleme modüllerine de bkz.</p>
 <p class="audit-hook"><code class="docutils literal notranslate"><span class="pre">file</span></code>, <code class="docutils literal notranslate"><span class="pre">mode</span></code>, <code class="docutils literal notranslate"><span class="pre">flags</span></code> parametreleriyle bir <a class="reference internal" href="sys.html#auditing"><span class="std std-ref">audition event</span></a> <code class="docutils literal notranslate"><span class="pre">open</span></code> ortaya çıkartır.</p>
 <p><code class="docutils literal notranslate"><span class="pre">mode</span></code> ve <code class="docutils literal notranslate"><span class="pre">flags</span></code> parametreleri orijinal çağrı tarafından modifiye edilmiş veya çıkartılmış olabilir.</p>
 <div class="versionchanged">
@@ -1102,7 +1211,7 @@
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.5 sürümünde değişti: </span></p>
 <ul class="simple">
-<li><p>Eğer sistem çağrısı bölündüyse ve sinyal işleyicisi bir hata ortaya çıkartmazsa, artık fonksiyon <a class="reference internal" href="exceptions.html#InterruptedError" title="InterruptedError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">InterruptedError</span></code></a> hatası ortaya çıkartmak yerine sistem çağrısını yeniden dener (açıklama için <span class="target" id="index-20"></span><a class="pep reference external" href="https://peps.python.org/pep-0475/"><strong>PEP 475</strong></a> bkz).</p></li>
+<li><p>Eğer sistem çağrısı bölündüyse ve sinyal işleyicisi bir hata ortaya çıkartmazsa, artık fonksiyon <a class="reference internal" href="exceptions.html#InterruptedError" title="InterruptedError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">InterruptedError</span></code></a> hatası ortaya çıkartmak yerine sistem çağrısını yeniden dener (açıklama için <span class="target" id="index-21"></span><a class="pep reference external" href="https://peps.python.org/pep-0475/"><strong>PEP 475</strong></a> bkz).</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">'namereplace'</span></code> hata işleyicisi eklendi.</p></li>
 </ul>
 </div>
@@ -1151,7 +1260,8 @@
 <dd><p>Metin akış <em>file</em> ‘ına <em>sep</em> tarafından ayırılacak ve <em>end</em> ile bitirilecek şekilde  <em>objects</em> ‘i yazdırır. <em>sep</em>, <em>end, *file</em>, ve <em>flush</em> sunulursa anahtar kelime parametreleri olarak verilmelidir.</p>
 <p>Tüm anahtar kelime olmayan parametler <a class="reference internal" href="stdtypes.html#str" title="str"><code class="xref py py-func docutils literal notranslate"><span class="pre">str()</span></code></a> ‘in yaptığı gibi dizeye çevirilir ve <em>sep</em> tarafından ayırılıp <em>end</em> ile bitecek şekilde akışa yazdırılır. <em>sep</em> ve <em>end</em> dize veya <code class="docutils literal notranslate"><span class="pre">None</span></code> olmalıdır. <code class="docutils literal notranslate"><span class="pre">None</span></code> olduğunda varsayılan değerler kullanılır. Eğer <em>objects</em> verilmediyse, <a class="reference internal" href="#print" title="print"><code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code></a> sadece <em>end</em> ‘i yazdırır.</p>
 <p><em>file</em> parametresi <code class="docutils literal notranslate"><span class="pre">write(string)</span></code> metodu içeren bir obje olmalıdır; eğer sunulmamış veya <code class="docutils literal notranslate"><span class="pre">None</span></code> ise, <a class="reference internal" href="sys.html#sys.stdout" title="sys.stdout"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.stdout</span></code></a> kullanılacaktır. Yazdırılan argümanlar metin dizelerine çevrildiğinden, <a class="reference internal" href="#print" title="print"><code class="xref py py-func docutils literal notranslate"><span class="pre">print()</span></code></a> ikili dosya nesneleri ile kullanılamaz. Bunlar için, <code class="docutils literal notranslate"><span class="pre">file.write(...)</span></code> ‘ı kullanın.</p>
-<p>Çıktının arabelleğe alınıp alınmadığı genellikle <em>file</em> tarafından belirlenir, ama <em>flush</em> argümanı doğru ise, akış zorla boşaltılır.</p>
+<p>Output buffering is usually determined by <em>file</em>.
+However, if <em>flush</em> is true, the stream is forcibly flushed.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span><em>flush</em> anahtar kelimesi argümanı eklendi.</p>
 </div>
@@ -1274,7 +1384,7 @@
 <dt class="sig sig-object py" id="slice">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">slice</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">stop</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#slice" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dt class="sig sig-object py">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">slice</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stop</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">step</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">1</span></span></em><span class="sig-paren">)</span></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">slice</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">start</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">stop</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">step</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em><span class="sig-paren">)</span></dt>
 <dd><p><code class="docutils literal notranslate"><span class="pre">range(start,</span> <span class="pre">stop,</span> <span class="pre">step)</span></code> tarafından belirtilen indekslerden oluşan kümeyi temsil eden bir <a class="reference internal" href="../glossary.html#term-slice"><span class="xref std std-term">slice</span></a> nesnesi döndürür. <em>start</em> ve <em>step</em> parametreleri varsayılan olarak <code class="docutils literal notranslate"><span class="pre">None</span></code> ‘dır. Dilim nesneleri sadece parametre değerlerini (veya varsayılan değerleri) döndüren salt-okunur <code class="xref py py-attr docutils literal notranslate"><span class="pre">start</span></code>, <code class="xref py py-attr docutils literal notranslate"><span class="pre">stop</span></code>, ve <code class="xref py py-attr docutils literal notranslate"><span class="pre">step</span></code> özelliklerine sahiptir. Başka belirgin işlevselliği olmasa da; NumPy ve diğer üçüncü parti paketler tarafından kullanılırlar. Dilim nesneleri, genişletilmiş indeksleme sözdizimi kullanıldığında da üretilirler. Örneğin: <code class="docutils literal notranslate"><span class="pre">a[start:stop:step]</span></code> veya <code class="docutils literal notranslate"><span class="pre">a[start:stop,</span> <span class="pre">i]</span></code>. Yineleyici döndüren alternatif bir versiyon için <a class="reference internal" href="itertools.html#itertools.islice" title="itertools.islice"><code class="xref py py-func docutils literal notranslate"><span class="pre">itertools.islice()</span></code></a> ‘e bakınız.</p>
 </dd></dl>
 
@@ -1287,7 +1397,7 @@
 <p><em>reverse</em> bir boolean değerdir. Eğer <code class="docutils literal notranslate"><span class="pre">True</span></code> ise, liste elementleri tüm karşılaştırmalar tersine çevrilmiş şekilde sıralanır.</p>
 <p>Eski stil <em>cmp</em> fonksiyonunu bir <em>key</em> fonksiyonuna dönüştürmek için <a class="reference internal" href="functools.html#functools.cmp_to_key" title="functools.cmp_to_key"><code class="xref py py-func docutils literal notranslate"><span class="pre">functools.cmp_to_key()</span></code></a> ‘yi kullanın.</p>
 <p>Yerleşik <a class="reference internal" href="#sorted" title="sorted"><code class="xref py py-func docutils literal notranslate"><span class="pre">sorted()</span></code></a> fonksiyonunun stabil çalışması garantilenmiştir. Bir sıralama eşit olan elementlerin ilgili sırasını değiştirmemeyi garantiliyorsa stabildir — bu çoklu geçişlerle sıralama (örneğin önce departman, ardından maaş sıralama) için yardımcıdır.</p>
-<p>Sıralama algoritması elementler arasında sadece <code class="docutils literal notranslate"><span class="pre">&lt;</span></code> karşılaştırmalarını kullanır. Bir <a class="reference internal" href="../reference/datamodel.html#object.__lt__" title="object.__lt__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__lt__()</span></code></a> metodu tanımlamak sıralamak için yeterli olmasına rağmen, <span class="target" id="index-21"></span><a class="pep reference external" href="https://peps.python.org/pep-0008/"><strong>PEP 8</strong></a> tüm altı <a class="reference internal" href="../reference/expressions.html#comparisons"><span class="std std-ref">rich comparisons</span></a> ‘ların uygulanmasını öneriyor. Bu aynı veri ile <a class="reference internal" href="#max" title="max"><code class="xref py py-func docutils literal notranslate"><span class="pre">max()</span></code></a> gibi farklı bir temel metot ile çalışan farklı sıralama araçlarını kullanırken hataları önlemeyi kolaylaştıracaktır. Tüm karşılaştırmaları uygulamak ayrıca yansıtılan <a class="reference internal" href="../reference/datamodel.html#object.__gt__" title="object.__gt__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__gt__()</span></code></a> metodunu çağırabilen karmaşık tür karşılaştırmaları için karışıklığı da önler.</p>
+<p>Sıralama algoritması elementler arasında sadece <code class="docutils literal notranslate"><span class="pre">&lt;</span></code> karşılaştırmalarını kullanır. Bir <a class="reference internal" href="../reference/datamodel.html#object.__lt__" title="object.__lt__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__lt__()</span></code></a> metodu tanımlamak sıralamak için yeterli olmasına rağmen, <span class="target" id="index-22"></span><a class="pep reference external" href="https://peps.python.org/pep-0008/"><strong>PEP 8</strong></a> tüm altı <a class="reference internal" href="../reference/expressions.html#comparisons"><span class="std std-ref">rich comparisons</span></a> ‘ların uygulanmasını öneriyor. Bu aynı veri ile <a class="reference internal" href="#max" title="max"><code class="xref py py-func docutils literal notranslate"><span class="pre">max()</span></code></a> gibi farklı bir temel metot ile çalışan farklı sıralama araçlarını kullanırken hataları önlemeyi kolaylaştıracaktır. Tüm karşılaştırmaları uygulamak ayrıca yansıtılan <a class="reference internal" href="../reference/datamodel.html#object.__gt__" title="object.__gt__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__gt__()</span></code></a> metodunu çağırabilen karmaşık tür karşılaştırmaları için karışıklığı da önler.</p>
 <p>Sıralama örnekleri ve kısa sıralama öğreticisi için <a class="reference internal" href="../howto/sorting.html#sortinghowto"><span class="std std-ref">Sıralama NASIL YAPILIR</span></a> ‘ya bakınız.</p>
 </dd></dl>
 
@@ -1298,7 +1408,7 @@
 <p>Statik bir metot üstü kapalı şekilde bir ilk argüman almaz. Statik metot tanımlamak için bu ifadeyi kullanabilirsiniz:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">C</span><span class="p">:</span>
     <span class="nd">@staticmethod</span>
-    <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="n">arg1</span><span class="p">,</span> <span class="n">arg2</span><span class="p">,</span> <span class="o">...</span><span class="p">):</span> <span class="o">...</span>
+    <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="n">arg1</span><span class="p">,</span> <span class="n">arg2</span><span class="p">,</span> <span class="n">argN</span><span class="p">):</span> <span class="o">...</span>
 </pre></div>
 </div>
 <p><code class="docutils literal notranslate"><span class="pre">&#64;staticmethod</span></code> ifadesi bir <a class="reference internal" href="../glossary.html#term-decorator"><span class="xref std std-term">decorator</span></a> fonksiyonudur. – detaylar için <a class="reference internal" href="../reference/compound_stmts.html#function"><span class="std std-ref">Function definitions</span></a> bkz.</p>
@@ -1318,7 +1428,7 @@
 </div>
 </dd></dl>
 
-<span class="target" id="func-str"><span id="index-10"></span></span><dl class="py class">
+<span class="target" id="func-str"><span id="index-11"></span></span><dl class="py class">
 <dt class="sig sig-object py">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">str</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">''</span></span></em><span class="sig-paren">)</span></dt>
 <dt class="sig sig-object py">
@@ -1375,7 +1485,7 @@
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">type</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#type" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dt class="sig sig-object py">
 <em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-name descname"><span class="pre">type</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">bases</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">dict</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">**</span></span><span class="n"><span class="pre">kwds</span></span></em><span class="sig-paren">)</span></dt>
-<dd><p id="index-11">Bir parametre ile, <em>object</em> ‘in türünü döndürür. Döndürülen değer bir obje türüdür ve genellikle <a class="reference internal" href="stdtypes.html#instance.__class__" title="instance.__class__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">object.__class__</span></code></a> tarafından döndürülen obje ile aynıdır.</p>
+<dd><p id="index-12">Bir parametre ile, <em>object</em> ‘in türünü döndürür. Döndürülen değer bir obje türüdür ve genellikle <a class="reference internal" href="stdtypes.html#instance.__class__" title="instance.__class__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">object.__class__</span></code></a> tarafından döndürülen obje ile aynıdır.</p>
 <p><a class="reference internal" href="#isinstance" title="isinstance"><code class="xref py py-func docutils literal notranslate"><span class="pre">isinstance()</span></code></a> yerleşik fonksiyonu bir objenin türünü test etmek için önerilir. Çünkü altsınıfları hesaba katar.</p>
 <p>Üç parametre ile, yeni nesne türü döndürür. Bu esasen <a class="reference internal" href="../reference/compound_stmts.html#class"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">class</span></code></a> ifadesinin dinamik biçimidir. <em>name</em> dizesi sınıfın ismidir ve <a class="reference internal" href="stdtypes.html#definition.__name__" title="definition.__name__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">__name__</span></code></a> özelliği yerine gelir. <em>bases</em> demeti temel sınıfları içerir ve <a class="reference internal" href="stdtypes.html#class.__bases__" title="class.__bases__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">__bases__</span></code></a> özelliği yerine gelir; eğer boş ise, <a class="reference internal" href="#object" title="object"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a>, tüm sınıfların nihai temeli eklenir. <em>dict</em> sözlüğü sınıf gövdesi için özellik ve metot tanımlamaları içerir; <a class="reference internal" href="stdtypes.html#object.__dict__" title="object.__dict__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">__dict__</span></code></a> özelliği yerine geçmeden önce kopyalanabilir veya sarılabilir. Aşağıdaki iki ifade birebir aynı <a class="reference internal" href="#type" title="type"><code class="xref py py-class docutils literal notranslate"><span class="pre">type</span></code></a> nesneleri oluşturur:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="k">class</span> <span class="nc">X</span><span class="p">:</span>
@@ -1471,14 +1581,14 @@
 
 <dl class="py function">
 <dt class="sig sig-object py" id="import__">
-<span id="__import__"></span><span class="sig-name descname"><span class="pre">__import__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fromlist</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">level</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#import__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><div class="admonition note" id="index-12">
+<span class="sig-name descname"><span class="pre">__import__</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">name</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fromlist</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">level</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">0</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#import__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><div class="admonition note" id="index-13">
 <p class="admonition-title">Not</p>
 <p>Bu <a class="reference internal" href="importlib.html#importlib.import_module" title="importlib.import_module"><code class="xref py py-func docutils literal notranslate"><span class="pre">importlib.import_module()</span></code></a> ‘un aksine günlük Python programlamasında genel olarak kullanılmayan gelişmiş bir fonksiyondur.</p>
 </div>
 <p>Bu fonksiyon <a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> ifadesi tarafından çağırılır. <code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code> ifadesinin anlamlarını değiştirmek için yenisiyle değiştirilebilir (<a class="reference internal" href="builtins.html#module-builtins" title="builtins: The module that provides the built-in namespace."><code class="xref py py-mod docutils literal notranslate"><span class="pre">builtins</span></code></a> modülünü içe aktarıp <code class="docutils literal notranslate"><span class="pre">builtins.__import__</span></code> ‘a devrederek), ama bunu yapmak aynı amaçlara ulaşmak için içe aktarma çengellerini kullanmak daha basit olduğundan ve içe aktarma çengellerinin kodda hatalara neden olmayacağından tavsiye <strong>edilmez</strong>. <a class="reference internal" href="#import__" title="__import__"><code class="xref py py-func docutils literal notranslate"><span class="pre">__import__()</span></code></a> ‘un doğrudan kullanımı da <a class="reference internal" href="importlib.html#importlib.import_module" title="importlib.import_module"><code class="xref py py-func docutils literal notranslate"><span class="pre">importlib.import_module()</span></code></a> ‘ın lehine tavsiye edilmez.</p>
 <p>Fonksiyon modül <em>adını</em> içe aktarır, potansiyel olarak bir paket bağlamındaki isimleri nasıl yorumlayacağını belirlemek için verien <em>globals</em> ve <em>locals</em> ‘i kullanır. <em>fromlist</em>, <em>name</em> ismiyle içe aktarılması gereken modülün alt modüllerinin ve nesnelerinin isimlerini verir. Standart uygulama <em>locals</em> argümanını kullanmaya teşebbüs etmez ve <em>globals</em> ‘i <a class="reference internal" href="../reference/simple_stmts.html#import"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">import</span></code></a> ifadesinin paket bağlamını belirlemek için kullanır.</p>
-<p><em>level</em> mutlak mı yoksa göreli içe aktarmaların mı kullanılacağını belirtir. <code class="docutils literal notranslate"><span class="pre">0</span></code> (varsayılan) sadece mutlak içe aktarmaların uygulanacağını belirtir. <em>level</em> için pozitif değerler, <a class="reference internal" href="#import__" title="__import__"><code class="xref py py-func docutils literal notranslate"><span class="pre">__import__()</span></code></a> çağrısı yapan modülün dizinine göre aranacak üst dizinlerin sayısını gösterir (detaylar için <span class="target" id="index-22"></span><a class="pep reference external" href="https://peps.python.org/pep-0328/"><strong>PEP 328</strong></a> ‘e bakınız).</p>
+<p><em>level</em> mutlak mı yoksa göreli içe aktarmaların mı kullanılacağını belirtir. <code class="docutils literal notranslate"><span class="pre">0</span></code> (varsayılan) sadece mutlak içe aktarmaların uygulanacağını belirtir. <em>level</em> için pozitif değerler, <a class="reference internal" href="#import__" title="__import__"><code class="xref py py-func docutils literal notranslate"><span class="pre">__import__()</span></code></a> çağrısı yapan modülün dizinine göre aranacak üst dizinlerin sayısını gösterir (detaylar için <span class="target" id="index-23"></span><a class="pep reference external" href="https://peps.python.org/pep-0328/"><strong>PEP 328</strong></a> ‘e bakınız).</p>
 <p><em>name</em> değişkeni <code class="docutils literal notranslate"><span class="pre">package.module</span></code> biçiminde olduğunda, üst düzey paket ((ilk noktaya kadar olan isim) döndürülür, <em>name</em> isimli modül <em>değil</em>. Boş olmayan bir <em>fromlist</em> argümanı verildiğinde, <em>name</em> isimli modül döndürülür.</p>
 <p>Örnek olarak, <code class="docutils literal notranslate"><span class="pre">import</span> <span class="pre">spam</span></code> ifadesi aşağıdaki koda benzeyen bayt koduyla sonuçlanır:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">spam</span> <span class="o">=</span> <span class="nb">__import__</span><span class="p">(</span><span class="s1">&#39;spam&#39;</span><span class="p">,</span> <span class="nb">globals</span><span class="p">(),</span> <span class="nb">locals</span><span class="p">(),</span> <span class="p">[],</span> <span class="mi">0</span><span class="p">)</span>
@@ -1501,16 +1611,17 @@
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span><em>level</em> için negatif değerler artık desteklenmiyor (bu, varsayılan değeri 0 olarak da değiştirir).</p>
 </div>
 <div class="versionchanged">
-<p><span class="versionmodified changed">3.9 sürümünde değişti: </span>Komut satırı opsiyonlarından <a class="reference internal" href="../using/cmdline.html#cmdoption-E"><code class="xref std std-option docutils literal notranslate"><span class="pre">-E</span></code></a> veya <a class="reference internal" href="../using/cmdline.html#cmdoption-I"><code class="xref std std-option docutils literal notranslate"><span class="pre">-I</span></code></a> kullanıldığında, ortam değişkeni <span class="target" id="index-23"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONCASEOK"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONCASEOK</span></code></a> görmezden gelinir.</p>
+<p><span class="versionmodified changed">3.9 sürümünde değişti: </span>Komut satırı opsiyonlarından <a class="reference internal" href="../using/cmdline.html#cmdoption-E"><code class="xref std std-option docutils literal notranslate"><span class="pre">-E</span></code></a> veya <a class="reference internal" href="../using/cmdline.html#cmdoption-I"><code class="xref std std-option docutils literal notranslate"><span class="pre">-I</span></code></a> kullanıldığında, ortam değişkeni <span class="target" id="index-24"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONCASEOK"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONCASEOK</span></code></a> görmezden gelinir.</p>
 </div>
 </dd></dl>
 
 <p class="rubric">Dipnotlar</p>
-<dl class="footnote brackets">
-<dt class="label" id="id2"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>Ayrıştırıcının yalnızca Unix stili satır sonu kuralını kabul ettiğini unutmayın. Eğer bir dosyadan kod okuyorsanız, Windows veya Mac tarzı yeni satırları dönüştürmek için yeni satır dönüştürme modunu kullandığınızdan emin olun.</p>
-</dd>
-</dl>
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id2" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>Ayrıştırıcının yalnızca Unix stili satır sonu kuralını kabul ettiğini unutmayın. Eğer bir dosyadan kod okuyorsanız, Windows veya Mac tarzı yeni satırları dönüştürmek için yeni satır dönüştürme modunu kullandığınızdan emin olun.</p>
+</aside>
+</aside>
 </section>
 
 
@@ -1520,6 +1631,76 @@
       </div>
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
+  <div>
+    <h3><a href="../contents.html">İçindekiler</a></h3>
+    <ul>
+<li><a class="reference internal" href="#">Gömülü Fonksiyonlar</a><ul>
+<li><a class="reference internal" href="#abs"><code class="docutils literal notranslate"><span class="pre">abs()</span></code></a></li>
+<li><a class="reference internal" href="#aiter"><code class="docutils literal notranslate"><span class="pre">aiter()</span></code></a></li>
+<li><a class="reference internal" href="#all"><code class="docutils literal notranslate"><span class="pre">all()</span></code></a></li>
+<li><a class="reference internal" href="#anext"><code class="docutils literal notranslate"><span class="pre">anext()</span></code></a></li>
+<li><a class="reference internal" href="#any"><code class="docutils literal notranslate"><span class="pre">any()</span></code></a></li>
+<li><a class="reference internal" href="#ascii"><code class="docutils literal notranslate"><span class="pre">ascii()</span></code></a></li>
+<li><a class="reference internal" href="#bin"><code class="docutils literal notranslate"><span class="pre">bin()</span></code></a></li>
+<li><a class="reference internal" href="#bool"><code class="docutils literal notranslate"><span class="pre">bool</span></code></a></li>
+<li><a class="reference internal" href="#breakpoint"><code class="docutils literal notranslate"><span class="pre">breakpoint()</span></code></a></li>
+<li><a class="reference internal" href="#callable"><code class="docutils literal notranslate"><span class="pre">callable()</span></code></a></li>
+<li><a class="reference internal" href="#chr"><code class="docutils literal notranslate"><span class="pre">chr()</span></code></a></li>
+<li><a class="reference internal" href="#classmethod"><code class="docutils literal notranslate"><span class="pre">classmethod()</span></code></a></li>
+<li><a class="reference internal" href="#compile"><code class="docutils literal notranslate"><span class="pre">compile()</span></code></a></li>
+<li><a class="reference internal" href="#complex"><code class="docutils literal notranslate"><span class="pre">complex</span></code></a></li>
+<li><a class="reference internal" href="#delattr"><code class="docutils literal notranslate"><span class="pre">delattr()</span></code></a></li>
+<li><a class="reference internal" href="#dir"><code class="docutils literal notranslate"><span class="pre">dir()</span></code></a></li>
+<li><a class="reference internal" href="#divmod"><code class="docutils literal notranslate"><span class="pre">divmod()</span></code></a></li>
+<li><a class="reference internal" href="#enumerate"><code class="docutils literal notranslate"><span class="pre">enumerate()</span></code></a></li>
+<li><a class="reference internal" href="#eval"><code class="docutils literal notranslate"><span class="pre">eval()</span></code></a></li>
+<li><a class="reference internal" href="#exec"><code class="docutils literal notranslate"><span class="pre">exec()</span></code></a></li>
+<li><a class="reference internal" href="#filter"><code class="docutils literal notranslate"><span class="pre">filter()</span></code></a></li>
+<li><a class="reference internal" href="#float"><code class="docutils literal notranslate"><span class="pre">float</span></code></a></li>
+<li><a class="reference internal" href="#format"><code class="docutils literal notranslate"><span class="pre">format()</span></code></a></li>
+<li><a class="reference internal" href="#getattr"><code class="docutils literal notranslate"><span class="pre">getattr()</span></code></a></li>
+<li><a class="reference internal" href="#globals"><code class="docutils literal notranslate"><span class="pre">globals()</span></code></a></li>
+<li><a class="reference internal" href="#hasattr"><code class="docutils literal notranslate"><span class="pre">hasattr()</span></code></a></li>
+<li><a class="reference internal" href="#hash"><code class="docutils literal notranslate"><span class="pre">hash()</span></code></a></li>
+<li><a class="reference internal" href="#help"><code class="docutils literal notranslate"><span class="pre">help()</span></code></a></li>
+<li><a class="reference internal" href="#hex"><code class="docutils literal notranslate"><span class="pre">hex()</span></code></a></li>
+<li><a class="reference internal" href="#id"><code class="docutils literal notranslate"><span class="pre">id()</span></code></a></li>
+<li><a class="reference internal" href="#input"><code class="docutils literal notranslate"><span class="pre">input()</span></code></a></li>
+<li><a class="reference internal" href="#int"><code class="docutils literal notranslate"><span class="pre">int</span></code></a></li>
+<li><a class="reference internal" href="#isinstance"><code class="docutils literal notranslate"><span class="pre">isinstance()</span></code></a></li>
+<li><a class="reference internal" href="#issubclass"><code class="docutils literal notranslate"><span class="pre">issubclass()</span></code></a></li>
+<li><a class="reference internal" href="#iter"><code class="docutils literal notranslate"><span class="pre">iter()</span></code></a></li>
+<li><a class="reference internal" href="#len"><code class="docutils literal notranslate"><span class="pre">len()</span></code></a></li>
+<li><a class="reference internal" href="#locals"><code class="docutils literal notranslate"><span class="pre">locals()</span></code></a></li>
+<li><a class="reference internal" href="#map"><code class="docutils literal notranslate"><span class="pre">map()</span></code></a></li>
+<li><a class="reference internal" href="#max"><code class="docutils literal notranslate"><span class="pre">max()</span></code></a></li>
+<li><a class="reference internal" href="#min"><code class="docutils literal notranslate"><span class="pre">min()</span></code></a></li>
+<li><a class="reference internal" href="#next"><code class="docutils literal notranslate"><span class="pre">next()</span></code></a></li>
+<li><a class="reference internal" href="#object"><code class="docutils literal notranslate"><span class="pre">object</span></code></a></li>
+<li><a class="reference internal" href="#oct"><code class="docutils literal notranslate"><span class="pre">oct()</span></code></a></li>
+<li><a class="reference internal" href="#open"><code class="docutils literal notranslate"><span class="pre">open()</span></code></a></li>
+<li><a class="reference internal" href="#ord"><code class="docutils literal notranslate"><span class="pre">ord()</span></code></a></li>
+<li><a class="reference internal" href="#pow"><code class="docutils literal notranslate"><span class="pre">pow()</span></code></a></li>
+<li><a class="reference internal" href="#print"><code class="docutils literal notranslate"><span class="pre">print()</span></code></a></li>
+<li><a class="reference internal" href="#property"><code class="docutils literal notranslate"><span class="pre">property</span></code></a></li>
+<li><a class="reference internal" href="#repr"><code class="docutils literal notranslate"><span class="pre">repr()</span></code></a></li>
+<li><a class="reference internal" href="#reversed"><code class="docutils literal notranslate"><span class="pre">reversed()</span></code></a></li>
+<li><a class="reference internal" href="#round"><code class="docutils literal notranslate"><span class="pre">round()</span></code></a></li>
+<li><a class="reference internal" href="#setattr"><code class="docutils literal notranslate"><span class="pre">setattr()</span></code></a></li>
+<li><a class="reference internal" href="#slice"><code class="docutils literal notranslate"><span class="pre">slice</span></code></a></li>
+<li><a class="reference internal" href="#sorted"><code class="docutils literal notranslate"><span class="pre">sorted()</span></code></a></li>
+<li><a class="reference internal" href="#staticmethod"><code class="docutils literal notranslate"><span class="pre">staticmethod()</span></code></a></li>
+<li><a class="reference internal" href="#sum"><code class="docutils literal notranslate"><span class="pre">sum()</span></code></a></li>
+<li><a class="reference internal" href="#super"><code class="docutils literal notranslate"><span class="pre">super</span></code></a></li>
+<li><a class="reference internal" href="#type"><code class="docutils literal notranslate"><span class="pre">type</span></code></a></li>
+<li><a class="reference internal" href="#vars"><code class="docutils literal notranslate"><span class="pre">vars()</span></code></a></li>
+<li><a class="reference internal" href="#zip"><code class="docutils literal notranslate"><span class="pre">zip()</span></code></a></li>
+<li><a class="reference internal" href="#import__"><code class="docutils literal notranslate"><span class="pre">__import__()</span></code></a></li>
+</ul>
+</li>
+</ul>
+
+  </div>
   <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="intro.html"
@@ -1542,6 +1723,10 @@
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1571,7 +1756,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -1581,14 +1766,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1607,11 +1799,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

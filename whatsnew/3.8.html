@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="Python 3.8’deki Yenilikler" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/whatsnew/3.8.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Editör, Raymond Hettinger,. Bu makale, 3.7 ile karşılaştırıldığında Python 3.8 ‘deki yeni özellikleri açıklamaktadır. Tüm ayrıntılar için Changelog ‘a bakın. Özet – Sürümün öne çıkanları: Yeni Özel..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>Python 3.8’deki Yenilikler &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python 3.8’deki Yenilikler &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -222,7 +235,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">What’s New in Python</a> &#187;</li>
@@ -232,14 +245,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -250,20 +270,20 @@
           <div class="body" role="main">
             
   <section id="what-s-new-in-python-3-8">
-<h1>Python 3.8’deki Yenilikler<a class="headerlink" href="#what-s-new-in-python-3-8" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<h1>Python 3.8’deki Yenilikler<a class="headerlink" href="#what-s-new-in-python-3-8" title="Permalink to this heading">¶</a></h1>
 <dl class="field-list simple">
-<dt class="field-odd">Editör</dt>
+<dt class="field-odd">Editör<span class="colon">:</span></dt>
 <dd class="field-odd"><p>Raymond Hettinger</p>
 </dd>
 </dl>
 <p>Bu makale, 3.7 ile karşılaştırıldığında Python 3.8 ‘deki yeni özellikleri açıklamaktadır. Tüm ayrıntılar için <a class="reference internal" href="changelog.html#changelog"><span class="std std-ref">Changelog</span></a> ‘a bakın.</p>
 <section id="summary-release-highlights">
-<h2>Özet – Sürümün öne çıkanları<a class="headerlink" href="#summary-release-highlights" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Özet – Sürümün öne çıkanları<a class="headerlink" href="#summary-release-highlights" title="Permalink to this heading">¶</a></h2>
 </section>
 <section id="new-features">
-<h2>Yeni Özellikler<a class="headerlink" href="#new-features" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Yeni Özellikler<a class="headerlink" href="#new-features" title="Permalink to this heading">¶</a></h2>
 <section id="assignment-expressions">
-<h3>Atama ifadeleri<a class="headerlink" href="#assignment-expressions" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Atama ifadeleri<a class="headerlink" href="#assignment-expressions" title="Permalink to this heading">¶</a></h3>
 <p>Daha büyük bir ifadenin parçası olarak değişkenlere değerler atayan yeni sözdizimi <code class="docutils literal notranslate"><span class="pre">:=</span></code> var. Bir morsun <a class="reference external" href="https://en.wikipedia.org/wiki/Walrus#/media/File:Pacific_Walrus_-_Bull_(8247646168).jpg">gözlerine ve dişlerine benzerliği nedeniyle “mors operatörü” olarak bilinir</a>.</p>
 <p>Bu örnekte, atama ifadesi <a class="reference internal" href="../library/functions.html#len" title="len"><code class="xref py py-func docutils literal notranslate"><span class="pre">len()</span></code></a> öğesini iki kez çağırmaktan kaçınmaya yardımcı olur:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">if</span> <span class="p">(</span><span class="n">n</span> <span class="o">:=</span> <span class="nb">len</span><span class="p">(</span><span class="n">a</span><span class="p">))</span> <span class="o">&gt;</span> <span class="mi">10</span><span class="p">:</span>
@@ -292,7 +312,7 @@
 <p>(Emily Morehouse’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35224">bpo-35224</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="positional-only-parameters">
-<h3>Yalnızca konumsal parametreler<a class="headerlink" href="#positional-only-parameters" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Yalnızca konumsal parametreler<a class="headerlink" href="#positional-only-parameters" title="Permalink to this heading">¶</a></h3>
 <p>Bazı fonksiyon parametrelerinin konumsal olarak belirtilmesi gerektiğini ve anahtar kelime bağımsız değişkenleri olarak kullanılamayacağını belirtmek için yeni bir fonksiyon parametresi sözdizimi <code class="docutils literal notranslate"><span class="pre">/</span></code> vardır. Bu, Larry Hastings’in <a class="reference internal" href="../howto/clinic.html#howto-clinic"><span class="std std-ref">Argument Clinic</span></a> aracıyla açıklanan C fonksiyonları için <code class="docutils literal notranslate"><span class="pre">help()</span></code> tarafından gösterilen notasyonunun aynısıdır.</p>
 <p>Aşağıdaki örnekte, <em>a</em> ve <em>b</em> parametreleri yalnızca konumsaldır, <em>c</em> veya <em>d</em> konumsal veya anahtar sözcük olabilir ve <em>e</em> veya <em>f</em>’nin anahtar sözcük olması gerekir:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="o">/</span><span class="p">,</span> <span class="n">c</span><span class="p">,</span> <span class="n">d</span><span class="p">,</span> <span class="o">*</span><span class="p">,</span> <span class="n">e</span><span class="p">,</span> <span class="n">f</span><span class="p">):</span>
@@ -342,13 +362,13 @@
 <p>(Pablo Galindo’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36540">bpo-36540</a> ‘taki katkısıyla.)</p>
 </section>
 <section id="parallel-filesystem-cache-for-compiled-bytecode-files">
-<h3>Derlenmiş bayt kodu dosyaları için paralel dosya sistemi önbelleği<a class="headerlink" href="#parallel-filesystem-cache-for-compiled-bytecode-files" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Derlenmiş bayt kodu dosyaları için paralel dosya sistemi önbelleği<a class="headerlink" href="#parallel-filesystem-cache-for-compiled-bytecode-files" title="Permalink to this heading">¶</a></h3>
 <p>Yeni <span class="target" id="index-52"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONPYCACHEPREFIX"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONPYCACHEPREFIX</span></code></a> ayarı ( <a class="reference internal" href="../using/cmdline.html#cmdoption-X"><code class="xref std std-option docutils literal notranslate"><span class="pre">-X</span></code></a> <code class="docutils literal notranslate"><span class="pre">pycache_prefix</span></code> olarak da mevcuttur), örtük bayt kodu önbelleğini, içindeki varsayılan <code class="docutils literal notranslate"><span class="pre">__pycache__</span></code> alt dizinleri yerine ayrı bir paralel dosya sistemi ağacı kullanacak şekilde yapılandırır.</p>
 <p>Önbelleğin konumu <a class="reference internal" href="../library/sys.html#sys.pycache_prefix" title="sys.pycache_prefix"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.pycache_prefix</span></code></a> içinde rapor edilir (<a class="reference internal" href="../library/constants.html#None" title="None"><code class="xref py py-const docutils literal notranslate"><span class="pre">None</span></code></a>, <code class="docutils literal notranslate"><span class="pre">__pycache__</span></code> alt dizinlerindeki varsayılan konumu belirtir).</p>
 <p>(Carl Meyer’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33499">bpo-33499</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="debug-build-uses-the-same-abi-as-release-build">
-<h3>Hata ayıklama derlemesi, yayın derlemesiyle aynı ABI’yi kullanır<a class="headerlink" href="#debug-build-uses-the-same-abi-as-release-build" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Hata ayıklama derlemesi, yayın derlemesiyle aynı ABI’yi kullanır<a class="headerlink" href="#debug-build-uses-the-same-abi-as-release-build" title="Permalink to this heading">¶</a></h3>
 <p>Python artık sürüm veya hata ayıklama modunda oluşturulduğunda aynı ABI’yi kullanıyor. Unix’te, Python hata ayıklama modunda oluşturulduğunda, artık sürüm modunda oluşturulmuş C uzantılarını ve kararlı ABI kullanılarak oluşturulmuş C uzantılarını yüklemek mümkündür.</p>
 <p>Release ve <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">hata ayıklama derlemeleri</span></a> artık ABI ile uyumludur: <code class="docutils literal notranslate"><span class="pre">Py_DEBUG</span></code> makrosunu tanımlamak artık tek ABI uyumsuzluğunu ortaya çıkaran <code class="docutils literal notranslate"><span class="pre">Py_TRACE_REFS</span></code> makrosunu gerektirmez. <code class="xref py py-func docutils literal notranslate"><span class="pre">sys.getobjects()</span></code> fonksiyonunu ve <span class="target" id="index-53"></span><a class="reference internal" href="../using/cmdline.html#envvar-PYTHONDUMPREFS"><code class="xref std std-envvar docutils literal notranslate"><span class="pre">PYTHONDUMPREFS</span></code></a> ortam değişkenini ekleyen <code class="docutils literal notranslate"><span class="pre">Py_TRACE_REFS</span></code> makrosu, yeni <a class="reference internal" href="../using/configure.html#cmdoption-with-trace-refs"><code class="xref std std-option docutils literal notranslate"><span class="pre">./configure</span> <span class="pre">--with-trace-refs</span></code></a> derleme seçeneği kullanılarak ayarlanabilir.(Victor Stinner’ın’ <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36465">bpo-36465</a> ‘deki katkısıyla.)</p>
 <p>Unix’te, Android ve Cygwin dışında C uzantıları artık libpython’a bağlı değildir. Statik olarak bağlı bir Python’un, paylaşılan bir Python kitaplığı kullanılarak oluşturulmuş bir C uzantısını yüklemesi artık mümkün. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=21536">bpo-21536</a> ‘daki katkısıyla.)</p>
@@ -358,7 +378,7 @@
 <p>Öte yandan, <code class="docutils literal notranslate"><span class="pre">pkg-config</span> <span class="pre">python3.8</span> <span class="pre">--libs</span></code> artık <code class="docutils literal notranslate"><span class="pre">-lpython3.8</span></code> içermiyor. C uzantıları libpython’a bağlanmamalıdır (durumları dize tarafından işlenen Android ve Cygwin hariç); bu değişiklik kasıtlı olarak geriye dönük uyumsuzdur. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36721">bpo-36721</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="f-strings-support-for-self-documenting-expressions-and-debugging">
-<span id="bpo-36817-whatsnew"></span><h3>kendi kendini belgeleyen ifadeler ve hata ayıklama için f-dizeleri <code class="docutils literal notranslate"><span class="pre">=</span></code> desteği<a class="headerlink" href="#f-strings-support-for-self-documenting-expressions-and-debugging" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<span id="bpo-36817-whatsnew"></span><h3>kendi kendini belgeleyen ifadeler ve hata ayıklama için f-dizeleri <code class="docutils literal notranslate"><span class="pre">=</span></code> desteği<a class="headerlink" href="#f-strings-support-for-self-documenting-expressions-and-debugging" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../glossary.html#term-f-string"><span class="xref std std-term">f-string</span></a>s için bir <code class="docutils literal notranslate"><span class="pre">=</span></code> tanımlayıcısı eklendi. <code class="docutils literal notranslate"><span class="pre">f'{expr=}'</span></code> gibi bir f-dizesi, ifade metnine, eşittir işaretine ve ardından değerlendirilen ifadenin temsiline genişler.  Örneğin:</p>
 <div class="doctest highlight-default notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">user</span> <span class="o">=</span> <span class="s1">&#39;eric_idle&#39;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">member_since</span> <span class="o">=</span> <span class="n">date</span><span class="p">(</span><span class="mi">1975</span><span class="p">,</span> <span class="mi">7</span><span class="p">,</span> <span class="mi">31</span><span class="p">)</span>
@@ -380,12 +400,12 @@
 <p>(Eric V. Smith ve Larry Hastings’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36817">bpo-36817</a> ‘deki katkılarıyla.)</p>
 </section>
 <section id="pep-578-python-runtime-audit-hooks">
-<h3>PEP 578: Python Çalışma Zamanı Denetim Kancaları<a class="headerlink" href="#pep-578-python-runtime-audit-hooks" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 578: Python Çalışma Zamanı Denetim Kancaları<a class="headerlink" href="#pep-578-python-runtime-audit-hooks" title="Permalink to this heading">¶</a></h3>
 <p>PEP, Denetim Kancası ve Doğrulanmış Açık Kanca ekler. Her ikisi de Python ve yerel koddan edinilebilir, saf Python kodunda yazılmış uygulamaların ve çerçevelerin ekstra bildirimlerden yararlanmasına izin verirken, aynı zamanda gömücülerin veya sistem yöneticilerinin denetimin her zaman etkin olduğu Python yapılarını dağıtmasına izin verir.</p>
 <p>Tüm ayrıntılar için bkz. <span class="target" id="index-54"></span><a class="pep reference external" href="https://peps.python.org/pep-0578/"><strong>PEP 578</strong></a>.</p>
 </section>
 <section id="pep-587-python-initialization-configuration">
-<h3>PEP 587: Python Başlatma Yapılandırması<a class="headerlink" href="#pep-587-python-initialization-configuration" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 587: Python Başlatma Yapılandırması<a class="headerlink" href="#pep-587-python-initialization-configuration" title="Permalink to this heading">¶</a></h3>
 <p><span class="target" id="index-55"></span><a class="pep reference external" href="https://peps.python.org/pep-0587/"><strong>PEP 587</strong></a>, tüm yapılandırma üzerinde daha hassas kontrol ve daha iyi hata raporlama sağlayan Python Başlatmayı yapılandırmak için yeni bir C API ekler.</p>
 <p>Yeni yapılar:</p>
 <ul class="simple">
@@ -396,27 +416,27 @@
 </ul>
 <p>Yeni fonksiyonlar:</p>
 <ul class="simple">
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_Clear()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_InitIsolatedConfig()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_InitPythonConfig()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_Read()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetArgv()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetBytesArgv()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetBytesString()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetString()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyPreConfig_InitIsolatedConfig()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyPreConfig_InitPythonConfig()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Error()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Exception()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Exit()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_IsError()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_IsExit()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_NoMemory()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Ok()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyWideStringList_Append()</span></code></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyWideStringList_Insert()</span></code></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_Clear" title="PyConfig_Clear"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_Clear()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_InitIsolatedConfig" title="PyConfig_InitIsolatedConfig"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_InitIsolatedConfig()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_InitPythonConfig" title="PyConfig_InitPythonConfig"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_InitPythonConfig()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_Read" title="PyConfig_Read"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_Read()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_SetArgv" title="PyConfig_SetArgv"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetArgv()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_SetBytesArgv" title="PyConfig_SetBytesArgv"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetBytesArgv()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_SetBytesString" title="PyConfig_SetBytesString"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetBytesString()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyConfig_SetString" title="PyConfig_SetString"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyConfig_SetString()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyPreConfig_InitIsolatedConfig" title="PyPreConfig_InitIsolatedConfig"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyPreConfig_InitIsolatedConfig()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyPreConfig_InitPythonConfig" title="PyPreConfig_InitPythonConfig"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyPreConfig_InitPythonConfig()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_Error" title="PyStatus_Error"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Error()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_Exception" title="PyStatus_Exception"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Exception()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_Exit" title="PyStatus_Exit"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Exit()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_IsError" title="PyStatus_IsError"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_IsError()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_IsExit" title="PyStatus_IsExit"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_IsExit()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_NoMemory" title="PyStatus_NoMemory"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_NoMemory()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyStatus_Ok" title="PyStatus_Ok"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyStatus_Ok()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyWideStringList_Append" title="PyWideStringList_Append"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyWideStringList_Append()</span></code></a></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.PyWideStringList_Insert" title="PyWideStringList_Insert"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyWideStringList_Insert()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../c-api/veryhigh.html#c.Py_BytesMain" title="Py_BytesMain"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_BytesMain()</span></code></a></p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_ExitStatusException()</span></code></p></li>
+<li><p><a class="reference internal" href="../c-api/init_config.html#c.Py_ExitStatusException" title="Py_ExitStatusException"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_ExitStatusException()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../c-api/init_config.html#c.Py_InitializeFromConfig" title="Py_InitializeFromConfig"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_InitializeFromConfig()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../c-api/init_config.html#c.Py_PreInitialize" title="Py_PreInitialize"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_PreInitialize()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../c-api/init_config.html#c.Py_PreInitializeFromArgs" title="Py_PreInitializeFromArgs"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_PreInitializeFromArgs()</span></code></a></p></li>
@@ -429,14 +449,14 @@
 <p>(Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36763">bpo-36763</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="pep-590-vectorcall-a-fast-calling-protocol-for-cpython">
-<h3>PEP 590: Vectorcall: CPython için hızlı arama protokolü<a class="headerlink" href="#pep-590-vectorcall-a-fast-calling-protocol-for-cpython" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>PEP 590: Vectorcall: CPython için hızlı arama protokolü<a class="headerlink" href="#pep-590-vectorcall-a-fast-calling-protocol-for-cpython" title="Permalink to this heading">¶</a></h3>
 <p>Python/C API’sine <a class="reference internal" href="../c-api/call.html#vectorcall"><span class="std std-ref">The Vectorcall Protocol</span></a> eklendi. Çeşitli sınıflar için zaten yapılmış olan mevcut optimizasyonları resmileştirmeyi amaçlamaktadır. Bir çağrılabilir uygulayan herhangi bir <a class="reference internal" href="../c-api/typeobj.html#static-types"><span class="std std-ref">static type</span></a> bu protokolü kullanabilir.</p>
 <p>Bu şu anda geçicidir. Amaç, Python 3.9 ‘da tamamen halka açık hale getirmektir.</p>
 <p>Tam açıklama için <span class="target" id="index-57"></span><a class="pep reference external" href="https://peps.python.org/pep-0590/"><strong>PEP 590</strong></a> ‘a bakın.</p>
 <p>(Jeroen Demeyer, Mark Shannon ve Petr Viktorin’in katkılarıyla <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36974">bpo-36974</a>.)</p>
 </section>
 <section id="pickle-protocol-5-with-out-of-band-data-buffers">
-<h3>Bant dışı veri tamponlarıyla Pickle protokolü 5<a class="headerlink" href="#pickle-protocol-5-with-out-of-band-data-buffers" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Bant dışı veri tamponlarıyla Pickle protokolü 5<a class="headerlink" href="#pickle-protocol-5-with-out-of-band-data-buffers" title="Permalink to this heading">¶</a></h3>
 <p>Çok çekirdekli veya çok makineli işlemeden yararlanmak amacıyla Python süreçleri arasında büyük verileri aktarmak için <a class="reference internal" href="../library/pickle.html#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> kullanıldığında, bellek kopyalarını azaltarak ve muhtemelen veriye bağlı sıkıştırma gibi özel teknikler uygulayarak aktarımı optimize etmek önemlidir.</p>
 <p><a class="reference internal" href="../library/pickle.html#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> protokolü 5, <span class="target" id="index-58"></span><a class="pep reference external" href="https://peps.python.org/pep-3118/"><strong>PEP 3118</strong></a> uyumlu verilerin iletişim katmanının takdirine bağlı olarak ana pickle akışından ayrı olarak iletilebildiği bant dışı tamponlar için destek sunar.</p>
 <p>Tam açıklama için <span class="target" id="index-59"></span><a class="pep reference external" href="https://peps.python.org/pep-0574/"><strong>PEP 574</strong></a> ‘e bakın.</p>
@@ -444,7 +464,7 @@
 </section>
 </section>
 <section id="other-language-changes">
-<h2>Diğer Dil Değişiklikleri<a class="headerlink" href="#other-language-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Diğer Dil Değişiklikleri<a class="headerlink" href="#other-language-changes" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>Bir <a class="reference internal" href="../reference/simple_stmts.html#continue"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">continue</span></code></a> ifadesi, uygulamadaki bir sorun nedeniyle <a class="reference internal" href="../reference/compound_stmts.html#finally"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">finally</span></code></a> cümlesinde yasadışı idi.  Python 3.8’de bu kısıtlama kaldırıldı. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32489">bpo-32489</a> ‘daki katkısıyla.)</p></li>
 <li><p><a class="reference internal" href="../library/functions.html#bool" title="bool"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a>, <a class="reference internal" href="../library/functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a> ve <a class="reference internal" href="../library/fractions.html#fractions.Fraction" title="fractions.Fraction"><code class="xref py py-class docutils literal notranslate"><span class="pre">fractions.Fraction</span></code></a> türleri artık <a class="reference internal" href="../library/functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a> ve <a class="reference internal" href="../library/decimal.html#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">decimal.Decimal</span></code></a> türlerinde olduğu gibi bir <a class="reference internal" href="../library/stdtypes.html#int.as_integer_ratio" title="int.as_integer_ratio"><code class="xref py py-meth docutils literal notranslate"><span class="pre">as_integer_ratio()</span></code></a> yöntemine sahiptir.  Bu küçük API uzantısı <code class="docutils literal notranslate"><span class="pre">numerator,</span> <span class="pre">denominator</span> <span class="pre">=</span> <span class="pre">x.as_integer_ratio()</span></code> yazmayı ve bunun birden fazla sayısal türde çalışmasını mümkün kılmaktadır. (Lisa Roach tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33073">bpo-33073</a> ve Raymond Hettinger tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37819">bpo-37819</a> ile katkıda bulunulmuştur)</p></li>
@@ -532,9 +552,9 @@
 </ul>
 </section>
 <section id="new-modules">
-<h2>Yeni Modüller<a class="headerlink" href="#new-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Yeni Modüller<a class="headerlink" href="#new-modules" title="Permalink to this heading">¶</a></h2>
 <ul>
-<li><p>Yeni <a class="reference internal" href="../library/importlib.metadata.html#module-importlib.metadata" title="importlib.metadata: The implementation of the importlib metadata."><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.metadata</span></code></a> modülü, üçüncü taraf paketlerden meta verileri okumak için (geçici) destek sağlar.  Örneğin, yüklü bir paketin sürüm numarasını, giriş noktalarının listesini ve daha fazlasını çıkarabilir:</p>
+<li><p>Yeni <a class="reference internal" href="../library/importlib.metadata.html#module-importlib.metadata" title="importlib.metadata: Accessing package metadata"><code class="xref py py-mod docutils literal notranslate"><span class="pre">importlib.metadata</span></code></a> modülü, üçüncü taraf paketlerden meta verileri okumak için (geçici) destek sağlar.  Örneğin, yüklü bir paketin sürüm numarasını, giriş noktalarının listesini ve daha fazlasını çıkarabilir:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="c1"># Note following example requires that the popular &quot;requests&quot;</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="c1"># package has been installed.</span>
 <span class="gp">&gt;&gt;&gt;</span>
@@ -556,9 +576,9 @@
 </ul>
 </section>
 <section id="improved-modules">
-<h2>Geliştirilmiş Modüller<a class="headerlink" href="#improved-modules" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Geliştirilmiş Modüller<a class="headerlink" href="#improved-modules" title="Permalink to this heading">¶</a></h2>
 <section id="ast">
-<h3>ast<a class="headerlink" href="#ast" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ast<a class="headerlink" href="#ast" title="Permalink to this heading">¶</a></h3>
 <p>AST düğümleri artık düğümün sonunun kesin konumunu veren <code class="docutils literal notranslate"><span class="pre">end_lineno</span></code> ve <code class="docutils literal notranslate"><span class="pre">end_col_offset</span></code> niteliklerine sahiptir.  (Bu sadece <code class="docutils literal notranslate"><span class="pre">lineno</span></code> ve <code class="docutils literal notranslate"><span class="pre">col_offset</span></code> niteliklerine sahip düğümler için geçerlidir)</p>
 <p>Yeni fonksiyon <a class="reference internal" href="../library/ast.html#ast.get_source_segment" title="ast.get_source_segment"><code class="xref py py-func docutils literal notranslate"><span class="pre">ast.get_source_segment()</span></code></a> belirli bir AST düğümü için kaynak kodunu döndürür.</p>
 <p>(Ivan Levkivskyi’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33416">bpo-33416</a> ‘daki katkısıyla.)</p>
@@ -571,7 +591,7 @@
 <p>(Guido van Rossum’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35766">bpo-35766</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="asyncio">
-<h3>asyncio<a class="headerlink" href="#asyncio" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>asyncio<a class="headerlink" href="#asyncio" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/asyncio-runner.html#asyncio.run" title="asyncio.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">asyncio.run()</span></code></a> geçici API’den kararlı API’ye geçiş yaptı. Bu fonksiyon, bir <a class="reference internal" href="../glossary.html#term-coroutine"><span class="xref std std-term">coroutine</span></a> yürütmek ve olay döngüsünü otomatik olarak yönetirken sonucu döndürmek için kullanılabilir. Örneğin:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">asyncio</span>
 
@@ -620,15 +640,15 @@ hello
 <p><a class="reference internal" href="../library/asyncio-eventloop.html#asyncio.loop.create_connection" title="asyncio.loop.create_connection"><code class="xref py py-func docutils literal notranslate"><span class="pre">asyncio.loop.create_connection()</span></code></a> ‘a <a class="reference external" href="https://en.wikipedia.org/wiki/Happy_Eyeballs">Happy Eyeballs</a> desteği eklendi. Davranışı belirtmek için iki yeni parametre eklendi: <em>happy_eyeballs_delay</em> ve <em>interleave</em>. Happy Eyeballs algoritması, IPv4 ve IPv6’yı destekleyen uygulamalarda, her ikisini de kullanarak aynı anda bağlanmaya çalışarak yanıt verebilirliği artırır. (twisteroid ambassador’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33530">bpo-33530</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="builtins">
-<h3>builtins<a class="headerlink" href="#builtins" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>builtins<a class="headerlink" href="#builtins" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/functions.html#compile" title="compile"><code class="xref py py-func docutils literal notranslate"><span class="pre">compile()</span></code></a> yerleşik yapısı <code class="docutils literal notranslate"><span class="pre">ast.PyCF_ALLOW_TOP_LEVEL_AWAIT</span></code> bayrağını kabul edecek şekilde geliştirilmiştir. Bu yeni bayrak geçildiğinde, <a class="reference internal" href="../library/functions.html#compile" title="compile"><code class="xref py py-func docutils literal notranslate"><span class="pre">compile()</span></code></a> genellikle geçersiz sözdizimi olarak kabul edilen üst düzey <code class="docutils literal notranslate"><span class="pre">await</span></code>, <code class="docutils literal notranslate"><span class="pre">async</span> <span class="pre">for</span></code> ve <code class="docutils literal notranslate"><span class="pre">async</span> <span class="pre">with</span></code> yapılarına izin verecektir. Daha sonra <code class="docutils literal notranslate"><span class="pre">CO_COROUTINE</span></code> bayrağı ile işaretlenmiş asenkron kod nesnesi döndürülebilir. (Matthias Bussonnier’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34616">bpo-34616</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="collections">
-<h3>collections<a class="headerlink" href="#collections" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>collections<a class="headerlink" href="#collections" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/collections.html#collections.namedtuple" title="collections.namedtuple"><code class="xref py py-func docutils literal notranslate"><span class="pre">collections.namedtuple()</span></code></a> için <a class="reference internal" href="../library/collections.html#collections.somenamedtuple._asdict" title="collections.somenamedtuple._asdict"><code class="xref py py-meth docutils literal notranslate"><span class="pre">_asdict()</span></code></a> yöntemi artık <a class="reference internal" href="../library/collections.html#collections.OrderedDict" title="collections.OrderedDict"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.OrderedDict</span></code></a> yerine bir <a class="reference internal" href="../library/stdtypes.html#dict" title="dict"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a> döndürüyor. Bu işe yarıyor çünkü normal dictler Python 3.7’den beri garantili sıralamaya sahip. Eğer <code class="xref py py-class docutils literal notranslate"><span class="pre">OrderedDict</span></code> ‘in ekstra özellikleri gerekiyorsa, önerilen çözüm sonucu istenen türe dönüştürmektir: <code class="docutils literal notranslate"><span class="pre">OrderedDict(nt._asdict())</span></code>. (Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35864">bpo-35864</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="cprofile">
-<h3>cProfile<a class="headerlink" href="#cprofile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>cProfile<a class="headerlink" href="#cprofile" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/profile.html#profile.Profile" title="profile.Profile"><code class="xref py py-class docutils literal notranslate"><span class="pre">cProfile.Profile</span></code></a> sınıfı artık bir bağlam yöneticisi olarak kullanılabilir. Çalıştırarak bir kod bloğunun profilini oluşturun:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">cProfile</span>
 
@@ -640,23 +660,23 @@ hello
 <p>(Scott Sanderson’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=29235">bpo-29235</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="csv">
-<h3>csv<a class="headerlink" href="#csv" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>csv<a class="headerlink" href="#csv" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/csv.html#csv.DictReader" title="csv.DictReader"><code class="xref py py-class docutils literal notranslate"><span class="pre">csv.DictReader</span></code></a> artık <a class="reference internal" href="../library/collections.html#collections.OrderedDict" title="collections.OrderedDict"><code class="xref py py-class docutils literal notranslate"><span class="pre">collections.OrderedDict</span></code></a> yerine <a class="reference internal" href="../library/stdtypes.html#dict" title="dict"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a> örneklerini döndürüyor.  Araç artık daha hızlı ve alan sırasını korurken daha az bellek kullanıyor. (Michael Selik’ in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34003">bpo-34003</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="curses">
-<h3>curses<a class="headerlink" href="#curses" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>curses<a class="headerlink" href="#curses" title="Permalink to this heading">¶</a></h3>
 <p>Temel ncurses kütüphanesi için yapılandırılmış sürüm bilgilerini tutan yeni bir değişken eklendi: <a class="reference internal" href="../library/curses.html#curses.ncurses_version" title="curses.ncurses_version"><code class="xref py py-data docutils literal notranslate"><span class="pre">ncurses_version</span></code></a>. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=31680">bpo-31680</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="ctypes">
-<h3>ctypes<a class="headerlink" href="#ctypes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ctypes<a class="headerlink" href="#ctypes" title="Permalink to this heading">¶</a></h3>
 <p>Windows üzerinde, <a class="reference internal" href="../library/ctypes.html#ctypes.CDLL" title="ctypes.CDLL"><code class="xref py py-class docutils literal notranslate"><span class="pre">CDLL</span></code></a> ve alt sınıfları artık temel <code class="docutils literal notranslate"><span class="pre">LoadLibraryEx</span></code> çağrısı için bayrakları belirtmek üzere bir <em>winmode</em> parametresi kabul etmektedir. Varsayılan bayraklar, DLL’nin depolandığı yol (ilk DLL’yi yüklemek için tam veya kısmi bir yol kullanılmışsa) ve <a class="reference internal" href="../library/os.html#os.add_dll_directory" title="os.add_dll_directory"><code class="xref py py-func docutils literal notranslate"><span class="pre">add_dll_directory()</span></code></a> tarafından eklenen yollar dahil olmak üzere, yalnızca güvenilir konumlardan DLL bağımlılıklarını yükleyecek şekilde ayarlanmıştır. (Steve Dower’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36085">bpo-36085</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="datetime">
-<h3>datetime<a class="headerlink" href="#datetime" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>datetime<a class="headerlink" href="#datetime" title="Permalink to this heading">¶</a></h3>
 <p>ISO yılı, hafta numarası ve haftanın gününden sırasıyla <code class="xref py py-class docutils literal notranslate"><span class="pre">date</span></code> ve <a class="reference internal" href="../library/datetime.html#module-datetime" title="datetime: Basic date and time types."><code class="xref py py-class docutils literal notranslate"><span class="pre">datetime</span></code></a> nesnelerini oluşturan yeni alternatif kurucular <a class="reference internal" href="../library/datetime.html#datetime.date.fromisocalendar" title="datetime.date.fromisocalendar"><code class="xref py py-meth docutils literal notranslate"><span class="pre">datetime.date.fromisocalendar()</span></code></a> ve <a class="reference internal" href="../library/datetime.html#datetime.datetime.fromisocalendar" title="datetime.datetime.fromisocalendar"><code class="xref py py-meth docutils literal notranslate"><span class="pre">datetime.datetime.fromisocalendar()</span></code></a> eklendi; bunlar her sınıfın <code class="docutils literal notranslate"><span class="pre">isocalendar</span></code> yönteminin tersidir. (Paul Ganssle’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36004">bpo-36004</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="functools">
-<h3>functools<a class="headerlink" href="#functools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>functools<a class="headerlink" href="#functools" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/functools.html#functools.lru_cache" title="functools.lru_cache"><code class="xref py py-func docutils literal notranslate"><span class="pre">functools.lru_cache()</span></code></a> artık bir dekoratör döndüren bir fonksiyon yerine düz bir dekoratör olarak kullanılabilir.  Yani bunların ikisi de artık destekleniyor:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="nd">@lru_cache</span>
 <span class="k">def</span> <span class="nf">f</span><span class="p">(</span><span class="n">x</span><span class="p">):</span>
@@ -705,20 +725,20 @@ hello
 <p>(Ethan Smith’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32380">bpo-32380</a> ‘deki katkısıyla)</p>
 </section>
 <section id="gc">
-<h3>gc<a class="headerlink" href="#gc" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>gc<a class="headerlink" href="#gc" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/gc.html#gc.get_objects" title="gc.get_objects"><code class="xref py py-func docutils literal notranslate"><span class="pre">get_objects()</span></code></a> artık nesnelerin alınacağı nesli belirten isteğe bağlı bir <em>nesil</em> parametresi alabilir. (Pablo Galindo’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36016">bpo-36016</a> ‘daki katkılarıyla.)</p>
 </section>
 <section id="gettext">
-<h3>gettext<a class="headerlink" href="#gettext" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>gettext<a class="headerlink" href="#gettext" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/gettext.html#gettext.pgettext" title="gettext.pgettext"><code class="xref py py-func docutils literal notranslate"><span class="pre">pgettext()</span></code></a> ve varyantları eklendi. (Franz Glasner, Éric Araujo ve Cheryl Sabella’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=2504">bpo-2504</a> ‘teki katkılarıyla.)</p>
 </section>
 <section id="gzip">
-<h3>gzip<a class="headerlink" href="#gzip" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>gzip<a class="headerlink" href="#gzip" title="Permalink to this heading">¶</a></h3>
 <p>Tekrarlanabilir çıktı için <a class="reference internal" href="../library/gzip.html#gzip.compress" title="gzip.compress"><code class="xref py py-func docutils literal notranslate"><span class="pre">gzip.compress()</span></code></a> dosyasına <em>mtime</em> parametresi eklendi. (Guo Ci Teo’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34898">bpo-34898</a> ‘deki katkılarıyla.)</p>
 <p>Belirli türdeki geçersiz veya bozuk gzip dosyaları için <a class="reference internal" href="../library/exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> yerine artık <a class="reference internal" href="../library/gzip.html#gzip.BadGzipFile" title="gzip.BadGzipFile"><code class="xref py py-exc docutils literal notranslate"><span class="pre">BadGzipFile</span></code></a> istisnası oluşturulmaktadır. (Filip Gruszczyński, Michele Orrù ve Zackery Spytz’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=6584">bpo-6584</a> ‘teki katkılarıyla.)</p>
 </section>
 <section id="idle-and-idlelib">
-<h3>IDLE ve idlelib<a class="headerlink" href="#idle-and-idlelib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>IDLE ve idlelib<a class="headerlink" href="#idle-and-idlelib" title="Permalink to this heading">¶</a></h3>
 <p>N satırın üzerindeki çıktı (varsayılan olarak 50) bir düğmeye sıkıştırılır. N, Ayarlar iletişim kutusunun Genel sayfasının PyShell bölümünde değiştirilebilir.  Daha az, ancak muhtemelen ekstra uzun satırlar, çıktıya sağ tıklanarak sıkıştırılabilir.  Sıkıştırılmış çıktı, düğmeye çift tıklanarak yerinde veya düğmeye sağ tıklanarak panoya veya ayrı bir pencereye genişletilebilir.  (Tal Einat’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=1529353">bpo-1529353</a> ‘teki katkısıyla.)</p>
 <p>Bir modülü özelleştirilmiş ayarlarla çalıştırmak için Çalıştır menüsüne “Özelleştirilmiş Çalıştır” seçeneğini ekleyin. Girilen tüm komut satırı argümanları sys.argv’ye eklenir. Ayrıca bir sonraki özelleştirilmiş çalıştırma için kutuda yeniden görünürler.  Ayrıca normal Shell ana modülünün yeniden başlatılması da engellenebilir.  (Cheryl Sabella, Terry Jan Reedy ve diğerleri tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=5680">bpo-5680</a> ve <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37627">bpo-37627</a> ‘de katkıda bulunulmuştur)</p>
 <p>IDLE düzenleyici pencereleri için isteğe bağlı satır numaraları eklendi. Yapılandırma iletişim kutusunun Genel sekmesinde aksi ayarlanmadığı sürece pencereler satır numaraları olmadan açılır.  Mevcut bir pencere için satır numaraları Seçenekler menüsünde gösterilir ve gizlenir. (Tal Einat ve Saimadhav Heblikar’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=17535">bpo-17535</a> ‘teki katkılarıyla.)</p>
@@ -730,7 +750,7 @@ hello
 <p>Modül adı tamamlama listesine anahtar kelimeler ekleyin.  (Terry J. Reedy’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37765">bpo-37765</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="inspect">
-<h3>inspect<a class="headerlink" href="#inspect" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>inspect<a class="headerlink" href="#inspect" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/inspect.html#inspect.getdoc" title="inspect.getdoc"><code class="xref py py-func docutils literal notranslate"><span class="pre">inspect.getdoc()</span></code></a> fonksiyonu artık <code class="docutils literal notranslate"><span class="pre">__slots__</span></code> için doktrin bulabilir, eğer bu nitelik değerlerin doktrin olduğu bir <a class="reference internal" href="../library/stdtypes.html#dict" title="dict"><code class="xref py py-class docutils literal notranslate"><span class="pre">dict</span></code></a> ise. Bu, <a class="reference internal" href="../library/functions.html#property" title="property"><code class="xref py py-func docutils literal notranslate"><span class="pre">property()</span></code></a>, <a class="reference internal" href="../library/functions.html#classmethod" title="classmethod"><code class="xref py py-func docutils literal notranslate"><span class="pre">classmethod()</span></code></a> ve <a class="reference internal" href="../library/functions.html#staticmethod" title="staticmethod"><code class="xref py py-func docutils literal notranslate"><span class="pre">staticmethod()</span></code></a> için zaten sahip olduğumuza benzer doktrin seçenekleri sağlar:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="k">class</span> <span class="nc">AudioClip</span><span class="p">:</span>
     <span class="vm">__slots__</span> <span class="o">=</span> <span class="p">{</span><span class="s1">&#39;bit_rate&#39;</span><span class="p">:</span> <span class="s1">&#39;expressed in kilohertz to one decimal place&#39;</span><span class="p">,</span>
@@ -743,11 +763,11 @@ hello
 <p>(Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36326">bpo-36326</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="io">
-<h3>io<a class="headerlink" href="#io" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>io<a class="headerlink" href="#io" title="Permalink to this heading">¶</a></h3>
 <p>Geliştirme modunda (<a class="reference internal" href="../using/cmdline.html#cmdoption-X"><code class="xref std std-option docutils literal notranslate"><span class="pre">-X</span></code></a> <code class="docutils literal notranslate"><span class="pre">env</span></code>) ve <a class="reference internal" href="../using/configure.html#debug-build"><span class="std std-ref">debug build</span></a> içinde, <a class="reference internal" href="../library/io.html#io.IOBase" title="io.IOBase"><code class="xref py py-class docutils literal notranslate"><span class="pre">io.IOBase</span></code></a> sonlandırıcısı artık <code class="docutils literal notranslate"><span class="pre">close()</span></code> yöntemi başarısız olursa istisnayı kaydeder. Sürüm derlemesinde istisna varsayılan olarak sessizce yok sayılır. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=18748">bpo-18748</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="itertools">
-<h3>itertools<a class="headerlink" href="#itertools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>itertools<a class="headerlink" href="#itertools" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/itertools.html#itertools.accumulate" title="itertools.accumulate"><code class="xref py py-func docutils literal notranslate"><span class="pre">itertools.accumulate()</span></code></a> fonksiyonuna bir başlangıç değeri belirtmek için <em>initial</em> anahtar kelime argümanı seçeneği eklendi:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">from</span> <span class="nn">itertools</span> <span class="kn">import</span> <span class="n">accumulate</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="nb">list</span><span class="p">(</span><span class="n">accumulate</span><span class="p">([</span><span class="mi">10</span><span class="p">,</span> <span class="mi">5</span><span class="p">,</span> <span class="mi">30</span><span class="p">,</span> <span class="mi">15</span><span class="p">],</span> <span class="n">initial</span><span class="o">=</span><span class="mi">1000</span><span class="p">))</span>
@@ -757,17 +777,17 @@ hello
 <p>(Lisa Roach’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34659">bpo-34659</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="json-tool">
-<h3>json.tool<a class="headerlink" href="#json-tool" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>json.tool<a class="headerlink" href="#json-tool" title="Permalink to this heading">¶</a></h3>
 <p>Her girdi satırını ayrı bir JSON nesnesi olarak ayrıştırmak için <code class="docutils literal notranslate"><span class="pre">--json-lines</span></code> seçeneğini ekleyin. (Weipeng Hong’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=31553">bpo-31553</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="logging">
-<h3>kayıt tutma<a class="headerlink" href="#logging" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>kayıt tutma<a class="headerlink" href="#logging" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/logging.html#logging.basicConfig" title="logging.basicConfig"><code class="xref py py-func docutils literal notranslate"><span class="pre">logging.basicConfig()</span></code></a> fonksiyonuna bir <em>force</em> anahtar kelime argümanı eklendi. Doğru olarak ayarlandığında, diğer argümanlarla belirtilen yapılandırma gerçekleştirilmeden önce kök kaydediciye bağlı mevcut işleyiciler kaldırılır ve kapatılır.</p>
 <p>Bu, uzun süredir devam eden bir sorunu çözmektedir.  Bir kaydedici veya <em>basicConfig()</em> çağrıldıktan sonra, <em>basicConfig()</em> ‘e yapılan sonraki çağrılar sessizce yok sayılıyordu. Bu durum, etkileşimli komut istemini veya Jupyter not defterini kullanarak çeşitli kaydedici yapılandırma seçeneklerini güncellemeyi, denemeyi veya öğretmeyi zorlaştırıyordu.</p>
 <p>(Raymond Hettinger tarafından önerildi, Dong-hee Na tarafından uygulandı ve <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33897">bpo-33897</a> ‘de Vinay Sajip tarafından gözden geçirildi.)</p>
 </section>
 <section id="math">
-<h3>math<a class="headerlink" href="#math" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>math<a class="headerlink" href="#math" title="Permalink to this heading">¶</a></h3>
 <p>İki nokta arasındaki Öklid mesafesini hesaplamak için yeni <a class="reference internal" href="../library/math.html#math.dist" title="math.dist"><code class="xref py py-func docutils literal notranslate"><span class="pre">math.dist()</span></code></a> fonksiyonu eklendi.  (Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33089">bpo-33089</a> ‘daki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/math.html#math.hypot" title="math.hypot"><code class="xref py py-func docutils literal notranslate"><span class="pre">math.hypot()</span></code></a> fonksiyonu çoklu boyutları işleyecek şekilde genişletildi. Önceden sadece 2 boyutlu durumu destekliyordu. (Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33089">bpo-33089</a> ‘daki katkısıyla.)</p>
 <p>Yeni <a class="reference internal" href="../library/math.html#math.prod" title="math.prod"><code class="xref py py-func docutils literal notranslate"><span class="pre">math.prod()</span></code></a> fonksiyonu eklendi, <a class="reference internal" href="../library/functions.html#sum" title="sum"><code class="xref py py-func docutils literal notranslate"><span class="pre">sum()</span></code></a> fonksiyonuna benzer bir fonksiyon olarak, bir ‘başlangıç’ değeri (varsayılan: 1) ile bir sayı yinelenebilirinin çarpımını döndürür:</p>
@@ -799,16 +819,16 @@ hello
 <p>Fonksiyon <a class="reference internal" href="../library/math.html#math.factorial" title="math.factorial"><code class="xref py py-func docutils literal notranslate"><span class="pre">math.factorial()</span></code></a> artık int benzeri olmayan argümanları kabul etmiyor. (Pablo Galindo’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33083">bpo-33083</a> ‘deki katkısıyla)</p>
 </section>
 <section id="mmap">
-<h3>mmap<a class="headerlink" href="#mmap" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>mmap<a class="headerlink" href="#mmap" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/mmap.html#mmap.mmap" title="mmap.mmap"><code class="xref py py-class docutils literal notranslate"><span class="pre">mmap.mmap</span></code></a> sınıfı artık <code class="docutils literal notranslate"><span class="pre">madvise()</span></code> sistem çağrısına erişmek için bir <a class="reference internal" href="../library/mmap.html#mmap.mmap.madvise" title="mmap.mmap.madvise"><code class="xref py py-meth docutils literal notranslate"><span class="pre">madvise()</span></code></a> yöntemine sahiptir. (Zackery Spytz’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32941">bpo-32941</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="multiprocessing">
-<h3>multiprocessing<a class="headerlink" href="#multiprocessing" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>multiprocessing<a class="headerlink" href="#multiprocessing" title="Permalink to this heading">¶</a></h3>
 <p>Yeni <a class="reference internal" href="../library/multiprocessing.shared_memory.html#module-multiprocessing.shared_memory" title="multiprocessing.shared_memory: Provides shared memory for direct access across processes."><code class="xref py py-mod docutils literal notranslate"><span class="pre">multiprocessing.shared_memory</span></code></a> modülü eklendi. (Davin Potts’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35813">bpo-35813</a> ‘deki katkısıyla.)</p>
 <p>macOS’ta <em>spawn</em> başlatma yöntemi artık varsayılan olarak kullanılmaktadır. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33725">bpo-33725</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="os">
-<h3>os<a class="headerlink" href="#os" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>os<a class="headerlink" href="#os" title="Permalink to this heading">¶</a></h3>
 <p>Eklenti modüllerini içe aktarırken veya <a class="reference internal" href="../library/ctypes.html#module-ctypes" title="ctypes: A foreign function library for Python."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ctypes</span></code></a> kullanarak DLL’leri yüklerken yerel bağımlılıklar için ek arama yolları sağlamak için Windows’ta yeni <a class="reference internal" href="../library/os.html#os.add_dll_directory" title="os.add_dll_directory"><code class="xref py py-func docutils literal notranslate"><span class="pre">add_dll_directory()</span></code></a> fonksiyonu eklendi. (Steve Dower’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36085">bpo-36085</a> ‘teki katkısıyla.)</p>
 <p>Yeni bir <a class="reference internal" href="../library/os.html#os.memfd_create" title="os.memfd_create"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.memfd_create()</span></code></a> fonksiyonu <code class="docutils literal notranslate"><span class="pre">memfd_create()</span></code> sistem çağrısını sarmak için eklendi. (Zackery Spytz ve Christian Heimes tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=26836">bpo-26836</a> ‘daki katkısıyla.)</p>
 <p>Windows’ta, yeniden ayrıştırma noktalarını (sembolik bağlantılar ve dizin bağlantıları dahil) işlemek için manuel mantığın çoğu işletim sistemine devredilmiştir. Özellikle, <a class="reference internal" href="../library/os.html#os.stat" title="os.stat"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.stat()</span></code></a> artık işletim sistemi tarafından desteklenen her şeyi geçerken, <a class="reference internal" href="../library/os.html#os.lstat" title="os.lstat"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.lstat()</span></code></a> yalnızca “isim vekilleri” olarak tanımlanan yeniden ayrıştırma noktalarını açacak, diğerleri ise <a class="reference internal" href="../library/os.html#os.stat" title="os.stat"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.stat()</span></code></a> için olduğu gibi açılacaktır. Her durumda, <code class="xref py py-attr docutils literal notranslate"><span class="pre">stat_result.st_mode</span></code> sadece sembolik bağlantılar için <code class="docutils literal notranslate"><span class="pre">S_IFLNK</span></code> ayarına sahip olacak, diğer türdeki ayrıştırma noktaları için olmayacaktır. Diğer yeniden ayrıştırma noktası türlerini tanımlamak için yeni <code class="xref py py-attr docutils literal notranslate"><span class="pre">stat_result.st_reparse_tag</span></code> niteliğini kontrol edin.</p>
@@ -816,7 +836,7 @@ hello
 <p>(Steve Dower’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37834">bpo-37834</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="os-path">
-<h3>os.path<a class="headerlink" href="#os-path" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>os.path<a class="headerlink" href="#os-path" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/os.path.html#os.path.exists" title="os.path.exists"><code class="xref py py-func docutils literal notranslate"><span class="pre">exists()</span></code></a>, <a class="reference internal" href="../library/os.path.html#os.path.lexists" title="os.path.lexists"><code class="xref py py-func docutils literal notranslate"><span class="pre">lexists()</span></code></a>, <a class="reference internal" href="../library/os.path.html#os.path.isdir" title="os.path.isdir"><code class="xref py py-func docutils literal notranslate"><span class="pre">isdir()</span></code></a>, <a class="reference internal" href="../library/os.path.html#os.path.isfile" title="os.path.isfile"><code class="xref py py-func docutils literal notranslate"><span class="pre">isfile()</span></code></a>, <a class="reference internal" href="../library/os.path.html#os.path.islink" title="os.path.islink"><code class="xref py py-func docutils literal notranslate"><span class="pre">islink()</span></code></a> ve <code class="xref py py-func docutils literal notranslate"> <span class="pre">ismount()</span></code> gibi boolean sonuç döndüren <a class="reference internal" href="../library/os.path.html#module-os.path" title="os.path: Operations on pathnames."><code class="xref py py-mod docutils literal notranslate"><span class="pre">os.path</span></code></a> fonksiyonları artık işletim sistemi düzeyinde temsil edilemeyen karakterler veya baytlar içeren yollar için <a class="reference internal" href="../library/exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> veya alt sınıfları <a class="reference internal" href="../library/exceptions.html#UnicodeEncodeError" title="UnicodeEncodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeEncodeError</span></code></a> ve <a class="reference internal" href="../library/exceptions.html#UnicodeDecodeError" title="UnicodeDecodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeDecodeError</span></code></a> yerine <code class="docutils literal notranslate"><span class="pre">False</span></code> döndürüyor. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33721">bpo-33721</a> ‘deki katkısıyla.)</p>
 <p>Windows üzerinde <a class="reference internal" href="../library/os.path.html#os.path.expanduser" title="os.path.expanduser"><code class="xref py py-func docutils literal notranslate"><span class="pre">expanduser()</span></code></a> artık <span class="target" id="index-63"></span><code class="xref std std-envvar docutils literal notranslate"><span class="pre">USERPROFILE</span></code> ortam değişkenini tercih ediyor ve normalde normal kullanıcı hesapları için ayarlanmamış olan <span class="target" id="index-64"></span><code class="xref std std-envvar docutils literal notranslate"><span class="pre">HOME</span></code> değişkenini kullanmıyor. (Anthony Sottile’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36264">bpo-36264</a> ‘deki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/os.path.html#os.path.isdir" title="os.path.isdir"><code class="xref py py-func docutils literal notranslate"><span class="pre">isdir()</span></code></a> Windows üzerinde artık var olmayan bir dizine bağlantı için <code class="docutils literal notranslate"><span class="pre">True</span></code> döndürmüyor.</p>
@@ -824,20 +844,20 @@ hello
 <p>(Steve Dower’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37834">bpo-37834</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="pathlib">
-<h3>pathlib<a class="headerlink" href="#pathlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pathlib<a class="headerlink" href="#pathlib" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/pathlib.html#pathlib.Path.exists" title="pathlib.Path.exists"><code class="xref py py-meth docutils literal notranslate"><span class="pre">exists()</span></code></a>, <a class="reference internal" href="../library/pathlib.html#pathlib.Path.is_dir" title="pathlib.Path.is_dir"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_dir()</span></code></a>, <code class="xref py py-meth docutils literal notranslate"><span class="pre">is_file()</span></code>, <a class="reference internal" href="../library/pathlib.html#pathlib.Path.is_mount" title="pathlib.Path.is_mount"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_mount()</span></code></a>, <a class="reference internal" href="../library/pathlib.html#pathlib.Path.is_symlink" title="pathlib.Path.is_symlink"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_symlink()</span></code></a>, <a class="reference internal" href="../library/pathlib.html#pathlib.Path.is_block_device" title="pathlib.Path.is_block_device"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_block_device()</span></code></a>, <code class="xref py py-meth docutils literal notranslate"><span class="pre">is_char_device()</span></code>, <a class="reference internal" href="../library/pathlib.html#pathlib.Path.is_fifo" title="pathlib.Path.is_fifo"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_fifo()</span></code></a>, <a class="reference internal" href="../library/pathlib.html#pathlib.Path.is_socket" title="pathlib.Path.is_socket"><code class="xref py py-meth docutils literal notranslate"><span class="pre">is_socket()</span></code></a> gibi boolean sonuç döndüren <a class="reference internal" href="../library/pathlib.html#pathlib.Path" title="pathlib.Path"><code class="xref py py-mod docutils literal notranslate"><span class="pre">pathlib.Path</span></code></a> metotları artık işletim sistemi seviyesinde temsil edilemeyen karakterler içeren yollar için <a class="reference internal" href="../library/exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a> veya alt sınıfı <a class="reference internal" href="../library/exceptions.html#UnicodeEncodeError" title="UnicodeEncodeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">UnicodeEncodeError</span></code></a> yükseltmek yerine <code class="docutils literal notranslate"><span class="pre">False</span></code> döndürüyor. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33721">bpo-33721</a> ‘deki katkısıyla.)</p>
 <p>Bir yola işaret eden sabit bir bağlantı oluşturan <a class="reference internal" href="../library/pathlib.html#pathlib.Path.link_to" title="pathlib.Path.link_to"><code class="xref py py-meth docutils literal notranslate"><span class="pre">pathlib.Path.link_to()</span></code></a> eklendi. (Joannah Nanjekye’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=26978">bpo-26978</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="pickle">
-<h3>pickle<a class="headerlink" href="#pickle" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pickle<a class="headerlink" href="#pickle" title="Permalink to this heading">¶</a></h3>
 <p>C-optimized <a class="reference internal" href="../library/pickle.html#pickle.Pickler" title="pickle.Pickler"><code class="xref py py-class docutils literal notranslate"><span class="pre">Pickler</span></code></a> alt sınıfını kullanan <a class="reference internal" href="../library/pickle.html#module-pickle" title="pickle: Convert Python objects to streams of bytes and back."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pickle</span></code></a> uzantıları artık özel <a class="reference internal" href="../library/pickle.html#pickle.Pickler.reducer_override" title="pickle.Pickler.reducer_override"><code class="xref py py-meth docutils literal notranslate"><span class="pre">reducer_override()</span></code></a> yöntemini tanımlayarak fonksiyon ve sınıfların pickling mantığını geçersiz kılabilir. (Pierre Glaser ve Olivier Grisel’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35900">bpo-35900</a> ‘deki katkılarıyla.)</p>
 </section>
 <section id="plistlib">
-<h3>plistlib<a class="headerlink" href="#plistlib" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>plistlib<a class="headerlink" href="#plistlib" title="Permalink to this heading">¶</a></h3>
 <p>Yeni <a class="reference internal" href="../library/plistlib.html#plistlib.UID" title="plistlib.UID"><code class="xref py py-class docutils literal notranslate"><span class="pre">plistlib.UID</span></code></a> eklendi ve NSKeyedArchiver ile kodlanmış ikili plistleri okuma ve yazma desteği etkinleştirildi. (Jon Janzen tarafından <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=26707">bpo-26707</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="pprint">
-<h3>pprint<a class="headerlink" href="#pprint" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>pprint<a class="headerlink" href="#pprint" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/pprint.html#module-pprint" title="pprint: Data pretty printer."><code class="xref py py-mod docutils literal notranslate"><span class="pre">pprint</span></code></a> modülü çeşitli fonksiyonlara <em>sort_dicts</em> parametresi ekledi. Varsayılan olarak, bu fonksiyonlar sözlükleri oluşturmadan veya yazdırmadan önce sıralamaya devam eder.  Ancak, <em>sort_dicts</em> yanlış olarak ayarlanırsa, sözlükler anahtarların eklendiği sırayı korur.  Bu, hata ayıklama sırasında JSON girdileriyle karşılaştırma yapmak için yararlı olabilir.</p>
 <p>In addition, there is a convenience new function, <a class="reference internal" href="../library/pprint.html#pprint.pp" title="pprint.pp"><code class="xref py py-func docutils literal notranslate"><span class="pre">pprint.pp()</span></code></a> that is
 like <a class="reference internal" href="../library/pprint.html#pprint.pprint" title="pprint.pprint"><code class="xref py py-func docutils literal notranslate"><span class="pre">pprint.pprint()</span></code></a> but with <em>sort_dicts</em> defaulting to <code class="docutils literal notranslate"><span class="pre">False</span></code>:</p>
@@ -856,30 +876,30 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 <p>(Rémi Lapeyre’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=30670">bpo-30670</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="py-compile">
-<h3>py_compile<a class="headerlink" href="#py-compile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>py_compile<a class="headerlink" href="#py-compile" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/py_compile.html#py_compile.compile" title="py_compile.compile"><code class="xref py py-func docutils literal notranslate"><span class="pre">py_compile.compile()</span></code></a> artık sessiz modu destekliyor. (Joannah Nanjekye’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=22640">bpo-22640</a> ‘taki katkısıyla.)</p>
 </section>
 <section id="shlex">
-<h3>shlex<a class="headerlink" href="#shlex" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>shlex<a class="headerlink" href="#shlex" title="Permalink to this heading">¶</a></h3>
 <p>Yeni <a class="reference internal" href="../library/shlex.html#shlex.join" title="shlex.join"><code class="xref py py-func docutils literal notranslate"><span class="pre">shlex.join()</span></code></a> fonksiyonu <a class="reference internal" href="../library/shlex.html#shlex.split" title="shlex.split"><code class="xref py py-func docutils literal notranslate"><span class="pre">shlex.split()</span></code></a> fonksiyonunun tersi gibi davranır. (Bo Bayles’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32102">bpo-32102</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="shutil">
-<h3>shutil<a class="headerlink" href="#shutil" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>shutil<a class="headerlink" href="#shutil" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/shutil.html#shutil.copytree" title="shutil.copytree"><code class="xref py py-func docutils literal notranslate"><span class="pre">shutil.copytree()</span></code></a> artık yeni bir <code class="docutils literal notranslate"><span class="pre">dirs_exist_ok</span></code> anahtar kelime argümanını kabul ediyor. (Josh Bronson’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=20849">bpo-20849</a> ‘daki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/shutil.html#shutil.make_archive" title="shutil.make_archive"><code class="xref py py-func docutils literal notranslate"><span class="pre">shutil.make_archive()</span></code></a> artık taşınabilirliği ve standartlara uygunluğu artırmak için yeni arşivler için modern pax (POSIX.1-2001) formatını varsayılan olarak kullanmaktadır, <a class="reference internal" href="../library/tarfile.html#module-tarfile" title="tarfile: Read and write tar-format archive files."><code class="xref py py-mod docutils literal notranslate"><span class="pre">tarfile</span></code></a> modülündeki ilgili değişiklikten miras alınmıştır. (C.A.M. Gerlach’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=30661">bpo-30661</a> ‘deki katkısıyla.)</p>
 <p>windows üzerinde <a class="reference internal" href="../library/shutil.html#shutil.rmtree" title="shutil.rmtree"><code class="xref py py-func docutils literal notranslate"><span class="pre">shutil.rmtree()</span></code></a> artık dizin bağlantılarını önce içeriklerini özyinelemeli olarak kaldırmadan kaldırıyor. (Steve Dower’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37834">bpo-37834</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="socket">
-<h3>socket<a class="headerlink" href="#socket" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>socket<a class="headerlink" href="#socket" title="Permalink to this heading">¶</a></h3>
 <p>Aynı soket üzerinde hem IPv4 hem de IPv6 bağlantılarını kabul etmek de dahil olmak üzere bir sunucu soketi oluştururken genellikle gerekli görevleri otomatikleştirmek için <a class="reference internal" href="../library/socket.html#socket.create_server" title="socket.create_server"><code class="xref py py-meth docutils literal notranslate"><span class="pre">create_server()</span></code></a> ve <a class="reference internal" href="../library/socket.html#socket.has_dualstack_ipv6" title="socket.has_dualstack_ipv6"><code class="xref py py-meth docutils literal notranslate"><span class="pre">has_dualstack_ipv6()</span></code></a> kolaylık fonksiyonları eklendi.  (Giampaolo Rodolà’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=17561">bpo-17561</a> ‘deki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/socket.html#socket.if_nameindex" title="socket.if_nameindex"><code class="xref py py-func docutils literal notranslate"><span class="pre">socket.if_nameindex()</span></code></a>, <a class="reference internal" href="../library/socket.html#socket.if_nametoindex" title="socket.if_nametoindex"><code class="xref py py-func docutils literal notranslate"><span class="pre">socket.if_nametoindex()</span></code></a> ve <a class="reference internal" href="../library/socket.html#socket.if_indextoname" title="socket.if_indextoname"><code class="xref py py-func docutils literal notranslate"><span class="pre">socket.if_indextoname()</span></code></a> fonksiyonları Windows’ta uygulanmıştır. (Zackery Spytz’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37007">bpo-37007</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="ssl">
-<h3>ssl<a class="headerlink" href="#ssl" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>ssl<a class="headerlink" href="#ssl" title="Permalink to this heading">¶</a></h3>
 <p>TLS 1.3 post-handshake kimlik doğrulamasını başlatmak için <a class="reference internal" href="../library/ssl.html#ssl.SSLContext.post_handshake_auth" title="ssl.SSLContext.post_handshake_auth"><code class="xref py py-attr docutils literal notranslate"><span class="pre">post_handshake_auth</span></code></a> etkinleştirildi ve <a class="reference internal" href="../library/ssl.html#ssl.SSLSocket.verify_client_post_handshake" title="ssl.SSLSocket.verify_client_post_handshake"><code class="xref py py-meth docutils literal notranslate"><span class="pre">verify_client_post_handshake()</span></code></a> eklendi. (Christian Heimes’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34670">bpo-34670</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="statistics">
-<h3>statistics<a class="headerlink" href="#statistics" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>statistics<a class="headerlink" href="#statistics" title="Permalink to this heading">¶</a></h3>
 <p>Eklenen <a class="reference internal" href="../library/statistics.html#statistics.fmean" title="statistics.fmean"><code class="xref py py-func docutils literal notranslate"><span class="pre">statistics.fmean()</span></code></a>, <a class="reference internal" href="../library/statistics.html#statistics.mean" title="statistics.mean"><code class="xref py py-func docutils literal notranslate"><span class="pre">statistics.mean()</span></code></a> ‘in daha hızlı, kayan noktalı bir çeşididir.  (Raymond Hettinger ve Steven D’Aprano ‘nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35904">bpo-35904</a> ‘taki katkılarıyla.)</p>
 <p><a class="reference internal" href="../library/statistics.html#statistics.geometric_mean" title="statistics.geometric_mean"><code class="xref py py-func docutils literal notranslate"><span class="pre">statistics.geometric_mean()</span></code></a> eklendi (Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=27181">bpo-27181</a> ‘deki katkısıyla.)</p>
 <p>En yaygın değerlerin bir listesini döndüren <a class="reference internal" href="../library/statistics.html#statistics.multimode" title="statistics.multimode"><code class="xref py py-func docutils literal notranslate"><span class="pre">statistics.multimode()</span></code></a> eklendi. (Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35892">bpo-35892</a> ‘teki katkısıyla.)</p>
@@ -910,34 +930,35 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </div>
 </section>
 <section id="sys">
-<h3>sys<a class="headerlink" href="#sys" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>sys<a class="headerlink" href="#sys" title="Permalink to this heading">¶</a></h3>
 <p>Yeni <a class="reference internal" href="../library/sys.html#sys.unraisablehook" title="sys.unraisablehook"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.unraisablehook()</span></code></a> fonksiyonunu ekleyin, bu fonksiyon “kaldırılamayan istisnaların” nasıl işleneceğini kontrol etmek için geçersiz kılınabilir. Bir istisna oluştuğunda çağrılır, ancak Python’un bunu ele almasının bir yolu yoktur. Örneğin, bir yıkıcı bir istisna ortaya çıkardığında veya çöp toplama sırasında (<a class="reference internal" href="../library/gc.html#gc.collect" title="gc.collect"><code class="xref py py-func docutils literal notranslate"><span class="pre">gc.collect()</span></code></a>). (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36829">bpo-36829</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="tarfile">
-<h3>tarfile<a class="headerlink" href="#tarfile" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>tarfile<a class="headerlink" href="#tarfile" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/tarfile.html#module-tarfile" title="tarfile: Read and write tar-format archive files."><code class="xref py py-mod docutils literal notranslate"><span class="pre">tarfile</span></code></a> modülü artık yeni arşivler için önceki GNU’ya özgü format yerine modern pax (POSIX.1-2001) formatını varsayılan olarak kullanmaktadır. Bu, standartlaştırılmış ve genişletilebilir bir formatta tutarlı bir kodlama (UTF-8) ile platformlar arası taşınabilirliği geliştirir ve başka avantajlar da sunar. (C.A.M. Gerlach’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36268">bpo-36268</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="threading">
-<h3>threading<a class="headerlink" href="#threading" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>threading<a class="headerlink" href="#threading" title="Permalink to this heading">¶</a></h3>
 <p>Yakalanmamış <a class="reference internal" href="../library/threading.html#threading.Thread.run" title="threading.Thread.run"><code class="xref py py-meth docutils literal notranslate"><span class="pre">threading.Thread.run()</span></code></a> istisnalarını işleyen yeni bir <a class="reference internal" href="../library/threading.html#threading.excepthook" title="threading.excepthook"><code class="xref py py-func docutils literal notranslate"><span class="pre">threading.excepthook()</span></code></a> fonksiyonu ekleyin. Yakalanmamış <a class="reference internal" href="../library/threading.html#threading.Thread.run" title="threading.Thread.run"><code class="xref py py-meth docutils literal notranslate"><span class="pre">threading.Thread.run()</span></code></a> istisnalarının nasıl işleneceğini kontrol etmek için geçersiz kılınabilir. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=1230540">bpo-1230540</a> ‘taki katkısıyla.)</p>
 <p>Yeni bir <a class="reference internal" href="../library/threading.html#threading.get_native_id" title="threading.get_native_id"><code class="xref py py-func docutils literal notranslate"><span class="pre">threading.get_native_id()</span></code></a> fonksiyonu ve <a class="reference internal" href="../library/threading.html#threading.Thread.native_id" title="threading.Thread.native_id"><code class="xref py py-data docutils literal notranslate"><span class="pre">native_id</span></code></a> niteliğini <a class="reference internal" href="../library/threading.html#threading.Thread" title="threading.Thread"><code class="xref py py-class docutils literal notranslate"><span class="pre">threading.Thread</span></code></a> sınıfına ekleyin. Bunlar, çekirdek tarafından atanan geçerli iş parçacığının yerel integral İş Parçacığı Kimliğini döndürür. Bu özellik yalnızca belirli platformlarda kullanılabilir, daha fazla bilgi için <a class="reference internal" href="../library/threading.html#threading.get_native_id" title="threading.get_native_id"><code class="xref py py-func docutils literal notranslate"><span class="pre">get_native_id</span></code></a> bölümüne bakın. (Jake Tesler’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36084">bpo-36084</a> ‘teki katkısıyla.)</p>
 </section>
 <section id="tokenize">
-<h3>tokenize<a class="headerlink" href="#tokenize" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>tokenize<a class="headerlink" href="#tokenize" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/tokenize.html#module-tokenize" title="tokenize: Lexical scanner for Python source code."><code class="xref py py-mod docutils literal notranslate"><span class="pre">tokenize</span></code></a> modülü artık sonda yeni bir satır olmayan girdi sağlandığında örtük olarak bir <code class="docutils literal notranslate"><span class="pre">NEWLINE</span></code> belirteci yayar.  Bu davranış artık C tokenizer’ın dahili olarak yaptığı ile eşleşiyor. (Ammar Askar’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33899">bpo-33899</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="tkinter">
-<h3>tkinter<a class="headerlink" href="#tkinter" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>tkinter<a class="headerlink" href="#tkinter" title="Permalink to this heading">¶</a></h3>
 <p><code class="xref py py-class docutils literal notranslate"><span class="pre">tkinter.Spinbox</span></code> sınıfına <code class="xref py py-meth docutils literal notranslate"><span class="pre">selection_from()</span></code>, <code class="xref py py-meth docutils literal notranslate"><span class="pre">selection_present()</span></code>, <code class="xref py py-meth docutils literal notranslate"><span class="pre">selection_range()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">selection_to()</span></code> yöntemleri eklendi. (Juliette Monsel’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34829">bpo-34829</a> ‘daki katkısıyla.)</p>
 <p><code class="xref py py-class docutils literal notranslate"><span class="pre">tkinter.Canvas</span></code> sınıfına <code class="xref py py-meth docutils literal notranslate"><span class="pre">moveto()</span></code> metodu eklendi. (Juliette Monsel’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=23831">bpo-23831</a> ‘deki katkısıyla.)</p>
 <p><code class="xref py py-class docutils literal notranslate"><span class="pre">tkinter.PhotoImage</span></code> sınıfı artık <code class="xref py py-meth docutils literal notranslate"><span class="pre">transparency_get()</span></code> ve <code class="xref py py-meth docutils literal notranslate"><span class="pre">transparency_set()</span></code> yöntemlerine sahiptir.  (Zackery Spytz’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=25451">bpo-25451</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="time">
-<h3>time<a class="headerlink" href="#time" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
-<p>macOS 10.12 için yeni saat <a class="reference internal" href="../library/time.html#time.CLOCK_UPTIME_RAW" title="time.CLOCK_UPTIME_RAW"><code class="xref py py-data docutils literal notranslate"><span class="pre">CLOCK_UPTIME_RAW</span></code></a> eklendi. (Joannah Nanjekye’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35702">bpo-35702</a> ‘deki katkısıyla.)</p>
+<h3>time<a class="headerlink" href="#time" title="Permalink to this heading">¶</a></h3>
+<p>Added new clock <a class="reference internal" href="../library/time.html#time.CLOCK_UPTIME_RAW" title="time.CLOCK_UPTIME_RAW"><code class="xref py py-const docutils literal notranslate"><span class="pre">CLOCK_UPTIME_RAW</span></code></a> for macOS 10.12.
+(Contributed by Joannah Nanjekye in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35702">bpo-35702</a>.)</p>
 </section>
 <section id="typing">
-<h3>typing<a class="headerlink" href="#typing" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>typing<a class="headerlink" href="#typing" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/typing.html#module-typing" title="typing: Support for type hints (see :pep:`484`)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">typing</span></code></a> modülü birkaç yeni özellik içerir:</p>
 <ul>
 <li><p>Anahtar başına türleri olan bir sözlük türü.  Bakınız <span class="target" id="index-65"></span><a class="pep reference external" href="https://peps.python.org/pep-0589/"><strong>PEP 589</strong></a> ve <a class="reference internal" href="../library/typing.html#typing.TypedDict" title="typing.TypedDict"><code class="xref py py-class docutils literal notranslate"><span class="pre">typing.TypedDict</span></code></a>. TypedDict yalnızca dize anahtarları kullanır.  Varsayılan olarak, her anahtarın mevcut olması gerekir. Anahtarların isteğe bağlı olmasına izin vermek için “total=False” belirtin:</p>
@@ -965,12 +986,12 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </ul>
 </section>
 <section id="unicodedata">
-<h3>unicodedata<a class="headerlink" href="#unicodedata" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>unicodedata<a class="headerlink" href="#unicodedata" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/unicodedata.html#module-unicodedata" title="unicodedata: Access the Unicode Database."><code class="xref py py-mod docutils literal notranslate"><span class="pre">unicodedata</span></code></a> modülü <a class="reference external" href="http://blog.unicode.org/2019/05/unicode-12-1-en.html">Unicode 12.1.0</a> sürümünü kullanacak şekilde yükseltildi.</p>
 <p>Yeni <a class="reference internal" href="../library/unicodedata.html#unicodedata.is_normalized" title="unicodedata.is_normalized"><code class="xref py py-func docutils literal notranslate"><span class="pre">is_normalized()</span></code></a> fonksiyonu, bir dizenin belirli bir normal formda olduğunu doğrulamak için kullanılabilir, genellikle dizeyi gerçekten normalleştirmekten çok daha hızlıdır.  (Max Belanger, David Euresti ve Greg Price’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32285">bpo-32285</a> ve <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37966">bpo-37966</a> ‘daki katkılarıyla).</p>
 </section>
 <section id="unittest">
-<h3>unittest<a class="headerlink" href="#unittest" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>unittest<a class="headerlink" href="#unittest" title="Permalink to this heading">¶</a></h3>
 <p>Eklenen <a class="reference internal" href="../library/unittest.mock.html#unittest.mock.AsyncMock" title="unittest.mock.AsyncMock"><code class="xref py py-class docutils literal notranslate"><span class="pre">AsyncMock</span></code></a>, <a class="reference internal" href="../library/unittest.mock.html#unittest.mock.Mock" title="unittest.mock.Mock"><code class="xref py py-class docutils literal notranslate"><span class="pre">Mock</span></code></a> ‘un asenkron versiyonunu desteklemektedir.  Test için uygun yeni savunma fonksiyonları da eklenmiştir. (Lisa Roach’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=26467">bpo-26467</a> ‘deki katkısıyla.)</p>
 <p>Unitteste <code class="xref py py-func docutils literal notranslate"><span class="pre">setUpModule()</span></code> ve <a class="reference internal" href="../library/unittest.html#unittest.TestCase.setUpClass" title="unittest.TestCase.setUpClass"><code class="xref py py-meth docutils literal notranslate"><span class="pre">setUpClass()</span></code></a> için temizleme işlemlerini desteklemek üzere <a class="reference internal" href="../library/unittest.html#unittest.addModuleCleanup" title="unittest.addModuleCleanup"><code class="xref py py-func docutils literal notranslate"><span class="pre">addModuleCleanup()</span></code></a> ve <a class="reference internal" href="../library/unittest.html#unittest.TestCase.addClassCleanup" title="unittest.TestCase.addClassCleanup"><code class="xref py py-meth docutils literal notranslate"><span class="pre">addClassCleanup()</span></code></a> eklendi. (Lisa Roach ‘un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=24412">bpo-24412</a> ‘deki katkısıyla.)</p>
 <p>Birkaç sahte savunma fonksiyonu artık başarısızlık durumunda gerçek çağrıların bir listesini de yazdırıyor. (Petter Strandmark’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35047">bpo-35047</a> ‘deki katkısıyla.)</p>
@@ -998,27 +1019,27 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </div>
 </section>
 <section id="venv">
-<h3>venv<a class="headerlink" href="#venv" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>venv<a class="headerlink" href="#venv" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/venv.html#module-venv" title="venv: Creation of virtual environments."><code class="xref py py-mod docutils literal notranslate"><span class="pre">venv</span></code></a> artık PowerShell Core 6.1 altında sanal ortamları etkinleştirmek için tüm platformlarda bir <code class="docutils literal notranslate"><span class="pre">Activate.ps1</span></code> dizesi içeriyor (Brett Cannon’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32718">bpo-32718</a> ‘deki katkısıyla.)</p>
 </section>
 <section id="weakref">
-<h3>weakref<a class="headerlink" href="#weakref" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>weakref<a class="headerlink" href="#weakref" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/weakref.html#weakref.proxy" title="weakref.proxy"><code class="xref py py-func docutils literal notranslate"><span class="pre">weakref.proxy()</span></code></a> tarafından döndürülen proxy nesneleri artık diğer sayısal operatörlere ek olarak <code class="docutils literal notranslate"><span class="pre">&#64;</span></code> ve <code class="docutils literal notranslate"><span class="pre">&#64;=</span></code> matris çarpma operatörlerini de desteklemektedir. (Mark Dickinson’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36669">bpo-36669</a> ‘daki katkısıyla.)</p>
 </section>
 <section id="xml">
-<h3>xml<a class="headerlink" href="#xml" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>xml<a class="headerlink" href="#xml" title="Permalink to this heading">¶</a></h3>
 <p>DTD ve harici varlık alımına karşı hafifletme olarak, <a class="reference internal" href="../library/xml.dom.minidom.html#module-xml.dom.minidom" title="xml.dom.minidom: Minimal Document Object Model (DOM) implementation."><code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.dom.minidom</span></code></a> ve <a class="reference internal" href="../library/xml.sax.html#module-xml.sax" title="xml.sax: Package containing SAX2 base classes and convenience functions."><code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.sax</span></code></a> modülleri artık varsayılan olarak harici varlıkları işlememektedir. (Christian Heimes’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=17239">bpo-17239</a> ‘daki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/xml.etree.elementtree.html#module-xml.etree.ElementTree" title="xml.etree.ElementTree: Implementation of the ElementTree API."><code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.etree.ElementTree</span></code></a> modülündeki <code class="docutils literal notranslate"><span class="pre">.find*()</span></code> yöntemleri, ad alanını yok sayan <code class="docutils literal notranslate"><span class="pre">{*}tag</span></code> ve verilen ad alanındaki tüm etiketleri döndüren <code class="docutils literal notranslate"><span class="pre">{namespace}*</span></code> gibi joker karakter aramalarını destekler. (Stefan Behnel’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=28238">bpo-28238</a> ‘deki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/xml.etree.elementtree.html#module-xml.etree.ElementTree" title="xml.etree.ElementTree: Implementation of the ElementTree API."><code class="xref py py-mod docutils literal notranslate"><span class="pre">xml.etree.ElementTree</span></code></a> modülü, C14N 2.0’ı uygulayan yeni bir <code class="xref py py-func docutils literal notranslate"><span class="pre">-xml.etree.ElementTree.canonicalize()</span></code> fonksiyonu sağlar. (Stefan Behnel’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=13611">bpo-13611</a> ‘deki katkısıyla.)</p>
 <p><a class="reference internal" href="../library/xml.etree.elementtree.html#xml.etree.ElementTree.XMLParser" title="xml.etree.ElementTree.XMLParser"><code class="xref py py-class docutils literal notranslate"><span class="pre">xml.etree.ElementTree.XMLParser</span></code></a> hedef nesnesi, yeni <code class="docutils literal notranslate"><span class="pre">start_ns()</span></code> ve <code class="docutils literal notranslate"><span class="pre">end_ns()</span></code> geri çağırma yöntemleri aracılığıyla ad alanı bildirimi olaylarını alabilir.  Ek olarak, <a class="reference internal" href="../library/xml.etree.elementtree.html#xml.etree.ElementTree.TreeBuilder" title="xml.etree.ElementTree.TreeBuilder"><code class="xref py py-class docutils literal notranslate"><span class="pre">xml.etree.ElementTree.TreeBuilder</span></code></a> hedefi, yorumlarla ilgili olayları ve bunları oluşturulan ağaca dahil etmek için işleme talimatlarını işlemek üzere yapılandırılabilir. (Stefan Behnel’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36676">bpo-36676</a> ve <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36673">bpo-36673</a> ‘teki katkılarıyla.)</p>
 </section>
 <section id="xmlrpc">
-<h3>xmlrpc<a class="headerlink" href="#xmlrpc" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>xmlrpc<a class="headerlink" href="#xmlrpc" title="Permalink to this heading">¶</a></h3>
 <p><a class="reference internal" href="../library/xmlrpc.client.html#xmlrpc.client.ServerProxy" title="xmlrpc.client.ServerProxy"><code class="xref py py-class docutils literal notranslate"><span class="pre">xmlrpc.client.ServerProxy</span></code></a> artık her istekle birlikte gönderilecek bir dizi HTTP başlığı için isteğe bağlı bir <em>headers</em> anahtar kelime argümanını destekliyor.  Diğer şeylerin yanı sıra, bu, varsayılan temel kimlik doğrulamasından daha hızlı oturum kimlik doğrulamasına yükseltmeyi mümkün kılar. (Cédric Krier’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35153">bpo-35153</a> ‘teki katkısıyla.)</p>
 </section>
 </section>
 <section id="optimizations">
-<h2>Optimizasyonlar<a class="headerlink" href="#optimizations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Optimizasyonlar<a class="headerlink" href="#optimizations" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p><a class="reference internal" href="../library/subprocess.html#module-subprocess" title="subprocess: Subprocess management."><code class="xref py py-mod docutils literal notranslate"><span class="pre">subprocess</span></code></a> modülü artık daha iyi performans için bazı durumlarda <a class="reference internal" href="../library/os.html#os.posix_spawn" title="os.posix_spawn"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.posix_spawn()</span></code></a> fonksiyonunu kullanabilir. Şu anda, yalnızca macOS ve Linux’ta (glibc 2.24 veya daha yenisini kullanan) tüm bu koşullar yerine getirilirse kullanılmaktadır:</p>
 <ul class="simple">
@@ -1042,7 +1063,7 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </ul>
 </section>
 <section id="build-and-c-api-changes">
-<h2>Derleme ve C API Değişiklikleri<a class="headerlink" href="#build-and-c-api-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Derleme ve C API Değişiklikleri<a class="headerlink" href="#build-and-c-api-changes" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>Varsayılan <a class="reference internal" href="../library/sys.html#sys.abiflags" title="sys.abiflags"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.abiflags</span></code></a> boş bir dize haline geldi: pymalloc için <code class="docutils literal notranslate"><span class="pre">m</span></code> bayrağı işe yaramaz hale geldi (hem pymalloc içeren hem de içermeyen derlemeler ABI uyumludur) ve bu nedenle kaldırıldı. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36707">bpo-36707</a> ‘deki katkısıyla.)</p>
 <p>Değişikliklerin örneği:</p>
@@ -1065,11 +1086,15 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 <li><p><a class="reference internal" href="../c-api/refcounting.html#c.Py_INCREF" title="Py_INCREF"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_INCREF()</span></code></a>, <a class="reference internal" href="../c-api/refcounting.html#c.Py_DECREF" title="Py_DECREF"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_DECREF()</span></code></a></p></li>
 <li><p><a class="reference internal" href="../c-api/refcounting.html#c.Py_XINCREF" title="Py_XINCREF"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_XINCREF()</span></code></a>, <a class="reference internal" href="../c-api/refcounting.html#c.Py_XDECREF" title="Py_XDECREF"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_XDECREF()</span></code></a></p></li>
 <li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_INIT()</span></code>, <code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_INIT_VAR()</span></code></p></li>
-<li><p>Özel fonksiyonlar: <code class="xref c c-func docutils literal notranslate"><span class="pre">_PyObject_GC_TRACK()</span></code>, <code class="xref c c-func docutils literal notranslate"><span class="pre">_PyObject_GC_UNTRACK()</span></code>, <code class="xref c c-func docutils literal notranslate"><span class="pre">_Py_Dealloc()</span></code></p></li>
+<li><p>Private functions: <code class="xref c c-func docutils literal notranslate"><span class="pre">_PyObject_GC_TRACK()</span></code>,
+<code class="xref c c-func docutils literal notranslate"><span class="pre">_PyObject_GC_UNTRACK()</span></code>, <code class="xref c c-func docutils literal notranslate"><span class="pre">_Py_Dealloc()</span></code></p></li>
 </ul>
 <p>(Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35059">bpo-35059</a> ‘daki katkısıyla.)</p>
 </li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyByteArray_Init()</span></code> ve <code class="xref c c-func docutils literal notranslate"><span class="pre">PyByteArray_Fini()</span></code> fonksiyonları kaldırıldı. Python 2.7.4 ve Python 3.2.0’dan bu yana hiçbir şey yapmadılar, sınırlı API’den (kararlı ABI) çıkarıldılar ve belgelenmediler. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35713">bpo-35713</a> ‘teki katkısıyla.)</p></li>
+<li><p>The <code class="xref c c-func docutils literal notranslate"><span class="pre">PyByteArray_Init()</span></code> and <code class="xref c c-func docutils literal notranslate"><span class="pre">PyByteArray_Fini()</span></code> functions have
+been removed. They did nothing since Python 2.7.4 and Python 3.2.0, were
+excluded from the limited API (stable ABI), and were not documented.
+(Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35713">bpo-35713</a>.)</p></li>
 <li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyExceptionClass_Name()</span></code> sonucu artık <code class="docutils literal notranslate"><span class="pre">char</span> <span class="pre">*</span></code> yerine <code class="docutils literal notranslate"><span class="pre">const</span> <span class="pre">char</span> <span class="pre">*</span></code> türündedir. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33818">bpo-33818</a> ‘deki katkısıyla.)</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">Modules/Setup.dist</span></code> ve <code class="docutils literal notranslate"><span class="pre">Modules/Setup</span></code> ikiliği kaldırıldı.  Önceden, CPython kaynak ağacını güncellerken, yukarı akıştaki değişiklikleri yansıtmak için <code class="docutils literal notranslate"><span class="pre">Modules/Setup.dist</span></code> dosyasını (kaynak ağacının içinde) <code class="docutils literal notranslate"><span class="pre">Modules/Setup</span></code> dosyasına (derleme ağacının içinde) manuel olarak kopyalamak gerekiyordu.  Bu, CPython geliştirmesini takip eden geliştiriciler için sık sık can sıkıntısı pahasına paketleyicilere küçük bir fayda sağlıyordu, çünkü dosyayı kopyalamayı unutmak derleme hatalarına neden olabiliyordu.</p>
 <p>Artık derleme sistemi her zaman kaynak ağacının içindeki <code class="docutils literal notranslate"><span class="pre">Modules/Setup</span></code> dosyasını okuyor.  Bu dosyayı özelleştirmek isteyen kişilerin, değişikliklerini CPython’un bir git çatalında veya kaynak ağacındaki diğer değişiklikler için yapacakları gibi yama dosyaları olarak sürdürmeleri teşvik edilir.</p>
@@ -1078,11 +1103,14 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 <li><p><a class="reference internal" href="../c-api/long.html#c.PyLong_AsLong" title="PyLong_AsLong"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyLong_AsLong()</span></code></a> gibi Python sayısını C tamsayısına dönüştüren fonksiyonlar ve <a class="reference internal" href="../c-api/arg.html#c.PyArg_ParseTuple" title="PyArg_ParseTuple"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyArg_ParseTuple()</span></code></a> gibi <code class="docutils literal notranslate"><span class="pre">'i'</span></code> gibi tamsayı dönüştürme format birimlerine sahip argüman ayrıştırma fonksiyonları artık mümkünse <a class="reference internal" href="../reference/datamodel.html#object.__int__" title="object.__int__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__int__()</span></code></a>  yerine <a class="reference internal" href="../reference/datamodel.html#object.__index__" title="object.__index__"><code class="xref py py-meth docutils literal notranslate"><span class="pre">__index__()</span></code></a> özel metodunu kullanacaktır.  Kullanımdan kaldırma uyarısı, <code class="docutils literal notranslate"><span class="pre">__int__()</span></code> yöntemi olan ancak <code class="docutils literal notranslate"><span class="pre">index__()</span></code> yöntemi olmayan nesneler (<a class="reference internal" href="../library/decimal.html#decimal.Decimal" title="decimal.Decimal"><code class="xref py py-class docutils literal notranslate"><span class="pre">Decimal</span></code></a> ve <a class="reference internal" href="../library/fractions.html#fractions.Fraction" title="fractions.Fraction"><code class="xref py py-class docutils literal notranslate"><span class="pre">Fraction</span></code></a> gibi) için verilecektir.  <a class="reference internal" href="../c-api/number.html#c.PyNumber_Check" title="PyNumber_Check"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyNumber_Check()</span></code></a> artık <code class="docutils literal notranslate"><span class="pre">__index__()</span></code> yöntemini uygulayan nesneler için <code class="docutils literal notranslate"><span class="pre">1</span></code> değerini döndürecektir. <a class="reference internal" href="../c-api/number.html#c.PyNumber_Long" title="PyNumber_Long"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyNumber_Long()</span></code></a>, <a class="reference internal" href="../c-api/number.html#c.PyNumber_Float" title="PyNumber_Float"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyNumber_Float()</span></code></a> ve <a class="reference internal" href="../c-api/float.html#c.PyFloat_AsDouble" title="PyFloat_AsDouble"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyFloat_AsDouble()</span></code></a> artık mümkünse <code class="docutils literal notranslate"><span class="pre">__index__()</span></code> yöntemini de kullanmaktadır. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36048">bpo-36048</a> ve <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=20092">bpo-20092</a> ‘deki katkılarıyla.)</p></li>
 <li><p>Yığın tahsisli tip nesneleri artık referans sayılarını <a class="reference internal" href="../c-api/type.html#c.PyType_GenericAlloc" title="PyType_GenericAlloc"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_GenericAlloc()</span></code></a> yerine <a class="reference internal" href="../c-api/allocation.html#c.PyObject_Init" title="PyObject_Init"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_Init()</span></code></a> (ve paralel makrosu <code class="docutils literal notranslate"><span class="pre">PyObject_INIT</span></code>) içinde artıracaktır. Örnek paylaştırma veya serbest bırakma işlemini değiştiren türlerin ayarlanması gerekebilir. (Eddie Elizondo’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35810">bpo-35810</a> ‘daki katkısıyla.)</p></li>
 <li><p>Yeni <a class="reference internal" href="../c-api/code.html#c.PyCode_NewWithPosOnlyArgs" title="PyCode_NewWithPosOnlyArgs"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyCode_NewWithPosOnlyArgs()</span></code></a> fonksiyonu, <a class="reference internal" href="../c-api/code.html#c.PyCode_New" title="PyCode_New"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyCode_New()</span></code></a> gibi kod nesneleri oluşturmaya izin verir, ancak yalnızca konumsal bağımsız değişkenlerin sayısını belirtmek için fazladan bir <em>posonlyargcount</em> parametresi içerir. (Pablo Galindo’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37221">bpo-37221</a> ‘deki katkısıyla.)</p></li>
-<li><p><a class="reference internal" href="../c-api/init.html#c.Py_SetPath" title="Py_SetPath"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_SetPath()</span></code></a> artık <a class="reference internal" href="../library/sys.html#sys.executable" title="sys.executable"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.executable</span></code></a> ‘ı program adına (<a class="reference internal" href="../c-api/init.html#c.Py_GetProgramName" title="Py_GetProgramName"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_GetProgramName()</span></code></a>) yerine programın tam yoluna (<a class="reference internal" href="../c-api/init.html#c.Py_GetProgramFullPath" title="Py_GetProgramFullPath"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_GetProgramFullPath()</span></code></a>) ayarlıyor. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38234">bpo-38234</a> ‘teki katkısıyla.)</p></li>
+<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_SetPath()</span></code> now sets <a class="reference internal" href="../library/sys.html#sys.executable" title="sys.executable"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.executable</span></code></a> to the program full
+path (<a class="reference internal" href="../c-api/init.html#c.Py_GetProgramFullPath" title="Py_GetProgramFullPath"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_GetProgramFullPath()</span></code></a>) rather than to the program name
+(<a class="reference internal" href="../c-api/init.html#c.Py_GetProgramName" title="Py_GetProgramName"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_GetProgramName()</span></code></a>).
+(Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=38234">bpo-38234</a>.)</p></li>
 </ul>
 </section>
 <section id="deprecated">
-<h2>Kullanımdan kaldırıldı<a class="headerlink" href="#deprecated" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Kullanımdan kaldırıldı<a class="headerlink" href="#deprecated" title="Permalink to this heading">¶</a></h2>
 <ul>
 <li><p>Distutils <code class="docutils literal notranslate"><span class="pre">bdist_wininst</span></code> komutu artık kullanımdan kaldırılmıştır, bunun yerine <code class="docutils literal notranslate"><span class="pre">bdist_wheel</span></code> (tekerlek paketleri) kullanın. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37481">bpo-37481</a> ‘deki katkısıyla.)</p></li>
 <li><p><a class="reference internal" href="../library/xml.etree.elementtree.html#module-xml.etree.ElementTree" title="xml.etree.ElementTree: Implementation of the ElementTree API."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ElementTree</span></code></a> modülündeki kullanımdan kaldırılan <code class="docutils literal notranslate"><span class="pre">getchildren()</span></code> ve <code class="docutils literal notranslate"><span class="pre">getiterator()</span></code> yöntemleri artık <a class="reference internal" href="../library/exceptions.html#PendingDeprecationWarning" title="PendingDeprecationWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">PendingDeprecationWarning</span></code></a> yerine bir <a class="reference internal" href="../library/exceptions.html#DeprecationWarning" title="DeprecationWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">DeprecationWarning</span></code></a> yayıyor. Python 3.9’da kaldırılacaklar. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=29209">bpo-29209</a> ‘daki katkısıyla.)</p></li>
@@ -1118,7 +1146,7 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </ul>
 </section>
 <section id="api-and-feature-removals">
-<h2>API ve Özellik Kaldırmaları<a class="headerlink" href="#api-and-feature-removals" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>API ve Özellik Kaldırmaları<a class="headerlink" href="#api-and-feature-removals" title="Permalink to this heading">¶</a></h2>
 <p>Aşağıdaki özellikler ve API’ler Python 3.8’den kaldırılmıştır:</p>
 <ul class="simple">
 <li><p>Python 3.3 ile başlayarak, ABC’leri <a class="reference internal" href="../library/collections.html#module-collections" title="collections: Container datatypes"><code class="xref py py-mod docutils literal notranslate"><span class="pre">collections</span></code></a> ‘dan içe aktarmak kullanımdan kaldırıldı ve içe aktarma <a class="reference internal" href="../library/collections.abc.html#module-collections.abc" title="collections.abc: Abstract base classes for containers"><code class="xref py py-mod docutils literal notranslate"><span class="pre">collections.abc</span></code></a> ‘den yapılmalıdır. Koleksiyonlardan içe aktarabilmek 3.8’de kaldırılmak üzere işaretlenmişti, ancak 3.9’a ertelendi. (Bkz. <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36952">bpo-36952</a>.)</p></li>
@@ -1137,21 +1165,31 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </ul>
 </section>
 <section id="porting-to-python-3-8">
-<h2>Python 3.8’e Taşıma<a class="headerlink" href="#porting-to-python-3-8" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Python 3.8’e Taşıma<a class="headerlink" href="#porting-to-python-3-8" title="Permalink to this heading">¶</a></h2>
 <p>Bu bölüm, daha önce açıklanan değişiklikleri ve kodunuzda değişiklik gerektirebilecek diğer hata düzeltmelerini listeler.</p>
 <section id="changes-in-python-behavior">
-<h3>Python davranışındaki değişiklikler<a class="headerlink" href="#changes-in-python-behavior" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Python davranışındaki değişiklikler<a class="headerlink" href="#changes-in-python-behavior" title="Permalink to this heading">¶</a></h3>
 <ul class="simple">
 <li><p>Yield ifadelerine (hem <code class="docutils literal notranslate"><span class="pre">yield</span></code> hem de <code class="docutils literal notranslate"><span class="pre">yield</span> <span class="pre">from</span></code> cümleleri) artık anlamalarda ve oluşturucu ifadelerinde (en soldaki <code class="xref std std-keyword docutils literal notranslate"><span class="pre">for</span></code> cümlesindeki yinelenebilir ifadesi dışında) izin verilmemektedir. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=10544">bpo-10544</a> ‘teki katkısıyla.)</p></li>
 <li><p>Derleyici artık kimlik kontrolleri (<code class="docutils literal notranslate"><span class="pre">is</span></code> ve <code class="docutils literal notranslate"><span class="pre">is</span> <span class="pre">not</span></code>) belirli türdeki değişmezlerle (örneğin dizeler, sayılar) kullanıldığında bir <a class="reference internal" href="../library/exceptions.html#SyntaxWarning" title="SyntaxWarning"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SyntaxWarning</span></code></a> üretiyor.  Bunlar CPython’da genellikle kazara çalışabilir, ancak dil özellikleri tarafından garanti edilmez.  Uyarı, kullanıcılara bunun yerine eşitlik testlerini (<code class="docutils literal notranslate"><span class="pre">==</span></code> ve <code class="docutils literal notranslate"><span class="pre">!=</span></code>) kullanmalarını önerir. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=34850">bpo-34850</a> ‘deki katkısıyla.)</p></li>
 <li><p>CPython yorumlayıcısı bazı durumlarda istisnaları yutabilir. Python 3.8’de bu daha az durumda gerçekleşir.  Özellikle, tip sözlüğünden öznitelik alınırken ortaya çıkan istisnalar artık göz ardı edilmiyor. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35459">bpo-35459</a> ‘daki katkısıyla.)</p></li>
 <li><p><a class="reference internal" href="../library/functions.html#bool" title="bool"><code class="xref py py-class docutils literal notranslate"><span class="pre">bool</span></code></a>, <a class="reference internal" href="../library/functions.html#int" title="int"><code class="xref py py-class docutils literal notranslate"><span class="pre">int</span></code></a>, <a class="reference internal" href="../library/functions.html#float" title="float"><code class="xref py py-class docutils literal notranslate"><span class="pre">float</span></code></a>, <a class="reference internal" href="../library/functions.html#complex" title="complex"><code class="xref py py-class docutils literal notranslate"><span class="pre">complex</span></code></a> yerleşik türlerinden ve standart kütüphanedeki birkaç sınıftan <code class="docutils literal notranslate"><span class="pre">__str__</span></code> uygulamaları kaldırıldı.  Bunlar artık <a class="reference internal" href="../library/functions.html#object" title="object"><code class="xref py py-class docutils literal notranslate"><span class="pre">object</span></code></a> türünden <code class="docutils literal notranslate"><span class="pre">__str__()</span></code> miras almaktadır. Sonuç olarak, bu sınıfların alt sınıflarında <code class="docutils literal notranslate"><span class="pre">__repr__()</span></code> metodunu tanımlamak onların string gösterimlerini etkileyecektir. (Serhiy Storchaka’nın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36793">bpo-36793</a> ‘teki katkısıyla.)</p></li>
-<li><p>AIX üzerinde, <a class="reference internal" href="../library/sys.html#sys.platform" title="sys.platform"><code class="xref py py-attr docutils literal notranslate"><span class="pre">sys.platform</span></code></a> artık ana sürümü içermemektedir. Bu her zaman <code class="docutils literal notranslate"><span class="pre">'aix3'</span></code> … <code class="docutils literal notranslate"><span class="pre">'aix7'</span></code> yerine <code class="docutils literal notranslate"><span class="pre">'aix'</span></code> şeklindedir.  Eski Python sürümleri sürüm numarasını içerdiğinden, her zaman <code class="docutils literal notranslate"><span class="pre">sys.platform.startswith('aix')</span></code> kullanılması önerilir. (M. Felt’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36588">bpo-36588</a> ‘deki katkısıyla.)</p></li>
-<li><p><a class="reference internal" href="../c-api/init.html#c.PyEval_AcquireLock" title="PyEval_AcquireLock"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_AcquireLock()</span></code></a> ve <a class="reference internal" href="../c-api/init.html#c.PyEval_AcquireThread" title="PyEval_AcquireThread"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_AcquireThread()</span></code></a> artık yorumlayıcı sonlandırılırken çağrılırsa geçerli iş parçacığını sonlandırarak <a class="reference internal" href="../c-api/init.html#c.PyEval_RestoreThread" title="PyEval_RestoreThread"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_RestoreThread()</span></code></a>, <a class="reference internal" href="../c-api/init.html#c.Py_END_ALLOW_THREADS" title="Py_END_ALLOW_THREADS"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_END_ALLOW_THREADS()</span></code></a> ve <a class="reference internal" href="../c-api/init.html#c.PyGILState_Ensure" title="PyGILState_Ensure"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyGILState_Ensure()</span></code></a> ile tutarlı hale geliyor. Bu davranış istenmiyorsa, <code class="xref c c-func docutils literal notranslate"><span class="pre">_Py_IsFinalizing()</span></code> veya <code class="xref c c-func docutils literal notranslate"><span class="pre">sys.is_finalizing()</span></code> kontrolünü yaparak çağrıyı koruyun. (Joannah Nanjekye’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36475">bpo-36475</a> ‘teki katkısıyla.)</p></li>
+<li><p>On AIX, <a class="reference internal" href="../library/sys.html#sys.platform" title="sys.platform"><code class="xref py py-data docutils literal notranslate"><span class="pre">sys.platform</span></code></a> doesn’t contain the major version anymore.
+It is always <code class="docutils literal notranslate"><span class="pre">'aix'</span></code>, instead of <code class="docutils literal notranslate"><span class="pre">'aix3'</span></code> .. <code class="docutils literal notranslate"><span class="pre">'aix7'</span></code>.  Since
+older Python versions include the version number, so it is recommended to
+always use <code class="docutils literal notranslate"><span class="pre">sys.platform.startswith('aix')</span></code>.
+(Contributed by M. Felt in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36588">bpo-36588</a>.)</p></li>
+<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_AcquireLock()</span></code> and <code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_AcquireThread()</span></code> now
+terminate the current thread if called while the interpreter is
+finalizing, making them consistent with <a class="reference internal" href="../c-api/init.html#c.PyEval_RestoreThread" title="PyEval_RestoreThread"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_RestoreThread()</span></code></a>,
+<a class="reference internal" href="../c-api/init.html#c.Py_END_ALLOW_THREADS" title="Py_END_ALLOW_THREADS"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_END_ALLOW_THREADS()</span></code></a>, and <a class="reference internal" href="../c-api/init.html#c.PyGILState_Ensure" title="PyGILState_Ensure"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyGILState_Ensure()</span></code></a>. If this
+behavior is not desired, guard the call by checking <code class="xref c c-func docutils literal notranslate"><span class="pre">_Py_IsFinalizing()</span></code>
+or <a class="reference internal" href="../library/sys.html#sys.is_finalizing" title="sys.is_finalizing"><code class="xref py py-func docutils literal notranslate"><span class="pre">sys.is_finalizing()</span></code></a>.
+(Contributed by Joannah Nanjekye in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36475">bpo-36475</a>.)</p></li>
 </ul>
 </section>
 <section id="changes-in-the-python-api">
-<h3>Python API’sindeki değişiklikler<a class="headerlink" href="#changes-in-the-python-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Python API’sindeki değişiklikler<a class="headerlink" href="#changes-in-the-python-api" title="Permalink to this heading">¶</a></h3>
 <ul class="simple">
 <li><p><a class="reference internal" href="../library/os.html#os.getcwdb" title="os.getcwdb"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.getcwdb()</span></code></a> fonksiyonu artık Windows’ta ANSI kod sayfası yerine UTF-8 kodlamasını kullanıyor: gerekçe için bkz. <span class="target" id="index-69"></span><a class="pep reference external" href="https://peps.python.org/pep-0529/"><strong>PEP 529</strong></a>. İşlev artık Windows’ta kullanımdan kaldırılmamıştır. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37412">bpo-37412</a> ‘deki katkısıyla.)</p></li>
 <li><p><a class="reference internal" href="../library/subprocess.html#subprocess.Popen" title="subprocess.Popen"><code class="xref py py-class docutils literal notranslate"><span class="pre">subprocess.Popen</span></code></a> artık daha iyi performans için bazı durumlarda <a class="reference internal" href="../library/os.html#os.posix_spawn" title="os.posix_spawn"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.posix_spawn()</span></code></a> kullanabilir. Linux ve QEMU Kullanıcı Emülasyonu için Windows Alt Sisteminde, <a class="reference internal" href="../library/os.html#os.posix_spawn" title="os.posix_spawn"><code class="xref py py-func docutils literal notranslate"><span class="pre">os.posix_spawn()</span></code></a> kullanan <code class="xref py py-class docutils literal notranslate"><span class="pre">Popen</span></code> kurucusu artık “eksik program” gibi hatalarda bir istisna oluşturmuyor.  Bunun yerine alt süreç sıfır olmayan bir <code class="xref py py-attr docutils literal notranslate"><span class="pre">returncode</span></code> ile başarısız olur. (Joannah Nanjekye ve Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35537">bpo-35537</a> ‘deki katkılarıyla.)</p></li>
@@ -1187,10 +1225,13 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </ul>
 </section>
 <section id="changes-in-the-c-api">
-<h3>C API’sindeki değişiklikler<a class="headerlink" href="#changes-in-the-c-api" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>C API’sindeki değişiklikler<a class="headerlink" href="#changes-in-the-c-api" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p><a class="reference internal" href="../c-api/veryhigh.html#c.PyCompilerFlags" title="PyCompilerFlags"><code class="xref c c-struct docutils literal notranslate"><span class="pre">PyCompilerFlags</span></code></a> yapısı yeni bir <em>cf_feature_version</em> alanına sahiptir. Bu alan <code class="docutils literal notranslate"><span class="pre">PY_MINOR_VERSION</span></code> olarak başlatılmalıdır. Bu alan varsayılan olarak yok sayılır ve yalnızca <em>cf_flags</em> içinde <code class="docutils literal notranslate"><span class="pre">PyCF_ONLY_AST</span></code> bayrağı ayarlanmışsa kullanılır. (Guido van Rossum’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35766">bpo-35766</a> ‘teki katkısıyla.)</p></li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_ReInitThreads()</span></code> fonksiyonu C API’sinden kaldırıldı. Açıkça çağrılmamalıdır: bunun yerine <a class="reference internal" href="../c-api/sys.html#c.PyOS_AfterFork_Child" title="PyOS_AfterFork_Child"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyOS_AfterFork_Child()</span></code></a> kullanın. (Victor Stinner’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36728">bpo-36728</a> ‘deki katkısıyla.)</p></li>
+<li><p>The <code class="xref c c-func docutils literal notranslate"><span class="pre">PyEval_ReInitThreads()</span></code> function has been removed from the C API.
+It should not be called explicitly: use <a class="reference internal" href="../c-api/sys.html#c.PyOS_AfterFork_Child" title="PyOS_AfterFork_Child"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyOS_AfterFork_Child()</span></code></a>
+instead.
+(Contributed by Victor Stinner in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36728">bpo-36728</a>.)</p></li>
 <li><p>Unix’te, Android ve Cygwin dışında C uzantıları artık libpython’a bağlı değildir. Python gömülü olduğunda, <code class="docutils literal notranslate"><span class="pre">libpython</span></code> <code class="docutils literal notranslate"><span class="pre">RTLD_LOCAL</span></code> ile değil, bunun yerine <code class="docutils literal notranslate"><span class="pre">RTLD_GLOBAL</span></code> ile yüklenmelidir. Önceden <code class="docutils literal notranslate"><span class="pre">RTLD_LOCAL</span></code> kullanıldığında, <code class="docutils literal notranslate"><span class="pre">Modules/Setup</span></code> bölümünün <code class="docutils literal notranslate"><span class="pre">*shared*</span></code> bölümü tarafından oluşturulan standart kütüphanenin C uzantıları gibi <code class="docutils literal notranslate"><span class="pre">libpython</span></code> ile bağlantılı olmayan C uzantılarını yüklemek zaten mümkün değildi. (Victor Stinner’ın  <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=21536">bpo-21536</a> ‘daki katkısıyla.)</p></li>
 <li><p>Ayrıştırma veya değer oluşturmada biçimlerin <code class="docutils literal notranslate"><span class="pre">#</span></code> varyantlarının kullanımı (örneğin <a class="reference internal" href="../c-api/arg.html#c.PyArg_ParseTuple" title="PyArg_ParseTuple"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyArg_ParseTuple()</span></code></a>, <a class="reference internal" href="../c-api/arg.html#c.Py_BuildValue" title="Py_BuildValue"><code class="xref c c-func docutils literal notranslate"><span class="pre">Py_BuildValue()</span></code></a>, <a class="reference internal" href="../c-api/call.html#c.PyObject_CallFunction" title="PyObject_CallFunction"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_CallFunction()</span></code></a>, vb.) <code class="docutils literal notranslate"><span class="pre">PY_SSIZE_T_CLEAN</span></code> tanımlanmadan artık <code class="docutils literal notranslate"><span class="pre">DeprecationWarning</span></code> verir. Bu uyarı 3.10 veya 4.0’da kaldırılacaktır.  Ayrıntılar için <a class="reference internal" href="../c-api/arg.html#arg-parsing"><span class="std std-ref">Parsing arguments and building values</span></a> sayfasını okuyun. (Inada Naoki’nin <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36381">bpo-36381</a> ‘teki katkısıyla.)</p></li>
 <li><p>Yığın tahsisli tiplerin örnekleri (örneğin <a class="reference internal" href="../c-api/type.html#c.PyType_FromSpec" title="PyType_FromSpec"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_FromSpec()</span></code></a> ile oluşturulanlar) tip nesnelerine bir referans tutar. Bu tip nesnelerinin referans sayısının artırılması <a class="reference internal" href="../c-api/type.html#c.PyType_GenericAlloc" title="PyType_GenericAlloc"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_GenericAlloc()</span></code></a> fonksiyonundan daha düşük seviyeli <a class="reference internal" href="../c-api/allocation.html#c.PyObject_Init" title="PyObject_Init"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_Init()</span></code></a> ve <code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_INIT()</span></code> fonksiyonlarına taşınmıştır. Bu, <a class="reference internal" href="../c-api/type.html#c.PyType_FromSpec" title="PyType_FromSpec"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyType_FromSpec()</span></code></a> aracılığıyla oluşturulan türlerin yönetilen koddaki diğer sınıflar gibi davranmasını sağlar.</p>
@@ -1198,7 +1239,12 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 <p>Durumların büyük çoğunluğu için herhangi bir yan etki olmamalıdır. Ancak, bir örnek tahsis ettikten sonra referans sayısını manuel olarak artıran türler (belki de hatanın etrafında çalışmak için) artık ölümsüz hale gelebilir. Bundan kaçınmak için, bu sınıfların örnek ayırma sırasında tür nesnesi üzerinde Py_DECREF’i çağırması gerekir.</p>
 <p>Bu türleri 3.8 ‘e doğru bir şekilde taşımak için lütfen aşağıdaki değişiklikleri uygulayın:</p>
 <ul>
-<li><p>Varsa, bir örnek ayırdıktan sonra tür nesnesi üzerindeki <a class="reference internal" href="../c-api/refcounting.html#c.Py_INCREF" title="Py_INCREF"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_INCREF</span></code></a> öğesini kaldırın. Bu, <a class="reference internal" href="../c-api/allocation.html#c.PyObject_New" title="PyObject_New"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_New()</span></code></a>, <a class="reference internal" href="../c-api/allocation.html#c.PyObject_NewVar" title="PyObject_NewVar"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_NewVar()</span></code></a>, <a class="reference internal" href="../c-api/gcsupport.html#c.PyObject_GC_New" title="PyObject_GC_New"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_GC_New()</span></code></a>, <a class="reference internal" href="../c-api/gcsupport.html#c.PyObject_GC_NewVar" title="PyObject_GC_NewVar"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_GC_NewVar()</span></code></a> veya <a class="reference internal" href="../c-api/allocation.html#c.PyObject_Init" title="PyObject_Init"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_Init()</span></code></a> veya <code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_INIT()</span></code> kullanan herhangi bir özel ayırıcı çağrıldıktan sonra gerçekleşebilir.</p>
+<li><p>Remove <a class="reference internal" href="../c-api/refcounting.html#c.Py_INCREF" title="Py_INCREF"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_INCREF</span></code></a> on the type object after allocating an
+instance - if any.
+This may happen after calling <a class="reference internal" href="../c-api/allocation.html#c.PyObject_New" title="PyObject_New"><code class="xref c c-macro docutils literal notranslate"><span class="pre">PyObject_New</span></code></a>,
+<a class="reference internal" href="../c-api/allocation.html#c.PyObject_NewVar" title="PyObject_NewVar"><code class="xref c c-macro docutils literal notranslate"><span class="pre">PyObject_NewVar</span></code></a>, <a class="reference internal" href="../c-api/gcsupport.html#c.PyObject_GC_New" title="PyObject_GC_New"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_GC_New()</span></code></a>,
+<a class="reference internal" href="../c-api/gcsupport.html#c.PyObject_GC_NewVar" title="PyObject_GC_NewVar"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_GC_NewVar()</span></code></a>, or any other custom allocator that uses
+<a class="reference internal" href="../c-api/allocation.html#c.PyObject_Init" title="PyObject_Init"><code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_Init()</span></code></a> or <code class="xref c c-func docutils literal notranslate"><span class="pre">PyObject_INIT()</span></code>.</p>
 <p>Örnek:</p>
 <div class="highlight-c notranslate"><div class="highlight"><pre><span></span><span class="k">static</span><span class="w"> </span><span class="n">foo_struct</span><span class="w"> </span><span class="o">*</span>
 <span class="nf">foo_new</span><span class="p">(</span><span class="n">PyObject</span><span class="w"> </span><span class="o">*</span><span class="n">type</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
@@ -1238,10 +1284,16 @@ like <a class="reference internal" href="../library/pprint.html#pprint.pprint" t
 </div>
 <p>(Zackery Spytz’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=33407">bpo-33407</a> ‘deki katkısıyla.)</p>
 </li>
-<li><p>Yorumlayıcı, artık özellik sürümleri arasında uzantı türlerinin ikili uyumluluğunu destekliyormuş gibi davranmıyor.  Üçüncü taraf bir uzantı modülü tarafından dışa aktarılan bir <a class="reference internal" href="../c-api/type.html#c.PyTypeObject" title="PyTypeObject"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyTypeObject</span></code></a>, <a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_finalize" title="PyTypeObject.tp_finalize"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_finalize</span></code></a> dahil olmak üzere mevcut Python sürümünde beklenen tüm yuvalara sahip olmalıdır (<a class="reference internal" href="../c-api/typeobj.html#Py_TPFLAGS_HAVE_FINALIZE" title="Py_TPFLAGS_HAVE_FINALIZE"><code class="xref py py-const docutils literal notranslate"><span class="pre">Py_TPFLAGS_HAVE_FINALIZE</span></code></a> artık <a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_finalize" title="PyTypeObject.tp_finalize"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_finalize</span></code></a> okunmadan önce kontrol edilmiyor).</p>
+<li><p>The interpreter does not pretend to support binary compatibility of
+extension types across feature releases, anymore.  A <a class="reference internal" href="../c-api/type.html#c.PyTypeObject" title="PyTypeObject"><code class="xref c c-type docutils literal notranslate"><span class="pre">PyTypeObject</span></code></a>
+exported by a third-party extension module is supposed to have all the
+slots expected in the current Python version, including
+<a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_finalize" title="PyTypeObject.tp_finalize"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_finalize</span></code></a> (<a class="reference internal" href="../c-api/typeobj.html#c.Py_TPFLAGS_HAVE_FINALIZE" title="Py_TPFLAGS_HAVE_FINALIZE"><code class="xref c c-macro docutils literal notranslate"><span class="pre">Py_TPFLAGS_HAVE_FINALIZE</span></code></a>
+is not checked anymore before reading <a class="reference internal" href="../c-api/typeobj.html#c.PyTypeObject.tp_finalize" title="PyTypeObject.tp_finalize"><code class="xref c c-member docutils literal notranslate"><span class="pre">tp_finalize</span></code></a>).</p>
 <p>(Antoine Pitrou’nun <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=32388">bpo-32388</a> ‘deki katkısıyla.)</p>
 </li>
-<li><p><code class="xref c c-func docutils literal notranslate"><span class="pre">PyNode_AddChild()</span></code> ve <code class="xref c c-func docutils literal notranslate"><span class="pre">PyParser_AddToken()</span></code> fonksiyonları artık iki ek <code class="docutils literal notranslate"><span class="pre">int</span></code> argüman <em>end_lineno</em> ve <em>end_col_offset</em> kabul etmektedir.</p></li>
+<li><p>The functions <code class="xref c c-func docutils literal notranslate"><span class="pre">PyNode_AddChild()</span></code> and <code class="xref c c-func docutils literal notranslate"><span class="pre">PyParser_AddToken()</span></code> now accept
+two additional <code class="docutils literal notranslate"><span class="pre">int</span></code> arguments <em>end_lineno</em> and <em>end_col_offset</em>.</p></li>
 <li><p>MinGW araçlarının doğrudan <code class="file docutils literal notranslate"><span class="pre">python38.dll</span></code> dosyasına bağlanmasını sağlayan <code class="file docutils literal notranslate"><span class="pre">libpython38.a</span></code> dosyası artık normal Windows dağıtımına dahil değildir. Bu dosyaya ihtiyacınız varsa, MinGW binutils paketinin bir parçası olan <code class="docutils literal notranslate"><span class="pre">gendef</span></code> ve <code class="docutils literal notranslate"><span class="pre">dlltool</span></code> araçları ile oluşturulabilir:</p>
 <div class="highlight-shell notranslate"><div class="highlight"><pre><span></span>gendef<span class="w"> </span>-<span class="w"> </span>python38.dll<span class="w"> </span>&gt;<span class="w"> </span>tmp.def
 dlltool<span class="w"> </span>--dllname<span class="w"> </span>python38.dll<span class="w"> </span>--def<span class="w"> </span>tmp.def<span class="w"> </span>--output-lib<span class="w"> </span>libpython38.a
@@ -1253,7 +1305,7 @@ dlltool<span class="w"> </span>--dllname<span class="w"> </span>python38.dll<spa
 </ul>
 </section>
 <section id="cpython-bytecode-changes">
-<h3>CPython bayt kodu değişiklikleri<a class="headerlink" href="#cpython-bytecode-changes" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>CPython bayt kodu değişiklikleri<a class="headerlink" href="#cpython-bytecode-changes" title="Permalink to this heading">¶</a></h3>
 <ul>
 <li><p>Yorumlayıcı döngüsü, blok yığınını açma mantığı derleyiciye taşınarak basitleştirilmiştir.  Derleyici artık değer yığınını ayarlamak ve <a class="reference internal" href="../reference/simple_stmts.html#break"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">break</span></code></a>, <a class="reference internal" href="../reference/simple_stmts.html#continue"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">continue</span></code></a> ve <a class="reference internal" href="../reference/simple_stmts.html#return"><code class="xref std std-keyword docutils literal notranslate"><span class="pre">return</span></code></a> için temizleme kodunu çağırmak için açık talimatlar yayınlar.</p>
 <p><code class="xref std std-opcode docutils literal notranslate"><span class="pre">BREAK_LOOP</span></code>, <code class="xref std std-opcode docutils literal notranslate"><span class="pre">CONTINUE_LOOP</span></code>, <code class="xref std std-opcode docutils literal notranslate"><span class="pre">SETUP_LOOP</span></code> ve <code class="xref std std-opcode docutils literal notranslate"><span class="pre">SETUP_EXCEPT</span></code> kodları kaldırıldı.  Yeni <code class="xref std std-opcode docutils literal notranslate"><span class="pre">ROT_FOUR</span></code>, <code class="xref std std-opcode docutils literal notranslate"><span class="pre">BEGIN_FINALLY</span></code>, <code class="xref std std-opcode docutils literal notranslate"><span class="pre">CALL_FINALLY</span></code> ve <code class="xref std std-opcode docutils literal notranslate"><span class="pre">POP_FINALLY</span></code> kodları eklendi.  <code class="xref std std-opcode docutils literal notranslate"><span class="pre">END_FINALLY</span></code> ve <code class="xref std std-opcode docutils literal notranslate"><span class="pre">WITH_CLEANUP_START</span></code> davranışları değiştirildi.</p>
@@ -1264,7 +1316,7 @@ dlltool<span class="w"> </span>--dllname<span class="w"> </span>python38.dll<spa
 </ul>
 </section>
 <section id="demos-and-tools">
-<h3>Demolar ve Araçlar<a class="headerlink" href="#demos-and-tools" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Demolar ve Araçlar<a class="headerlink" href="#demos-and-tools" title="Permalink to this heading">¶</a></h3>
 <p>Değişkenlere erişmenin çeşitli yollarını zamanlamak için bir kıyaslama dizesi eklendi: <code class="docutils literal notranslate"><span class="pre">Tools/scripts/var_access_benchmark.py</span></code>. (Raymond Hettinger’ın <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=35884">bpo-35884</a> ‘teki katkısıyla.)</p>
 <p>İşte Python 3.3’ten bu yana performans iyileştirmelerinin bir özeti:</p>
 <div class="highlight-none notranslate"><div class="highlight"><pre><span></span>Python version                       3.3     3.4     3.5     3.6     3.7     3.8
@@ -1311,19 +1363,23 @@ Timing loop:
     loop_overhead                    0.3     0.5     0.6     0.4     0.3     0.3
 </pre></div>
 </div>
-<p>Kıyaslamalar <a class="reference external" href="https://www.python.org/downloads/mac-osx/">python.org</a> adresinde bulunan macOS 64-bit yapılarını çalıştıran bir <a class="reference external" href="https://ark.intel.com/content/www/us/en/ark/products/76088/intel-core-i7-4960hq-processor-6m-cache-up-to-3-80-ghz.html">Intel® Core™ i7-4960HQ işlemci</a> üzerinde ölçülmüştür. Kıyaslama betiği zamanlamaları nanosaniye cinsinden gösterir.</p>
+<p>The benchmarks were measured on an
+<a class="reference external" href="https://ark.intel.com/content/www/us/en/ark/products/76088/intel-core-i7-4960hq-processor-6m-cache-up-to-3-80-ghz.html">Intel® Core™ i7-4960HQ processor</a>
+running the macOS 64-bit builds found at
+<a class="reference external" href="https://www.python.org/downloads/macos/">python.org</a>.
+The benchmark script displays timings in nanoseconds.</p>
 </section>
 </section>
 <section id="notable-changes-in-python-3-8-1">
-<h2>Python 3.8.1’deki önemli değişiklikler<a class="headerlink" href="#notable-changes-in-python-3-8-1" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Python 3.8.1’deki önemli değişiklikler<a class="headerlink" href="#notable-changes-in-python-3-8-1" title="Permalink to this heading">¶</a></h2>
 <p>Önemli güvenlik endişeleri nedeniyle, <a class="reference internal" href="../library/asyncio-eventloop.html#asyncio.loop.create_datagram_endpoint" title="asyncio.loop.create_datagram_endpoint"><code class="xref py py-meth docutils literal notranslate"><span class="pre">asyncio.loop.create_datagram_endpoint()</span></code></a> parametresinin <em>reuse_address</em> parametresi artık desteklenmemektedir. Bunun nedeni UDP’deki <code class="docutils literal notranslate"><span class="pre">SO_REUSEADDR</span></code> soket seçeneğinin davranışıdır. Daha fazla ayrıntı için <code class="docutils literal notranslate"><span class="pre">loop.create_datagram_endpoint()</span></code> belgelerine bakın. (Kyle Stanley, Antoine Pitrou ve Yury Selivanov’un <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=37228">bpo-37228</a> ‘deki katkılarıyla.)</p>
 </section>
 <section id="notable-changes-in-python-3-8-8">
-<h2>Python 3.8.8’deki önemli değişiklikler<a class="headerlink" href="#notable-changes-in-python-3-8-8" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Python 3.8.8’deki önemli değişiklikler<a class="headerlink" href="#notable-changes-in-python-3-8-8" title="Permalink to this heading">¶</a></h2>
 <p>Daha önceki Python sürümleri <a class="reference internal" href="../library/urllib.parse.html#urllib.parse.parse_qs" title="urllib.parse.parse_qs"><code class="xref py py-func docutils literal notranslate"><span class="pre">urllib.parse.parse_qs()</span></code></a> ve <a class="reference internal" href="../library/urllib.parse.html#urllib.parse.parse_qsl" title="urllib.parse.parse_qsl"><code class="xref py py-func docutils literal notranslate"><span class="pre">urllib.parse.parse_qsl()</span></code></a> içinde sorgu parametresi ayırıcıları olarak hem <code class="docutils literal notranslate"><span class="pre">;</span></code> hem de <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> kullanılmasına izin veriyordu.  Güvenlik endişeleri nedeniyle ve daha yeni W3C önerilerine uymak için, bu, varsayılan olarak <code class="docutils literal notranslate"><span class="pre">&amp;</span></code> ile yalnızca tek bir ayırıcı anahtara izin verecek şekilde değiştirildi.  Bu değişiklik aynı zamanda <a class="reference internal" href="../library/cgi.html#cgi.parse" title="cgi.parse"><code class="xref py py-func docutils literal notranslate"><span class="pre">cgi.parse()</span></code></a> ve <a class="reference internal" href="../library/cgi.html#cgi.parse_multipart" title="cgi.parse_multipart"><code class="xref py py-func docutils literal notranslate"><span class="pre">cgi.parse_multipart()</span></code></a> fonksiyonlarını da etkilemektedir. Daha fazla ayrıntı için lütfen ilgili belgelere bakın. (Adam Goldschmidt, Senthil Kumaran ve Ken Jin’in <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=42967">bpo-42967</a> ‘deki katkılarıyla.)</p>
 </section>
 <section id="notable-changes-in-python-3-8-12">
-<h2>Python 3.8.12’deki önemli değişiklikler<a class="headerlink" href="#notable-changes-in-python-3-8-12" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Python 3.8.12’deki önemli değişiklikler<a class="headerlink" href="#notable-changes-in-python-3-8-12" title="Permalink to this heading">¶</a></h2>
 <p>Python 3.8.12’den itibaren <a class="reference internal" href="../library/ipaddress.html#module-ipaddress" title="ipaddress: IPv4/IPv6 manipulation library."><code class="xref py py-mod docutils literal notranslate"><span class="pre">ipaddress</span></code></a> modülü artık IPv4 adres dizilerinde baştaki sıfırları kabul etmemektedir. Öndeki sıfırlar belirsizdir ve bazı kitaplıklar tarafından sekizli gösterim olarak yorumlanır. Örneğin, eski fonksiyon <a class="reference internal" href="../library/socket.html#socket.inet_aton" title="socket.inet_aton"><code class="xref py py-func docutils literal notranslate"><span class="pre">socket.inet_aton()</span></code></a> baştaki sıfırları sekizli gösterim olarak ele alır. Modern <a class="reference internal" href="../library/socket.html#socket.inet_pton" title="socket.inet_pton"><code class="xref py py-func docutils literal notranslate"><span class="pre">inet_pton()</span></code></a> glibc uygulaması baştaki sıfırları kabul etmez.</p>
 <p>(Aslen <a class="reference external" href="https://bugs.python.org/issue?&#64;action=redirect&amp;bpo=36384">bpo-36384</a> içinde Christian Heimes tarafından katkıda bulunulmuştur ve Achraf Merzouki tarafından 3.8’e geri aktarılmıştır.)</p>
 </section>
@@ -1447,6 +1503,10 @@ Timing loop:
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1476,7 +1536,7 @@ Timing loop:
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >What’s New in Python</a> &#187;</li>
@@ -1486,14 +1546,21 @@ Timing loop:
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1512,11 +1579,11 @@ Timing loop:
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

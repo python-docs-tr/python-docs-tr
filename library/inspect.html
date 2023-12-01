@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="inspect — Inspect live objects" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/inspect.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/inspect.py The inspect module provides several useful functions to help get information about live objects such as modules, classes, methods, functions, tracebacks, frame objects, ..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>inspect — Inspect live objects &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inspect — Inspect live objects &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,47 +52,188 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code> — Inspect live objects</a><ul>
-<li><a class="reference internal" href="#types-and-members">Types and members</a></li>
-<li><a class="reference internal" href="#retrieving-source-code">Retrieving source code</a></li>
-<li><a class="reference internal" href="#introspecting-callables-with-the-signature-object">Introspecting callables with the Signature object</a></li>
-<li><a class="reference internal" href="#classes-and-functions">Classes and functions</a></li>
-<li><a class="reference internal" href="#the-interpreter-stack">The interpreter stack</a></li>
-<li><a class="reference internal" href="#fetching-attributes-statically">Fetching attributes statically</a></li>
-<li><a class="reference internal" href="#current-state-of-generators-and-coroutines">Current State of Generators and Coroutines</a></li>
-<li><a class="reference internal" href="#code-objects-bit-flags">Code Objects Bit Flags</a></li>
+<li><a class="reference internal" href="#types-and-members">Types and members</a><ul>
+<li><a class="reference internal" href="#inspect.getmembers"><code class="docutils literal notranslate"><span class="pre">getmembers()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmembers_static"><code class="docutils literal notranslate"><span class="pre">getmembers_static()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmodulename"><code class="docutils literal notranslate"><span class="pre">getmodulename()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismodule"><code class="docutils literal notranslate"><span class="pre">ismodule()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isclass"><code class="docutils literal notranslate"><span class="pre">isclass()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismethod"><code class="docutils literal notranslate"><span class="pre">ismethod()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isfunction"><code class="docutils literal notranslate"><span class="pre">isfunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isgeneratorfunction"><code class="docutils literal notranslate"><span class="pre">isgeneratorfunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isgenerator"><code class="docutils literal notranslate"><span class="pre">isgenerator()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.iscoroutinefunction"><code class="docutils literal notranslate"><span class="pre">iscoroutinefunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.iscoroutine"><code class="docutils literal notranslate"><span class="pre">iscoroutine()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isawaitable"><code class="docutils literal notranslate"><span class="pre">isawaitable()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isasyncgenfunction"><code class="docutils literal notranslate"><span class="pre">isasyncgenfunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isasyncgen"><code class="docutils literal notranslate"><span class="pre">isasyncgen()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.istraceback"><code class="docutils literal notranslate"><span class="pre">istraceback()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isframe"><code class="docutils literal notranslate"><span class="pre">isframe()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.iscode"><code class="docutils literal notranslate"><span class="pre">iscode()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isbuiltin"><code class="docutils literal notranslate"><span class="pre">isbuiltin()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismethodwrapper"><code class="docutils literal notranslate"><span class="pre">ismethodwrapper()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isroutine"><code class="docutils literal notranslate"><span class="pre">isroutine()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isabstract"><code class="docutils literal notranslate"><span class="pre">isabstract()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismethoddescriptor"><code class="docutils literal notranslate"><span class="pre">ismethoddescriptor()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isdatadescriptor"><code class="docutils literal notranslate"><span class="pre">isdatadescriptor()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isgetsetdescriptor"><code class="docutils literal notranslate"><span class="pre">isgetsetdescriptor()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismemberdescriptor"><code class="docutils literal notranslate"><span class="pre">ismemberdescriptor()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#retrieving-source-code">Retrieving source code</a><ul>
+<li><a class="reference internal" href="#inspect.getdoc"><code class="docutils literal notranslate"><span class="pre">getdoc()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcomments"><code class="docutils literal notranslate"><span class="pre">getcomments()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getfile"><code class="docutils literal notranslate"><span class="pre">getfile()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmodule"><code class="docutils literal notranslate"><span class="pre">getmodule()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getsourcefile"><code class="docutils literal notranslate"><span class="pre">getsourcefile()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getsourcelines"><code class="docutils literal notranslate"><span class="pre">getsourcelines()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getsource"><code class="docutils literal notranslate"><span class="pre">getsource()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.cleandoc"><code class="docutils literal notranslate"><span class="pre">cleandoc()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#introspecting-callables-with-the-signature-object">Introspecting callables with the Signature object</a><ul>
+<li><a class="reference internal" href="#inspect.signature"><code class="docutils literal notranslate"><span class="pre">signature()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature"><code class="docutils literal notranslate"><span class="pre">Signature</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Signature.empty"><code class="docutils literal notranslate"><span class="pre">Signature.empty</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.parameters"><code class="docutils literal notranslate"><span class="pre">Signature.parameters</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.return_annotation"><code class="docutils literal notranslate"><span class="pre">Signature.return_annotation</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.bind"><code class="docutils literal notranslate"><span class="pre">Signature.bind()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.bind_partial"><code class="docutils literal notranslate"><span class="pre">Signature.bind_partial()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.replace"><code class="docutils literal notranslate"><span class="pre">Signature.replace()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.from_callable"><code class="docutils literal notranslate"><span class="pre">Signature.from_callable()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.Parameter"><code class="docutils literal notranslate"><span class="pre">Parameter</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Parameter.empty"><code class="docutils literal notranslate"><span class="pre">Parameter.empty</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.name"><code class="docutils literal notranslate"><span class="pre">Parameter.name</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.default"><code class="docutils literal notranslate"><span class="pre">Parameter.default</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.annotation"><code class="docutils literal notranslate"><span class="pre">Parameter.annotation</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.kind"><code class="docutils literal notranslate"><span class="pre">Parameter.kind</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Parameter.kind.description"><code class="docutils literal notranslate"><span class="pre">Parameter.kind.description</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.Parameter.replace"><code class="docutils literal notranslate"><span class="pre">Parameter.replace()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.BoundArguments"><code class="docutils literal notranslate"><span class="pre">BoundArguments</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.BoundArguments.arguments"><code class="docutils literal notranslate"><span class="pre">BoundArguments.arguments</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.args"><code class="docutils literal notranslate"><span class="pre">BoundArguments.args</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.kwargs"><code class="docutils literal notranslate"><span class="pre">BoundArguments.kwargs</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.signature"><code class="docutils literal notranslate"><span class="pre">BoundArguments.signature</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.apply_defaults"><code class="docutils literal notranslate"><span class="pre">BoundArguments.apply_defaults()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#classes-and-functions">Classes and functions</a><ul>
+<li><a class="reference internal" href="#inspect.getclasstree"><code class="docutils literal notranslate"><span class="pre">getclasstree()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getfullargspec"><code class="docutils literal notranslate"><span class="pre">getfullargspec()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getargvalues"><code class="docutils literal notranslate"><span class="pre">getargvalues()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.formatargvalues"><code class="docutils literal notranslate"><span class="pre">formatargvalues()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmro"><code class="docutils literal notranslate"><span class="pre">getmro()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcallargs"><code class="docutils literal notranslate"><span class="pre">getcallargs()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getclosurevars"><code class="docutils literal notranslate"><span class="pre">getclosurevars()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.unwrap"><code class="docutils literal notranslate"><span class="pre">unwrap()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.get_annotations"><code class="docutils literal notranslate"><span class="pre">get_annotations()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#the-interpreter-stack">The interpreter stack</a><ul>
+<li><a class="reference internal" href="#inspect.FrameInfo"><code class="docutils literal notranslate"><span class="pre">FrameInfo</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.FrameInfo.frame"><code class="docutils literal notranslate"><span class="pre">FrameInfo.frame</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.filename"><code class="docutils literal notranslate"><span class="pre">FrameInfo.filename</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.lineno"><code class="docutils literal notranslate"><span class="pre">FrameInfo.lineno</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.function"><code class="docutils literal notranslate"><span class="pre">FrameInfo.function</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.code_context"><code class="docutils literal notranslate"><span class="pre">FrameInfo.code_context</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.index"><code class="docutils literal notranslate"><span class="pre">FrameInfo.index</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.positions"><code class="docutils literal notranslate"><span class="pre">FrameInfo.positions</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.Traceback"><code class="docutils literal notranslate"><span class="pre">Traceback</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Traceback.filename"><code class="docutils literal notranslate"><span class="pre">Traceback.filename</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.lineno"><code class="docutils literal notranslate"><span class="pre">Traceback.lineno</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.function"><code class="docutils literal notranslate"><span class="pre">Traceback.function</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.code_context"><code class="docutils literal notranslate"><span class="pre">Traceback.code_context</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.index"><code class="docutils literal notranslate"><span class="pre">Traceback.index</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.positions"><code class="docutils literal notranslate"><span class="pre">Traceback.positions</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.getframeinfo"><code class="docutils literal notranslate"><span class="pre">getframeinfo()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getouterframes"><code class="docutils literal notranslate"><span class="pre">getouterframes()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getinnerframes"><code class="docutils literal notranslate"><span class="pre">getinnerframes()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.currentframe"><code class="docutils literal notranslate"><span class="pre">currentframe()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.stack"><code class="docutils literal notranslate"><span class="pre">stack()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.trace"><code class="docutils literal notranslate"><span class="pre">trace()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#fetching-attributes-statically">Fetching attributes statically</a><ul>
+<li><a class="reference internal" href="#inspect.getattr_static"><code class="docutils literal notranslate"><span class="pre">getattr_static()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#current-state-of-generators-and-coroutines">Current State of Generators and Coroutines</a><ul>
+<li><a class="reference internal" href="#inspect.getgeneratorstate"><code class="docutils literal notranslate"><span class="pre">getgeneratorstate()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcoroutinestate"><code class="docutils literal notranslate"><span class="pre">getcoroutinestate()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getgeneratorlocals"><code class="docutils literal notranslate"><span class="pre">getgeneratorlocals()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcoroutinelocals"><code class="docutils literal notranslate"><span class="pre">getcoroutinelocals()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#code-objects-bit-flags">Code Objects Bit Flags</a><ul>
+<li><a class="reference internal" href="#inspect.CO_OPTIMIZED"><code class="docutils literal notranslate"><span class="pre">CO_OPTIMIZED</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_NEWLOCALS"><code class="docutils literal notranslate"><span class="pre">CO_NEWLOCALS</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_VARARGS"><code class="docutils literal notranslate"><span class="pre">CO_VARARGS</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_VARKEYWORDS"><code class="docutils literal notranslate"><span class="pre">CO_VARKEYWORDS</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_NESTED"><code class="docutils literal notranslate"><span class="pre">CO_NESTED</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_GENERATOR"><code class="docutils literal notranslate"><span class="pre">CO_GENERATOR</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_COROUTINE"><code class="docutils literal notranslate"><span class="pre">CO_COROUTINE</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_ITERABLE_COROUTINE"><code class="docutils literal notranslate"><span class="pre">CO_ITERABLE_COROUTINE</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_ASYNC_GENERATOR"><code class="docutils literal notranslate"><span class="pre">CO_ASYNC_GENERATOR</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#command-line-interface">Command Line Interface</a></li>
 </ul>
 </li>
@@ -151,7 +292,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -162,14 +303,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -180,7 +328,7 @@
           <div class="body" role="main">
             
   <section id="module-inspect">
-<span id="inspect-inspect-live-objects"></span><h1><a class="reference internal" href="#module-inspect" title="inspect: Extract information and source code from live objects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code></a> — Inspect live objects<a class="headerlink" href="#module-inspect" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="inspect-inspect-live-objects"></span><h1><a class="reference internal" href="#module-inspect" title="inspect: Extract information and source code from live objects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code></a> — Inspect live objects<a class="headerlink" href="#module-inspect" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/inspect.py">Lib/inspect.py</a></p>
 <hr class="docutils" />
 <p>The <a class="reference internal" href="#module-inspect" title="inspect: Extract information and source code from live objects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code></a> module provides several useful functions to help get
@@ -193,18 +341,13 @@ to display a detailed traceback.</p>
 getting source code, inspecting classes and functions, and examining the
 interpreter stack.</p>
 <section id="types-and-members">
-<span id="inspect-types"></span><h2>Types and members<a class="headerlink" href="#types-and-members" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-types"></span><h2>Types and members<a class="headerlink" href="#types-and-members" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#inspect.getmembers" title="inspect.getmembers"><code class="xref py py-func docutils literal notranslate"><span class="pre">getmembers()</span></code></a> function retrieves the members of an object such as a
 class or module. The functions whose names begin with “is” are mainly
 provided as convenient choices for the second argument to <a class="reference internal" href="#inspect.getmembers" title="inspect.getmembers"><code class="xref py py-func docutils literal notranslate"><span class="pre">getmembers()</span></code></a>.
 They also help you determine when you can expect to find the following special
 attributes (see <a class="reference internal" href="../reference/import.html#import-mod-attrs"><span class="std std-ref">Import-related module attributes</span></a> for module attributes):</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 19%" />
-<col style="width: 33%" />
-<col style="width: 47%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Type</p></th>
 <th class="head"><p>Attribute</p></th>
@@ -827,7 +970,7 @@ types, this method will always return <code class="docutils literal notranslate"
 
 </section>
 <section id="retrieving-source-code">
-<span id="inspect-source"></span><h2>Retrieving source code<a class="headerlink" href="#retrieving-source-code" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-source"></span><h2>Retrieving source code<a class="headerlink" href="#retrieving-source-code" title="Permalink to this heading">¶</a></h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="inspect.getdoc">
 <span class="sig-prename descclassname"><span class="pre">inspect.</span></span><span class="sig-name descname"><span class="pre">getdoc</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">object</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#inspect.getdoc" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -883,7 +1026,9 @@ argument may be a module, class, method, function, traceback, frame, or code
 object.  The source code is returned as a list of the lines corresponding to the
 object and the line number indicates where in the original source file the first
 line of code was found.  An <a class="reference internal" href="exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> is raised if the source code cannot
-be retrieved.</p>
+be retrieved.
+A <a class="reference internal" href="exceptions.html#TypeError" title="TypeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TypeError</span></code></a> is raised if the object is a built-in module, class, or
+function.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span><a class="reference internal" href="exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> is raised instead of <a class="reference internal" href="exceptions.html#IOError" title="IOError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">IOError</span></code></a>, now an alias of the
 former.</p>
@@ -896,7 +1041,9 @@ former.</p>
 <dd><p>Return the text of the source code for an object. The argument may be a module,
 class, method, function, traceback, frame, or code object.  The source code is
 returned as a single string.  An <a class="reference internal" href="exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> is raised if the source code
-cannot be retrieved.</p>
+cannot be retrieved.
+A <a class="reference internal" href="exceptions.html#TypeError" title="TypeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TypeError</span></code></a> is raised if the object is a built-in module, class, or
+function.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.3 sürümünde değişti: </span><a class="reference internal" href="exceptions.html#OSError" title="OSError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">OSError</span></code></a> is raised instead of <a class="reference internal" href="exceptions.html#IOError" title="IOError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">IOError</span></code></a>, now an alias of the
 former.</p>
@@ -916,7 +1063,7 @@ expanded to spaces.</p>
 
 </section>
 <section id="introspecting-callables-with-the-signature-object">
-<span id="inspect-signature-object"></span><h2>Introspecting callables with the Signature object<a class="headerlink" href="#introspecting-callables-with-the-signature-object" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-signature-object"></span><h2>Introspecting callables with the Signature object<a class="headerlink" href="#introspecting-callables-with-the-signature-object" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.3 sürümünde geldi.</span></p>
 </div>
@@ -1041,7 +1188,7 @@ passed arguments do not match the signature.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="inspect.Signature.replace">
 <span class="sig-name descname"><span class="pre">replace</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="pre">*[,</span> <span class="pre">parameters][,</span> <span class="pre">return_annotation]</span></em><span class="sig-paren">)</span><a class="headerlink" href="#inspect.Signature.replace" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
-<dd><p>Create a new Signature instance based on the instance replace was invoked
+<dd><p>Create a new Signature instance based on the instance <a class="reference internal" href="#inspect.Signature.replace" title="inspect.Signature.replace"><code class="xref py py-meth docutils literal notranslate"><span class="pre">replace()</span></code></a> was invoked
 on.  It is possible to pass different <code class="docutils literal notranslate"><span class="pre">parameters</span></code> and/or
 <code class="docutils literal notranslate"><span class="pre">return_annotation</span></code> to override the corresponding properties of the base
 signature.  To remove return_annotation from the copied Signature, pass in
@@ -1101,10 +1248,10 @@ annotations.</p>
 <dd><p>The name of the parameter as a string.  The name must be a valid
 Python identifier.</p>
 <div class="impl-detail compound">
-<p class="compound-first"><strong>CPython uygulama ayrıntısı:</strong> CPython generates implicit parameter names of the form <code class="docutils literal notranslate"><span class="pre">.0</span></code> on the
+<p><strong>CPython uygulama ayrıntısı:</strong> CPython generates implicit parameter names of the form <code class="docutils literal notranslate"><span class="pre">.0</span></code> on the
 code objects used to implement comprehensions and generator
 expressions.</p>
-<div class="compound-last versionchanged">
+<div class="versionchanged">
 <p><span class="versionmodified changed">3.6 sürümünde değişti: </span>These parameter names are exposed by this module as names like
 <code class="docutils literal notranslate"><span class="pre">implicit0</span></code>.</p>
 </div>
@@ -1132,10 +1279,6 @@ this attribute is set to <a class="reference internal" href="#inspect.Parameter.
 values are accessible via <a class="reference internal" href="#inspect.Parameter" title="inspect.Parameter"><code class="xref py py-class docutils literal notranslate"><span class="pre">Parameter</span></code></a> (like <code class="docutils literal notranslate"><span class="pre">Parameter.KEYWORD_ONLY</span></code>),
 and support comparison and ordering, in the following order:</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 34%" />
-<col style="width: 66%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Name</p></th>
 <th class="head"><p>Meaning</p></th>
@@ -1325,7 +1468,7 @@ functions:</p>
 </div>
 </section>
 <section id="classes-and-functions">
-<span id="inspect-classes-functions"></span><h2>Classes and functions<a class="headerlink" href="#classes-and-functions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-classes-functions"></span><h2>Classes and functions<a class="headerlink" href="#classes-and-functions" title="Permalink to this heading">¶</a></h2>
 <dl class="py function">
 <dt class="sig sig-object py" id="inspect.getclasstree">
 <span class="sig-prename descclassname"><span class="pre">inspect.</span></span><span class="sig-name descname"><span class="pre">getclasstree</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">classes</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">unique</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#inspect.getclasstree" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -1542,7 +1685,7 @@ more information on annotations best practices.</p>
 
 </section>
 <section id="the-interpreter-stack">
-<span id="inspect-stack"></span><h2>The interpreter stack<a class="headerlink" href="#the-interpreter-stack" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-stack"></span><h2>The interpreter stack<a class="headerlink" href="#the-interpreter-stack" title="Permalink to this heading">¶</a></h2>
 <p>Some of the following functions return
 <a class="reference internal" href="#inspect.FrameInfo" title="inspect.FrameInfo"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameInfo</span></code></a> objects. For backwards compatibility these objects allow
 tuple-like operations on all attributes except <code class="docutils literal notranslate"><span class="pre">positions</span></code>. This behavior
@@ -1776,7 +1919,7 @@ is returned.</p>
 
 </section>
 <section id="fetching-attributes-statically">
-<h2>Fetching attributes statically<a class="headerlink" href="#fetching-attributes-statically" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Fetching attributes statically<a class="headerlink" href="#fetching-attributes-statically" title="Permalink to this heading">¶</a></h2>
 <p>Both <a class="reference internal" href="functions.html#getattr" title="getattr"><code class="xref py py-func docutils literal notranslate"><span class="pre">getattr()</span></code></a> and <a class="reference internal" href="functions.html#hasattr" title="hasattr"><code class="xref py py-func docutils literal notranslate"><span class="pre">hasattr()</span></code></a> can trigger code execution when
 fetching or checking for the existence of attributes. Descriptors, like
 properties, will be invoked and <code class="xref py py-meth docutils literal notranslate"><span class="pre">__getattr__()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">__getattribute__()</span></code>
@@ -1831,7 +1974,7 @@ code execution:</p>
 </div>
 </section>
 <section id="current-state-of-generators-and-coroutines">
-<h2>Current State of Generators and Coroutines<a class="headerlink" href="#current-state-of-generators-and-coroutines" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Current State of Generators and Coroutines<a class="headerlink" href="#current-state-of-generators-and-coroutines" title="Permalink to this heading">¶</a></h2>
 <p>When implementing coroutine schedulers and for other advanced uses of
 generators, it is useful to determine whether a generator is currently
 executing, is waiting to start or resume or execution, or has already
@@ -1912,7 +2055,7 @@ works for coroutine objects created by <a class="reference internal" href="../re
 
 </section>
 <section id="code-objects-bit-flags">
-<span id="inspect-module-co-flags"></span><h2>Code Objects Bit Flags<a class="headerlink" href="#code-objects-bit-flags" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-module-co-flags"></span><h2>Code Objects Bit Flags<a class="headerlink" href="#code-objects-bit-flags" title="Permalink to this heading">¶</a></h2>
 <p>Python code objects have a <code class="docutils literal notranslate"><span class="pre">co_flags</span></code> attribute, which is a bitmap of
 the following flags:</p>
 <dl class="py data">
@@ -1997,7 +2140,7 @@ for any introspection needs.</p>
 </div>
 </section>
 <section id="command-line-interface">
-<span id="inspect-module-cli"></span><h2>Command Line Interface<a class="headerlink" href="#command-line-interface" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="inspect-module-cli"></span><h2>Command Line Interface<a class="headerlink" href="#command-line-interface" title="Permalink to this heading">¶</a></h2>
 <p>The <a class="reference internal" href="#module-inspect" title="inspect: Extract information and source code from live objects."><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code></a> module also provides a basic introspection capability
 from the command line.</p>
 <p>By default, accepts the name of a module and prints the source of that
@@ -2023,14 +2166,142 @@ appended a colon and the qualified name of the target object.</p>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">inspect</span></code> — Inspect live objects</a><ul>
-<li><a class="reference internal" href="#types-and-members">Types and members</a></li>
-<li><a class="reference internal" href="#retrieving-source-code">Retrieving source code</a></li>
-<li><a class="reference internal" href="#introspecting-callables-with-the-signature-object">Introspecting callables with the Signature object</a></li>
-<li><a class="reference internal" href="#classes-and-functions">Classes and functions</a></li>
-<li><a class="reference internal" href="#the-interpreter-stack">The interpreter stack</a></li>
-<li><a class="reference internal" href="#fetching-attributes-statically">Fetching attributes statically</a></li>
-<li><a class="reference internal" href="#current-state-of-generators-and-coroutines">Current State of Generators and Coroutines</a></li>
-<li><a class="reference internal" href="#code-objects-bit-flags">Code Objects Bit Flags</a></li>
+<li><a class="reference internal" href="#types-and-members">Types and members</a><ul>
+<li><a class="reference internal" href="#inspect.getmembers"><code class="docutils literal notranslate"><span class="pre">getmembers()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmembers_static"><code class="docutils literal notranslate"><span class="pre">getmembers_static()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmodulename"><code class="docutils literal notranslate"><span class="pre">getmodulename()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismodule"><code class="docutils literal notranslate"><span class="pre">ismodule()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isclass"><code class="docutils literal notranslate"><span class="pre">isclass()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismethod"><code class="docutils literal notranslate"><span class="pre">ismethod()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isfunction"><code class="docutils literal notranslate"><span class="pre">isfunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isgeneratorfunction"><code class="docutils literal notranslate"><span class="pre">isgeneratorfunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isgenerator"><code class="docutils literal notranslate"><span class="pre">isgenerator()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.iscoroutinefunction"><code class="docutils literal notranslate"><span class="pre">iscoroutinefunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.iscoroutine"><code class="docutils literal notranslate"><span class="pre">iscoroutine()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isawaitable"><code class="docutils literal notranslate"><span class="pre">isawaitable()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isasyncgenfunction"><code class="docutils literal notranslate"><span class="pre">isasyncgenfunction()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isasyncgen"><code class="docutils literal notranslate"><span class="pre">isasyncgen()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.istraceback"><code class="docutils literal notranslate"><span class="pre">istraceback()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isframe"><code class="docutils literal notranslate"><span class="pre">isframe()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.iscode"><code class="docutils literal notranslate"><span class="pre">iscode()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isbuiltin"><code class="docutils literal notranslate"><span class="pre">isbuiltin()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismethodwrapper"><code class="docutils literal notranslate"><span class="pre">ismethodwrapper()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isroutine"><code class="docutils literal notranslate"><span class="pre">isroutine()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isabstract"><code class="docutils literal notranslate"><span class="pre">isabstract()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismethoddescriptor"><code class="docutils literal notranslate"><span class="pre">ismethoddescriptor()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isdatadescriptor"><code class="docutils literal notranslate"><span class="pre">isdatadescriptor()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.isgetsetdescriptor"><code class="docutils literal notranslate"><span class="pre">isgetsetdescriptor()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.ismemberdescriptor"><code class="docutils literal notranslate"><span class="pre">ismemberdescriptor()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#retrieving-source-code">Retrieving source code</a><ul>
+<li><a class="reference internal" href="#inspect.getdoc"><code class="docutils literal notranslate"><span class="pre">getdoc()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcomments"><code class="docutils literal notranslate"><span class="pre">getcomments()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getfile"><code class="docutils literal notranslate"><span class="pre">getfile()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmodule"><code class="docutils literal notranslate"><span class="pre">getmodule()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getsourcefile"><code class="docutils literal notranslate"><span class="pre">getsourcefile()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getsourcelines"><code class="docutils literal notranslate"><span class="pre">getsourcelines()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getsource"><code class="docutils literal notranslate"><span class="pre">getsource()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.cleandoc"><code class="docutils literal notranslate"><span class="pre">cleandoc()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#introspecting-callables-with-the-signature-object">Introspecting callables with the Signature object</a><ul>
+<li><a class="reference internal" href="#inspect.signature"><code class="docutils literal notranslate"><span class="pre">signature()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature"><code class="docutils literal notranslate"><span class="pre">Signature</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Signature.empty"><code class="docutils literal notranslate"><span class="pre">Signature.empty</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.parameters"><code class="docutils literal notranslate"><span class="pre">Signature.parameters</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.return_annotation"><code class="docutils literal notranslate"><span class="pre">Signature.return_annotation</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.bind"><code class="docutils literal notranslate"><span class="pre">Signature.bind()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.bind_partial"><code class="docutils literal notranslate"><span class="pre">Signature.bind_partial()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.replace"><code class="docutils literal notranslate"><span class="pre">Signature.replace()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Signature.from_callable"><code class="docutils literal notranslate"><span class="pre">Signature.from_callable()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.Parameter"><code class="docutils literal notranslate"><span class="pre">Parameter</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Parameter.empty"><code class="docutils literal notranslate"><span class="pre">Parameter.empty</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.name"><code class="docutils literal notranslate"><span class="pre">Parameter.name</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.default"><code class="docutils literal notranslate"><span class="pre">Parameter.default</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.annotation"><code class="docutils literal notranslate"><span class="pre">Parameter.annotation</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Parameter.kind"><code class="docutils literal notranslate"><span class="pre">Parameter.kind</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Parameter.kind.description"><code class="docutils literal notranslate"><span class="pre">Parameter.kind.description</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.Parameter.replace"><code class="docutils literal notranslate"><span class="pre">Parameter.replace()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.BoundArguments"><code class="docutils literal notranslate"><span class="pre">BoundArguments</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.BoundArguments.arguments"><code class="docutils literal notranslate"><span class="pre">BoundArguments.arguments</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.args"><code class="docutils literal notranslate"><span class="pre">BoundArguments.args</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.kwargs"><code class="docutils literal notranslate"><span class="pre">BoundArguments.kwargs</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.signature"><code class="docutils literal notranslate"><span class="pre">BoundArguments.signature</span></code></a></li>
+<li><a class="reference internal" href="#inspect.BoundArguments.apply_defaults"><code class="docutils literal notranslate"><span class="pre">BoundArguments.apply_defaults()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#classes-and-functions">Classes and functions</a><ul>
+<li><a class="reference internal" href="#inspect.getclasstree"><code class="docutils literal notranslate"><span class="pre">getclasstree()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getfullargspec"><code class="docutils literal notranslate"><span class="pre">getfullargspec()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getargvalues"><code class="docutils literal notranslate"><span class="pre">getargvalues()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.formatargvalues"><code class="docutils literal notranslate"><span class="pre">formatargvalues()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getmro"><code class="docutils literal notranslate"><span class="pre">getmro()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcallargs"><code class="docutils literal notranslate"><span class="pre">getcallargs()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getclosurevars"><code class="docutils literal notranslate"><span class="pre">getclosurevars()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.unwrap"><code class="docutils literal notranslate"><span class="pre">unwrap()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.get_annotations"><code class="docutils literal notranslate"><span class="pre">get_annotations()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#the-interpreter-stack">The interpreter stack</a><ul>
+<li><a class="reference internal" href="#inspect.FrameInfo"><code class="docutils literal notranslate"><span class="pre">FrameInfo</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.FrameInfo.frame"><code class="docutils literal notranslate"><span class="pre">FrameInfo.frame</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.filename"><code class="docutils literal notranslate"><span class="pre">FrameInfo.filename</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.lineno"><code class="docutils literal notranslate"><span class="pre">FrameInfo.lineno</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.function"><code class="docutils literal notranslate"><span class="pre">FrameInfo.function</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.code_context"><code class="docutils literal notranslate"><span class="pre">FrameInfo.code_context</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.index"><code class="docutils literal notranslate"><span class="pre">FrameInfo.index</span></code></a></li>
+<li><a class="reference internal" href="#inspect.FrameInfo.positions"><code class="docutils literal notranslate"><span class="pre">FrameInfo.positions</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.Traceback"><code class="docutils literal notranslate"><span class="pre">Traceback</span></code></a><ul>
+<li><a class="reference internal" href="#inspect.Traceback.filename"><code class="docutils literal notranslate"><span class="pre">Traceback.filename</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.lineno"><code class="docutils literal notranslate"><span class="pre">Traceback.lineno</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.function"><code class="docutils literal notranslate"><span class="pre">Traceback.function</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.code_context"><code class="docutils literal notranslate"><span class="pre">Traceback.code_context</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.index"><code class="docutils literal notranslate"><span class="pre">Traceback.index</span></code></a></li>
+<li><a class="reference internal" href="#inspect.Traceback.positions"><code class="docutils literal notranslate"><span class="pre">Traceback.positions</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#inspect.getframeinfo"><code class="docutils literal notranslate"><span class="pre">getframeinfo()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getouterframes"><code class="docutils literal notranslate"><span class="pre">getouterframes()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getinnerframes"><code class="docutils literal notranslate"><span class="pre">getinnerframes()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.currentframe"><code class="docutils literal notranslate"><span class="pre">currentframe()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.stack"><code class="docutils literal notranslate"><span class="pre">stack()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.trace"><code class="docutils literal notranslate"><span class="pre">trace()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#fetching-attributes-statically">Fetching attributes statically</a><ul>
+<li><a class="reference internal" href="#inspect.getattr_static"><code class="docutils literal notranslate"><span class="pre">getattr_static()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#current-state-of-generators-and-coroutines">Current State of Generators and Coroutines</a><ul>
+<li><a class="reference internal" href="#inspect.getgeneratorstate"><code class="docutils literal notranslate"><span class="pre">getgeneratorstate()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcoroutinestate"><code class="docutils literal notranslate"><span class="pre">getcoroutinestate()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getgeneratorlocals"><code class="docutils literal notranslate"><span class="pre">getgeneratorlocals()</span></code></a></li>
+<li><a class="reference internal" href="#inspect.getcoroutinelocals"><code class="docutils literal notranslate"><span class="pre">getcoroutinelocals()</span></code></a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#code-objects-bit-flags">Code Objects Bit Flags</a><ul>
+<li><a class="reference internal" href="#inspect.CO_OPTIMIZED"><code class="docutils literal notranslate"><span class="pre">CO_OPTIMIZED</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_NEWLOCALS"><code class="docutils literal notranslate"><span class="pre">CO_NEWLOCALS</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_VARARGS"><code class="docutils literal notranslate"><span class="pre">CO_VARARGS</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_VARKEYWORDS"><code class="docutils literal notranslate"><span class="pre">CO_VARKEYWORDS</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_NESTED"><code class="docutils literal notranslate"><span class="pre">CO_NESTED</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_GENERATOR"><code class="docutils literal notranslate"><span class="pre">CO_GENERATOR</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_COROUTINE"><code class="docutils literal notranslate"><span class="pre">CO_COROUTINE</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_ITERABLE_COROUTINE"><code class="docutils literal notranslate"><span class="pre">CO_ITERABLE_COROUTINE</span></code></a></li>
+<li><a class="reference internal" href="#inspect.CO_ASYNC_GENERATOR"><code class="docutils literal notranslate"><span class="pre">CO_ASYNC_GENERATOR</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#command-line-interface">Command Line Interface</a></li>
 </ul>
 </li>
@@ -2059,6 +2330,10 @@ appended a colon and the qualified name of the target object.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2088,7 +2363,7 @@ appended a colon and the qualified name of the target object.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -2099,14 +2374,21 @@ appended a colon and the qualified name of the target object.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2125,11 +2407,11 @@ appended a colon and the qualified name of the target object.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

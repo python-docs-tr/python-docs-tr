@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="HOWTO Fetch Internet Resources Using The urllib Package" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/howto/urllib2.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Author, Michael Foord,. Introduction: Related Articles: You may also find useful the following article on fetching web resources with Python: Basic Authentication A tutorial on Basic Authentication..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>HOWTO Fetch Internet Resources Using The urllib Package &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOWTO Fetch Internet Resources Using The urllib Package &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
@@ -167,7 +180,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">Python NASIL’ları</a> &#187;</li>
@@ -177,14 +190,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -195,19 +215,14 @@
           <div class="body" role="main">
             
   <section id="howto-fetch-internet-resources-using-the-urllib-package">
-<span id="urllib-howto"></span><h1>HOWTO Fetch Internet Resources Using The urllib Package<a class="headerlink" href="#howto-fetch-internet-resources-using-the-urllib-package" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="urllib-howto"></span><h1>HOWTO Fetch Internet Resources Using The urllib Package<a class="headerlink" href="#howto-fetch-internet-resources-using-the-urllib-package" title="Permalink to this heading">¶</a></h1>
 <dl class="field-list simple">
-<dt class="field-odd">Author</dt>
+<dt class="field-odd">Author<span class="colon">:</span></dt>
 <dd class="field-odd"><p><a class="reference external" href="https://agileabstractions.com/">Michael Foord</a></p>
 </dd>
 </dl>
-<div class="admonition note">
-<p class="admonition-title">Not</p>
-<p>There is a French translation of an earlier revision of this
-HOWTO, available at <a class="reference external" href="https://web.archive.org/web/20200910051922/http://www.voidspace.org.uk/python/articles/urllib2_francais.shtml">urllib2 - Le Manuel manquant</a>.</p>
-</div>
 <section id="introduction">
-<h2>Introduction<a class="headerlink" href="#introduction" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Introduction<a class="headerlink" href="#introduction" title="Permalink to this heading">¶</a></h2>
 <aside class="sidebar">
 <p class="sidebar-title">Related Articles</p>
 <p>You may also find useful the following article on fetching web resources
@@ -239,7 +254,7 @@ with enough detail about HTTP to help you through. It is not intended to replace
 the <a class="reference internal" href="../library/urllib.request.html#module-urllib.request" title="urllib.request: Extensible library for opening URLs."><code class="xref py py-mod docutils literal notranslate"><span class="pre">urllib.request</span></code></a> docs, but is supplementary to them.</p>
 </section>
 <section id="fetching-urls">
-<h2>Fetching URLs<a class="headerlink" href="#fetching-urls" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Fetching URLs<a class="headerlink" href="#fetching-urls" title="Permalink to this heading">¶</a></h2>
 <p>The simplest way to use urllib.request is as follows:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">urllib.request</span>
 <span class="k">with</span> <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlopen</span><span class="p">(</span><span class="s1">&#39;http://python.org/&#39;</span><span class="p">)</span> <span class="k">as</span> <span class="n">response</span><span class="p">:</span>
@@ -274,7 +289,7 @@ a file-like object, which means you can for example call <code class="docutils l
 response:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">urllib.request</span>
 
-<span class="n">req</span> <span class="o">=</span> <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">Request</span><span class="p">(</span><span class="s1">&#39;http://www.voidspace.org.uk&#39;</span><span class="p">)</span>
+<span class="n">req</span> <span class="o">=</span> <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">Request</span><span class="p">(</span><span class="s1">&#39;http://python.org/&#39;</span><span class="p">)</span>
 <span class="k">with</span> <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">urlopen</span><span class="p">(</span><span class="n">req</span><span class="p">)</span> <span class="k">as</span> <span class="n">response</span><span class="p">:</span>
    <span class="n">the_page</span> <span class="o">=</span> <span class="n">response</span><span class="o">.</span><span class="n">read</span><span class="p">()</span>
 </pre></div>
@@ -290,7 +305,7 @@ extra information (“metadata”) <em>about</em> the data or about the request 
 the server - this information is sent as HTTP “headers”.  Let’s look at each of
 these in turn.</p>
 <section id="data">
-<h3>Data<a class="headerlink" href="#data" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Data<a class="headerlink" href="#data" title="Permalink to this heading">¶</a></h3>
 <p>Sometimes you want to send data to a URL (often the URL will refer to a CGI
 (Common Gateway Interface) script or other web application). With HTTP,
 this is often done using what’s known as a <strong>POST</strong> request. This is often what
@@ -346,19 +361,19 @@ GET request by encoding it in the URL itself.</p>
 the encoded values.</p>
 </section>
 <section id="headers">
-<h3>Headers<a class="headerlink" href="#headers" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Headers<a class="headerlink" href="#headers" title="Permalink to this heading">¶</a></h3>
 <p>We’ll discuss here one particular HTTP header, to illustrate how to add headers
 to your HTTP request.</p>
-<p>Some websites <a class="footnote-reference brackets" href="#id8" id="id1">1</a> dislike being browsed by programs, or send different versions
-to different browsers <a class="footnote-reference brackets" href="#id9" id="id2">2</a>. By default urllib identifies itself as
+<p>Some websites <a class="footnote-reference brackets" href="#id8" id="id1" role="doc-noteref"><span class="fn-bracket">[</span>1<span class="fn-bracket">]</span></a> dislike being browsed by programs, or send different versions
+to different browsers <a class="footnote-reference brackets" href="#id9" id="id2" role="doc-noteref"><span class="fn-bracket">[</span>2<span class="fn-bracket">]</span></a>. By default urllib identifies itself as
 <code class="docutils literal notranslate"><span class="pre">Python-urllib/x.y</span></code> (where <code class="docutils literal notranslate"><span class="pre">x</span></code> and <code class="docutils literal notranslate"><span class="pre">y</span></code> are the major and minor version
 numbers of the Python release,
 e.g. <code class="docutils literal notranslate"><span class="pre">Python-urllib/2.5</span></code>), which may confuse the site, or just plain
 not work. The way a browser identifies itself is through the
-<code class="docutils literal notranslate"><span class="pre">User-Agent</span></code> header <a class="footnote-reference brackets" href="#id10" id="id3">3</a>. When you create a Request object you can
+<code class="docutils literal notranslate"><span class="pre">User-Agent</span></code> header <a class="footnote-reference brackets" href="#id10" id="id3" role="doc-noteref"><span class="fn-bracket">[</span>3<span class="fn-bracket">]</span></a>. When you create a Request object you can
 pass a dictionary of headers in. The following example makes the same
 request as above, but identifies itself as a version of Internet
-Explorer <a class="footnote-reference brackets" href="#id11" id="id4">4</a>.</p>
+Explorer <a class="footnote-reference brackets" href="#id11" id="id4" role="doc-noteref"><span class="fn-bracket">[</span>4<span class="fn-bracket">]</span></a>.</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">urllib.parse</span>
 <span class="kn">import</span> <span class="nn">urllib.request</span>
 
@@ -381,7 +396,7 @@ which comes after we have a look at what happens when things go wrong.</p>
 </section>
 </section>
 <section id="handling-exceptions">
-<h2>Handling Exceptions<a class="headerlink" href="#handling-exceptions" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Handling Exceptions<a class="headerlink" href="#handling-exceptions" title="Permalink to this heading">¶</a></h2>
 <p><em>urlopen</em> raises <code class="xref py py-exc docutils literal notranslate"><span class="pre">URLError</span></code> when it cannot handle a response (though as
 usual with Python APIs, built-in exceptions such as <a class="reference internal" href="../library/exceptions.html#ValueError" title="ValueError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ValueError</span></code></a>,
 <a class="reference internal" href="../library/exceptions.html#TypeError" title="TypeError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">TypeError</span></code></a> etc. may also be raised).</p>
@@ -389,7 +404,7 @@ usual with Python APIs, built-in exceptions such as <a class="reference internal
 HTTP URLs.</p>
 <p>The exception classes are exported from the <a class="reference internal" href="../library/urllib.error.html#module-urllib.error" title="urllib.error: Exception classes raised by urllib.request."><code class="xref py py-mod docutils literal notranslate"><span class="pre">urllib.error</span></code></a> module.</p>
 <section id="urlerror">
-<h3>URLError<a class="headerlink" href="#urlerror" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>URLError<a class="headerlink" href="#urlerror" title="Permalink to this heading">¶</a></h3>
 <p>Often, URLError is raised because there is no network connection (no route to
 the specified server), or the specified server doesn’t exist.  In this case, the
 exception raised will have a ‘reason’ attribute, which is a tuple containing an
@@ -405,7 +420,7 @@ error code and a text error message.</p>
 </div>
 </section>
 <section id="httperror">
-<h3>HTTPError<a class="headerlink" href="#httperror" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>HTTPError<a class="headerlink" href="#httperror" title="Permalink to this heading">¶</a></h3>
 <p>Every HTTP response from the server contains a numeric “status code”. Sometimes
 the status code indicates that the server is unable to fulfil the request. The
 default handlers will handle some of these responses for you (for example, if
@@ -417,7 +432,7 @@ found), ‘403’ (request forbidden), and ‘401’ (authentication required).<
 <p>The <code class="xref py py-exc docutils literal notranslate"><span class="pre">HTTPError</span></code> instance raised will have an integer ‘code’ attribute, which
 corresponds to the error sent by the server.</p>
 <section id="error-codes">
-<h4>Error Codes<a class="headerlink" href="#error-codes" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Error Codes<a class="headerlink" href="#error-codes" title="Permalink to this heading">¶</a></h4>
 <p>Because the default handlers handle redirects (codes in the 300 range), and
 codes in the 100–299 range indicate success, you will usually only see error
 codes in the 400–599 range.</p>
@@ -515,11 +530,11 @@ geturl, and info, methods as returned by the <code class="docutils literal notra
 </section>
 </section>
 <section id="wrapping-it-up">
-<h3>Wrapping it Up<a class="headerlink" href="#wrapping-it-up" title="Bu başlık için kalıcı bağlantı">¶</a></h3>
+<h3>Wrapping it Up<a class="headerlink" href="#wrapping-it-up" title="Permalink to this heading">¶</a></h3>
 <p>So if you want to be prepared for <code class="xref py py-exc docutils literal notranslate"><span class="pre">HTTPError</span></code> <em>or</em> <code class="xref py py-exc docutils literal notranslate"><span class="pre">URLError</span></code> there are two
 basic approaches. I prefer the second approach.</p>
 <section id="number-1">
-<h4>Number 1<a class="headerlink" href="#number-1" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Number 1<a class="headerlink" href="#number-1" title="Permalink to this heading">¶</a></h4>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">urllib.request</span> <span class="kn">import</span> <span class="n">Request</span><span class="p">,</span> <span class="n">urlopen</span>
 <span class="kn">from</span> <span class="nn">urllib.error</span> <span class="kn">import</span> <span class="n">URLError</span><span class="p">,</span> <span class="n">HTTPError</span>
 <span class="n">req</span> <span class="o">=</span> <span class="n">Request</span><span class="p">(</span><span class="n">someurl</span><span class="p">)</span>
@@ -542,7 +557,7 @@ will <em>also</em> catch an <code class="xref py py-exc docutils literal notrans
 </div>
 </section>
 <section id="number-2">
-<h4>Number 2<a class="headerlink" href="#number-2" title="Bu başlık için kalıcı bağlantı">¶</a></h4>
+<h4>Number 2<a class="headerlink" href="#number-2" title="Permalink to this heading">¶</a></h4>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span> <span class="nn">urllib.request</span> <span class="kn">import</span> <span class="n">Request</span><span class="p">,</span> <span class="n">urlopen</span>
 <span class="kn">from</span> <span class="nn">urllib.error</span> <span class="kn">import</span> <span class="n">URLError</span>
 <span class="n">req</span> <span class="o">=</span> <span class="n">Request</span><span class="p">(</span><span class="n">someurl</span><span class="p">)</span>
@@ -563,7 +578,7 @@ will <em>also</em> catch an <code class="xref py py-exc docutils literal notrans
 </section>
 </section>
 <section id="info-and-geturl">
-<h2>info and geturl<a class="headerlink" href="#info-and-geturl" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>info and geturl<a class="headerlink" href="#info-and-geturl" title="Permalink to this heading">¶</a></h2>
 <p>The response returned by urlopen (or the <code class="xref py py-exc docutils literal notranslate"><span class="pre">HTTPError</span></code> instance) has two
 useful methods <code class="xref py py-meth docutils literal notranslate"><span class="pre">info()</span></code> and <code class="xref py py-meth docutils literal notranslate"><span class="pre">geturl()</span></code> and is defined in the module
 <a class="reference internal" href="../library/urllib.request.html#module-urllib.response" title="urllib.response: Response classes used by urllib."><code class="xref py py-mod docutils literal notranslate"><span class="pre">urllib.response</span></code></a>..</p>
@@ -579,7 +594,7 @@ for a useful listing of HTTP headers with brief explanations of their meaning
 and use.</p>
 </section>
 <section id="openers-and-handlers">
-<h2>Openers and Handlers<a class="headerlink" href="#openers-and-handlers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Openers and Handlers<a class="headerlink" href="#openers-and-handlers" title="Permalink to this heading">¶</a></h2>
 <p>When you fetch a URL you use an opener (an instance of the perhaps
 confusingly named <a class="reference internal" href="../library/urllib.request.html#urllib.request.OpenerDirector" title="urllib.request.OpenerDirector"><code class="xref py py-class docutils literal notranslate"><span class="pre">urllib.request.OpenerDirector</span></code></a>). Normally we have been using
 the default opener - via <code class="docutils literal notranslate"><span class="pre">urlopen</span></code> - but you can create custom
@@ -606,10 +621,10 @@ urls in the same way as the <code class="docutils literal notranslate"><span cla
 <code class="docutils literal notranslate"><span class="pre">install_opener</span></code>, except as a convenience.</p>
 </section>
 <section id="id5">
-<h2>Basic Authentication<a class="headerlink" href="#id5" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Basic Authentication<a class="headerlink" href="#id5" title="Permalink to this heading">¶</a></h2>
 <p>To illustrate creating and installing a handler we will use the
 <code class="docutils literal notranslate"><span class="pre">HTTPBasicAuthHandler</span></code>. For a more detailed discussion of this subject –
-including an explanation of how Basic Authentication works - see the <a class="reference external" href="http://www.voidspace.org.uk/python/articles/authentication.shtml">Basic
+including an explanation of how Basic Authentication works - see the <a class="reference external" href="https://web.archive.org/web/20201215133350/http://www.voidspace.org.uk/python/articles/authentication.shtml">Basic
 Authentication Tutorial</a>.</p>
 <p>When authentication is required, the server sends a header (as well as the 401
 error code) requesting authentication.  This specifies the authentication scheme
@@ -673,11 +688,11 @@ NOT contain the “userinfo” component - for example <code class="docutils lit
 not correct.</p>
 </section>
 <section id="proxies">
-<h2>Proxies<a class="headerlink" href="#proxies" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Proxies<a class="headerlink" href="#proxies" title="Permalink to this heading">¶</a></h2>
 <p><strong>urllib</strong> will auto-detect your proxy settings and use those. This is through
 the <code class="docutils literal notranslate"><span class="pre">ProxyHandler</span></code>, which is part of the normal handler chain when a proxy
 setting is detected.  Normally that’s a good thing, but there are occasions
-when it may not be helpful <a class="footnote-reference brackets" href="#id12" id="id6">5</a>. One way to do this is to setup our own
+when it may not be helpful <a class="footnote-reference brackets" href="#id12" id="id6" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a>. One way to do this is to setup our own
 <code class="docutils literal notranslate"><span class="pre">ProxyHandler</span></code>, with no proxies defined. This is done using similar steps to
 setting up a <a class="reference external" href="https://web.archive.org/web/20201215133350/http://www.voidspace.org.uk/python/articles/authentication.shtml">Basic Authentication</a> handler:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="n">proxy_support</span> <span class="o">=</span> <span class="n">urllib</span><span class="o">.</span><span class="n">request</span><span class="o">.</span><span class="n">ProxyHandler</span><span class="p">({})</span>
@@ -689,7 +704,7 @@ setting up a <a class="reference external" href="https://web.archive.org/web/202
 <p class="admonition-title">Not</p>
 <p>Currently <code class="docutils literal notranslate"><span class="pre">urllib.request</span></code> <em>does not</em> support fetching of <code class="docutils literal notranslate"><span class="pre">https</span></code> locations
 through a proxy.  However, this can be enabled by extending urllib.request as
-shown in the recipe <a class="footnote-reference brackets" href="#id13" id="id7">6</a>.</p>
+shown in the recipe <a class="footnote-reference brackets" href="#id13" id="id7" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a>.</p>
 </div>
 <div class="admonition note">
 <p class="admonition-title">Not</p>
@@ -698,7 +713,7 @@ the documentation on <a class="reference internal" href="../library/urllib.reque
 </div>
 </section>
 <section id="sockets-and-layers">
-<h2>Sockets and Layers<a class="headerlink" href="#sockets-and-layers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Sockets and Layers<a class="headerlink" href="#sockets-and-layers" title="Permalink to this heading">¶</a></h2>
 <p>The Python support for fetching resources from the web is layered.  urllib uses
 the <a class="reference internal" href="../library/http.client.html#module-http.client" title="http.client: HTTP and HTTPS protocol client (requires sockets)."><code class="xref py py-mod docutils literal notranslate"><span class="pre">http.client</span></code></a> library, which in turn uses the socket library.</p>
 <p>As of Python 2.3 you can specify how long a socket should wait for a response
@@ -722,36 +737,42 @@ However, you can set the default timeout globally for all sockets using</p>
 </section>
 <hr class="docutils" />
 <section id="footnotes">
-<h2>Footnotes<a class="headerlink" href="#footnotes" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2>Footnotes<a class="headerlink" href="#footnotes" title="Permalink to this heading">¶</a></h2>
 <p>This document was reviewed and revised by John Lee.</p>
-<dl class="footnote brackets">
-<dt class="label" id="id8"><span class="brackets"><a class="fn-backref" href="#id1">1</a></span></dt>
-<dd><p>Google for example.</p>
-</dd>
-<dt class="label" id="id9"><span class="brackets"><a class="fn-backref" href="#id2">2</a></span></dt>
-<dd><p>Browser sniffing is a very bad practice for website design - building
+<aside class="footnote-list brackets">
+<aside class="footnote brackets" id="id8" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id1">1</a><span class="fn-bracket">]</span></span>
+<p>Google for example.</p>
+</aside>
+<aside class="footnote brackets" id="id9" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id2">2</a><span class="fn-bracket">]</span></span>
+<p>Browser sniffing is a very bad practice for website design - building
 sites using web standards is much more sensible. Unfortunately a lot of
 sites still send different versions to different browsers.</p>
-</dd>
-<dt class="label" id="id10"><span class="brackets"><a class="fn-backref" href="#id3">3</a></span></dt>
-<dd><p>The user agent for MSIE 6 is
+</aside>
+<aside class="footnote brackets" id="id10" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id3">3</a><span class="fn-bracket">]</span></span>
+<p>The user agent for MSIE 6 is
 <em>‘Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1; SV1; .NET CLR 1.1.4322)’</em></p>
-</dd>
-<dt class="label" id="id11"><span class="brackets"><a class="fn-backref" href="#id4">4</a></span></dt>
-<dd><p>For details of more HTTP request headers, see
+</aside>
+<aside class="footnote brackets" id="id11" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id4">4</a><span class="fn-bracket">]</span></span>
+<p>For details of more HTTP request headers, see
 <a class="reference external" href="https://jkorpela.fi/http.html">Quick Reference to HTTP Headers</a>.</p>
-</dd>
-<dt class="label" id="id12"><span class="brackets"><a class="fn-backref" href="#id6">5</a></span></dt>
-<dd><p>In my case I have to use a proxy to access the internet at work. If you
+</aside>
+<aside class="footnote brackets" id="id12" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id6">5</a><span class="fn-bracket">]</span></span>
+<p>In my case I have to use a proxy to access the internet at work. If you
 attempt to fetch <em>localhost</em> URLs through this proxy it blocks them. IE
 is set to use the proxy, which urllib picks up on. In order to test
 scripts with a localhost server, I have to prevent urllib from using
 the proxy.</p>
-</dd>
-<dt class="label" id="id13"><span class="brackets"><a class="fn-backref" href="#id7">6</a></span></dt>
-<dd><p>urllib opener for SSL proxy (CONNECT method): <a class="reference external" href="https://code.activestate.com/recipes/456195/">ASPN Cookbook Recipe</a>.</p>
-</dd>
-</dl>
+</aside>
+<aside class="footnote brackets" id="id13" role="note">
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id7">6</a><span class="fn-bracket">]</span></span>
+<p>urllib opener for SSL proxy (CONNECT method): <a class="reference external" href="https://code.activestate.com/recipes/456195/">ASPN Cookbook Recipe</a>.</p>
+</aside>
+</aside>
 </section>
 </section>
 
@@ -818,6 +839,10 @@ the proxy.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -847,7 +872,7 @@ the proxy.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >Python NASIL’ları</a> &#187;</li>
@@ -857,14 +882,21 @@ the proxy.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -883,11 +915,11 @@ the proxy.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

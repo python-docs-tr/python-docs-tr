@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="Internationalization" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/i18n.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="The modules described in this chapter help you write software that is independent of language and locale by providing mechanisms for selecting a language to be used in program messages or by tailor..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>Internationalization &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internationalization &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,35 +52,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h4>Önceki konu</h4>
     <p class="topless"><a href="colorsys.html"
@@ -133,7 +146,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" accesskey="U">The Python Standard Library</a> &#187;</li>
@@ -143,14 +156,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -161,7 +181,7 @@
           <div class="body" role="main">
             
   <section id="internationalization">
-<span id="i18n"></span><h1>Internationalization<a class="headerlink" href="#internationalization" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="i18n"></span><h1>Internationalization<a class="headerlink" href="#internationalization" title="Permalink to this heading">¶</a></h1>
 <p>The modules described in this chapter help you write software that is
 independent of language and locale by providing mechanisms for selecting a
 language to be used in  program messages or by tailoring output to match local
@@ -170,10 +190,48 @@ conventions.</p>
 <div class="toctree-wrapper compound">
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="gettext.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">gettext</span></code> — Multilingual internationalization services</a><ul>
-<li class="toctree-l2"><a class="reference internal" href="gettext.html#gnu-gettext-api">GNU <strong class="program">gettext</strong> API</a></li>
+<li class="toctree-l2"><a class="reference internal" href="gettext.html#gnu-gettext-api">GNU <strong class="program">gettext</strong> API</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.bindtextdomain"><code class="docutils literal notranslate"><span class="pre">bindtextdomain()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.textdomain"><code class="docutils literal notranslate"><span class="pre">textdomain()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.gettext"><code class="docutils literal notranslate"><span class="pre">gettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.dgettext"><code class="docutils literal notranslate"><span class="pre">dgettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.ngettext"><code class="docutils literal notranslate"><span class="pre">ngettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.dngettext"><code class="docutils literal notranslate"><span class="pre">dngettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.pgettext"><code class="docutils literal notranslate"><span class="pre">pgettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.dpgettext"><code class="docutils literal notranslate"><span class="pre">dpgettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.npgettext"><code class="docutils literal notranslate"><span class="pre">npgettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.dnpgettext"><code class="docutils literal notranslate"><span class="pre">dnpgettext()</span></code></a></li>
+</ul>
+</li>
 <li class="toctree-l2"><a class="reference internal" href="gettext.html#class-based-api">Class-based API</a><ul>
-<li class="toctree-l3"><a class="reference internal" href="gettext.html#the-nulltranslations-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">NullTranslations</span></code> class</a></li>
-<li class="toctree-l3"><a class="reference internal" href="gettext.html#the-gnutranslations-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">GNUTranslations</span></code> class</a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.find"><code class="docutils literal notranslate"><span class="pre">find()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.translation"><code class="docutils literal notranslate"><span class="pre">translation()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#gettext.install"><code class="docutils literal notranslate"><span class="pre">install()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#the-nulltranslations-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">NullTranslations</span></code> class</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="gettext.html#gettext.NullTranslations"><code class="docutils literal notranslate"><span class="pre">NullTranslations</span></code></a><ul>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations._parse"><code class="docutils literal notranslate"><span class="pre">NullTranslations._parse()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.add_fallback"><code class="docutils literal notranslate"><span class="pre">NullTranslations.add_fallback()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.gettext"><code class="docutils literal notranslate"><span class="pre">NullTranslations.gettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.ngettext"><code class="docutils literal notranslate"><span class="pre">NullTranslations.ngettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.pgettext"><code class="docutils literal notranslate"><span class="pre">NullTranslations.pgettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.npgettext"><code class="docutils literal notranslate"><span class="pre">NullTranslations.npgettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.info"><code class="docutils literal notranslate"><span class="pre">NullTranslations.info()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.charset"><code class="docutils literal notranslate"><span class="pre">NullTranslations.charset()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.NullTranslations.install"><code class="docutils literal notranslate"><span class="pre">NullTranslations.install()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="gettext.html#the-gnutranslations-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">GNUTranslations</span></code> class</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="gettext.html#gettext.GNUTranslations"><code class="docutils literal notranslate"><span class="pre">GNUTranslations</span></code></a><ul>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.GNUTranslations.gettext"><code class="docutils literal notranslate"><span class="pre">GNUTranslations.gettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.GNUTranslations.ngettext"><code class="docutils literal notranslate"><span class="pre">GNUTranslations.ngettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.GNUTranslations.pgettext"><code class="docutils literal notranslate"><span class="pre">GNUTranslations.pgettext()</span></code></a></li>
+<li class="toctree-l5"><a class="reference internal" href="gettext.html#gettext.GNUTranslations.npgettext"><code class="docutils literal notranslate"><span class="pre">GNUTranslations.npgettext()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li class="toctree-l3"><a class="reference internal" href="gettext.html#solaris-message-catalog-support">Solaris message catalog support</a></li>
 <li class="toctree-l3"><a class="reference internal" href="gettext.html#the-catalog-constructor">The Catalog constructor</a></li>
 </ul>
@@ -189,9 +247,59 @@ conventions.</p>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="locale.html"><code class="xref py py-mod docutils literal notranslate"><span class="pre">locale</span></code> — Internationalization services</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.Error"><code class="docutils literal notranslate"><span class="pre">Error</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.setlocale"><code class="docutils literal notranslate"><span class="pre">setlocale()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.localeconv"><code class="docutils literal notranslate"><span class="pre">localeconv()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.nl_langinfo"><code class="docutils literal notranslate"><span class="pre">nl_langinfo()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.CODESET"><code class="docutils literal notranslate"><span class="pre">CODESET</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.D_T_FMT"><code class="docutils literal notranslate"><span class="pre">D_T_FMT</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.D_FMT"><code class="docutils literal notranslate"><span class="pre">D_FMT</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.T_FMT"><code class="docutils literal notranslate"><span class="pre">T_FMT</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.T_FMT_AMPM"><code class="docutils literal notranslate"><span class="pre">T_FMT_AMPM</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.RADIXCHAR"><code class="docutils literal notranslate"><span class="pre">RADIXCHAR</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.THOUSEP"><code class="docutils literal notranslate"><span class="pre">THOUSEP</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.YESEXPR"><code class="docutils literal notranslate"><span class="pre">YESEXPR</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.NOEXPR"><code class="docutils literal notranslate"><span class="pre">NOEXPR</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.CRNCYSTR"><code class="docutils literal notranslate"><span class="pre">CRNCYSTR</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.ERA"><code class="docutils literal notranslate"><span class="pre">ERA</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.ERA_D_T_FMT"><code class="docutils literal notranslate"><span class="pre">ERA_D_T_FMT</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.ERA_D_FMT"><code class="docutils literal notranslate"><span class="pre">ERA_D_FMT</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.ERA_T_FMT"><code class="docutils literal notranslate"><span class="pre">ERA_T_FMT</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.ALT_DIGITS"><code class="docutils literal notranslate"><span class="pre">ALT_DIGITS</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.getdefaultlocale"><code class="docutils literal notranslate"><span class="pre">getdefaultlocale()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.getlocale"><code class="docutils literal notranslate"><span class="pre">getlocale()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.getpreferredencoding"><code class="docutils literal notranslate"><span class="pre">getpreferredencoding()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.getencoding"><code class="docutils literal notranslate"><span class="pre">getencoding()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.normalize"><code class="docutils literal notranslate"><span class="pre">normalize()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.resetlocale"><code class="docutils literal notranslate"><span class="pre">resetlocale()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.strcoll"><code class="docutils literal notranslate"><span class="pre">strcoll()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.strxfrm"><code class="docutils literal notranslate"><span class="pre">strxfrm()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.format_string"><code class="docutils literal notranslate"><span class="pre">format_string()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.format"><code class="docutils literal notranslate"><span class="pre">format()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.currency"><code class="docutils literal notranslate"><span class="pre">currency()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.str"><code class="docutils literal notranslate"><span class="pre">str()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.delocalize"><code class="docutils literal notranslate"><span class="pre">delocalize()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.localize"><code class="docutils literal notranslate"><span class="pre">localize()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.atof"><code class="docutils literal notranslate"><span class="pre">atof()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.atoi"><code class="docutils literal notranslate"><span class="pre">atoi()</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_CTYPE"><code class="docutils literal notranslate"><span class="pre">LC_CTYPE</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_COLLATE"><code class="docutils literal notranslate"><span class="pre">LC_COLLATE</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_TIME"><code class="docutils literal notranslate"><span class="pre">LC_TIME</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_MONETARY"><code class="docutils literal notranslate"><span class="pre">LC_MONETARY</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_MESSAGES"><code class="docutils literal notranslate"><span class="pre">LC_MESSAGES</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_NUMERIC"><code class="docutils literal notranslate"><span class="pre">LC_NUMERIC</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.LC_ALL"><code class="docutils literal notranslate"><span class="pre">LC_ALL</span></code></a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#locale.CHAR_MAX"><code class="docutils literal notranslate"><span class="pre">CHAR_MAX</span></code></a></li>
 <li class="toctree-l2"><a class="reference internal" href="locale.html#background-details-hints-tips-and-caveats">Background, details, hints, tips and caveats</a></li>
 <li class="toctree-l2"><a class="reference internal" href="locale.html#for-extension-writers-and-programs-that-embed-python">For extension writers and programs that embed Python</a></li>
-<li class="toctree-l2"><a class="reference internal" href="locale.html#access-to-message-catalogs">Access to message catalogs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="locale.html#access-to-message-catalogs">Access to message catalogs</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="locale.html#locale.gettext"><code class="docutils literal notranslate"><span class="pre">gettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="locale.html#locale.dgettext"><code class="docutils literal notranslate"><span class="pre">dgettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="locale.html#locale.dcgettext"><code class="docutils literal notranslate"><span class="pre">dcgettext()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="locale.html#locale.textdomain"><code class="docutils literal notranslate"><span class="pre">textdomain()</span></code></a></li>
+<li class="toctree-l3"><a class="reference internal" href="locale.html#locale.bindtextdomain"><code class="docutils literal notranslate"><span class="pre">bindtextdomain()</span></code></a></li>
+</ul>
+</li>
 </ul>
 </li>
 </ul>
@@ -227,6 +335,10 @@ conventions.</p>
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -256,7 +368,7 @@ conventions.</p>
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -266,14 +378,21 @@ conventions.</p>
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -292,11 +411,11 @@ conventions.</p>
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

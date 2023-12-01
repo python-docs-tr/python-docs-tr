@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="traceback — Print or retrieve a stack traceback" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/traceback.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/traceback.py This module provides a standard interface to extract, format and print stack traces of Python programs. It exactly mimics the behavior of the Python interpreter when i..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>traceback — Print or retrieve a stack traceback &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>traceback — Print or retrieve a stack traceback &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,42 +52,106 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">traceback</span></code> — Print or retrieve a stack traceback</a><ul>
-<li><a class="reference internal" href="#tracebackexception-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code> Objects</a></li>
-<li><a class="reference internal" href="#stacksummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code> Objects</a></li>
-<li><a class="reference internal" href="#framesummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameSummary</span></code> Objects</a></li>
+<li><a class="reference internal" href="#traceback.print_tb"><code class="docutils literal notranslate"><span class="pre">print_tb()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_exception"><code class="docutils literal notranslate"><span class="pre">print_exception()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_exc"><code class="docutils literal notranslate"><span class="pre">print_exc()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_last"><code class="docutils literal notranslate"><span class="pre">print_last()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_stack"><code class="docutils literal notranslate"><span class="pre">print_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.extract_tb"><code class="docutils literal notranslate"><span class="pre">extract_tb()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.extract_stack"><code class="docutils literal notranslate"><span class="pre">extract_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_list"><code class="docutils literal notranslate"><span class="pre">format_list()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_exception_only"><code class="docutils literal notranslate"><span class="pre">format_exception_only()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_exception"><code class="docutils literal notranslate"><span class="pre">format_exception()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_exc"><code class="docutils literal notranslate"><span class="pre">format_exc()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_tb"><code class="docutils literal notranslate"><span class="pre">format_tb()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_stack"><code class="docutils literal notranslate"><span class="pre">format_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.clear_frames"><code class="docutils literal notranslate"><span class="pre">clear_frames()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.walk_stack"><code class="docutils literal notranslate"><span class="pre">walk_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.walk_tb"><code class="docutils literal notranslate"><span class="pre">walk_tb()</span></code></a></li>
+<li><a class="reference internal" href="#tracebackexception-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code> Objects</a><ul>
+<li><a class="reference internal" href="#traceback.TracebackException"><code class="docutils literal notranslate"><span class="pre">TracebackException</span></code></a><ul>
+<li><a class="reference internal" href="#traceback.TracebackException.__cause__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__cause__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.__context__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__context__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.exceptions"><code class="docutils literal notranslate"><span class="pre">TracebackException.exceptions</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.__suppress_context__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__suppress_context__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.__notes__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__notes__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.stack"><code class="docutils literal notranslate"><span class="pre">TracebackException.stack</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.exc_type"><code class="docutils literal notranslate"><span class="pre">TracebackException.exc_type</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.filename"><code class="docutils literal notranslate"><span class="pre">TracebackException.filename</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.lineno"><code class="docutils literal notranslate"><span class="pre">TracebackException.lineno</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.end_lineno"><code class="docutils literal notranslate"><span class="pre">TracebackException.end_lineno</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.text"><code class="docutils literal notranslate"><span class="pre">TracebackException.text</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.offset"><code class="docutils literal notranslate"><span class="pre">TracebackException.offset</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.end_offset"><code class="docutils literal notranslate"><span class="pre">TracebackException.end_offset</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.msg"><code class="docutils literal notranslate"><span class="pre">TracebackException.msg</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.from_exception"><code class="docutils literal notranslate"><span class="pre">TracebackException.from_exception()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.print"><code class="docutils literal notranslate"><span class="pre">TracebackException.print()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.format"><code class="docutils literal notranslate"><span class="pre">TracebackException.format()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.format_exception_only"><code class="docutils literal notranslate"><span class="pre">TracebackException.format_exception_only()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#stacksummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code> Objects</a><ul>
+<li><a class="reference internal" href="#traceback.StackSummary"><code class="docutils literal notranslate"><span class="pre">StackSummary</span></code></a><ul>
+<li><a class="reference internal" href="#traceback.StackSummary.extract"><code class="docutils literal notranslate"><span class="pre">StackSummary.extract()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.StackSummary.from_list"><code class="docutils literal notranslate"><span class="pre">StackSummary.from_list()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.StackSummary.format"><code class="docutils literal notranslate"><span class="pre">StackSummary.format()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.StackSummary.format_frame_summary"><code class="docutils literal notranslate"><span class="pre">StackSummary.format_frame_summary()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#framesummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameSummary</span></code> Objects</a><ul>
+<li><a class="reference internal" href="#traceback.FrameSummary"><code class="docutils literal notranslate"><span class="pre">FrameSummary</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#traceback-examples">Traceback Examples</a></li>
 </ul>
 </li>
@@ -146,7 +210,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -157,14 +221,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -175,7 +246,7 @@
           <div class="body" role="main">
             
   <section id="module-traceback">
-<span id="traceback-print-or-retrieve-a-stack-traceback"></span><h1><a class="reference internal" href="#module-traceback" title="traceback: Print or retrieve a stack traceback."><code class="xref py py-mod docutils literal notranslate"><span class="pre">traceback</span></code></a> — Print or retrieve a stack traceback<a class="headerlink" href="#module-traceback" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="traceback-print-or-retrieve-a-stack-traceback"></span><h1><a class="reference internal" href="#module-traceback" title="traceback: Print or retrieve a stack traceback."><code class="xref py py-mod docutils literal notranslate"><span class="pre">traceback</span></code></a> — Print or retrieve a stack traceback<a class="headerlink" href="#module-traceback" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/traceback.py">Lib/traceback.py</a></p>
 <hr class="docutils" />
 <p>This module provides a standard interface to extract, format and print stack
@@ -311,17 +382,20 @@ text line is not <code class="docutils literal notranslate"><span class="pre">No
 <span class="sig-prename descclassname"><span class="pre">traceback.</span></span><span class="sig-name descname"><span class="pre">format_exception_only</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">exc</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">/</span></span></em><span class="optional">[</span>, <em class="sig-param"><span class="n"><span class="pre">value</span></span></em><span class="optional">]</span><span class="sig-paren">)</span><a class="headerlink" href="#traceback.format_exception_only" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Format the exception part of a traceback using an exception value such as
 given by <code class="docutils literal notranslate"><span class="pre">sys.last_value</span></code>.  The return value is a list of strings, each
-ending in a newline.  Normally, the list contains a single string; however,
-for <a class="reference internal" href="exceptions.html#SyntaxError" title="SyntaxError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SyntaxError</span></code></a> exceptions, it contains several lines that (when
-printed) display detailed information about where the syntax error occurred.
-The message indicating which exception occurred is the always last string in
-the list.</p>
+ending in a newline.  The list contains the exception’s message, which is
+normally a single string; however, for <a class="reference internal" href="exceptions.html#SyntaxError" title="SyntaxError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SyntaxError</span></code></a> exceptions, it
+contains several lines that (when printed) display detailed information
+about where the syntax error occurred. Following the message, the list
+contains the exception’s <a class="reference internal" href="exceptions.html#BaseException.__notes__" title="BaseException.__notes__"><code class="xref py py-attr docutils literal notranslate"><span class="pre">notes</span></code></a>.</p>
 <p>Since Python 3.10, instead of passing <em>value</em>, an exception object
 can be passed as the first argument.  If <em>value</em> is provided, the first
 argument is ignored in order to provide backwards compatibility.</p>
 <div class="versionchanged">
 <p><span class="versionmodified changed">3.10 sürümünde değişti: </span>The <em>etype</em> parameter has been renamed to <em>exc</em> and is now
 positional-only.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11 sürümünde değişti: </span>The returned list now includes any notes attached to the exception.</p>
 </div>
 </dd></dl>
 
@@ -394,7 +468,7 @@ for each frame. This helper is used with <a class="reference internal" href="#tr
 
 <p>The module also defines the following classes:</p>
 <section id="tracebackexception-objects">
-<h2><a class="reference internal" href="#traceback.TracebackException" title="traceback.TracebackException"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code></a> Objects<a class="headerlink" href="#tracebackexception-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><a class="reference internal" href="#traceback.TracebackException" title="traceback.TracebackException"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code></a> Objects<a class="headerlink" href="#tracebackexception-objects" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.5 sürümünde geldi.</span></p>
 </div>
@@ -402,7 +476,7 @@ for each frame. This helper is used with <a class="reference internal" href="#tr
 capture data for later printing in a lightweight fashion.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="traceback.TracebackException">
-<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">traceback.</span></span><span class="sig-name descname"><span class="pre">TracebackException</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">exc_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exc_value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exc_traceback</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lookup_lines</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">capture_locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">compact</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#traceback.TracebackException" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<em class="property"><span class="pre">class</span><span class="w"> </span></em><span class="sig-prename descclassname"><span class="pre">traceback.</span></span><span class="sig-name descname"><span class="pre">TracebackException</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">exc_type</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exc_value</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">exc_traceback</span></span></em>, <em class="sig-param"><span class="o"><span class="pre">*</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">limit</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">lookup_lines</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">True</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">capture_locals</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">compact</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_group_width</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">15</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">max_group_depth</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#traceback.TracebackException" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Capture an exception for later rendering. <em>limit</em>, <em>lookup_lines</em> and
 <em>capture_locals</em> are as for the <a class="reference internal" href="#traceback.StackSummary" title="traceback.StackSummary"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code></a> class.</p>
 <p>If <em>compact</em> is true, only data that is required by <a class="reference internal" href="#traceback.TracebackException" title="traceback.TracebackException"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code></a>’s
@@ -410,6 +484,17 @@ capture data for later printing in a lightweight fashion.</p>
 <code class="docutils literal notranslate"><span class="pre">__context__</span></code> field is calculated only if <code class="docutils literal notranslate"><span class="pre">__cause__</span></code> is <code class="docutils literal notranslate"><span class="pre">None</span></code> and
 <code class="docutils literal notranslate"><span class="pre">__suppress_context__</span></code> is false.</p>
 <p>Note that when locals are captured, they are also shown in the traceback.</p>
+<p><em>max_group_width</em> and <em>max_group_depth</em> control the formatting of exception
+groups (see <a class="reference internal" href="exceptions.html#BaseExceptionGroup" title="BaseExceptionGroup"><code class="xref py py-exc docutils literal notranslate"><span class="pre">BaseExceptionGroup</span></code></a>). The depth refers to the nesting
+level of the group, and the width refers to the size of a single exception
+group’s exceptions array. The formatted output is truncated when either
+limit is exceeded.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.10 sürümünde değişti: </span>Added the <em>compact</em> parameter.</p>
+</div>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11 sürümünde değişti: </span>Added the <em>max_group_width</em> and <em>max_group_depth</em> parameters.</p>
+</div>
 <dl class="py attribute">
 <dt class="sig sig-object py" id="traceback.TracebackException.__cause__">
 <span class="sig-name descname"><span class="pre">__cause__</span></span><a class="headerlink" href="#traceback.TracebackException.__cause__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
@@ -420,6 +505,17 @@ capture data for later printing in a lightweight fashion.</p>
 <dt class="sig sig-object py" id="traceback.TracebackException.__context__">
 <span class="sig-name descname"><span class="pre">__context__</span></span><a class="headerlink" href="#traceback.TracebackException.__context__" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>A <a class="reference internal" href="#traceback.TracebackException" title="traceback.TracebackException"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code></a> of the original <code class="docutils literal notranslate"><span class="pre">__context__</span></code>.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="traceback.TracebackException.exceptions">
+<span class="sig-name descname"><span class="pre">exceptions</span></span><a class="headerlink" href="#traceback.TracebackException.exceptions" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>If <code class="docutils literal notranslate"><span class="pre">self</span></code> represents an <a class="reference internal" href="exceptions.html#ExceptionGroup" title="ExceptionGroup"><code class="xref py py-exc docutils literal notranslate"><span class="pre">ExceptionGroup</span></code></a>, this field holds a list of
+<a class="reference internal" href="#traceback.TracebackException" title="traceback.TracebackException"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code></a> instances representing the nested exceptions.
+Otherwise it is <code class="docutils literal notranslate"><span class="pre">None</span></code>.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">3.11 sürümünde geldi.</span></p>
+</div>
 </dd></dl>
 
 <dl class="py attribute">
@@ -464,6 +560,16 @@ is it formatted in the traceback after the exception string.</p>
 </dd></dl>
 
 <dl class="py attribute">
+<dt class="sig sig-object py" id="traceback.TracebackException.end_lineno">
+<span class="sig-name descname"><span class="pre">end_lineno</span></span><a class="headerlink" href="#traceback.TracebackException.end_lineno" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>For syntax errors - the end line number where the error occurred.
+Can be <code class="docutils literal notranslate"><span class="pre">None</span></code> if not present.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
+</div>
+</dd></dl>
+
+<dl class="py attribute">
 <dt class="sig sig-object py" id="traceback.TracebackException.text">
 <span class="sig-name descname"><span class="pre">text</span></span><a class="headerlink" href="#traceback.TracebackException.text" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>For syntax errors - the text where the error occurred.</p>
@@ -473,6 +579,16 @@ is it formatted in the traceback after the exception string.</p>
 <dt class="sig sig-object py" id="traceback.TracebackException.offset">
 <span class="sig-name descname"><span class="pre">offset</span></span><a class="headerlink" href="#traceback.TracebackException.offset" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>For syntax errors - the offset into the text where the error occurred.</p>
+</dd></dl>
+
+<dl class="py attribute">
+<dt class="sig sig-object py" id="traceback.TracebackException.end_offset">
+<span class="sig-name descname"><span class="pre">end_offset</span></span><a class="headerlink" href="#traceback.TracebackException.end_offset" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<dd><p>For syntax errors - the end offset into the text where the error occurred.
+Can be <code class="docutils literal notranslate"><span class="pre">None</span></code> if not present.</p>
+<div class="versionadded">
+<p><span class="versionmodified added">3.10 sürümünde geldi.</span></p>
+</div>
 </dd></dl>
 
 <dl class="py attribute">
@@ -508,8 +624,6 @@ be formatted.</p>
 <p>The return value is a generator of strings, each ending in a newline and
 some containing internal newlines. <a class="reference internal" href="#traceback.print_exception" title="traceback.print_exception"><code class="xref py py-func docutils literal notranslate"><span class="pre">print_exception()</span></code></a>
 is a wrapper around this method which just prints the lines to a file.</p>
-<p>The message indicating which exception occurred is always the last
-string in the output.</p>
 </dd></dl>
 
 <dl class="py method">
@@ -517,22 +631,21 @@ string in the output.</p>
 <span class="sig-name descname"><span class="pre">format_exception_only</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="headerlink" href="#traceback.TracebackException.format_exception_only" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Format the exception part of the traceback.</p>
 <p>The return value is a generator of strings, each ending in a newline.</p>
-<p>Normally, the generator emits a single string; however, for
-<a class="reference internal" href="exceptions.html#SyntaxError" title="SyntaxError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SyntaxError</span></code></a> exceptions, it emits several lines that (when
-printed) display detailed information about where the syntax
-error occurred.</p>
-<p>The message indicating which exception occurred is always the last
-string in the output.</p>
+<p>The generator emits the exception’s message followed by its notes
+(if it has any). The exception message is normally a single string;
+however, for <a class="reference internal" href="exceptions.html#SyntaxError" title="SyntaxError"><code class="xref py py-exc docutils literal notranslate"><span class="pre">SyntaxError</span></code></a> exceptions, it consists of several
+lines that (when printed) display detailed information about where
+the syntax error occurred.</p>
+<div class="versionchanged">
+<p><span class="versionmodified changed">3.11 sürümünde değişti: </span>The exception’s notes are now included in the output.</p>
+</div>
 </dd></dl>
 
-<div class="versionchanged">
-<p><span class="versionmodified changed">3.10 sürümünde değişti: </span>Added the <em>compact</em> parameter.</p>
-</div>
 </dd></dl>
 
 </section>
 <section id="stacksummary-objects">
-<h2><a class="reference internal" href="#traceback.StackSummary" title="traceback.StackSummary"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code></a> Objects<a class="headerlink" href="#stacksummary-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><a class="reference internal" href="#traceback.StackSummary" title="traceback.StackSummary"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code></a> Objects<a class="headerlink" href="#stacksummary-objects" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.5 sürümünde geldi.</span></p>
 </div>
@@ -594,7 +707,7 @@ frame is omitted from the output.</p>
 
 </section>
 <section id="framesummary-objects">
-<h2><a class="reference internal" href="#traceback.FrameSummary" title="traceback.FrameSummary"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameSummary</span></code></a> Objects<a class="headerlink" href="#framesummary-objects" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<h2><a class="reference internal" href="#traceback.FrameSummary" title="traceback.FrameSummary"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameSummary</span></code></a> Objects<a class="headerlink" href="#framesummary-objects" title="Permalink to this heading">¶</a></h2>
 <div class="versionadded">
 <p><span class="versionmodified added">3.5 sürümünde geldi.</span></p>
 </div>
@@ -615,7 +728,7 @@ summary for later display.</p>
 
 </section>
 <section id="traceback-examples">
-<span id="traceback-example"></span><h2>Traceback Examples<a class="headerlink" href="#traceback-examples" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="traceback-example"></span><h2>Traceback Examples<a class="headerlink" href="#traceback-examples" title="Permalink to this heading">¶</a></h2>
 <p>This simple example implements a basic read-eval-print loop, similar to (but
 less useful than) the standard Python interactive interpreter loop.  For a more
 complete implementation of the interpreter loop, refer to the <a class="reference internal" href="code.html#module-code" title="code: Facilities to implement read-eval-print loops."><code class="xref py py-mod docutils literal notranslate"><span class="pre">code</span></code></a>
@@ -639,7 +752,7 @@ module.</p>
 </div>
 <p>The following example demonstrates the different ways to print and format the
 exception and traceback:</p>
-<div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">sys</span><span class="o">,</span> <span class="nn">traceback</span>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">import</span> <span class="nn">sys</span><span class="o">,</span> <span class="nn">traceback</span>
 
 <span class="k">def</span> <span class="nf">lumberjack</span><span class="p">():</span>
     <span class="n">bright_side_of_life</span><span class="p">()</span>
@@ -734,7 +847,7 @@ IndexError: tuple index out of range
 </pre></div>
 </div>
 <p>This last example demonstrates the final few formatting functions:</p>
-<div class="highlight-pycon3 notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">traceback</span>
+<div class="highlight-pycon notranslate"><div class="highlight"><pre><span></span><span class="gp">&gt;&gt;&gt; </span><span class="kn">import</span> <span class="nn">traceback</span>
 <span class="gp">&gt;&gt;&gt; </span><span class="n">traceback</span><span class="o">.</span><span class="n">format_list</span><span class="p">([(</span><span class="s1">&#39;spam.py&#39;</span><span class="p">,</span> <span class="mi">3</span><span class="p">,</span> <span class="s1">&#39;&lt;module&gt;&#39;</span><span class="p">,</span> <span class="s1">&#39;spam.eggs()&#39;</span><span class="p">),</span>
 <span class="gp">... </span>                       <span class="p">(</span><span class="s1">&#39;eggs.py&#39;</span><span class="p">,</span> <span class="mi">42</span><span class="p">,</span> <span class="s1">&#39;eggs&#39;</span><span class="p">,</span> <span class="s1">&#39;return &quot;bacon&quot;&#39;</span><span class="p">)])</span>
 <span class="go">[&#39;  File &quot;spam.py&quot;, line 3, in &lt;module&gt;\n    spam.eggs()\n&#39;,</span>
@@ -758,9 +871,60 @@ IndexError: tuple index out of range
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#"><code class="xref py py-mod docutils literal notranslate"><span class="pre">traceback</span></code> — Print or retrieve a stack traceback</a><ul>
-<li><a class="reference internal" href="#tracebackexception-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code> Objects</a></li>
-<li><a class="reference internal" href="#stacksummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code> Objects</a></li>
-<li><a class="reference internal" href="#framesummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameSummary</span></code> Objects</a></li>
+<li><a class="reference internal" href="#traceback.print_tb"><code class="docutils literal notranslate"><span class="pre">print_tb()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_exception"><code class="docutils literal notranslate"><span class="pre">print_exception()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_exc"><code class="docutils literal notranslate"><span class="pre">print_exc()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_last"><code class="docutils literal notranslate"><span class="pre">print_last()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.print_stack"><code class="docutils literal notranslate"><span class="pre">print_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.extract_tb"><code class="docutils literal notranslate"><span class="pre">extract_tb()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.extract_stack"><code class="docutils literal notranslate"><span class="pre">extract_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_list"><code class="docutils literal notranslate"><span class="pre">format_list()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_exception_only"><code class="docutils literal notranslate"><span class="pre">format_exception_only()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_exception"><code class="docutils literal notranslate"><span class="pre">format_exception()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_exc"><code class="docutils literal notranslate"><span class="pre">format_exc()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_tb"><code class="docutils literal notranslate"><span class="pre">format_tb()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.format_stack"><code class="docutils literal notranslate"><span class="pre">format_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.clear_frames"><code class="docutils literal notranslate"><span class="pre">clear_frames()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.walk_stack"><code class="docutils literal notranslate"><span class="pre">walk_stack()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.walk_tb"><code class="docutils literal notranslate"><span class="pre">walk_tb()</span></code></a></li>
+<li><a class="reference internal" href="#tracebackexception-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">TracebackException</span></code> Objects</a><ul>
+<li><a class="reference internal" href="#traceback.TracebackException"><code class="docutils literal notranslate"><span class="pre">TracebackException</span></code></a><ul>
+<li><a class="reference internal" href="#traceback.TracebackException.__cause__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__cause__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.__context__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__context__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.exceptions"><code class="docutils literal notranslate"><span class="pre">TracebackException.exceptions</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.__suppress_context__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__suppress_context__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.__notes__"><code class="docutils literal notranslate"><span class="pre">TracebackException.__notes__</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.stack"><code class="docutils literal notranslate"><span class="pre">TracebackException.stack</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.exc_type"><code class="docutils literal notranslate"><span class="pre">TracebackException.exc_type</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.filename"><code class="docutils literal notranslate"><span class="pre">TracebackException.filename</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.lineno"><code class="docutils literal notranslate"><span class="pre">TracebackException.lineno</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.end_lineno"><code class="docutils literal notranslate"><span class="pre">TracebackException.end_lineno</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.text"><code class="docutils literal notranslate"><span class="pre">TracebackException.text</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.offset"><code class="docutils literal notranslate"><span class="pre">TracebackException.offset</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.end_offset"><code class="docutils literal notranslate"><span class="pre">TracebackException.end_offset</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.msg"><code class="docutils literal notranslate"><span class="pre">TracebackException.msg</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.from_exception"><code class="docutils literal notranslate"><span class="pre">TracebackException.from_exception()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.print"><code class="docutils literal notranslate"><span class="pre">TracebackException.print()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.format"><code class="docutils literal notranslate"><span class="pre">TracebackException.format()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.TracebackException.format_exception_only"><code class="docutils literal notranslate"><span class="pre">TracebackException.format_exception_only()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#stacksummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">StackSummary</span></code> Objects</a><ul>
+<li><a class="reference internal" href="#traceback.StackSummary"><code class="docutils literal notranslate"><span class="pre">StackSummary</span></code></a><ul>
+<li><a class="reference internal" href="#traceback.StackSummary.extract"><code class="docutils literal notranslate"><span class="pre">StackSummary.extract()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.StackSummary.from_list"><code class="docutils literal notranslate"><span class="pre">StackSummary.from_list()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.StackSummary.format"><code class="docutils literal notranslate"><span class="pre">StackSummary.format()</span></code></a></li>
+<li><a class="reference internal" href="#traceback.StackSummary.format_frame_summary"><code class="docutils literal notranslate"><span class="pre">StackSummary.format_frame_summary()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#framesummary-objects"><code class="xref py py-class docutils literal notranslate"><span class="pre">FrameSummary</span></code> Objects</a><ul>
+<li><a class="reference internal" href="#traceback.FrameSummary"><code class="docutils literal notranslate"><span class="pre">FrameSummary</span></code></a></li>
+</ul>
+</li>
 <li><a class="reference internal" href="#traceback-examples">Traceback Examples</a></li>
 </ul>
 </li>
@@ -789,6 +953,10 @@ IndexError: tuple index out of range
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -818,7 +986,7 @@ IndexError: tuple index out of range
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -829,14 +997,21 @@ IndexError: tuple index out of range
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -855,11 +1030,11 @@ IndexError: tuple index out of range
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

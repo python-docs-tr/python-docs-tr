@@ -4,7 +4,7 @@
 <html lang="tr">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.17.1: http://docutils.sourceforge.net/" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="generator" content="Docutils 0.19: https://docutils.sourceforge.io/" />
 <meta property="og:title" content="The Python Profilers" />
 <meta property="og:type" content="website" />
 <meta property="og:url" content="https://docs.python.org/3/library/profile.html" />
@@ -13,25 +13,25 @@
 <meta property="og:image" content="https://docs.python.org/3/_static/og-image.png" />
 <meta property="og:image:alt" content="Python documentation" />
 <meta name="description" content="Source code: Lib/profile.py and Lib/pstats.py Introduction to the profilers: cProfile and profile provide deterministic profiling of Python programs. A profile is a set of statistics that describes..." />
-<meta property="og:image:width" content="200">
-<meta property="og:image:height" content="200">
-<meta name="theme-color" content="#3776ab">
+<meta property="og:image:width" content="200" />
+<meta property="og:image:height" content="200" />
+<meta name="theme-color" content="#3776ab" />
 
-    <title>The Python Profilers &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Python Profilers &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="../_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="../_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="../_static/pygments_dark.css" />
     
     <script data-url_root="../" id="documentation_options" src="../_static/documentation_options.js"></script>
-    <script src="../_static/jquery.js"></script>
-    <script src="../_static/underscore.js"></script>
     <script src="../_static/doctools.js"></script>
+    <script src="../_static/sphinx_highlight.js"></script>
     <script src="../_static/translations.js"></script>
     
     <script src="../_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="../_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="../about.html" />
     <link rel="index" title="Dizin" href="../genindex.html" />
@@ -52,43 +52,85 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
+<link rel="stylesheet" href="../_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="../_static/py.svg" />
             <script type="text/javascript" src="../_static/copybutton.js"></script>
-            <script type="text/javascript" src="../_static/menu.js"></script> 
+            <script type="text/javascript" src="../_static/menu.js"></script>
+            <script type="text/javascript" src="../_static/search-focus.js"></script>
+            <script type="text/javascript" src="../_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="../_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="../search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="../_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="../search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
   <div>
     <h3><a href="../contents.html">İçindekiler</a></h3>
     <ul>
 <li><a class="reference internal" href="#">The Python Profilers</a><ul>
 <li><a class="reference internal" href="#introduction-to-the-profilers">Introduction to the profilers</a></li>
 <li><a class="reference internal" href="#instant-user-s-manual">Instant User’s Manual</a></li>
-<li><a class="reference internal" href="#module-cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code> and <code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code> Module Reference</a></li>
-<li><a class="reference internal" href="#the-stats-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code> Class</a></li>
+<li><a class="reference internal" href="#module-cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code> and <code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code> Module Reference</a><ul>
+<li><a class="reference internal" href="#profile.run"><code class="docutils literal notranslate"><span class="pre">run()</span></code></a></li>
+<li><a class="reference internal" href="#profile.runctx"><code class="docutils literal notranslate"><span class="pre">runctx()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile"><code class="docutils literal notranslate"><span class="pre">Profile</span></code></a><ul>
+<li><a class="reference internal" href="#profile.Profile.enable"><code class="docutils literal notranslate"><span class="pre">Profile.enable()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.disable"><code class="docutils literal notranslate"><span class="pre">Profile.disable()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.create_stats"><code class="docutils literal notranslate"><span class="pre">Profile.create_stats()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.print_stats"><code class="docutils literal notranslate"><span class="pre">Profile.print_stats()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.dump_stats"><code class="docutils literal notranslate"><span class="pre">Profile.dump_stats()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.run"><code class="docutils literal notranslate"><span class="pre">Profile.run()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.runctx"><code class="docutils literal notranslate"><span class="pre">Profile.runctx()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.runcall"><code class="docutils literal notranslate"><span class="pre">Profile.runcall()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#the-stats-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code> Class</a><ul>
+<li><a class="reference internal" href="#pstats.Stats"><code class="docutils literal notranslate"><span class="pre">Stats</span></code></a><ul>
+<li><a class="reference internal" href="#pstats.Stats.strip_dirs"><code class="docutils literal notranslate"><span class="pre">Stats.strip_dirs()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.add"><code class="docutils literal notranslate"><span class="pre">Stats.add()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.dump_stats"><code class="docutils literal notranslate"><span class="pre">Stats.dump_stats()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.sort_stats"><code class="docutils literal notranslate"><span class="pre">Stats.sort_stats()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.reverse_order"><code class="docutils literal notranslate"><span class="pre">Stats.reverse_order()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.print_stats"><code class="docutils literal notranslate"><span class="pre">Stats.print_stats()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.print_callers"><code class="docutils literal notranslate"><span class="pre">Stats.print_callers()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.print_callees"><code class="docutils literal notranslate"><span class="pre">Stats.print_callees()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.get_stats_profile"><code class="docutils literal notranslate"><span class="pre">Stats.get_stats_profile()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#what-is-deterministic-profiling">What Is Deterministic Profiling?</a></li>
 <li><a class="reference internal" href="#limitations">Limitations</a></li>
 <li><a class="reference internal" href="#calibration">Calibration</a></li>
@@ -150,7 +192,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -161,14 +203,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -179,11 +228,11 @@
           <div class="body" role="main">
             
   <section id="the-python-profilers">
-<span id="profile"></span><h1>The Python Profilers<a class="headerlink" href="#the-python-profilers" title="Bu başlık için kalıcı bağlantı">¶</a></h1>
+<span id="profile"></span><h1>The Python Profilers<a class="headerlink" href="#the-python-profilers" title="Permalink to this heading">¶</a></h1>
 <p><strong>Source code:</strong> <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/profile.py">Lib/profile.py</a> and <a class="reference external" href="https://github.com/python/cpython/tree/3.11/Lib/pstats.py">Lib/pstats.py</a></p>
 <hr class="docutils" />
 <section id="introduction-to-the-profilers">
-<span id="profiler-introduction"></span><h2>Introduction to the profilers<a class="headerlink" href="#introduction-to-the-profilers" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profiler-introduction"></span><h2>Introduction to the profilers<a class="headerlink" href="#introduction-to-the-profilers" title="Permalink to this heading">¶</a></h2>
 <p id="index-0"><a class="reference internal" href="#module-cProfile" title="cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code></a> and <a class="reference internal" href="#module-profile" title="profile: Python source profiler."><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code></a> provide <em class="dfn">deterministic profiling</em> of
 Python programs. A <em class="dfn">profile</em> is a set of statistics that describes how
 often and for how long various parts of the program executed. These statistics
@@ -211,7 +260,7 @@ Python one.</p>
 </div>
 </section>
 <section id="instant-user-s-manual">
-<span id="profile-instant"></span><h2>Instant User’s Manual<a class="headerlink" href="#instant-user-s-manual" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profile-instant"></span><h2>Instant User’s Manual<a class="headerlink" href="#instant-user-s-manual" title="Permalink to this heading">¶</a></h2>
 <p>This section is provided for users that “don’t want to read the manual.” It
 provides a very brief overview, and allows a user to rapidly perform profiling
 on an existing application.</p>
@@ -242,7 +291,7 @@ the following:</p>
 </div>
 <p>The first line indicates that 214 calls were monitored.  Of those calls, 207
 were <em class="dfn">primitive</em>, meaning that the call was not induced via recursion. The
-next line: <code class="docutils literal notranslate"><span class="pre">Ordered</span> <span class="pre">by:</span> <span class="pre">cumulative</span> <span class="pre">name</span></code>, indicates that the text string in the
+next line: <code class="docutils literal notranslate"><span class="pre">Ordered</span> <span class="pre">by:</span> <span class="pre">cumulative</span> <span class="pre">time</span></code>, indicates that the text string in the
 far right column was used to sort the output. The column headings include:</p>
 <dl class="simple">
 <dt>ncalls</dt><dd><p>for the number of calls.</p>
@@ -355,12 +404,12 @@ reading and examining profile dumps.  It has a simple line-oriented interface
 (implemented using <a class="reference internal" href="cmd.html#module-cmd" title="cmd: Build line-oriented command interpreters."><code class="xref py py-mod docutils literal notranslate"><span class="pre">cmd</span></code></a>) and interactive help.</p>
 </section>
 <section id="module-cProfile">
-<span id="profile-and-cprofile-module-reference"></span><h2><a class="reference internal" href="#module-profile" title="profile: Python source profiler."><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code></a> and <a class="reference internal" href="#module-cProfile" title="cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code></a> Module Reference<a class="headerlink" href="#module-cProfile" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profile-and-cprofile-module-reference"></span><h2><a class="reference internal" href="#module-profile" title="profile: Python source profiler."><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code></a> and <a class="reference internal" href="#module-cProfile" title="cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code></a> Module Reference<a class="headerlink" href="#module-cProfile" title="Permalink to this heading">¶</a></h2>
 <span class="target" id="module-profile"></span><p>Both the <a class="reference internal" href="#module-profile" title="profile: Python source profiler."><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code></a> and <a class="reference internal" href="#module-cProfile" title="cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code></a> modules provide the following
 functions:</p>
 <dl class="py function">
 <dt class="sig sig-object py" id="profile.run">
-<span class="sig-prename descclassname"><span class="pre">profile.</span></span><span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">command</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sort</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#profile.run" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">profile.</span></span><span class="sig-name descname"><span class="pre">run</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">command</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sort</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#profile.run" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>This function takes a single argument that can be passed to the <a class="reference internal" href="functions.html#exec" title="exec"><code class="xref py py-func docutils literal notranslate"><span class="pre">exec()</span></code></a>
 function, and an optional file name.  In all cases this routine executes:</p>
 <div class="highlight-python3 notranslate"><div class="highlight"><pre><span></span><span class="n">exec</span><span class="p">(</span><span class="n">command</span><span class="p">,</span> <span class="n">__main__</span><span class="o">.</span><span class="vm">__dict__</span><span class="p">,</span> <span class="n">__main__</span><span class="o">.</span><span class="vm">__dict__</span><span class="p">)</span>
@@ -375,7 +424,7 @@ results are sorted.</p>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="profile.runctx">
-<span class="sig-prename descclassname"><span class="pre">profile.</span></span><span class="sig-name descname"><span class="pre">runctx</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">command</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sort</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#profile.runctx" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-prename descclassname"><span class="pre">profile.</span></span><span class="sig-name descname"><span class="pre">runctx</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">command</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">globals</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">locals</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">filename</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">None</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sort</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#profile.runctx" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>This function is similar to <a class="reference internal" href="#profile.run" title="profile.run"><code class="xref py py-func docutils literal notranslate"><span class="pre">run()</span></code></a>, with added arguments to supply the
 globals and locals dictionaries for the <em>command</em> string. This routine
 executes:</p>
@@ -445,7 +494,7 @@ as the current profile.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="profile.Profile.print_stats">
-<span class="sig-name descname"><span class="pre">print_stats</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sort</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-</span> <span class="pre">1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#profile.Profile.print_stats" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
+<span class="sig-name descname"><span class="pre">print_stats</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">sort</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">-1</span></span></em><span class="sig-paren">)</span><a class="headerlink" href="#profile.Profile.print_stats" title="Bu tanım için kalıcı bağlantı">¶</a></dt>
 <dd><p>Create a <a class="reference internal" href="#pstats.Stats" title="pstats.Stats"><code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code></a> object based on the current
 profile and print the results to stdout.</p>
 </dd></dl>
@@ -483,7 +532,7 @@ during the called command/function execution) no profiling results will be
 printed.</p>
 </section>
 <section id="the-stats-class">
-<span id="profile-stats"></span><h2>The <code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code> Class<a class="headerlink" href="#the-stats-class" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profile-stats"></span><h2>The <code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code> Class<a class="headerlink" href="#the-stats-class" title="Permalink to this heading">¶</a></h2>
 <p>Analysis of the profiler data is done using the <a class="reference internal" href="#pstats.Stats" title="pstats.Stats"><code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code></a> class.</p>
 <span class="target" id="module-pstats"></span><dl class="py class">
 <dt class="sig sig-object py" id="pstats.Stats">
@@ -557,11 +606,6 @@ all the entries according to their function name, and resolve all ties
 long as the abbreviation is unambiguous.</p>
 <p>The following are the valid string and SortKey:</p>
 <table class="docutils align-default">
-<colgroup>
-<col style="width: 30%" />
-<col style="width: 34%" />
-<col style="width: 36%" />
-</colgroup>
 <thead>
 <tr class="row-odd"><th class="head"><p>Valid String Arg</p></th>
 <th class="head"><p>Valid enum Arg</p></th>
@@ -732,7 +776,7 @@ Added the following function: get_stats_profile.</p>
 
 </section>
 <section id="what-is-deterministic-profiling">
-<span id="deterministic-profiling"></span><h2>What Is Deterministic Profiling?<a class="headerlink" href="#what-is-deterministic-profiling" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="deterministic-profiling"></span><h2>What Is Deterministic Profiling?<a class="headerlink" href="#what-is-deterministic-profiling" title="Permalink to this heading">¶</a></h2>
 <p><em class="dfn">Deterministic profiling</em> is meant to reflect the fact that all <em>function
 call</em>, <em>function return</em>, and <em>exception</em> events are monitored, and precise
 timings are made for the intervals between these events (during which time the
@@ -759,7 +803,7 @@ implementations of algorithms to be directly compared to iterative
 implementations.</p>
 </section>
 <section id="limitations">
-<span id="profile-limitations"></span><h2>Limitations<a class="headerlink" href="#limitations" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profile-limitations"></span><h2>Limitations<a class="headerlink" href="#limitations" title="Permalink to this heading">¶</a></h2>
 <p>One limitation has to do with accuracy of timing information. There is a
 fundamental problem with deterministic profilers involving accuracy.  The most
 obvious restriction is that the underlying “clock” is only ticking at a rate
@@ -787,7 +831,7 @@ the profile.  They should <em>only</em> appear if you have calibrated your profi
 and the results are actually better than without calibration.</p>
 </section>
 <section id="calibration">
-<span id="profile-calibration"></span><h2>Calibration<a class="headerlink" href="#calibration" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profile-calibration"></span><h2>Calibration<a class="headerlink" href="#calibration" title="Permalink to this heading">¶</a></h2>
 <p>The profiler of the <a class="reference internal" href="#module-profile" title="profile: Python source profiler."><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code></a> module subtracts a constant from each event
 handling time to compensate for the overhead of calling the time function, and
 socking away the results.  By default, the constant is 0. The following
@@ -825,7 +869,7 @@ have to pass 100000, or even 1000000, to get consistent results.</p>
 your results will “less often” show up as negative in profile statistics.</p>
 </section>
 <section id="using-a-custom-timer">
-<span id="profile-timers"></span><h2>Using a custom timer<a class="headerlink" href="#using-a-custom-timer" title="Bu başlık için kalıcı bağlantı">¶</a></h2>
+<span id="profile-timers"></span><h2>Using a custom timer<a class="headerlink" href="#using-a-custom-timer" title="Permalink to this heading">¶</a></h2>
 <p>If you want to change how current time is determined (for example, to force use
 of wall-clock time or elapsed process time), pass the timing function you want
 to the <code class="xref py py-class docutils literal notranslate"><span class="pre">Profile</span></code> class constructor:</p>
@@ -883,8 +927,37 @@ precise measurements of process or wall-clock time. For example, see
 <li><a class="reference internal" href="#">The Python Profilers</a><ul>
 <li><a class="reference internal" href="#introduction-to-the-profilers">Introduction to the profilers</a></li>
 <li><a class="reference internal" href="#instant-user-s-manual">Instant User’s Manual</a></li>
-<li><a class="reference internal" href="#module-cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code> and <code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code> Module Reference</a></li>
-<li><a class="reference internal" href="#the-stats-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code> Class</a></li>
+<li><a class="reference internal" href="#module-cProfile"><code class="xref py py-mod docutils literal notranslate"><span class="pre">profile</span></code> and <code class="xref py py-mod docutils literal notranslate"><span class="pre">cProfile</span></code> Module Reference</a><ul>
+<li><a class="reference internal" href="#profile.run"><code class="docutils literal notranslate"><span class="pre">run()</span></code></a></li>
+<li><a class="reference internal" href="#profile.runctx"><code class="docutils literal notranslate"><span class="pre">runctx()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile"><code class="docutils literal notranslate"><span class="pre">Profile</span></code></a><ul>
+<li><a class="reference internal" href="#profile.Profile.enable"><code class="docutils literal notranslate"><span class="pre">Profile.enable()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.disable"><code class="docutils literal notranslate"><span class="pre">Profile.disable()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.create_stats"><code class="docutils literal notranslate"><span class="pre">Profile.create_stats()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.print_stats"><code class="docutils literal notranslate"><span class="pre">Profile.print_stats()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.dump_stats"><code class="docutils literal notranslate"><span class="pre">Profile.dump_stats()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.run"><code class="docutils literal notranslate"><span class="pre">Profile.run()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.runctx"><code class="docutils literal notranslate"><span class="pre">Profile.runctx()</span></code></a></li>
+<li><a class="reference internal" href="#profile.Profile.runcall"><code class="docutils literal notranslate"><span class="pre">Profile.runcall()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a class="reference internal" href="#the-stats-class">The <code class="xref py py-class docutils literal notranslate"><span class="pre">Stats</span></code> Class</a><ul>
+<li><a class="reference internal" href="#pstats.Stats"><code class="docutils literal notranslate"><span class="pre">Stats</span></code></a><ul>
+<li><a class="reference internal" href="#pstats.Stats.strip_dirs"><code class="docutils literal notranslate"><span class="pre">Stats.strip_dirs()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.add"><code class="docutils literal notranslate"><span class="pre">Stats.add()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.dump_stats"><code class="docutils literal notranslate"><span class="pre">Stats.dump_stats()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.sort_stats"><code class="docutils literal notranslate"><span class="pre">Stats.sort_stats()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.reverse_order"><code class="docutils literal notranslate"><span class="pre">Stats.reverse_order()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.print_stats"><code class="docutils literal notranslate"><span class="pre">Stats.print_stats()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.print_callers"><code class="docutils literal notranslate"><span class="pre">Stats.print_callers()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.print_callees"><code class="docutils literal notranslate"><span class="pre">Stats.print_callees()</span></code></a></li>
+<li><a class="reference internal" href="#pstats.Stats.get_stats_profile"><code class="docutils literal notranslate"><span class="pre">Stats.get_stats_profile()</span></code></a></li>
+</ul>
+</li>
+</ul>
+</li>
 <li><a class="reference internal" href="#what-is-deterministic-profiling">What Is Deterministic Profiling?</a></li>
 <li><a class="reference internal" href="#limitations">Limitations</a></li>
 <li><a class="reference internal" href="#calibration">Calibration</a></li>
@@ -916,6 +989,10 @@ precise measurements of process or wall-clock time. For example, see
     </ul>
   </div>
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -945,7 +1022,7 @@ precise measurements of process or wall-clock time. For example, see
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="../index.html">3.11.2 Documentation</a> &#187;
+      <a href="../index.html">3.11.5 Documentation</a> &#187;
     </li>
 
           <li class="nav-item nav-item-1"><a href="index.html" >The Python Standard Library</a> &#187;</li>
@@ -956,14 +1033,21 @@ precise measurements of process or wall-clock time. For example, see
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="../search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -982,11 +1066,11 @@ precise measurements of process or wall-clock time. For example, see
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

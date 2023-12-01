@@ -6,21 +6,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dizin &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizin &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css" />
     
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
     <script src="_static/translations.js"></script>
     
     <script src="_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="about.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
@@ -39,35 +39,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+<link rel="stylesheet" href="_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="_static/py.svg" />
             <script type="text/javascript" src="_static/copybutton.js"></script>
-            <script type="text/javascript" src="_static/menu.js"></script> 
+            <script type="text/javascript" src="_static/menu.js"></script>
+            <script type="text/javascript" src="_static/search-focus.js"></script>
+            <script type="text/javascript" src="_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
         </nav>
     </div>
 </div>
@@ -93,7 +106,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -102,14 +115,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -140,21 +160,21 @@
       </ul></li>
       <li><a href="glossary.html#term-f-string"><strong>f-string</strong></a>, <a href="reference/lexical_analysis.html#index-25">[1]</a>
 </li>
-      <li><a href="reference/datamodel.html#index-61">f_back (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-62">f_back (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-61">f_builtins (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-62">f_builtins (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-61">f_code (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-62">f_code (frame attribute)</a>
 </li>
       <li><a href="library/stdtypes.html#memoryview.f_contiguous">f_contiguous (memoryview özniteliği)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-61">f_globals (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-62">f_globals (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-61">f_lasti (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-62">f_lasti (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-62">f_lineno (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-63">f_lineno (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-61">f_locals (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-62">f_locals (frame attribute)</a>
 </li>
       <li><a href="library/os.html#os.F_LOCK">F_LOCK (os modülü içinde)</a>
 </li>
@@ -164,11 +184,11 @@
 </li>
       <li><a href="library/os.html#os.F_TLOCK">F_TLOCK (os modülü içinde)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-62">f_trace (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-63">f_trace (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-62">f_trace_lines (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-63">f_trace_lines (frame attribute)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-62">f_trace_opcodes (frame attribute)</a>
+      <li><a href="reference/datamodel.html#index-63">f_trace_opcodes (frame attribute)</a>
 </li>
       <li><a href="library/os.html#os.F_ULOCK">F_ULOCK (os modülü içinde)</a>
 </li>
@@ -190,7 +210,7 @@
 </li>
       <li><a href="library/test.html#test.support.os_helper.FakePath">FakePath (test.support.os_helper içindeki sınıf)</a>
 </li>
-      <li><a href="library/stdtypes.html#index-4">False</a>, <a href="library/stdtypes.html#index-66">[1]</a>, <a href="reference/datamodel.html#index-11">[2]</a>
+      <li><a href="library/stdtypes.html#index-4">False</a>, <a href="library/stdtypes.html#index-66">[1]</a>, <a href="reference/datamodel.html#index-12">[2]</a>
 </li>
       <li><a href="library/stdtypes.html#index-1">false</a>
 </li>
@@ -294,6 +314,8 @@
 </li>
       <li><a href="library/sqlite3.html#sqlite3.Cursor.fetchone">fetchone() (sqlite3.Cursor yöntemi)</a>
 </li>
+      <li><a href="library/curses.ascii.html#curses.ascii.FF">FF (curses.ascii modülü içinde)</a>
+</li>
       <li><a href="library/select.html#select.kevent.fflags">fflags (select.kevent özniteliği)</a>
 </li>
       <li><a href="library/dataclasses.html#dataclasses.Field">Field (dataclasses içindeki sınıf)</a>
@@ -308,6 +330,13 @@
 </li>
       <li><a href="library/dataclasses.html#dataclasses.fields">fields() (dataclasses modülü içinde)</a>
 </li>
+      <li>
+    FILE
+
+      <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-arg-FILE">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
+      </ul></li>
       <li>
     file
 
@@ -332,9 +361,9 @@
 </li>
         <li><a href="library/mimetypes.html#index-2">mime.types</a>
 </li>
-        <li><a href="library/functions.html#index-5">modes</a>
+        <li><a href="library/functions.html#index-6">modes</a>
 </li>
-        <li><a href="c-api/file.html#index-0">nesne</a>, <a href="tutorial/inputoutput.html#index-0">[1]</a>
+        <li><a href="c-api/file.html#index-0">object</a>, <a href="tutorial/inputoutput.html#index-0">[1]</a>
 </li>
         <li><a href="library/site.html#index-4">path configuration</a>
 </li>
@@ -371,7 +400,7 @@
       <ul>
         <li><a href="library/io.html#index-0">io module</a>
 </li>
-        <li><a href="library/functions.html#index-4">open() built-in function</a>
+        <li><a href="library/functions.html#index-5">open() built-in function</a>
 </li>
       </ul></li>
       <li><a href="library/stat.html#stat.FILE_ATTRIBUTE_ARCHIVE">FILE_ATTRIBUTE_ARCHIVE (stat modülü içinde)</a>
@@ -475,6 +504,8 @@
         <li><a href="library/inspect.html#inspect.FrameInfo.filename">(inspect.FrameInfo özniteliği)</a>
 </li>
         <li><a href="library/inspect.html#inspect.Traceback.filename">(inspect.Traceback özniteliği)</a>
+</li>
+        <li><a href="library/netrc.html#netrc.NetrcParseError.filename">(netrc.NetrcParseError özniteliği)</a>
 </li>
         <li><a href="library/exceptions.html#OSError.filename">(OSError özniteliği)</a>
 </li>
@@ -607,6 +638,8 @@
 </li>
       <li><a href="library/tracemalloc.html#tracemalloc.Snapshot.filter_traces">filter_traces() (tracemalloc.Snapshot yöntemi)</a>
 </li>
+      <li><a href="library/tarfile.html#tarfile.FilterError">FilterError</a>
+</li>
       <li><a href="library/itertools.html#itertools.filterfalse">filterfalse() (itertools modülü içinde)</a>
 </li>
       <li><a href="library/warnings.html#warnings.filterwarnings">filterwarnings() (warnings modülü içinde)</a>
@@ -621,13 +654,13 @@
 </li>
       <li><a href="distutils/apiref.html#distutils.cmd.Command.finalize_options">finalize_options() (distutils.cmd.Command yöntemi)</a>
 </li>
-      <li><a href="reference/datamodel.html#index-71">finalizer</a>
+      <li><a href="reference/datamodel.html#index-72">finalizer</a>
 </li>
       <li>
     finally
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-14">anahtar kelime</a>, <a href="reference/compound_stmts.html#index-9">[1]</a>, <a href="reference/simple_stmts.html#index-25">[2]</a>, <a href="reference/simple_stmts.html#index-32">[3]</a>, <a href="reference/simple_stmts.html#index-33">[4]</a>
+        <li><a href="reference/compound_stmts.html#index-14">keyword</a>, <a href="reference/compound_stmts.html#index-9">[1]</a>, <a href="reference/simple_stmts.html#index-25">[2]</a>, <a href="reference/simple_stmts.html#index-32">[3]</a>, <a href="reference/simple_stmts.html#index-33">[4]</a>
 </li>
       </ul></li>
       <li><a href="library/stdtypes.html#bytearray.find">find() (bytearray yöntemi)</a>
@@ -781,10 +814,10 @@
 </li>
       <li><a href="library/ast.html#ast.fix_missing_locations">fix_missing_locations() (ast modülü içinde)</a>
 </li>
-      <li><a href="library/textwrap.html#textwrap.TextWrapper.fix_sentence_endings">fix_sentence_endings (textwrap.TextWrapper özniteliği)</a>
-</li>
   </ul></td>
   <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="library/textwrap.html#textwrap.TextWrapper.fix_sentence_endings">fix_sentence_endings (textwrap.TextWrapper özniteliği)</a>
+</li>
       <li><a href="library/enum.html#enum.Flag">Flag (enum içindeki sınıf)</a>
 </li>
       <li><a href="library/zipfile.html#zipfile.ZipInfo.flag_bits">flag_bits (zipfile.ZipInfo özniteliği)</a>
@@ -818,7 +851,7 @@
     float
 
       <ul>
-        <li><a href="c-api/number.html#index-5">yerleşik işlev</a>, <a href="library/stdtypes.html#index-13">[1]</a>, <a href="reference/datamodel.html#index-101">[2]</a>
+        <li><a href="c-api/number.html#index-5">built-in function</a>, <a href="library/stdtypes.html#index-13">[1]</a>, <a href="reference/datamodel.html#index-102">[2]</a>
 </li>
       </ul></li>
       <li><a href="library/functions.html#float">float (yerleşik sınıf)</a>
@@ -833,9 +866,9 @@
       <ul>
         <li><a href="library/stdtypes.html#index-12">literals</a>
 </li>
-        <li><a href="c-api/float.html#index-0">nesne</a>, <a href="library/stdtypes.html#index-11">[1]</a>, <a href="reference/datamodel.html#index-13">[2]</a>
-</li>
         <li><a href="reference/datamodel.html#index-13">number</a>
+</li>
+        <li><a href="c-api/float.html#index-0">object</a>, <a href="library/stdtypes.html#index-11">[1]</a>, <a href="reference/datamodel.html#index-13">[2]</a>
 </li>
       </ul></li>
       <li><a href="reference/lexical_analysis.html#index-27">floating point literal</a>
@@ -955,9 +988,9 @@
     for
 
       <ul>
-        <li><a href="reference/compound_stmts.html#index-6"><strong>ifade</strong></a>, <a href="reference/simple_stmts.html#index-30">[1]</a>, <a href="reference/simple_stmts.html#index-33">[2]</a>, <a href="tutorial/controlflow.html#index-0">[3]</a>
-</li>
         <li><a href="reference/expressions.html#index-12">in comprehensions</a>
+</li>
+        <li><a href="reference/compound_stmts.html#index-6"><strong>statement</strong></a>, <a href="reference/simple_stmts.html#index-30">[1]</a>, <a href="reference/simple_stmts.html#index-33">[2]</a>, <a href="tutorial/controlflow.html#index-0">[3]</a>
 </li>
       </ul></li>
       <li><a href="library/ast.html#ast.For">For (ast içindeki sınıf)</a>
@@ -1012,7 +1045,7 @@
     format() (built-in function)
 
       <ul>
-        <li><a href="reference/datamodel.html#index-73">__str__() (object method)</a>
+        <li><a href="reference/datamodel.html#index-74">__str__() (object method)</a>
 </li>
       </ul></li>
       <li><a href="library/locale.html#locale.format">format() (locale modülü içinde)</a>
@@ -1155,7 +1188,7 @@
       <ul>
         <li><a href="reference/compound_stmts.html#index-40">execution</a>, <a href="reference/executionmodel.html#index-2">[1]</a>
 </li>
-        <li><a href="reference/datamodel.html#index-60">nesne</a>
+        <li><a href="reference/datamodel.html#index-61">object</a>
 </li>
       </ul></li>
       <li><a href="library/inspect.html#inspect.FrameInfo.frame">frame (inspect.FrameInfo özniteliği)</a>
@@ -1199,9 +1232,9 @@
     from
 
       <ul>
-        <li><a href="reference/expressions.html#index-23">anahtar kelime</a>, <a href="reference/simple_stmts.html#index-34">[1]</a>
-</li>
         <li><a href="reference/executionmodel.html#index-5">import statement</a>, <a href="reference/simple_stmts.html#index-36">[1]</a>
+</li>
+        <li><a href="reference/expressions.html#index-23">keyword</a>, <a href="reference/simple_stmts.html#index-34">[1]</a>
 </li>
         <li><a href="reference/expressions.html#index-25">yield from expression</a>
 </li>
@@ -1322,12 +1355,14 @@
     frozenset
 
       <ul>
-        <li><a href="c-api/set.html#index-0">nesne</a>, <a href="reference/datamodel.html#index-28">[1]</a>
+        <li><a href="c-api/set.html#index-0">object</a>, <a href="reference/datamodel.html#index-29">[1]</a>
 </li>
       </ul></li>
       <li><a href="library/typing.html#typing.FrozenSet">FrozenSet (typing içindeki sınıf)</a>
 </li>
       <li><a href="library/stdtypes.html#frozenset">frozenset (yerleşik sınıf)</a>
+</li>
+      <li><a href="library/curses.ascii.html#curses.ascii.FS">FS (curses.ascii modülü içinde)</a>
 </li>
       <li><a href="library/test.html#test.support.os_helper.fs_is_case_insensitive">fs_is_case_insensitive() (test.support.os_helper modülü içinde)</a>
 </li>
@@ -1392,6 +1427,8 @@
         <li><a href="library/re.html#re.Pattern.fullmatch">(re.Pattern yöntemi)</a>
 </li>
       </ul></li>
+      <li><a href="library/tarfile.html#tarfile.fully_trusted_filter">fully_trusted_filter() (tarfile modülü içinde)</a>
+</li>
       <li><a href="library/functools.html#functools.partial.func">func (functools.partial özniteliği)</a>
 </li>
       <li><a href="library/2to3.html#to3fixer-funcattrs">funcattrs (2to3 fixer)</a>
@@ -1406,9 +1443,9 @@
 </li>
         <li><a href="reference/expressions.html#index-90">anonymous</a>
 </li>
-        <li><a href="reference/datamodel.html#index-32">argument</a>
+        <li><a href="reference/datamodel.html#index-33">argument</a>
 </li>
-        <li><a href="reference/datamodel.html#index-32">call</a>, <a href="reference/expressions.html#index-52">[1]</a>, <a href="reference/expressions.html#index-53">[2]</a>
+        <li><a href="reference/datamodel.html#index-33">call</a>, <a href="reference/expressions.html#index-52">[1]</a>, <a href="reference/expressions.html#index-53">[2]</a>
 </li>
         <li><a href="reference/expressions.html#index-52">call, user-defined</a>
 </li>
@@ -1418,9 +1455,9 @@
 </li>
         <li><a href="reference/compound_stmts.html#index-28">name</a>, <a href="reference/compound_stmts.html#index-28">[1]</a>
 </li>
-        <li><a href="c-api/function.html#index-0">nesne</a>, <a href="reference/compound_stmts.html#index-28">[1]</a>, <a href="reference/datamodel.html#index-33">[2]</a>, <a href="reference/datamodel.html#index-40">[3]</a>, <a href="reference/expressions.html#index-52">[4]</a>, <a href="reference/expressions.html#index-53">[5]</a>
+        <li><a href="c-api/function.html#index-0">object</a>, <a href="reference/compound_stmts.html#index-28">[1]</a>, <a href="reference/datamodel.html#index-34">[2]</a>, <a href="reference/datamodel.html#index-41">[3]</a>, <a href="reference/expressions.html#index-52">[4]</a>, <a href="reference/expressions.html#index-53">[5]</a>
 </li>
-        <li><a href="reference/datamodel.html#index-33">user-defined</a>
+        <li><a href="reference/datamodel.html#index-34">user-defined</a>
 </li>
       </ul></li>
       <li><a href="library/inspect.html#inspect.FrameInfo.function">function (inspect.FrameInfo özniteliği)</a>
@@ -1435,8 +1472,12 @@
 </li>
       <li><a href="library/unittest.html#unittest.FunctionTestCase">FunctionTestCase (unittest içindeki sınıf)</a>
 </li>
-      <li><a href="library/types.html#types.FunctionType">FunctionType (types modülü içinde)</a>
+      <li><a href="library/ast.html#ast.FunctionType">FunctionType (ast içindeki sınıf)</a>
+
+      <ul>
+        <li><a href="library/types.html#types.FunctionType">(types modülü içinde)</a>
 </li>
+      </ul></li>
       <li>
     functools
 
@@ -1476,6 +1517,10 @@
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -1499,7 +1544,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -1508,14 +1553,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -1534,11 +1586,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>

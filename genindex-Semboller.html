@@ -6,21 +6,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Dizin &#8212; Python 3.11.2 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dizin &#8212; Python 3.11.5 belgelendirmesi</title><meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" type="text/css" href="_static/pygments.css" />
-    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=2d3badd06fe70b34b68db01f99471ce1624ffe4a" />
+    <link rel="stylesheet" type="text/css" href="_static/pydoctheme.css?digest=b37c26da2f7529d09fe70b41c4b2133fe4931a90" />
+    <link id="pygments_dark_css" media="(prefers-color-scheme: dark)" rel="stylesheet" type="text/css" href="_static/pygments_dark.css" />
     
     <script data-url_root="./" id="documentation_options" src="_static/documentation_options.js"></script>
-    <script src="_static/jquery.js"></script>
-    <script src="_static/underscore.js"></script>
     <script src="_static/doctools.js"></script>
+    <script src="_static/sphinx_highlight.js"></script>
     <script src="_static/translations.js"></script>
     
     <script src="_static/sidebar.js"></script>
     
     <link rel="search" type="application/opensearchdescription+xml"
-          title="Python 3.11.2 belgelendirmesi içinde ara"
+          title="Python 3.11.5 belgelendirmesi içinde ara"
           href="_static/opensearch.xml"/>
     <link rel="author" title="Bu belgeler hakkında" href="about.html" />
     <link rel="index" title="Dizin" href="genindex.html" />
@@ -39,35 +39,48 @@
         }
       }
     </style>
-<link rel="shortcut icon" type="image/png" href="_static/py.svg" />
+<link rel="stylesheet" href="_static/pydoctheme_dark.css" media="(prefers-color-scheme: dark)" id="pydoctheme_dark_css">
+    <link rel="shortcut icon" type="image/png" href="_static/py.svg" />
             <script type="text/javascript" src="_static/copybutton.js"></script>
-            <script type="text/javascript" src="_static/menu.js"></script> 
+            <script type="text/javascript" src="_static/menu.js"></script>
+            <script type="text/javascript" src="_static/search-focus.js"></script>
+            <script type="text/javascript" src="_static/themetoggle.js"></script> 
 
   </head>
 <body>
 <div class="mobile-nav">
     <input type="checkbox" id="menuToggler" class="toggler__input" aria-controls="navigation"
            aria-pressed="false" aria-expanded="false" role="button" aria-label="Menu" />
-    <label for="menuToggler" class="toggler__label">
-        <span></span>
-    </label>
     <nav class="nav-content" role="navigation">
-         <a href="https://www.python.org/" class="nav-logo">
-             <img src="_static/py.svg" alt="Logo"/>
-         </a>
-        <div class="version_switcher_placeholder"></div>
-        <form role="search" class="search" action="search.html" method="get">
-            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
-                <path fill-rule="nonzero"
-                        d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z" fill="#444"></path>
-            </svg>
-            <input type="text" name="q" aria-label="Hızlı Arama"/>
-            <input type="submit" value="Git"/>
-        </form>
+        <label for="menuToggler" class="toggler__label">
+            <span></span>
+        </label>
+        <span class="nav-items-wrapper">
+            <a href="https://www.python.org/" class="nav-logo">
+                <img src="_static/py.svg" alt="Logo"/>
+            </a>
+            <span class="version_switcher_placeholder"></span>
+            <form role="search" class="search" action="search.html" method="get">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" class="search-icon">
+                    <path fill-rule="nonzero" fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 001.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 00-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 005.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"></path>
+                </svg>
+                <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" />
+                <input type="submit" value="Git"/>
+            </form>
+        </span>
     </nav>
     <div class="menu-wrapper">
         <nav class="menu" role="navigation" aria-label="main navigation">
             <div class="language_switcher_placeholder"></div>
+            
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label>
         </nav>
     </div>
 </div>
@@ -93,7 +106,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -102,14 +115,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>    
@@ -149,7 +169,7 @@
     !=
 
       <ul>
-        <li><a href="library/stdtypes.html#index-7">işleç</a>, <a href="reference/expressions.html#index-77">[1]</a>
+        <li><a href="library/stdtypes.html#index-7">operator</a>, <a href="reference/expressions.html#index-77">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -206,7 +226,7 @@
 </li>
         <li><a href="library/configparser.html#index-1">interpolation in configuration files</a>
 </li>
-        <li><a href="library/stdtypes.html#index-13">işleç</a>, <a href="reference/expressions.html#index-68">[1]</a>
+        <li><a href="library/stdtypes.html#index-13">operator</a>, <a href="reference/expressions.html#index-68">[1]</a>
 </li>
         <li><a href="library/stdtypes.html#index-34">printf-style formatting</a>, <a href="library/stdtypes.html#index-44">[1]</a>
 </li>
@@ -224,7 +244,7 @@
     &amp; (ampersand)
 
       <ul>
-        <li><a href="library/stdtypes.html#index-16">işleç</a>, <a href="reference/expressions.html#index-74">[1]</a>
+        <li><a href="library/stdtypes.html#index-16">operator</a>, <a href="reference/expressions.html#index-74">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -363,7 +383,7 @@
 </li>
         <li><a href="library/re.html#index-3">in regular expressions</a>
 </li>
-        <li><a href="library/stdtypes.html#index-13">işleç</a>, <a href="reference/expressions.html#index-65">[1]</a>
+        <li><a href="library/stdtypes.html#index-13">operator</a>, <a href="reference/expressions.html#index-65">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -378,7 +398,7 @@
 </li>
         <li><a href="library/glob.html#index-2">in glob-style wildcards</a>
 </li>
-        <li><a href="library/stdtypes.html#index-13">işleç</a>, <a href="reference/expressions.html#index-58">[1]</a>
+        <li><a href="library/stdtypes.html#index-13">operator</a>, <a href="reference/expressions.html#index-58">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -556,6 +576,13 @@
 </li>
       </ul></li>
       <li>
+    --converters
+
+      <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-converters">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     --count
 
       <ul>
@@ -576,6 +603,13 @@
         <li><a href="library/tarfile.html#cmdoption-tarfile-create">tarfile komut satırı seçeneği</a>
 </li>
         <li><a href="library/zipfile.html#cmdoption-zipfile-create">zipfile komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --css
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-css">calendar komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -677,10 +711,24 @@
 </li>
       </ul></li>
       <li>
+    --encoding
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-encoding">calendar komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     --exact
 
       <ul>
         <li><a href="library/tokenize.html#cmdoption-tokenize-e">tokenize komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --exec-prefix
+
+      <ul>
+        <li><a href="using/configure.html#cmdoption-exec-prefix">komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -714,6 +762,20 @@
 </li>
       </ul></li>
       <li>
+    --filter
+
+      <ul>
+        <li><a href="library/tarfile.html#cmdoption-tarfile-filter">tarfile komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --force
+
+      <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-f">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     --hardlink-dupes
 
       <ul>
@@ -724,7 +786,11 @@
     --help
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-h">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="library/ast.html#cmdoption-ast-h">ast komut satırı seçeneği</a>
+</li>
+        <li><a href="library/calendar.html#cmdoption-calendar-help">calendar komut satırı seçeneği</a>
 </li>
         <li><a href="library/gzip.html#cmdoption-gzip-h">gzip komut satırı seçeneği</a>
 </li>
@@ -828,6 +894,13 @@
 </li>
       </ul></li>
       <li>
+    --lines
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-lines">calendar komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     --list
 
       <ul>
@@ -844,6 +917,13 @@
 </li>
       </ul></li>
       <li>
+    --locale
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-locale">calendar komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     --locals
 
       <ul>
@@ -855,6 +935,13 @@
 
       <ul>
         <li><a href="library/zipapp.html#cmdoption-zipapp-m">zipapp komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --make
+
+      <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-make">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -883,6 +970,13 @@
 
       <ul>
         <li><a href="library/ast.html#cmdoption-ast-mode">ast komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --months
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-months">calendar komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -924,6 +1018,8 @@
     --output
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-o">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="library/pickletools.html#cmdoption-pickletools-o">pickletools komut satırı seçeneği</a>
 </li>
         <li><a href="library/zipapp.html#cmdoption-zipapp-o">zipapp komut satırı seçeneği</a>
@@ -941,6 +1037,13 @@
 
       <ul>
         <li><a href="library/pickletools.html#cmdoption-pickletools-p">pickletools komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --prefix
+
+      <ul>
+        <li><a href="using/configure.html#cmdoption-prefix">komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -990,6 +1093,20 @@
 
       <ul>
         <li><a href="library/json.html#cmdoption-json.tool-sort-keys">json.tool komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --spacing
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-spacing">calendar komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --srcdir
+
+      <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-srcdir">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -1051,6 +1168,13 @@
 </li>
       </ul></li>
       <li>
+    --type
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-type">calendar komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     --unit
 
       <ul>
@@ -1075,6 +1199,8 @@
     --verbose
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-v">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="library/tarfile.html#cmdoption-tarfile-v">tarfile komut satırı seçeneği</a>
 </li>
         <li><a href="library/timeit.html#cmdoption-timeit-v">timeit komut satırı seçeneği</a>
@@ -1089,6 +1215,13 @@
         <li><a href="using/cmdline.html#cmdoption-version">komut satırı seçeneği</a>
 </li>
         <li><a href="library/trace.html#cmdoption-trace-version">trace komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    --width
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-width">calendar komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -1140,6 +1273,8 @@
         <li><a href="using/configure.html#cmdoption-with-dbmliborder">komut satırı seçeneği</a>
 </li>
       </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
       <li>
     --with-dtrace
 
@@ -1182,8 +1317,6 @@
         <li><a href="using/configure.html#cmdoption-with-libc">komut satırı seçeneği</a>
 </li>
       </ul></li>
-  </ul></td>
-  <td style="width: 33%; vertical-align: top;"><ul>
       <li>
     --with-libm
 
@@ -1432,6 +1565,8 @@
     -c
 
       <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-css">calendar komut satırı seçeneği</a>
+</li>
         <li><a href="using/cmdline.html#cmdoption-c">komut satırı seçeneği</a>
 </li>
         <li><a href="library/tarfile.html#cmdoption-tarfile-c">tarfile komut satırı seçeneği</a>
@@ -1467,6 +1602,8 @@
     -e
 
       <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-encoding">calendar komut satırı seçeneği</a>
+</li>
         <li><a href="library/compileall.html#cmdoption-compileall-e">compileall komut satırı seçeneği</a>
 </li>
         <li><a href="library/tarfile.html#cmdoption-tarfile-e">tarfile komut satırı seçeneği</a>
@@ -1480,6 +1617,8 @@
     -f
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-f">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="library/compileall.html#cmdoption-compileall-f">compileall komut satırı seçeneği</a>
 </li>
         <li><a href="library/trace.html#cmdoption-trace-f">trace komut satırı seçeneği</a>
@@ -1498,7 +1637,11 @@
     -h
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-h">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="library/ast.html#cmdoption-ast-h">ast komut satırı seçeneği</a>
+</li>
+        <li><a href="library/calendar.html#cmdoption-calendar-help">calendar komut satırı seçeneği</a>
 </li>
         <li><a href="library/gzip.html#cmdoption-gzip-h">gzip komut satırı seçeneği</a>
 </li>
@@ -1553,9 +1696,18 @@
 </li>
       </ul></li>
       <li>
+    -L
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-locale">calendar komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
     -l
 
       <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-lines">calendar komut satırı seçeneği</a>
+</li>
         <li><a href="library/compileall.html#cmdoption-compileall-l">compileall komut satırı seçeneği</a>
 </li>
         <li><a href="library/pickletools.html#cmdoption-pickletools-l">pickletools komut satırı seçeneği</a>
@@ -1572,6 +1724,8 @@
 
       <ul>
         <li><a href="library/ast.html#cmdoption-ast-m">ast komut satırı seçeneği</a>
+</li>
+        <li><a href="library/calendar.html#cmdoption-calendar-months">calendar komut satırı seçeneği</a>
 </li>
         <li><a href="using/cmdline.html#cmdoption-m">komut satırı seçeneği</a>
 </li>
@@ -1600,6 +1754,8 @@
     -o
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-o">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="library/compileall.html#cmdoption-compileall-o">compileall komut satırı seçeneği</a>
 </li>
         <li><a href="library/pickletools.html#cmdoption-pickletools-o">pickletools komut satırı seçeneği</a>
@@ -1678,6 +1834,8 @@
     -s
 
       <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-spacing">calendar komut satırı seçeneği</a>
+</li>
         <li><a href="library/compileall.html#cmdoption-compileall-s">compileall komut satırı seçeneği</a>
 </li>
         <li><a href="using/cmdline.html#cmdoption-s">komut satırı seçeneği</a>
@@ -1700,6 +1858,8 @@
     -t
 
       <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-type">calendar komut satırı seçeneği</a>
+</li>
         <li><a href="library/tarfile.html#cmdoption-tarfile-t">tarfile komut satırı seçeneği</a>
 </li>
         <li><a href="library/trace.html#cmdoption-trace-t">trace komut satırı seçeneği</a>
@@ -1729,6 +1889,8 @@
     -v
 
       <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-v">./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği</a>
+</li>
         <li><a href="using/cmdline.html#cmdoption-1">komut satırı seçeneği</a>
 </li>
         <li><a href="library/tarfile.html#cmdoption-tarfile-v">tarfile komut satırı seçeneği</a>
@@ -1743,6 +1905,13 @@
 
       <ul>
         <li><a href="using/cmdline.html#cmdoption-W">komut satırı seçeneği</a>
+</li>
+      </ul></li>
+      <li>
+    -w
+
+      <ul>
+        <li><a href="library/calendar.html#cmdoption-calendar-width">calendar komut satırı seçeneği</a>
 </li>
       </ul></li>
       <li>
@@ -1800,6 +1969,35 @@
 </li>
       </ul></li>
       <li>
+    ./Tools/clinic/clinic.py-[-h]-[-f]-[-o-OUTPUT]-[-v]-\-[--converters]-[--make]-[--srcdir-SRCDIR]-[FILE-...] komut satırı seçeneği
+
+      <ul>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-converters">--converters</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-f">--force</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-h">--help</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-make">--make</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-o">--output</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-srcdir">--srcdir</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-v">--verbose</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-f">-f</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-h">-h</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-o">-o</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-v">-v</a>
+</li>
+        <li><a href="howto/clinic.html#cmdoption-.-Tools-clinic-clinic.py-h-f-o-OUTPUT-v-converters-make-srcdir-SRCDIR-FILE-...-arg-FILE">FILE</a>
+</li>
+      </ul></li>
+      <li>
     .ini
 
       <ul>
@@ -1821,14 +2019,14 @@
 </li>
         <li><a href="library/os.html#index-47">in pathnames</a>, <a href="library/os.html#index-49">[1]</a>
 </li>
-        <li><a href="library/stdtypes.html#index-13">işleç</a>, <a href="reference/expressions.html#index-67">[1]</a>
+        <li><a href="library/stdtypes.html#index-13">operator</a>, <a href="reference/expressions.html#index-67">[1]</a>
 </li>
       </ul></li>
       <li>
     //
 
       <ul>
-        <li><a href="library/stdtypes.html#index-13">işleç</a>, <a href="reference/expressions.html#index-67">[1]</a>
+        <li><a href="library/stdtypes.html#index-13">operator</a>, <a href="reference/expressions.html#index-67">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -1907,14 +2105,14 @@
 </li>
         <li><a href="library/struct.html#index-1">in struct format strings</a>
 </li>
-        <li><a href="library/stdtypes.html#index-7">işleç</a>, <a href="reference/expressions.html#index-77">[1]</a>
+        <li><a href="library/stdtypes.html#index-7">operator</a>, <a href="reference/expressions.html#index-77">[1]</a>
 </li>
       </ul></li>
       <li>
     &lt;&lt;
 
       <ul>
-        <li><a href="library/stdtypes.html#index-16">işleç</a>, <a href="reference/expressions.html#index-71">[1]</a>
+        <li><a href="library/stdtypes.html#index-16">operator</a>, <a href="reference/expressions.html#index-71">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -1928,7 +2126,7 @@
     &lt;=
 
       <ul>
-        <li><a href="library/stdtypes.html#index-7">işleç</a>, <a href="reference/expressions.html#index-77">[1]</a>
+        <li><a href="library/stdtypes.html#index-7">operator</a>, <a href="reference/expressions.html#index-77">[1]</a>
 </li>
       </ul></li>
       <li><a href="library/doctest.html#index-2">&lt;BLANKLINE&gt;</a>
@@ -1946,7 +2144,7 @@
       <ul>
         <li><a href="reference/simple_stmts.html#index-4">assignment statement</a>
 </li>
-        <li><a href="reference/datamodel.html#index-83">class definition</a>
+        <li><a href="reference/datamodel.html#index-84">class definition</a>
 </li>
         <li><a href="reference/lexical_analysis.html#index-25">for help in debugging using string literals</a>
 </li>
@@ -1963,7 +2161,7 @@
     ==
 
       <ul>
-        <li><a href="library/stdtypes.html#index-7">işleç</a>, <a href="reference/expressions.html#index-77">[1]</a>
+        <li><a href="library/stdtypes.html#index-7">operator</a>, <a href="reference/expressions.html#index-77">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -1974,21 +2172,21 @@
 </li>
         <li><a href="library/struct.html#index-1">in struct format strings</a>
 </li>
-        <li><a href="library/stdtypes.html#index-7">işleç</a>, <a href="reference/expressions.html#index-77">[1]</a>
+        <li><a href="library/stdtypes.html#index-7">operator</a>, <a href="reference/expressions.html#index-77">[1]</a>
 </li>
       </ul></li>
       <li>
     &gt;=
 
       <ul>
-        <li><a href="library/stdtypes.html#index-7">işleç</a>, <a href="reference/expressions.html#index-77">[1]</a>
+        <li><a href="library/stdtypes.html#index-7">operator</a>, <a href="reference/expressions.html#index-77">[1]</a>
 </li>
       </ul></li>
       <li>
     &gt;&gt;
 
       <ul>
-        <li><a href="library/stdtypes.html#index-16">işleç</a>, <a href="reference/expressions.html#index-71">[1]</a>
+        <li><a href="library/stdtypes.html#index-16">operator</a>, <a href="reference/expressions.html#index-71">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -2049,7 +2247,7 @@
 </li>
         <li><a href="library/struct.html#index-1">in struct format strings</a>
 </li>
-        <li><a href="reference/expressions.html#index-66">işleç</a>
+        <li><a href="reference/expressions.html#index-66">operator</a>
 </li>
       </ul></li>
       <li>
@@ -2268,9 +2466,9 @@
 </li>
         <li><a href="library/string.html#index-3">in string formatting</a>
 </li>
-        <li><a href="library/stdtypes.html#index-16">işleç</a>, <a href="reference/expressions.html#index-75">[1]</a>
-</li>
         <li><a href="library/doctest.html#index-1">marker</a>, <a href="library/traceback.html#index-1">[1]</a>
+</li>
+        <li><a href="library/stdtypes.html#index-16">operator</a>, <a href="reference/expressions.html#index-75">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -2301,7 +2499,7 @@
       <ul>
         <li><a href="library/re.html#index-14">in regular expressions</a>
 </li>
-        <li><a href="library/stdtypes.html#index-16">işleç</a>, <a href="reference/expressions.html#index-76">[1]</a>
+        <li><a href="library/stdtypes.html#index-16">operator</a>, <a href="reference/expressions.html#index-76">[1]</a>
 </li>
       </ul></li>
       <li>
@@ -2317,7 +2515,7 @@
       <ul>
         <li><a href="library/os.path.html#index-1">home directory expansion</a>
 </li>
-        <li><a href="library/stdtypes.html#index-16">işleç</a>, <a href="reference/expressions.html#index-62">[1]</a>
+        <li><a href="library/stdtypes.html#index-16">operator</a>, <a href="reference/expressions.html#index-62">[1]</a>
 </li>
       </ul></li>
   </ul></td>
@@ -2331,6 +2529,10 @@
       <div class="sphinxsidebar" role="navigation" aria-label="main navigation">
         <div class="sphinxsidebarwrapper">
         </div>
+<div id="sidebarbutton" title="Yan çubuğu daralt">
+<span>«</span>
+</div>
+
       </div>
       <div class="clearer"></div>
     </div>  
@@ -2354,7 +2556,7 @@
               
           </li>
     <li id="cpython-language-and-version">
-      <a href="index.html">3.11.2 Documentation</a> &#187;
+      <a href="index.html">3.11.5 Documentation</a> &#187;
     </li>
 
         <li class="nav-item nav-item-this"><a href="">Dizin</a></li>
@@ -2363,14 +2565,21 @@
 
     <div class="inline-search" role="search">
         <form class="inline-search" action="search.html" method="get">
-          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="text" name="q" />
+          <input placeholder="Hızlı Arama" aria-label="Hızlı Arama" type="search" name="q" id="search-box" />
           <input type="submit" value="Git" />
-          <input type="hidden" name="check_keywords" value="yes" />
-          <input type="hidden" name="area" value="default" />
         </form>
     </div>
                      |
                 </li>
+            <li class="right">
+<label class="theme-selector-label">
+    Theme
+    <select class="theme-selector" oninput="activateTheme(this.value)">
+        <option value="auto" selected>Auto</option>
+        <option value="light">Light</option>
+        <option value="dark">Dark</option>
+    </select>
+</label> |</li>
             
       </ul>
     </div>  
@@ -2389,11 +2598,11 @@
 <br />
     <br />
 
-    Son güncelleme: May 02, 2023.
+    Son güncelleme: Ara 01, 2023.
     <a href="/bugs.html">Found a bug</a>?
     <br />
 
-    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 4.5.0.
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 6.2.1.
     </div>
 
   </body>
